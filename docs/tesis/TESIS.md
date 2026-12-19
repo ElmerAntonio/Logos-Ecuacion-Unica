@@ -8,40 +8,45 @@ del verificador que la respalda, o el dato citado. Lo que está en contra se pre
 ¿Se puede construir un marco **único y riguroso** que reúna matemática, física, historia y fe cristiana
 sin mezclarlas, y que diga con exactitud **cuánto** apoya la evidencia a la fe y **dónde** está ese apoyo?
 
-## 2. Hipótesis
+## 2. Hipótesis (separadas tras la ronda 5)
 
-| Código | Hipótesis | Tipo |
+| Código | Hipótesis | Nivel |
 |---|---|---|
-| **H1 (tesis)** | Un marco de cinco niveles, auditado con lógica formal (Z3), análisis bayesiano y predicciones registradas, muestra que la física y el teísmo cristiano son compatibles sin concordismo, y que el peso que distingue entre cosmovisiones está en la historia (N3) y en compromisos declarados (N4-N5), no en la física (N1-N2). | metodológica, falsable |
-| **H0 (nula)** | Ese marco esconde la conclusión en los datos (circularidad) o infla la evidencia. | falsable |
-| **T** | Teísmo cristiano: el Logos (Juan 1:1-14) es el Creador y se encarnó en Jesús de Nazaret. | N5, no falsable por la física |
-| **N** | Naturalismo: no hay Creador; las leyes son un hecho bruto o tienen otra explicación. | rival principal (también se consideran deísmo y panteísmo) |
+| **H1 (tesis del estudio)** | Un marco de cinco niveles, auditado con lógica formal (Z3), análisis bayesiano y predicciones registradas, permite decir con exactitud qué apoya la evidencia y qué es fe, sin concordismo. | metodológica, falsable |
+| **H0 (nula)** | El marco esconde la conclusión en los datos (circularidad) o infla la evidencia. | falsable |
+| **T₁** | Jesús murió y Dios lo resucitó corporalmente. | N3-N5 |
+| **T₂** | Jesús es el Logos encarnado (Juan 1:1-14). | N5 |
+| **T₃** | Existe un Dios creador (teísmo general, sin afirmar la encarnación). | N4-N5 |
+| **N₁-N₅** | Rivales: psicológico (visiones, duelo), sociológico, histórico (tradiciones y transmisión), fraude (solo con evidencia concreta) y «modelos no considerados». | — |
+| **A (adventista)** | 1844, el principio día-año y Elena G. de White. Se evalúan **aparte**: no son condiciones del cristianismo histórico. | N4 |
+
+Regla: una conclusión sobre T₁ no prueba T₂, y una sobre T₃ no prueba T₁.
 
 ## 3. La ecuación
-
-El estudio tiene **una ecuación con dos partes**, y cada una cumple una función distinta:
 
 **Parte A — Qué se cree (N5), la línea del Logos:**
 
   𝔏[ ⟨Ω| e^(−iĤT) |α⟩ ],  con Ĥ = Ĥ_TeoríaCentral + Ĥ_gravedad cuántica[?]
 
-Es notación simbólica de una tesis de fe: «todo lo que la física describe (Ĥ) ocurre dentro de la obra del Logos (𝔏)».
-No es una teoría física nueva ni hace predicciones que la física no haga.
+Notación simbólica de fe: «todo lo que la física describe (Ĥ) ocurre dentro de la obra del Logos (𝔏)». No es física nueva y **nunca entra como dato** en la parte B.
 
-**Parte B — Cuánto lo apoya la evidencia (N1-N4), la ecuación unificada del marco:**
+**Parte B — Cuánto lo apoya la evidencia (forma exacta, regla de la cadena):**
 
-  O(T:N | E) = O₀(T:N) · Λ_física · Λ_historia · Λ_hermenéutica,  con Λ_k = P(E_k | T) / P(E_k | N)
+  O(H:N | E₁…E_k) = O₀(H:N) · Π_i  P(E_i | H, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1})
 
-| Término | Valor | Justificación | Prueba |
-|---|---|---|---|
-| O₀ (prior) | 1/20 para un escéptico (Beta(1, 20)) | elección declarada (N4); se barren otras | AB, AE |
-| Λ_física | **1, exactamente** | los axiomas de fe no añaden consecuencias observables (conservatividad) | AF2, AG |
-| Λ_historia (solo Daniel 9) | 1,0 a 15,4; mediana 2,1 | 81 escenarios | AB |
-| Λ necesario para 50 % | **20** | 1/O₀ | AG |
-| Corrección por dependencia | n_ef = n / (1 + (n − 1)ρ) | pruebas correlacionadas no se multiplican | AG |
+La forma por niveles O₀ · Λ_física · Λ_historia · Λ_hermenéutica es solo una abreviatura, válida si los bloques son condicionalmente independientes.
 
-**Resultado:** con la evidencia cuantificada hoy, un escéptico pasa del 4,8 % a entre 4,8 % y 43,5 %.
-El marco **no** afirma que la fe esté demostrada; muestra exactamente qué falta y dónde buscarlo.
+| Término | Estado tras la ronda 5 | Prueba |
+|---|---|---|
+| O₀ (prior de la cosmovisión) | **No se fija**: se publica la curva. Λ necesario para 50 %: 999 con prior 1/1000, 99 con 1/100, 19 con 1/20, 1 con 1/2 | AH7 |
+| Λ_física | **= 1 solo bajo «física compartida»**: misma verosimilitud y mismo prior sobre los parámetros físicos (teorema H1-H5). Es una estipulación, no un descubrimiento. Costo: T queda sin efectos físicos diferenciales y el ajuste fino no puede usarse a la vez como evidencia | AH4 |
+| Daniel 9 | Factor integrado sobre 81 escenarios ≈ **2,0**; ≈ **1,0** si P(cumplimiento exacto | T) = 0,5. Evidencia débil o nula según ese supuesto | AH5 |
+| Dependencias | Se retira la fórmula de Kish; se usará una red bayesiana explícita (en una red con causa común, el producto ingenuo 5,8 frente al exacto 2,9) | AH6 |
+| Lógica de fe | Guarda anti-panteísmo y monoteísmo añadidos; sus costos observacionales («no todo es H», «H es una sola persona») se declaran en la base N3; conservatividad demostrada en general | AH1-AH3 |
+
+**Resultado honesto:** con lo cuantificado hoy, la evidencia histórica medida (Daniel 9) apenas mueve a un escéptico.
+Lo que el marco aporta no es una prueba de la fe, sino un mapa exacto de qué falta: Λ para T₁ (resurrección), con una red
+de dependencias y estimaciones de especialistas humanos.
 
 ## 4. Método
 
@@ -55,10 +60,10 @@ El marco **no** afirma que la fe esté demostrada; muestra exactamente qué falt
 
 ## 5. Resultados (resumen)
 
-- 205 de 205 pruebas calculadas correctas; 66 datos citados.
+- 215 de 215 pruebas calculadas correctas; 70 datos citados.
 - La física medida (constantes, cosmología, QED, simulaciones) se reproduce, pero **no distingue** entre T y N.
 - La historia de Jesús (N3) es sólida en sus hechos mínimos; el paso a «Jesús es el Logos» es un axioma de fe (R, Juan 1:14), y Z3 muestra que es el **único** puente y que está declarado.
-- Las profecías de Daniel dan evidencia **débil** a moderada según los supuestos; la datación de Daniel está en disputa (ver EVIDENCIA.md).
+- Daniel 9: factor de Bayes integrado ≈ 2 (débil), ≈ 1 si no se supone cumplimiento exacto bajo T; la datación está en disputa (ver EVIDENCIA.md).
 - El ajuste fino depende de la medida elegida: con el mismo modelo, cambiar el prior cambia la fracción viable en 117-119 órdenes de magnitud.
 
 ## 6. Evidencia a favor y en contra
@@ -72,7 +77,8 @@ Su aporte es metodológico: un estándar auditable para hablar de ciencia y fe.
 
 ## 8. Limitaciones
 
-- Los Λ de la historia y la hermenéutica, salvo Daniel 9, todavía no están cuantificados.
+- Los Λ de la historia, salvo Daniel 9, no están cuantificados; deben estimarlos especialistas humanos con una red de dependencias (protocolo en `docs/rondas/ronda-5.md`).
+- Los datos usados son «evidencia vieja» (conocida antes de construir el marco): solo las predicciones selladas cuentan como confirmación prospectiva (Glymour 1980; Earman 1992).
 - El modelo (Λ, Q) es de juguete; la simulación orbital difiere un 1,9 % en g₂.
 - Z3 audita solo los axiomas formalizados, no toda la prosa.
 - Los árbitros externos son modelos de lenguaje, no revisores humanos; el siguiente paso es la revisión por especialistas.

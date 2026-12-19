@@ -6,6 +6,7 @@
 | **CodeQL** | Busca fallos de seguridad en Python y C | Gratis en repositorio público | Activo |
 | **Dependabot** | Propone actualizar dependencias y acciones cada semana | Gratis | Activo |
 | **Agente Claude** (`.github/workflows/claude.yml`) | Al escribir `@claude` en un issue o PR, lee el repositorio, programa, ejecuta las pruebas y propone un pull request | Usa tu suscripción de Claude (Pro o superior), sin costo extra de GitHub | Falta el secreto |
+| **Jules (Google)** | Árbitro y programador: lee el repositorio, ejecuta las pruebas y propone pull requests | Plan gratuito con un número limitado de tareas al día | Conectar en jules.google con la cuenta de GitHub; sigue `AGENTS.md` |
 | **Copilot cloud agent** | Se le asigna un issue y propone un pull request | Requiere Copilot Pro; los docentes verificados pueden tenerlo gratis con GitHub Education | Opcional |
 | **Tarea diaria de Claude** (19:47, Panamá) | Busca artículos nuevos y propone objeciones | Incluida en tu cuenta de Claude | Activa |
 

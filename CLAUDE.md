@@ -1,4 +1,4 @@
-# Instrucciones para agentes (Claude y otros)
+# Instrucciones para agentes (Jules, Claude y otros)
 
 Lee primero `README.md`, `FLUJO_DE_TRABAJO.md`, `docs/NORMAS.md` y `docs/SEGURIDAD.md`.
 

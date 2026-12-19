@@ -1286,7 +1286,7 @@ p0 = 1 / 21                                    # media del prior escéptico Beta
 O0 = odds(p0)
 L_fis = 1.0                                    # justificado por AF2: los axiomas de fe no cambian ninguna consecuencia observacional
 L_dan = {"mínimo": min(grid), "mediana": float(np.median(grid)), "máximo": max(grid)}
-prueba("Λ_física = 1 no es una suposición: se sigue de la conservatividad (AF2). Si la fe no añade consecuencias observables, P(datos físicos | T) = P(datos físicos | N)",
+prueba("Λ_física = 1 bajo el modelo de «física compartida» (corregido en AH4: es una estipulación con condiciones H1-H3, no una consecuencia de la conservatividad sola)",
        L_fis == 1.0 and all(expande(n, Hs) for n, Hs in casos))
 post = {k: prob(O0 * L_fis * v) for k, v in L_dan.items()}
 prueba("Con solo la física y Daniel 9, un escéptico (prior 1/21) termina entre " + f"{post['mínimo']:.1%} y {post['máximo']:.1%}" + ": la evidencia actual no basta para convencerlo, y el estudio lo dice",
@@ -1299,8 +1299,74 @@ L_ind, rho, n_items = 2.0, 0.5, 5
 L_corr = L_ind ** (n_items / (1 + (n_items - 1) * rho))   # número efectivo de pruebas independientes (n_ef = n / (1 + (n−1)ρ))
 prueba("Corrección por dependencia: cinco pruebas de Λ = 2 con correlación 0,5 valen como 1,7 pruebas independientes (Λ ≈ 3,2), no como cinco (Λ = 32). Multiplicar sin corregir infla la conclusión",
        abs(L_corr - 2 ** (5 / 3)) < 1e-9 and L_corr < L_ind ** n_items / 9, f"{L_corr:.2f} frente a {L_ind ** n_items:.0f}")
-dato("Lectura de la ecuación unificada: la física (Λ = 1) es compatible con T y con N; la decisión depende del prior (N4) y de la evidencia histórica y hermenéutica (N3-N5)",
+dato("Lectura de la ecuación unificada (corregida en AH): bajo física compartida (Λ = 1) la física es compatible con T y con N; la decisión depende del prior (N4) y de la evidencia histórica y hermenéutica (N3-N5)",
      "cada Λ se publica con su rango, sus fuentes a favor y en contra y su corrección por dependencia (docs/tesis/EVIDENCIA.md)")
+
+print("\n=== AH. OCTAVO TRIBUNAL: QUINTA RONDA (GEMINI Y CHATGPT) ===")
+# AH1 · Gemini: los axiomas de fe admitían el panteísmo (todo es Creador) de forma vacua.
+pan = Solver(); pan.add(U1b, *AX.values(), ForAll([e], EsC(e)))
+prueba("Error propio confirmado (Gemini): con los axiomas de la ronda 4, «todo es Creador» (panteísmo) era consistente (sat). Juan 1:3 con guarda se cumplía en vacío",
+       pan.check() == sat)
+anti_pan = Exists(e, Not(EsC(e)))
+pan2 = Solver(); pan2.add(U1b, *AX.values(), anti_pan, ForAll([e], EsC(e)))
+prueba("Con la guarda anti-panteísmo (existe algo que no es Creador), el panteísmo queda excluido (unsat)", pan2.check() == unsat)
+# Pero la guarda tiene un costo observacional: junto con R obliga a que no todo cumpla H.
+cons_pan = Solver(); cons_pan.add(U1b, *AX.values(), anti_pan, ForAll([e], Hx(e)))
+prueba("Costo declarado (Gemini): la guarda + R implican «no todo ente es el individuo histórico H». Es una consecuencia observacional nueva, así que la base N3 debe incluirla de forma explícita (es trivialmente verdadera: el mundo contiene más que a Jesús)",
+       cons_pan.check() == unsat)
+# AH2 · Unicidad del Creador + R ⇒ a lo sumo un individuo cumple H.
+uni = ForAll([c, d], Implies(And(EsC(c), EsC(d)), c == d))
+a_, b_ = Consts("a_ b_", Ent)
+s_uni = Solver(); s_uni.add(a_ != b_, Hx(a_), Hx(b_), *AX.values(), anti_pan, uni)
+prueba("Gemini: añadir el monoteísmo estricto (un solo Creador) junto con R obliga a que H tenga un único individuo (con dos, unsat). También se declara en la base N3: «los 7 hechos los cumple una sola persona»",
+       s_uni.check() == unsat)
+# AH3 · Conservatividad sobre la base N3 ampliada: H no vacío, único, y no todo es H. Prueba general (cualquier cardinalidad):
+#   dado un modelo M de la base, sea h el único elemento de H; EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := M.
+#   R se cumple (H = {h}); Juan 1:3: todo x ≠ h es creado por h; nada crea a h; Col 1:16: todo tiene propósito;
+#   anti-panteísmo: existe x ≠ h; unicidad: un solo Creador. Ningún símbolo observacional cambia. ∎
+def expande2(n):
+    h = 0; C_ = {h}; K_ = {(h, j) for j in range(n) if j != h}
+    return (all(any((cc, j) in K_ for cc in C_) for j in range(n) if j not in C_)
+            and all(j not in C_ for (_, j) in K_) and n - len(C_) >= 1 and len(C_) == 1)
+prueba("Conservatividad con la base corregida, por demostración general (vale para toda cardinalidad, finita o infinita) y verificada en modelos de 2 a 50 entes: monoteísmo, anti-panteísmo y Col 1:16 no añaden nada observable más allá de lo declarado en la base",
+       all(expande2(n) for n in range(2, 51)))
+# AH4 · Gemini y ChatGPT: la conservatividad NO implica Λ_física = 1.
+L_contra1 = 0.99 / 0.01
+L_contra2 = (10 / 11) / (1 / 2)
+prueba("Error propio corregido (los dos árbitros): la conservatividad lógica no implica Λ_física = 1. Contraejemplos: dos hipótesis conservativas con P(E|T) = 0,99 y P(E|N) = 0,01 dan Λ = 99; contar expansiones (10 frente a 1) da Λ = 20/11",
+       abs(L_contra1 - 99) < 1e-9 and abs(L_contra2 - 20 / 11) < 1e-12, f"Λ = {L_contra1:.0f} y {L_contra2:.3f}")
+dato("Teorema de neutralidad física (Gemini, ronda 5): Λ_física = 1 si (H1) conservatividad bilateral, (H2) misma verosimilitud p(E_f|θ) bajo T y N, (H3) misma medida previa sobre los parámetros físicos, (H4) positividad y finitud; (H5) para insertarlo en la ecuación, factorización secuencial",
+     "la carga recae en H2 y H3, no en la conservatividad. Por eso Λ_física = 1 es una ESTIPULACIÓN del modelo comparado («física compartida»), no un descubrimiento; su costo: T queda restringido a un teísmo sin efectos físicos diferenciales, y el ajuste fino no puede usarse a la vez como evidencia")
+# AH5 · ChatGPT: la mediana de 81 escenarios no es un factor de Bayes integrado.
+ps_ = [1 / L_ for L_ in grid]
+BF_int = 1 / (sum(ps_) / len(ps_))                       # pesos iguales y P(E|T) = 1
+BF_int_half = 0.5 * BF_int                                # si bajo T el cumplimiento exacto tiene probabilidad 0,5
+prueba("Daniel 9 con factor de Bayes integrado (promedio de P(E|N) sobre los 81 escenarios con pesos iguales), en vez de la mediana: BF ≈ " + f"{BF_int:.1f}" + ". Si además P(E|T) = 0,5 en lugar de 1 (asimetría que ChatGPT pidió justificar), baja a " + f"{BF_int_half:.1f}",
+       1 < BF_int < float(np.median(grid)) + 1 and BF_int_half < BF_int, f"mediana anterior {np.median(grid):.1f}; integrado {BF_int:.2f}; con P(E|T) = 0,5: {BF_int_half:.2f}")
+# AH6 · Los dos: la fórmula de Kish no es una corrección general de factores de Bayes. Contraejemplo con causa común exacta.
+def lr_red(pC, fid=0.9, k=2):
+    # C ~ Bernoulli(pC); cada E_i copia C con fidelidad fid; se observa E_1 = … = E_k = 1
+    return pC * fid**k + (1 - pC) * (1 - fid)**k
+pT, pN = 0.9, 0.3
+marg = lr_red(pT, k=1) / lr_red(pN, k=1)
+exacto = lr_red(pT, k=2) / lr_red(pN, k=2)
+ingenuo = marg ** 2
+prueba("Error propio corregido: la fórmula de Kish (n_ef) no corrige factores de Bayes en general. En una red con causa común, el factor conjunto exacto difiere del producto ingenuo y no se obtiene de una correlación. Se retira como corrección y queda como ilustración; se usará una red bayesiana explícita",
+       abs(exacto - ingenuo) > 0.1 and exacto < ingenuo, f"marginal {marg:.3f}; producto ingenuo {ingenuo:.3f}; exacto {exacto:.3f}")
+# AH7 · Gemini: Beta(1,20) era el prior de Daniel 9, no el de la cosmovisión. Se separan y se barre el prior global.
+barrido = {f"1/{int(1 / p_)}" if p_ < 1 else "1": 1 / (p_ / (1 - p_)) if p_ < 1 else 1 for p_ in (0.001, 0.01, 0.05, 0.2, 0.5)}
+prueba("Prior de la cosmovisión separado del de Daniel y barrido en lugar de fijado: el Λ necesario para llegar al 50 % va de 999 (prior 1/1000) a 1 (prior 1/2). Se publica la curva, no un número",
+       abs(barrido["1/1000"] - 999) < 1e-6 and abs(barrido["1/2"] - 1) < 1e-9, " · ".join(f"prior {k}: Λ necesario {v:.0f}" for k, v in barrido.items()))
+# AH8 · Gemini: los 117-119 órdenes del análisis (Λ, Q) son, sobre todo, el cociente de los truncamientos elegidos.
+if os.path.exists(lq_):
+    Wv = esc[0]["W"]
+    r_tr = np.log10(Wv["π1 lineal-lineal, F_Λ=1e4"] / Wv["π1 lineal-lineal, F_Λ=1e120"])
+    prueba("Lectura corregida (Gemini): el cambio entre priors lineales de 10⁴ y 10¹²⁰ es exactamente el cociente de los truncamientos (116 órdenes). No mide un rasgo del universo, sino la elección de la medida. Los percentiles 0,38-0,60 están en escala de 0 a 1 (38 % a 60 %)",
+           abs(r_tr - 116) < 1e-6, f"log₁₀(W(10⁴)/W(10¹²⁰)) = {r_tr:.6f}")
+dato("g₂ (Gemini): la diferencia entre ventana rectangular y de Hanning acota la variación del estimador, no el sesgo sistemático (acoplamientos seculares, relatividad); el valor de soluciones completas es ≈ 7,45″/año", "P163-B sigue pendiente")
+dato("Hipótesis separadas (ChatGPT): T₁ resurrección, T₂ Jesús es el Logos, T₃ teísmo general; rivales N₁ psicológico, N₂ sociológico, N₃ histórico, N₄ fraude, N₅ modelos no considerados. Las tesis adventistas (1844, Elena G. de White) se evalúan aparte del cristianismo histórico",
+     "ninguna conclusión sobre T₁ prueba T₂; ver docs/tesis/TESIS.md")
+dato("Factorización exacta (los dos árbitros): O(T:N | E₁…E_k) = O₀ · Π P(E_i | T, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1})", "la forma multiplicativa por niveles es solo una abreviatura válida con independencia condicional")
 
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)

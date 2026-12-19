@@ -5,7 +5,7 @@
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 205 de 205 pruebas calculadas correctas, 66 datos citados · decimotercer juicio (ronda 4 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 215 de 215 pruebas calculadas correctas, 70 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -18,7 +18,7 @@ Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *A
 | N4 | Interpretación | se declara; se mide cuánto depende de la elección (Bayes, priors) |
 | N5 | Fe | se declara abiertamente; Z3 comprueba que no está escondida en los datos |
 
-**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(T:N | E) = O₀ · Λ_física · Λ_historia · Λ_hermenéutica (cuánto lo apoya la evidencia), con Λ_física = 1 demostrado. Ver `docs/tesis/TESIS.md`.
+**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(T:N | E) = O₀ · Λ_física · Λ_historia · Λ_hermenéutica (cuánto lo apoya la evidencia), con Λ_física = 1 solo bajo «física compartida» (estipulación con condiciones, no descubrimiento). Ver `docs/tesis/TESIS.md`.
 
 Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y naturalismo; lo que distingue está en la historia (N3) y en compromisos declarados (N4-N5).
 
