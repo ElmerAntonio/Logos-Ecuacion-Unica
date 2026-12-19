@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "La Ecuación del Logos: un marco epistémico de cinco niveles verificado con código"
+message: "Si usa este trabajo, cítelo con estos datos."
+type: software
+authors:
+  - family-names: "Tugri Montero"
+    given-names: "Elmer Antonio"
+    email: "elmera.tugrim@gmail.com"
+repository-code: "https://github.com/ElmerAntonio/Logos-Ecuacion-Unica"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+keywords:
+  - science and religion
+  - epistemology
+  - Z3
+  - Bayesian sensitivity
+  - reproducibility
