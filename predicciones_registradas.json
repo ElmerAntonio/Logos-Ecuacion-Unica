@@ -1,0 +1,98 @@
+{
+ "version": 3,
+ "fecha_registro": "2026-12-19",
+ "reemplaza": {
+  "version": 2,
+  "sha256": "6b9776c91e9a95f14cb668f34f5a92b1d93889f8f0a0bf62da20afac1c500379",
+  "motivo": "Ronda 4 de ChatGPT y Gemini: PR1 era una retrodicción (AHS-2 publicó en 2024); PR2 y PR3 se separan; PR4 pasa a verificación técnica; PR6 usa una sola fecha y cláusula de variantes; se añade PR7, una predicción sobre el propio método."
+ },
+ "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
+ "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
+ "predicciones": [
+  {
+   "id": "PR1",
+   "clase": "predicción",
+   "area": "salud (N2)",
+   "prediccion": "En la primera publicación revisada por pares de AHS-2 que use un seguimiento de mortalidad posterior a 2015 (aún no publicado a la fecha de registro), con modelo de Cox definido en el propio artículo, el HR de mortalidad por todas las causas de los vegetarianos combinados frente a los no vegetarianos, estimado a los 65 años, será < 1,00 con límite superior del IC 95 % ≤ 1,05.",
+   "falla_si": "HR ≥ 1,00 con límite superior del IC 95 % > 1,05.",
+   "inconcluso_si": "HR < 1,00 pero límite superior > 1,05, o el artículo no da una estimación a los 65 años.",
+   "naturalista_firmaria": true,
+   "nota": "Es una asociación epidemiológica; no evalúa ninguna intervención divina. Los resultados publicados hasta 2015 (Abris y otros, 2024) no cuentan."
+  },
+  {
+   "id": "PR2a",
+   "clase": "predicción",
+   "area": "historia (N3)",
+   "prediccion": "A la fecha de corte documental de cada revisión anual, no existe una fuente primaria autenticada y fechable de forma independiente que establezca que Poncio Pilato dejó efectivamente la prefectura antes del 1 de enero del año 30 d. C.",
+   "falla_si": "aparece esa fuente y los especialistas la aceptan.",
+   "inconcluso_si": "una fuente nueva solo da una última atestación, no el cese.",
+   "naturalista_firmaria": true
+  },
+  {
+   "id": "PR2b",
+   "clase": "predicción",
+   "area": "historia (N3)",
+   "prediccion": "Lo mismo para el sumo sacerdocio de Caifás.",
+   "falla_si": "aparece esa fuente y los especialistas la aceptan.",
+   "inconcluso_si": "una fuente nueva solo da una última atestación, no el cese.",
+   "naturalista_firmaria": true
+  },
+  {
+   "id": "PR3a",
+   "clase": "verificación técnica",
+   "area": "manuscritos (N2)",
+   "prediccion": "Nuevas dataciones por radiocarbono de 1QIsaᵃ, calibradas con IntCal20 o su sucesora, serán compatibles con su datación paleográfica (siglo II a. C.).",
+   "falla_si": "el intervalo calibrado de 2σ queda entero fuera de la datación paleográfica, con control de contaminación publicado.",
+   "inconcluso_si": "distribuciones multimodales que solapan solo en parte.",
+   "naturalista_firmaria": true
+  },
+  {
+   "id": "PR3b",
+   "clase": "predicción",
+   "area": "manuscritos de Daniel (N3)",
+   "prediccion": "Cada fragmento de Daniel de Qumrán (4QDanᵃ-ᵉ) se evaluará por separado: su datación nueva será compatible con su datación independiente previa. Ninguno conserva Daniel 9:24-27 (4QDanᵉ tiene 9:12-17), así que PR3b no decide nada sobre ese pasaje.",
+   "falla_si": "un fragmento resulta posterior a su rango paleográfico; eso afecta a ese testimonio, no a la fecha de composición de Daniel.",
+   "inconcluso_si": "intervalos que solapan en parte.",
+   "naturalista_firmaria": true
+  },
+  {
+   "id": "PR4",
+   "clase": "verificación técnica",
+   "area": "astronomía (N2)",
+   "prediccion": "Todas las conjunciones geocéntricas Luna-Sol en longitud eclíptica entre 26 y 36 d. C., calculadas con DE441 (versión y hash del archivo registrados) y con Meeus, en TT y con la misma definición, se compararán evento por evento.",
+   "falla_si": "alguna diferencia supera 60 minutos (discrepancia grave).",
+   "inconcluso_si": "la diferencia máxima está entre 10 y 60 minutos.",
+   "naturalista_firmaria": true,
+   "nota": "No es una predicción del marco: es una prueba de implementación. Horizons usa DE441, así que no es una segunda validación independiente."
+  },
+  {
+   "id": "PR5",
+   "clase": "retirada",
+   "area": "retirada",
+   "prediccion": "Retirada en la versión 2: era física aceptada, no una predicción del marco.",
+   "falla_si": "no aplica.",
+   "inconcluso_si": "no aplica.",
+   "naturalista_firmaria": null
+  },
+  {
+   "id": "PR6",
+   "clase": "predicción",
+   "area": "texto de Daniel (N3)",
+   "prediccion": "Hipótesis textual: antes de 167 a. C. circulaba una forma de Daniel 9:24-27 que contenía sustancialmente las setenta semanas, la división 7 + 62 + 1, el Mesías Príncipe (māšîaḥ nāgîd) y su eliminación (yikkārēt). Cuenta como apoyo un testimonio manuscrito autenticado, con procedencia verificable, cuyo límite cronológico más reciente sea anterior a 167 a. C. y que conserve material suficiente para comprobar esos elementos.",
+   "falla_si": "se establece, con evidencia manuscrita y análisis crítico independiente, que esa forma textual se incorporó después de 167 a. C. Una variante aislada, una diferencia de traducción (TM, griego antiguo, Teodoción) o una omisión en un fragmento incompleto no cuentan como falsación.",
+   "inconcluso_si": "no aparece ningún testimonio anterior a 167 a. C. (el estado actual).",
+   "naturalista_firmaria": false,
+   "nota": "Aunque se confirmara, mostraría que el texto es anterior a 167 a. C., no que se refiera a Jesús."
+  },
+  {
+   "id": "PR7",
+   "clase": "predicción",
+   "area": "método (N1-N4), propuesta de Gemini",
+   "prediccion": "Al aplicar la misma auditoría (Z3 con prueba de Beth y sustitución, más Bayes con prior escéptico Beta(1, 20)) a las inferencias puente de un corpus apologético clásico independiente, elegido antes de leerlo con detalle (Paley, Natural Theology, 1802, capítulos 1-6), al menos la mitad de las inferencias que van de un hecho observacional a una conclusión teológica dependerán de un axioma puente no declarado.",
+   "falla_si": "menos de la mitad dependen de un puente no declarado.",
+   "inconcluso_si": "no se pueden formalizar al menos 10 inferencias.",
+   "naturalista_firmaria": true,
+   "nota": "Pone a prueba el método, no la fe: si falla, el detector de contrabando de este marco no está midiendo lo que dice."
+  }
+ ]
+}

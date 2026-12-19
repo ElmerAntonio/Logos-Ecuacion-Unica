@@ -1,0 +1,42 @@
+[
+ {
+  "id": "C1",
+  "pregunta": "Año civil final de 444 a. C. + 483 años solares, sin año cero"
+ },
+ {
+  "id": "C2",
+  "pregunta": "Año civil final de 533 d. C. + 1260 años"
+ },
+ {
+  "id": "C3",
+  "pregunta": "Número de día juliano (JDN, calendario juliano proléptico) del 1 de enero del año 1 d. C."
+ },
+ {
+  "id": "C4",
+  "pregunta": "Fecha juliana (año, mes, día) del JDN 1 732 000"
+ },
+ {
+  "id": "C5",
+  "pregunta": "JDE (TT) de la luna nueva de Meeus con índice lunación k = −24 160 (redondeado a 3 decimales)"
+ },
+ {
+  "id": "C6",
+  "pregunta": "Año 32 d. C., luna de marzo-abril, luna creciente vista 1 tarde después: fecha juliana y día de la semana del 14 de Nisán (parte de día)"
+ },
+ {
+  "id": "C7",
+  "pregunta": "Energía exacta del estado fundamental de la cadena de Ising cuántica periódica, N = 30, g = 1 (12 decimales)"
+ },
+ {
+  "id": "C8",
+  "pregunta": "Razón de verosimilitud 1/p con p = 1 − (1 − w/R)^m, w = 6, R = 250, m = 6 (3 decimales)"
+ },
+ {
+  "id": "C9",
+  "pregunta": "Energía de Planck √(ħc⁵/G) en GeV con CODATA 2018 (4 cifras significativas)"
+ },
+ {
+  "id": "C10",
+  "pregunta": "1 − (1 − 3/10)^40 como fracción exacta: ¿es estrictamente menor que 1? (sí/no)"
+ }
+]

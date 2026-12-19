@@ -1,0 +1,30 @@
+name: Verificar la ecuación
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Ejecutar todas las pruebas
+        run: |
+          python verificacion_ecuacion_logos.py --exportar | tee salida.txt
+          grep -q "✘ A CORREGIR" salida.txt && { echo "Hay pruebas que fallan"; exit 1; } || echo "Todas las pruebas pasan"
+      - name: Comprobar la cadena de huellas de las predicciones
+        run: python herramientas/cadena_predicciones.py
+      - name: Guardar resultados
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultados-${{ github.sha }}
+          path: |
+            salida.txt
+            pruebas_exportadas.json

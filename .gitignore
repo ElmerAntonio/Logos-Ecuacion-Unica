@@ -1,0 +1,15 @@
+# Series largas de las simulaciones: se regeneran con sim/sistema_solar.c (ver sim/LEEME.md)
+sim/*.txt
+!sim/ini.txt
+sim/*.bin
+# Binarios compilados
+sim/sistema_solar
+sim/gray_scott
+cuantico/integral_caminos
+cuantico/gauge_u1
+cuantico/lanczos_ising
+# Salidas generadas
+salida.txt
+resultados.json
+pruebas_exportadas.json
+__pycache__/
