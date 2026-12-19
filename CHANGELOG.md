@@ -1,0 +1,15 @@
+# Historia de los juicios
+
+El historial de git empieza en el juicio 13; lo anterior se resume aquí.
+
+| Juicio | Qué cambió |
+|---|---|
+| 1-2 | Unión de los artefactos; verificación con datos de PDG, Planck y CODATA |
+| 3-4 | Ancla histórica (fuentes cristianas y no cristianas); 2300 días / 1844 y 1260 años |
+| 5-6 | Elena G. de White frente a la ciencia; doctrinas; ecuación unificada; lógica con Z3 |
+| 7-8 | Tribunales de críticos (Ford, Collins, Oppy); concordancia bíblica; pruebas nuevas |
+| 9 | Cuántica: integral de caminos, gauge U(1), Ising hasta 27 espines, g − 2 del electrón |
+| 10 | Frontera experimental (gravedad cuántica); orden, propósito e imperfección |
+| 11 | Ronda 1-2 de ChatGPT y Gemini: P1-P4, auditoría astropy, Bayes en 81 escenarios |
+| 12 | Ronda 3: error de Bayes corregido, convergencia orbital (P163), Beth, predicciones v2 |
+| **13 (séptimo tribunal)** | Ronda 4: ver `docs/rondas/ronda-4.md`. 201/201 pruebas. Predicciones v3 (cita la huella de v2: 6b9776c9…) |

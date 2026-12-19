@@ -1,0 +1,5 @@
+{"N":20,"g":1,"dimension":1048576,"E0_lanczos":-25.490989686360,"E0_exacta":-25.490989686365,"diferencia":4.84e-12,"iteraciones":42,"segundos":0.48,"memoria_GB":0.03}
+{"N":22,"g":1,"dimension":4194304,"E0_lanczos":-28.035084091367,"E0_exacta":-28.035084091368,"diferencia":1.30e-12,"iteraciones":46,"segundos":2.80,"memoria_GB":0.13}
+{"N":24,"g":1,"dimension":16777216,"E0_lanczos":-30.579576597356,"E0_exacta":-30.579576597357,"diferencia":1.24e-12,"iteraciones":50,"segundos":12.74,"memoria_GB":0.54}
+{"N":26,"g":1,"dimension":67108864,"E0_lanczos":-33.124375156472,"E0_exacta":-33.124375156474,"diferencia":1.84e-12,"iteraciones":54,"segundos":48.39,"memoria_GB":2.15}
+{"N":27,"g":1,"dimension":134217728,"E0_lanczos":-34.396867915447,"E0_exacta":-34.396867915449,"diferencia":2.10e-12,"iteraciones":56,"segundos":134.49,"memoria_GB":4.29}
