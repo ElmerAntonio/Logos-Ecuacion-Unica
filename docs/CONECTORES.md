@@ -2,7 +2,7 @@
 
 | Servicio | Para qué | Estado |
 |---|---|---|
-| **GitHub** (aplicación de Claude) | Que Claude suba cambios, abra issues y pull requests | **Falta autorizar**: instale la aplicación de Claude en el repositorio o reconecte GitHub en los ajustes de conectores de claude.ai |
+| **GitHub** (cuenta gratuita, repositorio público) | Alojamiento, historial, Actions, CodeQL, Dependabot y escaneo de secretos, todo sin costo | Conectado; Claude sube cambios a `main` |
 | **GitHub Actions** | Ejecutar las 201 pruebas y la revisión de codificación en cada cambio | Listo (`.github/workflows/verificar.yml`) |
 | **Zenodo** | DOI permanente y archivado de cada versión publicada (cita académica) | Opcional: conectar la cuenta de GitHub en zenodo.org y activar este repositorio; cada *release* recibe un DOI |
 | **OSF** (Open Science Framework) | Preregistro formal de las predicciones | Opcional |

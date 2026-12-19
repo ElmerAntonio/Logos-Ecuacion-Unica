@@ -2,7 +2,7 @@
 
 [![Verificar la ecuación](https://github.com/ElmerAntonio/Logos-Ecuacion-Unica/actions/workflows/verificar.yml/badge.svg)](https://github.com/ElmerAntonio/Logos-Ecuacion-Unica/actions/workflows/verificar.yml)
 
-Estudio de Elmer Antonio Tugri Montero que une física, matemática, historia y fe cristiana **sin mezclarlas**:
+Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
 **Estado:** 201 de 201 pruebas calculadas correctas, 65 datos citados · decimotercer juicio (ronda 4 de ChatGPT y Gemini) · 19 de diciembre de 2026.
@@ -38,7 +38,8 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | `docs/NORMAS.md` | Normas ISO y buenas prácticas, con cómo se comprueba cada una |
 | `docs/CONECTORES.md` | GitHub, Actions, Zenodo, OSF y la tarea diaria |
 | `CONTRIBUIR.md`, `CITATION.cff`, `LICENSE` | Cómo contribuir, cómo citar, licencias (MIT para código, CC BY 4.0 para textos) |
-| `herramientas/` | Comprobación de codificación y de la cadena de predicciones |
+| `SECURITY.md`, `docs/SEGURIDAD.md` | Cómo reportar vulnerabilidades; normas ISO de seguridad y ajustes de GitHub |
+| `herramientas/` | Revisión de seguridad, codificación, cadena de predicciones e inventario SBOM |
 
 ## Ejecutar
 

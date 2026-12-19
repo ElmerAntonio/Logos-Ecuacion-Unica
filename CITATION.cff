@@ -3,9 +3,8 @@ title: "La Ecuación del Logos: un marco epistémico de cinco niveles verificado
 message: "Si usa este trabajo, cítelo con estos datos."
 type: software
 authors:
-  - family-names: "Tugri Montero"
-    given-names: "Elmer Antonio"
-    email: "elmera.tugrim@gmail.com"
+  - alias: "ElmerAntonio"
+    website: "https://github.com/ElmerAntonio"
 repository-code: "https://github.com/ElmerAntonio/Logos-Ecuacion-Unica"
 version: "1.0.0"
 date-released: "2026-12-19"
