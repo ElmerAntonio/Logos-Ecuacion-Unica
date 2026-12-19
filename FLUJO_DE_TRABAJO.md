@@ -3,7 +3,7 @@
 Una sola regla: **nada se sobrescribe; todo se edita y queda en el historial.**
 
 ```
-Ronda de árbitros (ChatGPT, Gemini, la tarea diaria)
+Ronda de árbitros: Codex (dentro del repositorio); Gemini y ChatGPT (con docs/revision/PAQUETE_REVISION.md); la tarea diaria
         │
         ▼
 1. Issue  ── una por objeción, con la plantilla «Objeción de árbitro»
