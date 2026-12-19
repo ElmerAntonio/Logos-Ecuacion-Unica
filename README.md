@@ -1,5 +1,7 @@
 # La Ecuación del Logos
 
+[![Verificar la ecuación](https://github.com/ElmerAntonio/Logos-Ecuacion-Unica/actions/workflows/verificar.yml/badge.svg)](https://github.com/ElmerAntonio/Logos-Ecuacion-Unica/actions/workflows/verificar.yml)
+
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
@@ -33,6 +35,10 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | `PENDIENTES.md` | Lo que falta, en orden de prioridad |
 | `FLUJO_DE_TRABAJO.md` | Cómo se trabaja: una ronda, una rama, una revisión, una etiqueta |
 | `CHANGELOG.md` | Historia de los juicios |
+| `docs/NORMAS.md` | Normas ISO y buenas prácticas, con cómo se comprueba cada una |
+| `docs/CONECTORES.md` | GitHub, Actions, Zenodo, OSF y la tarea diaria |
+| `CONTRIBUIR.md`, `CITATION.cff`, `LICENSE` | Cómo contribuir, cómo citar, licencias (MIT para código, CC BY 4.0 para textos) |
+| `herramientas/` | Comprobación de codificación y de la cadena de predicciones |
 
 ## Ejecutar
 

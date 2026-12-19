@@ -10,9 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # historial completo para comprobar la cadena de predicciones
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Comprobar codificación (UTF-8, LF, NFC, JSON válido)
+        run: python herramientas/comprobar_codificacion.py
       - name: Instalar dependencias
         run: pip install -r requirements.txt
       - name: Ejecutar todas las pruebas
