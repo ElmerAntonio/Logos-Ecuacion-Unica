@@ -38,7 +38,8 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | `docs/NORMAS.md` | Normas ISO y buenas prácticas, con cómo se comprueba cada una |
 | `docs/CONECTORES.md` | GitHub, Actions, Zenodo, OSF y la tarea diaria |
 | `CONTRIBUIR.md`, `CITATION.cff`, `LICENSE` | Cómo contribuir, cómo citar, licencias (MIT para código, CC BY 4.0 para textos) |
-| `herramientas/` | Comprobación de codificación y de la cadena de predicciones |
+| `SECURITY.md`, `docs/SEGURIDAD.md` | Cómo reportar vulnerabilidades; normas ISO de seguridad y ajustes de GitHub |
+| `herramientas/` | Revisión de seguridad, codificación, cadena de predicciones e inventario SBOM |
 
 ## Ejecutar
 

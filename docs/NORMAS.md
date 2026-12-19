@@ -22,7 +22,7 @@ Cada norma dice **dónde se aplica** y **cómo se comprueba**. Lo que no se comp
 | Fiabilidad | Las pruebas corren en cada cambio; los resultados de C se guardan en JSON |
 | Mantenibilidad | Una sección del verificador por ronda (A … AF); cada prueba cita su origen |
 | Portabilidad | Solo Python 3.12 y bibliotecas libres (`requirements.txt`); C estándar con `-lm` |
-| Seguridad | Sin credenciales en el repositorio; resultados ocultos de P159 sellados con SHA-256 |
+| Seguridad | Ver `docs/SEGURIDAD.md` (ISO/IEC 27001, 27002, 27034, 29147, 30111, 5962, 5230, 18974) |
 
 ## Buenas prácticas científicas
 
@@ -44,4 +44,5 @@ Cada norma dice **dónde se aplica** y **cómo se comprueba**. Lo que no se comp
 | **Keep a Changelog** | `CHANGELOG.md` por juicio |
 | **Integración continua** | `.github/workflows/verificar.yml` |
 | **Codificación** | `.editorconfig`, `.gitattributes`, verificación automática |
-| **Rama protegida** | Activar en GitHub: *Settings → Branches → main → Require status checks* (lo hace el dueño) |
+| **Rama protegida** | Reglas de rama descritas en `docs/SEGURIDAD.md` (gratis en repositorios públicos) |
+| **Dependencias fijadas** | `requirements.txt` con versiones exactas; Dependabot propone actualizaciones |
