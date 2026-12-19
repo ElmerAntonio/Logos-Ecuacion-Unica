@@ -1275,6 +1275,33 @@ dato("PR1 original era una retrodicción (ambos árbitros): AHS-2 publicó en 20
 dato("4QDanᵉ (4Q116) conserva Daniel 9:12-17, no 9:24-27 (ChatGPT)", "PR3b evalúa cada fragmento por separado y PR6 depende de que aparezca un testimonio nuevo de 9:24-27")
 dato("Plan editorial aceptado (ChatGPT): cinco artículos en vez de uno; el primero es el marco epistemológico N1-N5", "resumen en inglés de 198 palabras (Gemini) para Theology and Science, en el repositorio")
 
+print("\n=== AG. ECUACIÓN UNIFICADA DEL MARCO (método científico) ===")
+# La ecuación que toma todo en cuenta. En forma de razón de probabilidades (odds) entre la tesis T (teísmo cristiano)
+# y su rival N (naturalismo), con la evidencia separada por niveles:
+#   O(T:N | E) = O₀(T:N) · Λ_física · Λ_historia · Λ_hermenéutica
+# donde Λ_k = P(E_k | T) / P(E_k | N). La línea del Logos (sección I) dice QUÉ se cree; esta ecuación dice CUÁNTO lo apoya la evidencia.
+def odds(p): return p / (1 - p)
+def prob(o): return o / (1 + o)
+p0 = 1 / 21                                    # media del prior escéptico Beta(1, 20)
+O0 = odds(p0)
+L_fis = 1.0                                    # justificado por AF2: los axiomas de fe no cambian ninguna consecuencia observacional
+L_dan = {"mínimo": min(grid), "mediana": float(np.median(grid)), "máximo": max(grid)}
+prueba("Λ_física = 1 no es una suposición: se sigue de la conservatividad (AF2). Si la fe no añade consecuencias observables, P(datos físicos | T) = P(datos físicos | N)",
+       L_fis == 1.0 and all(expande(n, Hs) for n, Hs in casos))
+post = {k: prob(O0 * L_fis * v) for k, v in L_dan.items()}
+prueba("Con solo la física y Daniel 9, un escéptico (prior 1/21) termina entre " + f"{post['mínimo']:.1%} y {post['máximo']:.1%}" + ": la evidencia actual no basta para convencerlo, y el estudio lo dice",
+       post["máximo"] < 0.5 and abs(post["mínimo"] - p0) < 2e-3, " · ".join(f"Λ {k} = {L_dan[k]:.1f} → {v:.1%}" for k, v in post.items()))
+L_nec = 1 / O0
+prueba("Umbral explícito: para que un escéptico llegue al 50 %, el producto Λ_historia · Λ_hermenéutica debe valer al menos 20. Ese número es lo que la investigación histórica (N3) tendría que aportar",
+       abs(L_nec - 20) < 1e-9, f"Λ necesario = {L_nec:.0f}")
+# Dependencias: evidencias correlacionadas no se pueden multiplicar como si fueran independientes.
+L_ind, rho, n_items = 2.0, 0.5, 5
+L_corr = L_ind ** (n_items / (1 + (n_items - 1) * rho))   # número efectivo de pruebas independientes (n_ef = n / (1 + (n−1)ρ))
+prueba("Corrección por dependencia: cinco pruebas de Λ = 2 con correlación 0,5 valen como 1,7 pruebas independientes (Λ ≈ 3,2), no como cinco (Λ = 32). Multiplicar sin corregir infla la conclusión",
+       abs(L_corr - 2 ** (5 / 3)) < 1e-9 and L_corr < L_ind ** n_items / 9, f"{L_corr:.2f} frente a {L_ind ** n_items:.0f}")
+dato("Lectura de la ecuación unificada: la física (Λ = 1) es compatible con T y con N; la decisión depende del prior (N4) y de la evidencia histórica y hermenéutica (N3-N5)",
+     "cada Λ se publica con su rango, sus fuentes a favor y en contra y su corrección por dependencia (docs/tesis/EVIDENCIA.md)")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

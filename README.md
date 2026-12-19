@@ -5,7 +5,7 @@
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 201 de 201 pruebas calculadas correctas, 65 datos citados · decimotercer juicio (ronda 4 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 205 de 205 pruebas calculadas correctas, 66 datos citados · decimotercer juicio (ronda 4 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -17,6 +17,8 @@ Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *A
 | N3 | Histórico | fuentes antiguas y consenso de especialistas |
 | N4 | Interpretación | se declara; se mide cuánto depende de la elección (Bayes, priors) |
 | N5 | Fe | se declara abiertamente; Z3 comprueba que no está escondida en los datos |
+
+**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(T:N | E) = O₀ · Λ_física · Λ_historia · Λ_hermenéutica (cuánto lo apoya la evidencia), con Λ_física = 1 demostrado. Ver `docs/tesis/TESIS.md`.
 
 Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y naturalismo; lo que distingue está en la historia (N3) y en compromisos declarados (N4-N5).
 
@@ -30,6 +32,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
 | `P159/` | Paquete de reproducibilidad con casos ocultos sellados |
 | `pagina/` + `construir_pagina.py` | La página «La ecuación en marcha» |
+| `docs/tesis/` | Tesis según el método científico, la ecuación unificada y la matriz de evidencia a favor y en contra |
 | `docs/articulos/` | Plan de cinco artículos; el primero, con resumen en inglés y bibliografía |
 | `docs/rondas/` | Qué pidió cada ronda de árbitros y qué se cambió |
 | `PENDIENTES.md` | Lo que falta, en orden de prioridad |
@@ -39,6 +42,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | `docs/CONECTORES.md` | GitHub, Actions, Zenodo, OSF y la tarea diaria |
 | `CONTRIBUIR.md`, `CITATION.cff`, `LICENSE` | Cómo contribuir, cómo citar, licencias (MIT para código, CC BY 4.0 para textos) |
 | `SECURITY.md`, `docs/SEGURIDAD.md` | Cómo reportar vulnerabilidades; normas ISO de seguridad y ajustes de GitHub |
+| `CLAUDE.md`, `docs/AGENTES.md` | Reglas para agentes y cómo activar el agente Claude en GitHub |
 | `herramientas/` | Revisión de seguridad, codificación, cadena de predicciones e inventario SBOM |
 
 ## Ejecutar
