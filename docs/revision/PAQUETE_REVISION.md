@@ -1,12 +1,12 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 84f72a2 · generado 2026-12-19
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 3cb2aab · generado 2026-12-19
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
 
 ```
-215 de 215 pruebas calculadas correctas, más 70 datos registrados (citados, no calculados).
+217 de 217 pruebas calculadas correctas, más 73 datos registrados (citados, no calculados).
 ```
 
 ---
@@ -20,7 +20,7 @@ Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: do
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 215 de 215 pruebas calculadas correctas, 70 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 217 de 217 pruebas calculadas correctas, 73 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -180,9 +180,9 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | BARNES, L. A. The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 2012, 29(4), 529-564. doi:10.1071/AS12015. · COLLINS, R. «The teleological argument», en *The Blackwell Companion to Natural Theology*, 2009. · REES, M. *Just Six Numbers*, 1999. |
-| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2019 †. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5). · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110 (problema de normalización). |
-| **Respuesta del marco** | Se acepta el problema de la medida: en (Λ, Q) el resultado es el cociente de los truncamientos elegidos. Y si Λ_física = 1 (física compartida), el ajuste fino **no** puede contarse como evidencia física a favor de T: queda como cuestión filosófica (N4). |
+| **A favor** | BARNES, L. A. The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 2012, 29(4), 529-564. doi:10.1071/AS12015. · COLLINS, R. «The teleological argument», en *The Blackwell Companion to Natural Theology*, 2009. · REES, M. *Just Six Numbers*, 1999. · GOFF, P.; LEWIS, G. F.; BARNES, L. A. Cosmological fine-tuning: the view from 2025. *Religious Studies*, 62 †. · FUMAGALLI, R. *Journal for General Philosophy of Science*, 2026 † (el ajuste fino exige explicación). |
+| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2019 †. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · NABER. *Erkenntnis*, 2026 † (la objeción de «este universo» falla; reabre el multiverso como rival del diseño). · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5). · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110 (problema de normalización). |
+| **Respuesta del marco** | Se acepta el problema de la medida: en (Λ, Q) el resultado es el cociente de los truncamientos elegidos. Y si Λ_física = 1 (física compartida), el ajuste fino **no** puede contarse como evidencia física a favor de T: queda como cuestión filosófica (N4). Además se escribe como condicional, «si Λ es constante…», porque DESI y otros sondeos aún no lo confirman (informe diario, 19-12-2026). |
 
 ## E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3)
 
