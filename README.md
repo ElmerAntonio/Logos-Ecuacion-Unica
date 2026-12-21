@@ -5,7 +5,7 @@
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 225 de 225 pruebas calculadas correctas, 74 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 233 de 233 pruebas calculadas correctas, 79 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -18,7 +18,7 @@ Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *A
 | N4 | Interpretación | se declara; se mide cuánto depende de la elección (Bayes, priors) |
 | N5 | Fe | se declara abiertamente; Z3 comprueba que no está escondida en los datos |
 
-**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(T:N | E) = O₀ · Λ_física · Λ_historia · Λ_hermenéutica (cuánto lo apoya la evidencia), con Λ_física = 1 solo bajo «física compartida» (estipulación con condiciones, no descubrimiento). Ver `docs/tesis/TESIS.md`.
+**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(H:N | E₁…E_k) = O₀ · Π P(E_i | H, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1}) (cuánto lo apoya la evidencia; la forma por niveles es solo una abreviatura), con Λ_física = 1 solo bajo «física compartida» (estipulación con condiciones, no descubrimiento). Ver `docs/tesis/TESIS.md`.
 
 Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y naturalismo; lo que distingue está en la historia (N3) y en compromisos declarados (N4-N5).
 
@@ -26,7 +26,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 
 | Carpeta o archivo | Para qué sirve |
 |---|---|
-| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AF |
+| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AL |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
