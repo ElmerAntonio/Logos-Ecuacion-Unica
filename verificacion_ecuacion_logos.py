@@ -1467,6 +1467,38 @@ prueba("Con la mezcla q = r + (1 − r)·p, la tesis nunca predice peor que el a
 dato("Lectura (Gemini): ningún valor puntual de r es defendible; se publica la curva BF(r). Un r cercano a 1 solo vale para una sub-hipótesis de literalismo cronológico (T_lit), no para el teísmo general T",
      "pendiente: los 81 escenarios cambian el evento (ventanas de 5, 8 y 10 años); lo correcto es modelar el desplazamiento observado Δt, no promediar eventos distintos, y los pesos iguales sobre una malla elegida a mano no son un prior neutro")
 
+print("\n=== AK. RED ESTRUCTURADA: MECÁNICA N1 ===")
+from red.red_estructurada import (latentes as _lat_ak, prob_c as _pc_ak,
+    prob_observacion as _po_ak, resumen as _res_ak, opciones as _op_ak,
+    claves as _cl_ak, HIPOTESIS as _hs_ak)
+import itertools as _it_ak
+
+_medio_ak = lambda k: 0.5
+_opciones_ak = _op_ak()
+_latentes_ak = list(_lat_ak(_medio_ak, _hs_ak[0], _opciones_ak))
+prueba("N1 · AK: 48 estados latentes, con masa total uno (parámetros sintéticos)",
+       len(_latentes_ak) == 48 and abs(sum(w for _, w in _latentes_ak)-1) < 1e-12)
+_masa_ak = sum(_po_ak(_medio_ak, _hs_ak[0], _opciones_ak, a, b, c, d)
+               for a, b, c, d in _it_ak.product(range(2), range(2), range(3), range(2)))
+prueba("N1 · AK: las 24 observaciones posibles suman uno", abs(_masa_ak-1) < 1e-12)
+prueba("N1 · AK: la parametrización garantiza P(C|vacía) ≥ P(C|ocupada)",
+       _pc_ak(_medio_ak, _hs_ak[0], "vacia") >= _pc_ak(_medio_ak, _hs_ak[0], "ocupada"))
+def _sintetico_ak(k):
+    # Solo ensayo matemático: E1 y E2 comparten F_P y S_P como causas.
+    partes = k.split("|")
+    if partes[0] == "E1":
+        return 0.1 + 0.4*int(partes[2]) + 0.4*int(partes[3])
+    if partes[0] == "E2":
+        return 0.1 + 0.4*int(partes[1]) + 0.4*int(partes[2])
+    return 0.5
+_r_ak = _res_ak(_sintetico_ak, _hs_ak[0], _opciones_ak)
+prueba("N1 · AK: F_P y S_P compartidos pueden producir dependencia de E1 y E2",
+       abs(_r_ak["conjunto12"] - _r_ak["marginales"][0]*_r_ak["marginales"][1]) > 1e-12,
+       "Ejemplo sintético, sin interpretación histórica.")
+prueba("N1 · AK: los tres enlaces opcionales incorporan parámetros propios",
+       all(len(set(_cl_ak(_op_ak(**{k: True}))) - set(_cl_ak(_opciones_ak))) > 0
+           for k in ("fb_e1", "h_sp", "h_e4")))
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

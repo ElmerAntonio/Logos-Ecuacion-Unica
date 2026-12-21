@@ -1,33 +1,32 @@
-# Graph Report - repo  (2026-12-21)
+# Graph Report - .  (2026-12-21)
 
 ## Corpus Check
-- 75 files · ~56,886 words
-- Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 6 file(s) not represented in the graph (top: (none) 5, .cff 1)
+- cluster-only mode — file stats not available
 
 ## Summary
-- 411 nodes · 463 edges · 46 communities (25 shown, 21 thin omitted)
+- 456 nodes · 543 edges · 49 communities (29 shown, 20 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.55)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9764826e`
+- Built from commit: `42c99b6e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
+- verificacion_ecuacion_logos.py
 - verificar.yml
 - claude
 - lanczos_ising.c
 - analizar
 - Tesis: La Ecuación del Logos
 - red_resurreccion.py
-- Ronda 5 (19 de diciembre de 2026) — sección AH del verificador
+- Ronda 6 · Codex
 - revision-dependencias.yml
 - with
 - Matriz de evidencia a favor y en contra
 - Matriz de evidencia a favor y en contra
-- lambda_q.py
+- red_estructurada.py
 - Tesis: La Ecuación del Logos
 - updates
 - P159 · Paquete de reproducibilidad independiente de «La Ecuación del Logos»
@@ -60,18 +59,21 @@
 - conjuncion_local
 - dato
 - equinoccio
+- lambda_q.py
+- Red estructurada de la resurrección
+- ronda-6b-codex.md
 
 ## God Nodes (most connected - your core abstractions)
-1. `main()` - 9 edges
-2. `with` - 7 edges
-3. `comparar()` - 6 edges
-4. `claude` - 6 edges
-5. `analizar` - 6 edges
-6. `conjunta()` - 5 edges
-7. `conjunta_limites()` - 5 edges
-8. `marginal_limites()` - 5 edges
-9. `marginales()` - 5 edges
-10. `producto_marginal_limites()` - 5 edges
+1. `Matriz de evidencia a favor y en contra` - 13 edges
+2. `Matriz de evidencia a favor y en contra` - 12 edges
+3. `Tesis: La Ecuación del Logos` - 11 edges
+4. `Tesis: La Ecuación del Logos` - 10 edges
+5. `main()` - 9 edges
+6. `Ronda 6 · Codex` - 9 edges
+7. `Ronda 5 (19 de diciembre de 2026) — sección AH del verificador` - 8 edges
+8. `latentes()` - 8 edges
+9. `with` - 7 edges
+10. `resumen()` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -79,11 +81,15 @@
 ## Import Cycles
 - None detected.
 
-## Communities (46 total, 21 thin omitted)
+## Communities (49 total, 20 thin omitted)
+
+### Community 0 - "verificacion_ecuacion_logos.py"
+Cohesion: 0.04
+Nodes (14): astropy_coordinates, astropy_time, builtins, fractions, inspect, mpmath, os, scipy (+6 more)
 
 ### Community 1 - "verificar.yml"
 Cohesion: 0.09
-Nodes (13): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+5 more)
+Nodes (26): datetime, concurrency, cancel-in-progress, group, name, on, pull_request, push (+18 more)
 
 ### Community 2 - "claude"
 Cohesion: 0.07
@@ -91,7 +97,7 @@ Nodes (28): if, permissions, runs-on, steps, timeout-minutes, concurrency, cance
 
 ### Community 3 - "lanczos_ising.c"
 Cohesion: 0.13
-Nodes (17): main(), nx(), plaq(), u01(), main(), nx(), u01(), dot() (+9 more)
+Nodes (21): main(), nx(), plaq(), u01(), main(), nx(), u01(), dot() (+13 more)
 
 ### Community 4 - "analizar"
 Cohesion: 0.08
@@ -99,15 +105,15 @@ Nodes (24): permissions, runs-on, steps, strategy, timeout-minutes, jobs, analiz
 
 ### Community 5 - "Tesis: La Ecuación del Logos"
 Cohesion: 0.08
-Nodes (23): 1. Pregunta de investigación, 2. Hipótesis (separadas tras la ronda 5), 3. La ecuación, 4. Método, 5. Resultados (resumen), 6. Evidencia a favor y en contra, 7. Discusión, 8. Limitaciones (+15 more)
+Nodes (24): 1. Pregunta de investigación, 2. Hipótesis (separadas tras la ronda 5), 3. La ecuación, 4. Método, 5. Resultados (resumen), 6. Evidencia a favor y en contra, 7. Discusión, 8. Limitaciones (+16 more)
 
 ### Community 6 - "red_resurreccion.py"
-Cohesion: 0.15
-Nodes (11): cociente_limites(), comparar(), conjunta(), conjunta_limites(), main(), marginal_limites(), recorrer(), marginales() (+3 more)
+Cohesion: 0.16
+Nodes (22): argparse, itertools, json, math, cociente_limites(), comparar(), conjunta(), conjunta_limites() (+14 more)
 
-### Community 7 - "Ronda 5 (19 de diciembre de 2026) — sección AH del verificador"
-Cohesion: 0.12
-Nodes (16): Archivo: `predicciones_registradas.json`, ChatGPT, Código, Código, Código, Código, Gemini, Ronda 5 (19 de diciembre de 2026) — sección AH del verificador (+8 more)
+### Community 7 - "Ronda 6 · Codex"
+Cohesion: 0.08
+Nodes (30): Archivo: `predicciones_registradas.json`, ChatGPT, Código, Código, Código, Código, Código, Código (+22 more)
 
 ### Community 8 - "revision-dependencias.yml"
 Cohesion: 0.13
@@ -125,9 +131,9 @@ Nodes (13): Archivo: `docs/tesis/E2b_expediente_fuentes.md`, Cómo se amplía es
 Cohesion: 0.15
 Nodes (12): Cómo se amplía esta matriz, E1. El universo tiene leyes ordenadas y está «ajustado» para la vida (N2 → N4), E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3), E2b. Tumba vacía y apariciones (T₁, N3 → N4), E2c. Jesús es el Logos (T₂, N5), E3. Daniel 9:24-27 se escribió antes de los hechos que describe (N3), E4. (Adventista, se evalúa aparte) Las 2300 tardes y mañanas terminan en 1844 (N4), E5. (Adventista, se evalúa aparte) Elena G. de White y la ciencia (N3-N4) (+4 more)
 
-### Community 12 - "lambda_q.py"
-Cohesion: 0.24
-Nodes (4): D_hoy(), D_inf(), P_obs(), st()
+### Community 12 - "red_estructurada.py"
+Cohesion: 0.17
+Nodes (22): analizar(), clave(), claves(), evaluar(), exponenciar(), latentes(), lhs(), limites() (+14 more)
 
 ### Community 13 - "Tesis: La Ecuación del Logos"
 Cohesion: 0.18
@@ -181,16 +187,28 @@ Nodes (3): Dependencias que la red bayesiana debe respetar, Expediente de fuente
 Cohesion: 0.50
 Nodes (3): Flujo de trabajo, Quién hace qué, Reglas sencillas
 
+### Community 46 - "lambda_q.py"
+Cohesion: 0.24
+Nodes (10): erfa, numpy, scipy_integrate, scipy_special, D_hoy(), D_inf(), P_obs(), Análisis multidimensional (Λ, Q) — diseño de Gemini, ronda 4.  Modelo de juguete (+2 more)
+
+### Community 47 - "Red estructurada de la resurrección"
+Cohesion: 0.50
+Nodes (3): Ejecución e interpretación, Red estructurada de la resurrección, Supuestos
+
 ## Knowledge Gaps
-- **21 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **182 isolated node(s):** `cancel-in-progress`, `group`, `name`, `pull_request`, `workflow_dispatch` (+177 more)
+  These have ≤1 connection - possible missing edges or undocumented components.
+- **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `jobs` connect `with` to `verificar.yml`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
+  _High betweenness centrality (0.025) - this node is a cross-community bridge._
+- **What connects `cancel-in-progress`, `group`, `name` to the rest of the system?**
+  _182 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `verificacion_ecuacion_logos.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.0392156862745098 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.038461538461538464 - nodes in this community are weakly interconnected._
 - **Should `verificar.yml` be split into smaller, more focused modules?**
   _Cohesion score 0.08522727272727272 - nodes in this community are weakly interconnected._
 - **Should `claude` be split into smaller, more focused modules?**
@@ -198,6 +216,4 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `lanczos_ising.c` be split into smaller, more focused modules?**
   _Cohesion score 0.13230769230769232 - nodes in this community are weakly interconnected._
 - **Should `analizar` be split into smaller, more focused modules?**
-  _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
-- **Should `Tesis: La Ecuación del Logos` be split into smaller, more focused modules?**
   _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
