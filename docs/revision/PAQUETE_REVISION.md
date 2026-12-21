@@ -1,6 +1,6 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit c263474 · generado 2026-12-21
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 8c01f3f · generado 2026-12-21
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
@@ -310,6 +310,302 @@ ALLISON, D. C. Jr. *The Resurrection of Jesus: Apologetics, Polemics, History*. 
 WRIGHT, N. T. *The Resurrection of the Son of God*. Minneapolis: Fortress, 2003 (a favor) ·
 LÜDEMANN, G. *The Resurrection of Jesus*. Minneapolis: Fortress, 1994 (visiones, en contra) ·
 EHRMAN, B. D. *How Jesus Became God*. New York: HarperOne, 2014 (crítico).
+
+---
+
+## Archivo: `red/LEEME.md`
+
+# Red de dependencias de la resurrección
+
+## Alcance
+
+N1 · El programa calcula verosimilitudes dentro de un modelo declarado. N4 · La elección de la estructura y de las hipótesis requiere justificación histórica. N5 · T₁ (resurrección) no implica T₂ (Jesús es el Logos) ni las tesis adventistas.
+
+H distingue T₁ y tres explicaciones rivales ilustrativas, psicológica, sociológica e histórica. Pueden solaparse en la realidad. Para una mezcla de alternativas hacen falta pesos explícitos y una partición apropiada. El programa compara cada rival por separado.
+
+C representa la existencia de convicción temprana. E1 representa el testimonio transmitido en 1 Corintios 15:3-7. E2 representa los testimonios transmitidos en Gálatas 1 y 1 Corintios 15:8. E3 representa la tradición transmitida de la tumba vacía. E4 representa los testimonios sobre el crecimiento del movimiento. Los textos conservados, los sucesos y su interpretación requieren evaluaciones distintas. C no equivale a la resurrección. E1 y E2 comparten autor y transmisión.
+
+## Cálculo
+
+N1 · Para la observación conjunta e = 1111 se calcula
+
+P(e|H) = sum_c P(c|H) producto_i P(e_i|H,c,e_1,...,e_{i-1}).
+
+Las filas del árbol permiten dependencias adicionales entre testimonios. Cada fila contiene la probabilidad de que el siguiente indicador sea 1. Su complemento corresponde a 0. La fila C contiene P(C=1|H). Las claves 0:- y 1:- indican el prefijo vacío para C=0 y C=1. Por ejemplo 1:01 indica C=1, E1=0 y E2=1 antes de E3.
+
+N1 · El BF compara P(e|T₁)/P(e|N_j). El producto ingenuo compara los productos de las marginales P(E_i=1|H). Si las cuatro marginales son positivas, el cociente entre ambos BF es D_T/D_N, con D_H = P(e|H)/producto_i P(E_i=1|H). El BF conjunto supera al ingenuo cuando D_T > D_N, siempre que los cocientes estén definidos. Puede ocurrir también lo contrario. Las cifras sintéticas de las pruebas comprueban la mecánica y carecen de significado histórico.
+
+N1 · Las cotas conjuntas son exactas para intervalos independientes por fila. Las cotas del producto de marginales son exteriores y pueden no alcanzarse simultáneamente. No se infiere un orden entre ambos BF a partir de cotas superpuestas. Si se comparten parámetros o se imponen restricciones históricas entre filas, se necesita una optimización conjunta diferente. Un denominador nulo puede producir un BF indefinido.
+
+## Parámetros y especialistas
+
+Todos los intervalos iniciales son [0,1], con fuente vacía y estado «pendiente de especialistas». Expresan ausencia de estimaciones. No son intervalos de confianza. Historiadores del cristianismo primitivo y especialistas en Pablo deben evaluar C, E1 y E2, sus dependencias y transmisión. Especialistas en judaísmo del Segundo Templo y crítica textual deben evaluar E3 y sus fuentes. Historiadores demográficos y especialistas en historia social deben evaluar E4. Un estadístico bayesiano debe revisar la partición de H, los supuestos de dependencia, la identificación y la propagación de incertidumbre. Cada fila requiere fuente y justificación antes de interpretarse.
+
+## Uso
+
+Ejecutar `python red/red_resurreccion.py`. Se pueden proporcionar otros parámetros con `--parametros ruta.json`. Los BF puntuales se muestran cuando todas las filas de ambas hipótesis son puntuales. Las cotas se calculan para los intervalos declarados.
+
+## Daniel 9
+
+N1 · `red/daniel9_parametros.json` declara P(E|T) y los pesos de los 81 escenarios. Un valor escalar se aplica a todos los escenarios. Se admite una lista de 81 probabilidades. `pesos: null` usa pesos iguales. La mezcla usa los mismos pesos bajo T y N como supuesto del modelo. El valor inicial P(E|T)=1 reproduce la ilustración anterior y requiere justificación histórica. Los escenarios siguen el orden de los bucles de `grid` en el verificador. El BF es la suma ponderada de P(E|T,escenario) dividida por la suma ponderada de P(E|N,escenario).
+
+
+---
+
+## Archivo: `red/LEEME_estructurada.md`
+
+# Red estructurada de la resurrección
+
+N1 · La red enumera los 48 estados de F_B, C, F_P, S_P y D_3 para cada H. E1, E2 y E4 son indicadores binarios de testimonios observados. E3 tiene categorías fuerte, débil y ausente. El cálculo predeterminado condiciona en E1=E2=E4=1 y E3=fuerte. Las otras categorías de E3 se seleccionan con `--tumba`.
+
+N4 · H distingue T₁ y tres alternativas ilustrativas que pueden solaparse históricamente. F_B distingue tumba vacía, ocupada y ausencia de tumba. C representa convicción temprana. F_P representa conversión de Pablo. S_P representa transmisión paulina fiel o distorsionada. D_3 representa independencia o contaminación literaria de la tradición de la tumba. Marcos es la única fuente base para E3. Mateo y Lucas no añaden observaciones independientes.
+
+## Supuestos
+
+N1 · Se suman las probabilidades de los estados latentes multiplicadas por las probabilidades condicionales de los observables. E1 y E2 pueden depender marginalmente al compartir F_P y S_P. La independencia de los observables condicionada a los latentes es un supuesto del modelo. No se garantiza desigualdad para todos los parámetros. La sección AK incluye un ejemplo sintético con dependencia.
+
+N4 · La restricción P(C|vacía,H) ≥ P(C|ocupada,H) se implementa mediante una coordenada de brecha. No se ordena P(C|sin tumba,H). Las probabilidades ternarias usan dos coordenadas que generan un simplex. M_soc es la probabilidad basal de crecimiento en una ventana fija, equivalente a una tasa basal mediante m=1−exp(−λt). E4 añade una tasa no negativa mediante una probabilidad adicional. Estas son decisiones de modelado que necesitan revisión especializada.
+
+Los enlaces opcionales F_B→E1, H→S_P y H→E4 se activan respectivamente con `--fb-e1`, `--h-sp` y `--h-e4`. Cuando están desactivados se comparten los parámetros correspondientes. Los rangos de `parametros_estructurada.json` son de coordenadas libres en [0,1], con fuente vacía y estado pendiente de especialistas.
+
+## Ejecución e interpretación
+
+Ejecutar `python red/red_estructurada.py --n 256 --semilla 62026`. La salida contiene los BF por rival, la diferencia logarítmica natural entre el producto ingenuo y la red y un análisis de sensibilidad. Un delta positivo indica inflación por el producto ingenuo. Un delta negativo indica el orden contrario.
+
+N1 · El muestreo de hipercubo latino cubre las coordenadas declaradas. La envolvente muestral depende de la semilla y del tamaño. Con todos los rangos [0,1], el ínfimo y supremo globales del BF son 0 e infinito. Los denominadores nulos pueden dejar el cociente indefinido. Por ejemplo, fijar F_P=1 bajo T₁ y F_P=0 bajo un rival permite hacer P(E2|F_P=0) tan pequeña como se quiera mientras P(E2|F_P=1)=1. Invertir esas probabilidades acerca el BF a cero. Para rangos restringidos el programa no calcula extremos globales.
+
+N4 · El tornado varía cada coordenada del 5 al 95% de su rango y ordena la mayor variación absoluta de log BF entre ocho fondos LHS comunes. También muestra los extremos del rango en el fondo seleccionado. La clasificación depende del fondo, la parametrización y la semilla. Las coordenadas de la muestra no son probabilidades históricas estimadas.
+
+Especialistas en Pablo y crítica textual deben justificar F_P, S_P y E1–E2. Historiadores del cristianismo antiguo deben evaluar F_B, C, D_3 y E3. Historiadores sociales deben estimar M_soc y E4. Un estadístico debe revisar la estructura y las restricciones. T₁ no implica T₂, la identidad de Jesús con el Logos.
+
+---
+
+## Archivo: `red/red_resurreccion.py`
+
+"""Red de sensibilidad para la resurrección. No contiene estimaciones históricas."""
+import argparse
+import itertools
+import json
+import math
+from pathlib import Path
+
+HIPOTESIS = ("T1", "N1_psicologico", "N2_sociologico", "N3_historico")
+N = 4
+
+
+def validar(red):
+    if set(red) != set(HIPOTESIS):
+        raise ValueError("Se requieren las cuatro hipótesis declaradas")
+    for h, modelo in red.items():
+        filas = {"C": modelo["C"], **modelo["condicionales"]}
+        esperadas = {"C"} | {
+            f"{c}:{''.join(map(str, pref)) or '-'}"
+            for c in (0, 1) for n in range(N)
+            for pref in itertools.product((0, 1), repeat=n)
+        }
+        if set(filas) != esperadas:
+            raise ValueError(f"Filas incompletas en {h}")
+        for clave, fila in filas.items():
+            a, b = fila["rango"]
+            if not (0 <= a <= b <= 1):
+                raise ValueError(f"Rango inválido en {h}/{clave}")
+
+
+def punto(modelo):
+    """Devuelve parámetros puntuales solo si todos los rangos son puntuales."""
+    filas = {"C": modelo["C"], **modelo["condicionales"]}
+    if any(a != b for a, b in (f["rango"] for f in filas.values())):
+        return None
+    return {k: f["rango"][0] for k, f in filas.items()}
+
+
+def conjunta(param, evidencia):
+    """P(E=e|H), marginalizando C y usando la regla de la cadena."""
+    if len(evidencia) != N or any(e not in (0, 1) for e in evidencia):
+        raise ValueError("Se requieren cuatro observaciones binarias")
+    total = 0.0
+    for c in (0, 1):
+        p = param["C"] if c else 1 - param["C"]
+        for i, e in enumerate(evidencia):
+            pref = "".join(map(str, evidencia[:i])) or "-"
+            q = param[f"{c}:{pref}"]
+            p *= q if e else 1 - q
+        total += p
+    return total
+
+
+def marginales(param):
+    return [sum(conjunta(param, e) for e in itertools.product((0, 1), repeat=N)
+                if e[i] == 1) for i in range(N)]
+
+
+def conjunta_limites(modelo):
+    """Extremos exactos de P(1111|H) para intervalos independientes por fila."""
+    filas = modelo["condicionales"]
+    ramas = []
+    for c in (0, 1):
+        claves = [f"{c}:{'1' * i or '-'}" for i in range(N)]
+        ramas.append(tuple(math.prod(filas[k]["rango"][j] for k in claves)
+                           for j in (0, 1)))
+    extremos = modelo["C"]["rango"]
+    return (min((1-p)*ramas[0][0]+p*ramas[1][0] for p in extremos),
+            max((1-p)*ramas[0][1]+p*ramas[1][1] for p in extremos))
+
+
+def cociente_limites(a, b):
+    """Cotas extendidas. Si el denominador es cero, el BF puede ser indefinido."""
+    if b[1] == 0:
+        return None
+    return a[0] / b[1], (a[1] / b[0] if b[0] else (math.inf if a[1] else 0.0))
+
+
+def marginal_limites(modelo, indice):
+    """Extremos de una marginal por programación hacia atrás del árbol."""
+    if not 0 <= indice < N:
+        raise ValueError("Índice inválido")
+    def recorrer(c, pref):
+        clave = f"{c}:{''.join(map(str, pref)) or '-'}"
+        qs = modelo["condicionales"][clave]["rango"]
+        if len(pref) == indice:
+            return tuple(qs)
+        a = recorrer(c, pref + (0,))
+        b = recorrer(c, pref + (1,))
+        return (min((1-q)*a[0]+q*b[0] for q in qs),
+                max((1-q)*a[1]+q*b[1] for q in qs))
+    a, b = recorrer(0, ()), recorrer(1, ())
+    ps = modelo["C"]["rango"]
+    return (min((1-p)*a[0]+p*b[0] for p in ps),
+            max((1-p)*a[1]+p*b[1] for p in ps))
+
+
+def producto_marginal_limites(modelo):
+    """Cota conservadora. Los extremos de distintas marginales pueden discrepar."""
+    cotas = [marginal_limites(modelo, i) for i in range(N)]
+    return tuple(math.prod(c[j] for c in cotas) for j in (0, 1))
+
+
+def comparar(t, n):
+    jt, jn = conjunta(t, (1,)*N), conjunta(n, (1,)*N)
+    mt, mn = math.prod(marginales(t)), math.prod(marginales(n))
+    return {"conjunto": jt/jn if jn else None,
+            "ingenuo": mt/mn if mn else None}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--parametros", type=Path,
+                        default=Path(__file__).with_name("parametros.json"))
+    args = parser.parse_args()
+    red = json.loads(args.parametros.read_text(encoding="utf-8"))["hipotesis"]
+    validar(red)
+    t = conjunta_limites(red["T1"])
+    for h in HIPOTESIS[1:]:
+        n = conjunta_limites(red[h])
+        print(f"T1 frente a {h}: cotas de verosimilitud {t} / {n}; "
+              f"cotas BF {cociente_limites(t, n)}")
+        mt = producto_marginal_limites(red["T1"])
+        mn = producto_marginal_limites(red[h])
+        print(f"  BF ingenuo, cotas exteriores: {cociente_limites(mt, mn)}")
+        pt, pn = punto(red["T1"]), punto(red[h])
+        if pt is not None and pn is not None:
+            print("Comparación puntual:", comparar(pt, pn))
+    print("Sin estimaciones especializadas, las cotas no cuantifican evidencia histórica.")
+
+
+if __name__ == "__main__":
+    main()
+
+
+---
+
+## Archivo: `red/daniel9_parametros.json`
+
+{
+  "estado": "supuestos ilustrativos sin estimación histórica",
+  "p_e_dado_t": 1,
+  "pesos": null,
+  "nota": "null asigna pesos iguales a los 81 escenarios en el orden de grid. p_e_dado_t admite un escalar o una lista por escenario."
+}
+
+
+---
+
+## Archivo: `red/daniel9_continuo.py`
+
+"""Daniel 9 con verosimilitud del desplazamiento observado Δt (diseño de Gemini, ronda 6).
+
+Sustituye la malla de 81 escenarios (que promediaba eventos distintos) por la densidad del mejor
+desplazamiento |X| entre M_eff lecturas candidatas:
+  N     : las M_eff lecturas son ruido normal de escala τ_N  → densidad del mínimo de |X|.
+  T_lit : una lectura apunta al suceso con precisión σ_T; las demás son ruido.
+Se marginaliza la incertidumbre de datación σ_hist y se integran priors continuos (no una malla a mano).
+BF(T:N) = 1 + r·[BF(T_lit:N) − 1], con r = probabilidad de que T produzca una cronología literal.
+Los priors son ilustrativos y declarados: no son estimaciones históricas.
+"""
+import numpy as np
+from scipy.special import log_ndtr, logsumexp
+
+
+def log_pdf_plegada(x, sigma):
+    return 0.5 * np.log(2.0 / np.pi) - np.log(sigma) - 0.5 * (x / sigma) ** 2
+
+
+def log_sup_plegada(x, sigma):
+    return np.log(2.0) + log_ndtr(-x / sigma)
+
+
+def log_min_N(x, tau_N, M):
+    return np.log(M) + log_pdf_plegada(x, tau_N) + (M - 1.0) * log_sup_plegada(x, tau_N)
+
+
+def log_min_Tlit(x, sigma_T, tau_N, M):
+    t1 = log_pdf_plegada(x, sigma_T) + (M - 1.0) * log_sup_plegada(x, tau_N)
+    t2 = (np.log(np.maximum(M - 1.0, 1e-300)) + log_sup_plegada(x, sigma_T)
+          + log_pdf_plegada(x, tau_N) + (M - 2.0) * log_sup_plegada(x, tau_N))
+    return np.where(M <= 1.0, log_pdf_plegada(x, sigma_T), np.logaddexp(t1, t2))
+
+
+def bf_continuo(d_obs, n=200_000, semilla=42, mediana_tau=250.0, log_M=(np.log(3.0), np.log(30.0)),
+                sigma_T=(0.5, 5.0), sigma_hist=(1.0, 2.5)):
+    rng = np.random.default_rng(semilla)
+    tau = np.exp(rng.normal(np.log(mediana_tau), 0.5, n))
+    M = np.exp(rng.uniform(*log_M, n))
+    sT = np.exp(rng.uniform(np.log(sigma_T[0]), np.log(sigma_T[1]), n))
+    sh = rng.uniform(*sigma_hist, n)
+    x = np.abs(d_obs + sh * rng.normal(0.0, 1.0, n))     # muestreo exacto del núcleo de datación plegado
+    lT, lN = log_min_Tlit(x, sT, tau, M), log_min_N(x, tau, M)
+    return float(np.exp(logsumexp(lT) - logsumexp(lN)))
+
+
+if __name__ == "__main__":
+    for d in (0.0, 1.0, 3.0, 10.0, 20.0):
+        b = bf_continuo(d)
+        print(f"d_obs = {d:5.1f} años · BF(T_lit:N) = {b:8.3f} · BF(T:N) con r = 0,1: {1 + 0.1 * (b - 1):.3f}")
+
+---
+
+## Archivo: `docs/rondas/ronda-6-gemini.md`
+
+# Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones
+
+| Hallazgo de Gemini | Gravedad | Respuesta |
+|---|---|---|
+| TESIS §5 y README desincronizados (215 frente a 225; «A a AF») | Media | Corregido: 233/233, secciones A a AL |
+| AG «comprobaba» Λ_física = 1 con la conservatividad finita de AF2 | Alta | Pasa a dato: es una estipulación (H1-H5), solo para leyes nomológicas |
+| PR1 dejaba sin clasificar HR ≥ 1 con IC ≤ 1,05; PR6 dejaba fuera 167 a. C. exacto | Alta | Predicciones v4 (cita la huella de v3) |
+| IN1-B llamaba «paralajes» a TRGB y RR Lyrae y usaba solapamiento como contraste | Media | Paralaje equivalente 1/d; se informa la diferencia en σ (1,02 y 0,78) |
+| s_n2 atribuía el resultado a la guarda de Juan 1:3 | Media | Atribución corregida: lo excluye «nada crea al Creador» |
+| Con unicidad + R, EsC ↔ H en todo modelo; el Beth de AF1 deja de valer | Alta | Confirmado en Z3 (AL1); declarado; la Trinidad requiere lógica con varios tipos |
+| pan2 trivial | Baja | Pasa a dato |
+| expande2 pasaba por construcción | Alta | Sustituido por búsqueda en Z3 sobre modelos de 1 a 6 entes (n = 1 unsat, 2-6 sat) |
+| Autocreación y creación entre criaturas consistentes | Media | Confirmado (AL2); el axioma de exclusividad (Juan 1:3b) los excluye |
+| AJ pasaba por construcción | Alta | Modelo continuo del desplazamiento Δt (red/daniel9_continuo.py, AL3), que puede dar BF < 1 |
+| TESIS §3: H/N ambiguos, independencia «dado qué», hermenéutica como dato, Daniel ≈ 1,0 obsoleto, p₀ frente a O₀, Λ_física frente a T₁ | Alta | Corregido en §3 |
+| E4: «457 a. C. + 2300 = 1844» ignora que no existe el año cero | Alta | Corregido: −456 + 2300 = 1844 |
+| EVIDENCIA: Naber no localizado; Qumrán mal clasificado; Pfandl confesional; Porfirio sin fuente; Barth sin cita; E2c sin «en contra»; páginas faltantes | Media | Corregido (Naber eliminado; Qumrán retirado de «a favor»; Jerónimo; Barth 1934 y 1957; Ehrman 2014 y Casey 1991 †) |
+| Expediente E2b: vv. 3b-5, ὤφθη, Gál 1:16 *en emoi*, Mc 15:42-47, final de Marcos, Mt 27:62-66, Lc 24:12/34, Jn 21 epílogo, fuentes faltantes | Media | Tabla de correcciones añadida al expediente |
+
+Pendiente: código de `red/red_resurreccion.py` y `daniel9_parametros.json` no iban en el paquete (ya se incluyen); guarda de coherencia q ≥ p en `factor_daniel`; parámetros compartidos entre T₁ y N_j en las cotas de la red; literatura sobre enterramiento de crucificados (F_B).
 
 ---
 
