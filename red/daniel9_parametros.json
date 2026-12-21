@@ -1,0 +1,7 @@
+{
+  "estado": "supuestos ilustrativos sin estimación histórica",
+  "p_e_dado_t": 1,
+  "pesos": null,
+  "nota": "null asigna pesos iguales a los 81 escenarios en el orden de grid. p_e_dado_t admite un escalar o una lista por escenario."
+}
+

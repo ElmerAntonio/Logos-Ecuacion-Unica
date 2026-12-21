@@ -1,0 +1,1014 @@
+{
+  "nota": "[0,1] expresa ignorancia, sin estimaciones históricas. Cada fila se varía independientemente.",
+  "hipotesis": {
+    "T1": {
+      "C": {
+        "rango": [
+          0,
+          1
+        ],
+        "fuente": "",
+        "estado": "pendiente de especialistas"
+      },
+      "condicionales": {
+        "0:-": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:0": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:1": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:00": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:01": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:10": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:11": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:000": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:001": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:010": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:011": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:100": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:101": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:110": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:111": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:-": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:0": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:1": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:00": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:01": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:10": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:11": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:000": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:001": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:010": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:011": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:100": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:101": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:110": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:111": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        }
+      }
+    },
+    "N1_psicologico": {
+      "C": {
+        "rango": [
+          0,
+          1
+        ],
+        "fuente": "",
+        "estado": "pendiente de especialistas"
+      },
+      "condicionales": {
+        "0:-": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:0": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:1": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:00": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:01": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:10": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:11": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:000": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:001": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:010": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:011": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:100": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:101": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:110": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:111": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:-": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:0": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:1": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:00": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:01": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:10": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:11": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:000": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:001": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:010": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:011": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:100": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:101": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:110": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:111": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        }
+      }
+    },
+    "N2_sociologico": {
+      "C": {
+        "rango": [
+          0,
+          1
+        ],
+        "fuente": "",
+        "estado": "pendiente de especialistas"
+      },
+      "condicionales": {
+        "0:-": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:0": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:1": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:00": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:01": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:10": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:11": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:000": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:001": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:010": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:011": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:100": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:101": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:110": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:111": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:-": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:0": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:1": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:00": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:01": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:10": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:11": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:000": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:001": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:010": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:011": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:100": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:101": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:110": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:111": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        }
+      }
+    },
+    "N3_historico": {
+      "C": {
+        "rango": [
+          0,
+          1
+        ],
+        "fuente": "",
+        "estado": "pendiente de especialistas"
+      },
+      "condicionales": {
+        "0:-": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:0": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:1": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:00": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:01": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:10": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:11": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:000": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:001": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:010": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:011": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:100": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:101": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:110": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "0:111": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:-": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:0": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:1": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:00": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:01": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:10": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:11": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:000": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:001": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:010": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:011": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:100": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:101": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:110": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        },
+        "1:111": {
+          "rango": [
+            0,
+            1
+          ],
+          "fuente": "",
+          "estado": "pendiente de especialistas"
+        }
+      }
+    }
+  }
+}
+
