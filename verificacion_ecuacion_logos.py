@@ -1453,6 +1453,20 @@ _sinpro = Solver(); _sinpro.add(U1b, *AX.values(), anti_pan, uni, Exists(e, And(
 prueba("Hallazgo de Codex: los axiomas permiten un Creador sin Propósito2",
        _sinpro.check() == sat, "La conclusión universal sobre propósito requiere otra premisa.")
 
+print("\n=== AJ. DANIEL 9 CON MEZCLA COHERENTE (GEMINI, RONDA 6) ===")
+# Bajo T, el acierto ocurre por intención con probabilidad r; si no, sigue operando el azar de N:
+#   q_k = r + (1 − r)·p_k ≥ p_k   ⇒   BF(r) = 1 + r·(1/p̄ − 1)   (pesos iguales bajo T y N)
+p_bar = sum(_pn) / len(_pn)
+BF_r = lambda r: 1 + r * (1 / p_bar - 1)
+prueba("Error propio corregido (Gemini): un P(E|T) fijo de 0,5 era incoherente, porque en los escenarios donde el azar ya da p > 0,5 la fe tendría MENOS probabilidad de acierto que el azar",
+       any(p > 0.5 for p in _pn) and sum(1 for p in _pn if p > 0.5) > 0, f"{sum(1 for p in _pn if p > 0.5)} de {len(_pn)} escenarios tienen p > 0,5")
+q_mix = [0.5 + 0.5 * p for p in _pn]
+prueba("Con la mezcla q = r + (1 − r)·p, la tesis nunca predice peor que el azar (q ≥ p en los 81 escenarios) y el factor coincide con la fórmula cerrada BF(r) = 1 + r(1/p̄ − 1)",
+       all(q >= p for q, p in zip(q_mix, _pn)) and abs(factor_daniel(_pn, q_mix) - BF_r(0.5)) < 1e-12,
+       f"p̄ = {p_bar:.3f}; BF(0) = 1; BF(0,25) = {BF_r(0.25):.2f}; BF(0,5) = {BF_r(0.5):.2f}; BF(1) = {BF_r(1):.2f}")
+dato("Lectura (Gemini): ningún valor puntual de r es defendible; se publica la curva BF(r). Un r cercano a 1 solo vale para una sub-hipótesis de literalismo cronológico (T_lit), no para el teísmo general T",
+     "pendiente: los 81 escenarios cambian el evento (ventanas de 5, 8 y 10 años); lo correcto es modelar el desplazamiento observado Δt, no promediar eventos distintos, y los pesos iguales sobre una malla elegida a mano no son un prior neutro")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

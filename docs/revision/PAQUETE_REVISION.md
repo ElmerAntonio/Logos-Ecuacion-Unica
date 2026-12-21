@@ -1,12 +1,12 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 08a79dd · generado 2026-12-21
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 9764826 · generado 2026-12-21
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
 
 ```
-217 de 217 pruebas calculadas correctas, más 73 datos registrados (citados, no calculados).
+225 de 225 pruebas calculadas correctas, más 74 datos registrados (citados, no calculados).
 ```
 
 ---
@@ -20,7 +20,7 @@ Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: do
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 217 de 217 pruebas calculadas correctas, 73 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 225 de 225 pruebas calculadas correctas, 74 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -58,6 +58,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | `CONTRIBUIR.md`, `CITATION.cff`, `LICENSE` | Cómo contribuir, cómo citar, licencias (MIT para código, CC BY 4.0 para textos) |
 | `SECURITY.md`, `docs/SEGURIDAD.md` | Cómo reportar vulnerabilidades; normas ISO de seguridad y ajustes de GitHub |
 | `CLAUDE.md`, `docs/AGENTES.md` | Reglas para agentes y cómo activar el agente Claude en GitHub |
+| `graphify-out/` | Grafo de conocimiento del código (411 nodos): `graph.html` para verlo, `graph.json` para consultas con `graphify query` |
 | `herramientas/` | Revisión de seguridad, codificación, cadena de predicciones e inventario SBOM |
 
 ## Ejecutar
@@ -296,34 +297,40 @@ EHRMAN, B. D. *How Jesus Became God*. New York: HarperOne, 2014 (crítico).
 
 ---
 
-## Archivo: `docs/rondas/ronda-5.md`
+## Archivo: `docs/rondas/ronda-6-codex.md`
 
-# Ronda 5 (19 de diciembre de 2026) — sección AH del verificador
+# Ronda 6 · Codex
 
-## Gemini
-| Objeción | Respuesta |
-|---|---|
-| Los axiomas admitían el panteísmo (todo es Creador) en vacío | Confirmado (Z3: sat). Guarda anti-panteísmo añadida; su costo «no todo es H» se declara en la base N3 |
-| Monoteísmo + R obliga a que H sea un solo individuo | Confirmado (unsat con dos). Se declara en la base: los 7 hechos los cumple una sola persona |
-| Verificar 26 modelos es redundante | Demostración general por expansión (toda cardinalidad) en el código |
-| La conservatividad no implica Λ_física = 1 | **Error propio corregido.** Contraejemplos (Λ = 99; Λ = 20/11). Teorema H1-H5: la carga está en misma verosimilitud y mismo prior físico |
-| O₀ = 1/20 era el prior de Daniel, no de la cosmovisión | Separados; el prior global se barre (Λ necesario: 999 a 1) |
-| Kish no vale para evidencias heterogéneas | **Retirado** como corrección |
-| 117-119 órdenes = cociente de truncamientos | Confirmado: exactamente 116 entre 10⁴ y 10¹²⁰ |
-| Rectangular frente a Hanning no acota el sesgo de g₂ | Aceptado; P163-B pendiente |
-| Protocolo PR7 (Paley) con doble codificación, kappa ≥ 0,70 y Clopper-Pearson | Adoptado como protocolo; requiere dos codificadores humanos (no dos IA) |
-| Cinco objeciones fuertes (Oppy, Draper; Glymour, Earman, Philipse; barthiana y reformada; …) | En `docs/tesis/EVIDENCIA.md` (E7, E8) |
+Base consultada en `main`. Las líneas se refieren al verificador anterior a esta ronda. Los resultados de pruebas son N1 y los juicios sobre su alcance son N4.
 
-## ChatGPT
-| Objeción | Respuesta |
-|---|---|
-| Factorización exacta por regla de la cadena | Adoptada en TESIS.md |
-| Λ_física = 1 es una estipulación con costo | Aceptado y escrito |
-| La mediana de 81 escenarios no es un factor de Bayes | Factor integrado ≈ 2,0; ≈ 1,0 si P(E|T) = 0,5 |
-| Separar T₁, T₂, T₃ y N₁-N₅; separar lo adventista | Hecho |
-| Protocolo para Λ_historia: expediente de fuentes, niveles de inferencia, especialistas humanos, red de dependencias, comparar con otros movimientos | Adoptado; pendiente de ejecución |
-| Matriz E1-E7: dividir E2; Adams es matizado; añadir Sober, R. White, Casey, Allison, Ehrman 2014, Lüdemann, Newsom y Breed, Ulrich | Hecho |
-| El ajuste fino no puede ser a la vez Λ_física = 1 y evidencia | Aceptado: queda como cuestión filosófica (N4) |
+| Hallazgo | Línea | Gravedad | Corrección propuesta |
+|---|---|---|---|
+| N4 · AF1 permite varios creadores y no identifica por sí sola el individuo histórico con un nombre concreto. | 1191–1208 | Alta | Probar cardinalidad explícita. AH2 añade unicidad y R. Las nuevas pruebas distinguen ambos casos. |
+| N4 · La conexión con el propósito depende de definir un predicado unario. No identifica el destinatario del propósito ni exige propósito del Creador. | 1191–1208 | Alta | La prueba nueva muestra un Creador sin Propósito2. Definir una relación con destinatario si se requiere esa tesis. |
+| N4 · El núcleo insatisfacible depende de la codificación y puede no ser mínimo. | 1201–1208 | Media | Examinar las premisas y repetir consultas al retirar cada una. |
+| N4 · Las 26 expansiones se construyen con Creadores=H y propósito universal. No son una búsqueda de todos los modelos posibles ni validan la interpretación. | 1223–1233 | Media | Separar demostración constructiva y comprobación finita. |
+| N4 · La comparación espectral reutiliza estimadores y umbrales cercanos a los valores esperados. La concordancia no estima el sesgo sistemático. | 1235–1248 | Media | Justificar tolerancias antes del análisis y contrastar con una referencia independiente. |
+| N4 · AF4 comprueba resultados guardados, incluidos umbrales de más de 100 órdenes y percentiles elegidos. No recalcula el modelo físico desde sus entradas. | 1250–1262 | Alta | Reproducir el cálculo generador y publicar truncamientos y sensibilidad. |
+| N4 · AF5 comprueba cadenas y presencia de campos. No acredita que los criterios sean predictivos ni que estén registrados antes de observar los resultados. | 1265–1272 | Media | Evaluar fechas y contenido de cada registro por separado. |
+| N4 · AG fija la neutralidad física y comprueba la construcción lógica. La igualdad de verosimilitudes requiere el supuesto físico compartido. | 1283–1290 | Alta | Conservar la condición explícita de AH4. |
+| N4 · AG combina un prior ilustrativo con Daniel 9 y usa extremos y mediana como escenarios. El umbral de 20 corresponde al prior concreto 1/21. | 1291–1296 | Media | Distinguir prior global y prior de escenarios. Presentar sensibilidad. |
+| N4 · La fórmula de Kish no da el BF conjunto. La prueba numérica solo verifica su ejemplo. | 1297–1301 | Alta | Usar la regla de la cadena. La red de esta ronda permite ambos órdenes entre BF conjunto e ingenuo. |
+| N4 · AH1–AH2 excluyen los modelos consultados al añadir las guardas y unicidad. La contradicción con la guarda universal es directa. | 1306–1322 | Media | Distinguir supuestos añadidos de consecuencias. |
+| N4 · AH3 verifica una construcción para tamaños finitos de 2 a 50. La prueba numérica no demuestra por sí sola el caso infinito. | 1323–1332 | Media | Conservar el argumento escrito con sus condiciones sobre H. |
+| N4 · AH4 verifica dos cocientes numéricos ilustrativos. | 1333–1338 | Baja | Presentarlos como contraejemplos a la implicación probabilística, con las distribuciones declaradas. |
+| N4 · AH5 fijaba P(E|T)=1 y pesos iguales. El rango y la mediana de la cuadrícula no establecen esas probabilidades. | 1340–1345 | Alta | Parametrizar P(E|T) y los pesos. La cuadrícula sigue siendo ilustrativa. |
+| N4 · AH6 ofrece un caso donde el producto ingenuo excede al conjunto. No establece una desigualdad general. | 1346–1355 | Media | Añadir un caso inverso y pruebas de normalización. |
+| N4 · AH7 calcula umbrales para priors elegidos. No estima un prior a partir de datos. | 1356–1359 | Baja | Declararlos ilustrativos. |
+| N4 · AH8 reproduce la razón de truncamientos en una fila guardada. | 1360–1365 | Media | Comprobar los generadores y sensibilidad antes de generalizar. |
+| N4 · IN1-A calcula la discrepancia con incertidumbres independientes y cifras fijadas. El intervalo 5,3–5,7 solo comprueba ese resultado esperado. | 1371–1378 | Media | Declarar el supuesto de independencia y contrastar las fuentes originales. |
+| N4 · IN1-B transforma intervalos de paralaje y verifica su intersección. La intersección no constituye una prueba de compatibilidad estadística conjunta a 1σ. | 1379–1386 | Alta | Informar el solapamiento de intervalos y modelar errores sistemáticos y covarianzas. |
+
+## Verificación
+
+N1 · La copia inicial del verificador con los JSON de simulación produjo 217/217 pruebas y 73 datos citados. La copia propuesta produjo 223/223 y 73 datos. Se ejecutó la red con intervalos no informativos. No hay estimaciones históricas del BF.
+
+La revisión de seguridad informática queda fuera del alcance de esta ejecución. La comprobación de codificación del repositorio completo queda pendiente. Los cambios se limitan a los archivos de esta rama.
+
 
 ---
 
@@ -543,12 +550,34 @@ prueba("Error propio corregido (los dos árbitros): la conservatividad lógica n
        abs(L_contra1 - 99) < 1e-9 and abs(L_contra2 - 20 / 11) < 1e-12, f"Λ = {L_contra1:.0f} y {L_contra2:.3f}")
 dato("Teorema de neutralidad física (Gemini, ronda 5): Λ_física = 1 si (H1) conservatividad bilateral, (H2) misma verosimilitud p(E_f|θ) bajo T y N, (H3) misma medida previa sobre los parámetros físicos, (H4) positividad y finitud; (H5) para insertarlo en la ecuación, factorización secuencial",
      "la carga recae en H2 y H3, no en la conservatividad. Por eso Λ_física = 1 es una ESTIPULACIÓN del modelo comparado («física compartida»), no un descubrimiento; su costo: T queda restringido a un teísmo sin efectos físicos diferenciales, y el ajuste fino no puede usarse a la vez como evidencia")
-# AH5 · ChatGPT: la mediana de 81 escenarios no es un factor de Bayes integrado.
-ps_ = [1 / L_ for L_ in grid]
-BF_int = 1 / (sum(ps_) / len(ps_))                       # pesos iguales y P(E|T) = 1
-BF_int_half = 0.5 * BF_int                                # si bajo T el cumplimiento exacto tiene probabilidad 0,5
-prueba("Daniel 9 con factor de Bayes integrado (promedio de P(E|N) sobre los 81 escenarios con pesos iguales), en vez de la mediana: BF ≈ " + f"{BF_int:.1f}" + ". Si además P(E|T) = 0,5 en lugar de 1 (asimetría que ChatGPT pidió justificar), baja a " + f"{BF_int_half:.1f}",
-       1 < BF_int < float(np.median(grid)) + 1 and BF_int_half < BF_int, f"mediana anterior {np.median(grid):.1f}; integrado {BF_int:.2f}; con P(E|T) = 0,5: {BF_int_half:.2f}")
+# AH5 · Daniel 9. La mezcla requiere probabilidades bajo ambas hipótesis.
+def factor_daniel(p_n, p_t, pesos=None):
+    p_n = list(p_n)
+    p_t = [p_t] * len(p_n) if np.isscalar(p_t) else list(p_t)
+    pesos = [1.0] * len(p_n) if pesos is None else list(pesos)
+    if not p_n or len(p_t) != len(p_n) or len(pesos) != len(p_n):
+        raise ValueError("Daniel 9: dimensiones incompatibles")
+    if any(not math.isfinite(x) or not 0 <= x <= 1 for x in p_n + p_t):
+        raise ValueError("Daniel 9: probabilidades inválidas")
+    if any(not math.isfinite(w) or w < 0 for w in pesos) or sum(pesos) <= 0:
+        raise ValueError("Daniel 9: pesos inválidos")
+    den = sum(w * p for w, p in zip(pesos, p_n))
+    if den <= 0:
+        raise ValueError("Daniel 9: verosimilitud nula bajo N")
+    return sum(w * p for w, p in zip(pesos, p_t)) / den
+
+import json as _json_d, os as _os_d
+_dpath = _os_d.path.join(_os_d.path.dirname(__file__), "red", "daniel9_parametros.json")
+with open(_dpath, encoding="utf-8") as _f_d:
+    _dpar = _json_d.load(_f_d)
+_pn = [1 / l for l in grid]
+BF_int = factor_daniel(_pn, _dpar["p_e_dado_t"], _dpar["pesos"])
+BF_int_half = factor_daniel(_pn, 0.5, _dpar["pesos"])
+prueba("Hallazgo de Codex: Daniel 9 permite variar P(E|T) y los pesos; el BF es el cociente de verosimilitudes mezcladas",
+       abs(factor_daniel([0.2, 0.8], [0.4, 0.6], [3, 1]) - 9/7) < 1e-12
+       and abs(factor_daniel(_pn, 0.5, _dpar["pesos"]) -
+               0.5 * factor_daniel(_pn, 1.0, _dpar["pesos"])) < 1e-12,
+       f"BF con supuestos declarados: {BF_int:.3f}; P(E|T)=0,5: {BF_int_half:.3f}")
 # AH6 · Los dos: la fórmula de Kish no es una corrección general de factores de Bayes. Contraejemplo con causa común exacta.
 def lr_red(pC, fid=0.9, k=2):
     # C ~ Bernoulli(pC); cada E_i copia C con fidelidad fid; se observa E_1 = … = E_k = 1
@@ -586,7 +615,7 @@ dato("Factorización exacta (los dos árbitros): O(T:N | E₁…E_k) = O₀ · �
 ✔ Conservatividad con la base corregida, por demostración general (vale para toda cardinalidad, finita o infinita) y verificada en modelos de 2 a 50 entes: monoteísmo, anti-panteísmo y Col 1:16 no añaden nada observable más allá de lo declarado en la base 
 ✔ Error propio corregido (los dos árbitros): la conservatividad lógica no implica Λ_física = 1. Contraejemplos: dos hipótesis conservativas con P(E|T) = 0,99 y P(E|N) = 0,01 dan Λ = 99; contar expansiones (10 frente a 1) da Λ = 20/11 — Λ = 99 y 1.818
 • Teorema de neutralidad física (Gemini, ronda 5): Λ_física = 1 si (H1) conservatividad bilateral, (H2) misma verosimilitud p(E_f|θ) bajo T y N, (H3) misma medida previa sobre los parámetros físicos, (H4) positividad y finitud; (H5) para insertarlo en la ecuación, factorización secuencial — la carga recae en H2 y H3, no en la conservatividad. Por eso Λ_física = 1 es una ESTIPULACIÓN del modelo comparado («física compartida»), no un descubrimiento; su costo: T queda restringido a un teísmo sin efectos físicos diferenciales, y el ajuste fino no puede usarse a la vez como evidencia
-✔ Daniel 9 con factor de Bayes integrado (promedio de P(E|N) sobre los 81 escenarios con pesos iguales), en vez de la mediana: BF ≈ 2.0. Si además P(E|T) = 0,5 en lugar de 1 (asimetría que ChatGPT pidió justificar), baja a 1.0 — mediana anterior 2.1; integrado 1.98; con P(E|T) = 0,5: 0.99
+✔ Hallazgo de Codex: Daniel 9 permite variar P(E|T) y los pesos; el BF es el cociente de verosimilitudes mezcladas — BF con supuestos declarados: 1.979; P(E|T)=0,5: 0.989
 ✔ Error propio corregido: la fórmula de Kish (n_ef) no corrige factores de Bayes en general. En una red con causa común, el factor conjunto exacto difiere del producto ingenuo y no se obtiene de una correlación. Se retira como corrección y queda como ilustración; se usará una red bayesiana explícita — marginal 2.412; producto ingenuo 5.817; exacto 2.920
 ✔ Prior de la cosmovisión separado del de Daniel y barrido en lugar de fijado: el Λ necesario para llegar al 50 % va de 999 (prior 1/1000) a 1 (prior 1/2). Se publica la curva, no un número — prior 1/1000: Λ necesario 999 · prior 1/100: Λ necesario 99 · prior 1/20: Λ necesario 19 · prior 1/5: Λ necesario 4 · prior 1/2: Λ necesario 1
 ✔ Lectura corregida (Gemini): el cambio entre priors lineales de 10⁴ y 10¹²⁰ es exactamente el cociente de los truncamientos (116 órdenes). No mide un rasgo del universo, sino la elección de la medida. Los percentiles 0,38-0,60 están en escala de 0 a 1 (38 % a 60 %) — log₁₀(W(10⁴)/W(10¹²⁰)) = 116.000000
@@ -632,6 +661,100 @@ dato("Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido
 • Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje (≈ −46 µas) es mayor que la propia paralaje de la LMC (21,5 µas), así que el acuerdo depende de la corrección de ese desfase — valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente
 • Energía oscura (revisión en Science China Physics, dic 2026; DESI aún no demuestra que cambie): el ajuste fino de Λ se escribe como condicional, «si Λ es constante…» — no cambia la tesis: el ajuste fino ya era N4 y dependiente de la medida
 • Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados; además, gravedad clásica también podría producir entrelazamiento — la frontera experimental sigue abierta; nada cambia en la Línea I
+```
+
+---
+
+## Sección AI del verificador
+
+### Código
+
+```python
+print("\n=== AI. RED BAYESIANA Y HALLAZGOS DE CODEX ===")
+from red.red_resurreccion import conjunta, marginales, comparar, conjunta_limites, marginal_limites
+import itertools as _it_ai
+
+def modelo_ensayo(dependiente=False):
+    # N1: números sintéticos para probar el algoritmo, sin valor histórico.
+    p = {"C": 0.5}
+    for c in (0, 1):
+        for i in range(4):
+            for pref in _it_ai.product((0, 1), repeat=i):
+                clave = "".join(map(str, pref)) or "-"
+                p[f"{c}:{clave}"] = (0.8 if pref[0] else 0.2) if dependiente and i == 1 else 0.5
+    return p
+
+_ind = modelo_ensayo()
+_dep = modelo_ensayo(True)
+_puntual = {"C": {"rango": [_dep["C"], _dep["C"]]},
+            "condicionales": {k: {"rango": [v, v]} for k, v in _dep.items() if k != "C"}}
+_jl = conjunta_limites(_puntual)
+_ml = [marginal_limites(_puntual, i) for i in range(4)]
+prueba("Hallazgo de Codex: las cotas puntuales coinciden con las probabilidades calculadas",
+       all(abs(v - conjunta(_dep, (1,)*4)) < 1e-12 for v in _jl)
+       and all(abs(v - marginales(_dep)[i]) < 1e-12 for i, par in enumerate(_ml) for v in par))
+prueba("Hallazgo de Codex: la distribución conjunta suma uno (N1, parámetros sintéticos)",
+       abs(sum(conjunta(_dep, e) for e in _it_ai.product((0, 1), repeat=4)) - 1) < 1e-12)
+_bi = comparar(_ind, _ind)
+prueba("Hallazgo de Codex: bajo independencia el factor conjunto coincide con el producto marginal",
+       abs(_bi["conjunto"] - _bi["ingenuo"]) < 1e-12)
+_bt, _bn = comparar(_dep, _ind), comparar(_ind, _dep)
+prueba("Hallazgo de Codex: con dependencia el factor conjunto puede superar al ingenuo y también quedar por debajo",
+       _bt["conjunto"] > _bt["ingenuo"] and _bn["conjunto"] < _bn["ingenuo"],
+       f"ejemplo sintético: {_bt}; hipótesis invertidas: {_bn}")
+
+# AF/AH: modelos adicionales permitidos por los axiomas explícitos.
+_ca, _cb = Consts("codex_ca codex_cb", Ent)
+_mult = Solver(); _mult.add(U1b, *AX.values(), anti_pan, _ca != _cb, EsC(_ca), EsC(_cb))
+_mult_uni = Solver(); _mult_uni.add(U1b, *AX.values(), anti_pan, uni, _ca != _cb, EsC(_ca), EsC(_cb))
+prueba("Hallazgo de Codex: AF sin unicidad permite dos creadores; AH2 con unicidad los excluye",
+       _mult.check() == sat and _mult_uni.check() == unsat)
+_sinpro = Solver(); _sinpro.add(U1b, *AX.values(), anti_pan, uni, Exists(e, And(EsC(e), Not(Prop(e)))))
+prueba("Hallazgo de Codex: los axiomas permiten un Creador sin Propósito2",
+       _sinpro.check() == sat, "La conclusión universal sobre propósito requiere otra premisa.")
+```
+
+### Salida real
+
+```
+=== AI. RED BAYESIANA Y HALLAZGOS DE CODEX ===
+✔ Hallazgo de Codex: las cotas puntuales coinciden con las probabilidades calculadas 
+✔ Hallazgo de Codex: la distribución conjunta suma uno (N1, parámetros sintéticos) 
+✔ Hallazgo de Codex: bajo independencia el factor conjunto coincide con el producto marginal 
+✔ Hallazgo de Codex: con dependencia el factor conjunto puede superar al ingenuo y también quedar por debajo — ejemplo sintético: {'conjunto': 1.6, 'ingenuo': 1.0}; hipótesis invertidas: {'conjunto': 0.625, 'ingenuo': 1.0}
+✔ Hallazgo de Codex: AF sin unicidad permite dos creadores; AH2 con unicidad los excluye 
+✔ Hallazgo de Codex: los axiomas permiten un Creador sin Propósito2 — La conclusión universal sobre propósito requiere otra premisa.
+```
+
+---
+
+## Sección AJ del verificador
+
+### Código
+
+```python
+print("\n=== AJ. DANIEL 9 CON MEZCLA COHERENTE (GEMINI, RONDA 6) ===")
+# Bajo T, el acierto ocurre por intención con probabilidad r; si no, sigue operando el azar de N:
+#   q_k = r + (1 − r)·p_k ≥ p_k   ⇒   BF(r) = 1 + r·(1/p̄ − 1)   (pesos iguales bajo T y N)
+p_bar = sum(_pn) / len(_pn)
+BF_r = lambda r: 1 + r * (1 / p_bar - 1)
+prueba("Error propio corregido (Gemini): un P(E|T) fijo de 0,5 era incoherente, porque en los escenarios donde el azar ya da p > 0,5 la fe tendría MENOS probabilidad de acierto que el azar",
+       any(p > 0.5 for p in _pn) and sum(1 for p in _pn if p > 0.5) > 0, f"{sum(1 for p in _pn if p > 0.5)} de {len(_pn)} escenarios tienen p > 0,5")
+q_mix = [0.5 + 0.5 * p for p in _pn]
+prueba("Con la mezcla q = r + (1 − r)·p, la tesis nunca predice peor que el azar (q ≥ p en los 81 escenarios) y el factor coincide con la fórmula cerrada BF(r) = 1 + r(1/p̄ − 1)",
+       all(q >= p for q, p in zip(q_mix, _pn)) and abs(factor_daniel(_pn, q_mix) - BF_r(0.5)) < 1e-12,
+       f"p̄ = {p_bar:.3f}; BF(0) = 1; BF(0,25) = {BF_r(0.25):.2f}; BF(0,5) = {BF_r(0.5):.2f}; BF(1) = {BF_r(1):.2f}")
+dato("Lectura (Gemini): ningún valor puntual de r es defendible; se publica la curva BF(r). Un r cercano a 1 solo vale para una sub-hipótesis de literalismo cronológico (T_lit), no para el teísmo general T",
+     "pendiente: los 81 escenarios cambian el evento (ventanas de 5, 8 y 10 años); lo correcto es modelar el desplazamiento observado Δt, no promediar eventos distintos, y los pesos iguales sobre una malla elegida a mano no son un prior neutro")
+```
+
+### Salida real
+
+```
+=== AJ. DANIEL 9 CON MEZCLA COHERENTE (GEMINI, RONDA 6) ===
+✔ Error propio corregido (Gemini): un P(E|T) fijo de 0,5 era incoherente, porque en los escenarios donde el azar ya da p > 0,5 la fe tendría MENOS probabilidad de acierto que el azar — 37 de 81 escenarios tienen p > 0,5
+✔ Con la mezcla q = r + (1 − r)·p, la tesis nunca predice peor que el azar (q ≥ p en los 81 escenarios) y el factor coincide con la fórmula cerrada BF(r) = 1 + r(1/p̄ − 1) — p̄ = 0.505; BF(0) = 1; BF(0,25) = 1.24; BF(0,5) = 1.49; BF(1) = 1.98
+• Lectura (Gemini): ningún valor puntual de r es defendible; se publica la curva BF(r). Un r cercano a 1 solo vale para una sub-hipótesis de literalismo cronológico (T_lit), no para el teísmo general T — pendiente: los 81 escenarios cambian el evento (ventanas de 5, 8 y 10 años); lo correcto es modelar el desplazamiento observado Δt, no promediar eventos distintos, y los pesos iguales sobre una malla elegida a mano no son un prior neutro
 ```
 
 ---

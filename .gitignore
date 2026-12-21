@@ -13,3 +13,6 @@ salida.txt
 resultados.json
 pruebas_exportadas.json
 __pycache__/
+
+# Grafo de conocimiento (graphify): se guarda el grafo, no la caché
+graphify-out/cache/

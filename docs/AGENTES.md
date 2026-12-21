@@ -9,6 +9,7 @@
 | **Codex (OpenAI)** | Programador y auditor dentro del repositorio: ejecuta las pruebas y propone pull requests | Según el plan de ChatGPT | Conectado por el dueño; sigue `AGENTS.md` |
 | **Gemini y ChatGPT (chat)** | Árbitros que no entran al repositorio: reciben `docs/revision/PAQUETE_REVISION.md` | Plan gratuito o el que tenga el dueño | Se genera con `python herramientas/paquete_revision.py` |
 | **Copilot cloud agent** | Se le asigna un issue y propone un pull request | Requiere Copilot Pro; los docentes verificados pueden tenerlo gratis con GitHub Education | Opcional |
+| **graphify** (`requirements-dev.txt`) | Mapa del código en nodos: funciones, secciones y enlaces; se consulta en vez de leer carpetas | Gratis, local (el código no sale de la máquina) | Activo: `graphify-out/` |
 | **Tarea diaria de Claude** (19:47, Panamá) | Busca artículos nuevos y propone objeciones | Incluida en tu cuenta de Claude | Activa |
 
 ## Activar el agente Claude (una sola vez)

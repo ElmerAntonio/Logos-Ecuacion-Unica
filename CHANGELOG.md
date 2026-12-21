@@ -15,3 +15,4 @@ El historial de git empieza en el juicio 13; lo anterior se resume aquí.
 | **13 (séptimo tribunal)** | Ronda 4: ver `docs/rondas/ronda-4.md`. 201/201 pruebas. Predicciones v3 (cita la huella de v2: 6b9776c9…) |
 | **14 (octavo tribunal)** | Ronda 5: ver `docs/rondas/ronda-5.md`. Panteísmo excluido; Λ_física = 1 pasa a estipulación; Daniel 9 integrado ≈ 2; Kish retirado; prior global barrido. 215/215 |
 | 14.1 | Informe diario del 19-12-2026: tensión de 5,5σ en α (cesio frente a rubidio); distancias a la LMC con Gaia DR4; Λ como condicional. 217/217 |
+| 15 (ronda 6) | PR #3 de Codex (red bayesiana, auditoría). Daniel 9 con mezcla coherente (Gemini): BF(r) = 1 + r(1/p̄ − 1), BF(0,5) ≈ 1,49. Referencias verificadas; expediente E2b; grafo graphify. 225/225 |
