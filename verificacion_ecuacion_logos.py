@@ -1337,12 +1337,34 @@ prueba("Error propio corregido (los dos árbitros): la conservatividad lógica n
        abs(L_contra1 - 99) < 1e-9 and abs(L_contra2 - 20 / 11) < 1e-12, f"Λ = {L_contra1:.0f} y {L_contra2:.3f}")
 dato("Teorema de neutralidad física (Gemini, ronda 5): Λ_física = 1 si (H1) conservatividad bilateral, (H2) misma verosimilitud p(E_f|θ) bajo T y N, (H3) misma medida previa sobre los parámetros físicos, (H4) positividad y finitud; (H5) para insertarlo en la ecuación, factorización secuencial",
      "la carga recae en H2 y H3, no en la conservatividad. Por eso Λ_física = 1 es una ESTIPULACIÓN del modelo comparado («física compartida»), no un descubrimiento; su costo: T queda restringido a un teísmo sin efectos físicos diferenciales, y el ajuste fino no puede usarse a la vez como evidencia")
-# AH5 · ChatGPT: la mediana de 81 escenarios no es un factor de Bayes integrado.
-ps_ = [1 / L_ for L_ in grid]
-BF_int = 1 / (sum(ps_) / len(ps_))                       # pesos iguales y P(E|T) = 1
-BF_int_half = 0.5 * BF_int                                # si bajo T el cumplimiento exacto tiene probabilidad 0,5
-prueba("Daniel 9 con factor de Bayes integrado (promedio de P(E|N) sobre los 81 escenarios con pesos iguales), en vez de la mediana: BF ≈ " + f"{BF_int:.1f}" + ". Si además P(E|T) = 0,5 en lugar de 1 (asimetría que ChatGPT pidió justificar), baja a " + f"{BF_int_half:.1f}",
-       1 < BF_int < float(np.median(grid)) + 1 and BF_int_half < BF_int, f"mediana anterior {np.median(grid):.1f}; integrado {BF_int:.2f}; con P(E|T) = 0,5: {BF_int_half:.2f}")
+# AH5 · Daniel 9. La mezcla requiere probabilidades bajo ambas hipótesis.
+def factor_daniel(p_n, p_t, pesos=None):
+    p_n = list(p_n)
+    p_t = [p_t] * len(p_n) if np.isscalar(p_t) else list(p_t)
+    pesos = [1.0] * len(p_n) if pesos is None else list(pesos)
+    if not p_n or len(p_t) != len(p_n) or len(pesos) != len(p_n):
+        raise ValueError("Daniel 9: dimensiones incompatibles")
+    if any(not math.isfinite(x) or not 0 <= x <= 1 for x in p_n + p_t):
+        raise ValueError("Daniel 9: probabilidades inválidas")
+    if any(not math.isfinite(w) or w < 0 for w in pesos) or sum(pesos) <= 0:
+        raise ValueError("Daniel 9: pesos inválidos")
+    den = sum(w * p for w, p in zip(pesos, p_n))
+    if den <= 0:
+        raise ValueError("Daniel 9: verosimilitud nula bajo N")
+    return sum(w * p for w, p in zip(pesos, p_t)) / den
+
+import json as _json_d, os as _os_d
+_dpath = _os_d.path.join(_os_d.path.dirname(__file__), "red", "daniel9_parametros.json")
+with open(_dpath, encoding="utf-8") as _f_d:
+    _dpar = _json_d.load(_f_d)
+_pn = [1 / l for l in grid]
+BF_int = factor_daniel(_pn, _dpar["p_e_dado_t"], _dpar["pesos"])
+BF_int_half = factor_daniel(_pn, 0.5, _dpar["pesos"])
+prueba("Hallazgo de Codex: Daniel 9 permite variar P(E|T) y los pesos; el BF es el cociente de verosimilitudes mezcladas",
+       abs(factor_daniel([0.2, 0.8], [0.4, 0.6], [3, 1]) - 9/7) < 1e-12
+       and abs(factor_daniel(_pn, 0.5, _dpar["pesos"]) -
+               0.5 * factor_daniel(_pn, 1.0, _dpar["pesos"])) < 1e-12,
+       f"BF con supuestos declarados: {BF_int:.3f}; P(E|T)=0,5: {BF_int_half:.3f}")
 # AH6 · Los dos: la fórmula de Kish no es una corrección general de factores de Bayes. Contraejemplo con causa común exacta.
 def lr_red(pC, fid=0.9, k=2):
     # C ~ Bernoulli(pC); cada E_i copia C con fidelidad fid; se observa E_1 = … = E_k = 1
@@ -1388,6 +1410,49 @@ dato("Energía oscura (revisión en Science China Physics, dic 2026; DESI aún n
      "no cambia la tesis: el ajuste fino ya era N4 y dependiente de la medida")
 dato("Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados; además, gravedad clásica también podría producir entrelazamiento", "la frontera experimental sigue abierta; nada cambia en la Línea I")
 
+print("\n=== AI. RED BAYESIANA Y HALLAZGOS DE CODEX ===")
+from red.red_resurreccion import conjunta, marginales, comparar, conjunta_limites, marginal_limites
+import itertools as _it_ai
+
+def modelo_ensayo(dependiente=False):
+    # N1: números sintéticos para probar el algoritmo, sin valor histórico.
+    p = {"C": 0.5}
+    for c in (0, 1):
+        for i in range(4):
+            for pref in _it_ai.product((0, 1), repeat=i):
+                clave = "".join(map(str, pref)) or "-"
+                p[f"{c}:{clave}"] = (0.8 if pref[0] else 0.2) if dependiente and i == 1 else 0.5
+    return p
+
+_ind = modelo_ensayo()
+_dep = modelo_ensayo(True)
+_puntual = {"C": {"rango": [_dep["C"], _dep["C"]]},
+            "condicionales": {k: {"rango": [v, v]} for k, v in _dep.items() if k != "C"}}
+_jl = conjunta_limites(_puntual)
+_ml = [marginal_limites(_puntual, i) for i in range(4)]
+prueba("Hallazgo de Codex: las cotas puntuales coinciden con las probabilidades calculadas",
+       all(abs(v - conjunta(_dep, (1,)*4)) < 1e-12 for v in _jl)
+       and all(abs(v - marginales(_dep)[i]) < 1e-12 for i, par in enumerate(_ml) for v in par))
+prueba("Hallazgo de Codex: la distribución conjunta suma uno (N1, parámetros sintéticos)",
+       abs(sum(conjunta(_dep, e) for e in _it_ai.product((0, 1), repeat=4)) - 1) < 1e-12)
+_bi = comparar(_ind, _ind)
+prueba("Hallazgo de Codex: bajo independencia el factor conjunto coincide con el producto marginal",
+       abs(_bi["conjunto"] - _bi["ingenuo"]) < 1e-12)
+_bt, _bn = comparar(_dep, _ind), comparar(_ind, _dep)
+prueba("Hallazgo de Codex: con dependencia el factor conjunto puede superar al ingenuo y también quedar por debajo",
+       _bt["conjunto"] > _bt["ingenuo"] and _bn["conjunto"] < _bn["ingenuo"],
+       f"ejemplo sintético: {_bt}; hipótesis invertidas: {_bn}")
+
+# AF/AH: modelos adicionales permitidos por los axiomas explícitos.
+_ca, _cb = Consts("codex_ca codex_cb", Ent)
+_mult = Solver(); _mult.add(U1b, *AX.values(), anti_pan, _ca != _cb, EsC(_ca), EsC(_cb))
+_mult_uni = Solver(); _mult_uni.add(U1b, *AX.values(), anti_pan, uni, _ca != _cb, EsC(_ca), EsC(_cb))
+prueba("Hallazgo de Codex: AF sin unicidad permite dos creadores; AH2 con unicidad los excluye",
+       _mult.check() == sat and _mult_uni.check() == unsat)
+_sinpro = Solver(); _sinpro.add(U1b, *AX.values(), anti_pan, uni, Exists(e, And(EsC(e), Not(Prop(e)))))
+prueba("Hallazgo de Codex: los axiomas permiten un Creador sin Propósito2",
+       _sinpro.check() == sat, "La conclusión universal sobre propósito requiere otra premisa.")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
@@ -1401,3 +1466,4 @@ if "--exportar" in _sys.argv:
     filas = [{"id": i + 1, "seccion": sec, "categoria": categoria(r[0], sec), "prueba": r[0], "detalle": r[2], "ok": r[1]}
              for i, (r, sec) in enumerate(zip(resultados, seccion_de))]
     _json.dump(filas, open("pruebas_exportadas.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
