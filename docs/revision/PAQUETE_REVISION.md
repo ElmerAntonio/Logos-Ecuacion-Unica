@@ -1,6 +1,6 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 3cb2aab · generado 2026-12-19
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit e2b8523 · generado 2026-12-21
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
@@ -558,6 +558,45 @@ dato("Factorización exacta (los dos árbitros): O(T:N | E₁…E_k) = O₀ · �
 • g₂ (Gemini): la diferencia entre ventana rectangular y de Hanning acota la variación del estimador, no el sesgo sistemático (acoplamientos seculares, relatividad); el valor de soluciones completas es ≈ 7,45″/año — P163-B sigue pendiente
 • Hipótesis separadas (ChatGPT): T₁ resurrección, T₂ Jesús es el Logos, T₃ teísmo general; rivales N₁ psicológico, N₂ sociológico, N₃ histórico, N₄ fraude, N₅ modelos no considerados. Las tesis adventistas (1844, Elena G. de White) se evalúan aparte del cristianismo histórico — ninguna conclusión sobre T₁ prueba T₂; ver docs/tesis/TESIS.md
 • Factorización exacta (los dos árbitros): O(T:N | E₁…E_k) = O₀ · Π P(E_i | T, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1}) — la forma multiplicativa por niveles es solo una abreviatura válida con independencia condicional
+```
+
+---
+
+## Sección IN1 del verificador
+
+### Código
+
+```python
+print("\n=== IN1. INFORME DIARIO (19 de diciembre de 2026) ===")
+# IN1-A · Tensión entre las dos mejores mediciones de α (estructura fina).
+a_cs, s_cs = 137.035999046, 0.000000027     # Parker y otros, Science 2018 (cesio)
+a_rb, s_rb = 137.035999206, 0.000000011     # Morel y otros, Nature 2020 (rubidio)
+z_alpha = (a_rb - a_cs) / np.hypot(s_cs, s_rb)
+prueba("α⁻¹ con cesio y con rubidio no concuerdan: la diferencia (160 × 10⁻⁹) equivale a 5,5σ. Por eso el estudio no cita α⁻¹ con más de 8 decimales sin advertir el desacuerdo, y el cálculo g − 2 se hizo con ambos valores",
+       5.3 < z_alpha < 5.7, f"Δ = {(a_rb - a_cs) * 1e9:.0f} × 10⁻⁹; error combinado {np.hypot(s_cs, s_rb) * 1e9:.1f} × 10⁻⁹; {z_alpha:.2f}σ")
+# IN1-B · Distancia a la Gran Nube de Magallanes: d = 1/ϖ (aritmética N1 sobre valores reportados N2).
+med_lmc = {"Gaia DR4": (21.5, 1.0), "TRGB": (20.4, 0.4), "RR Lyrae": (20.7, 0.2)}   # paralajes en microsegundos de arco
+dist = {k: (1e3 / v, 1e3 / (v + e), 1e3 / (v - e)) for k, (v, e) in med_lmc.items()}   # kpc: central, mínimo, máximo
+solapan = max(d_[1] for d_ in dist.values()) <= min(d_[2] for d_ in dist.values())
+prueba("Gran Nube de Magallanes: las tres distancias (Gaia DR4, TRGB y RR Lyrae) se solapan dentro de 1σ",
+       solapan and abs(dist["Gaia DR4"][0] - 46.5) < 0.1,
+       " · ".join(f"{k}: {c:.1f} kpc ({lo:.1f}-{hi:.1f})" for k, (c, lo, hi) in dist.items()))
+dato("Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje (≈ −46 µas) es mayor que la propia paralaje de la LMC (21,5 µas), así que el acuerdo depende de la corrección de ese desfase",
+     "valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente")
+dato("Energía oscura (revisión en Science China Physics, dic 2026; DESI aún no demuestra que cambie): el ajuste fino de Λ se escribe como condicional, «si Λ es constante…»",
+     "no cambia la tesis: el ajuste fino ya era N4 y dependiente de la medida")
+dato("Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados; además, gravedad clásica también podría producir entrelazamiento", "la frontera experimental sigue abierta; nada cambia en la Línea I")
+```
+
+### Salida real
+
+```
+=== IN1. INFORME DIARIO (19 de diciembre de 2026) ===
+✔ α⁻¹ con cesio y con rubidio no concuerdan: la diferencia (160 × 10⁻⁹) equivale a 5,5σ. Por eso el estudio no cita α⁻¹ con más de 8 decimales sin advertir el desacuerdo, y el cálculo g − 2 se hizo con ambos valores — Δ = 160 × 10⁻⁹; error combinado 29.2 × 10⁻⁹; 5.49σ
+✔ Gran Nube de Magallanes: las tres distancias (Gaia DR4, TRGB y RR Lyrae) se solapan dentro de 1σ — Gaia DR4: 46.5 kpc (44.4-48.8) · TRGB: 49.0 kpc (48.1-50.0) · RR Lyrae: 48.3 kpc (47.8-48.8)
+• Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje (≈ −46 µas) es mayor que la propia paralaje de la LMC (21,5 µas), así que el acuerdo depende de la corrección de ese desfase — valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente
+• Energía oscura (revisión en Science China Physics, dic 2026; DESI aún no demuestra que cambie): el ajuste fino de Λ se escribe como condicional, «si Λ es constante…» — no cambia la tesis: el ajuste fino ya era N4 y dependiente de la medida
+• Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados; además, gravedad clásica también podría producir entrelazamiento — la frontera experimental sigue abierta; nada cambia en la Línea I
 ```
 
 ---

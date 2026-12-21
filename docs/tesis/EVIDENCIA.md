@@ -9,8 +9,8 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | BARNES, L. A. The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 2012, 29(4), 529-564. doi:10.1071/AS12015. · COLLINS, R. «The teleological argument», en *The Blackwell Companion to Natural Theology*, 2009. · REES, M. *Just Six Numbers*, 1999. · GOFF, P.; LEWIS, G. F.; BARNES, L. A. Cosmological fine-tuning: the view from 2025. *Religious Studies*, 62 †. · FUMAGALLI, R. *Journal for General Philosophy of Science*, 2026 † (el ajuste fino exige explicación). |
-| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2019 †. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · NABER. *Erkenntnis*, 2026 † (la objeción de «este universo» falla; reabre el multiverso como rival del diseño). · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5). · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110 (problema de normalización). |
+| **A favor** | BARNES, L. A. The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 2012, 29(4), 529-564. doi:10.1071/AS12015. · COLLINS, R. «The teleological argument», en *The Blackwell Companion to Natural Theology*, 2009. · REES, M. *Just Six Numbers*, 1999. · LEWIS, G. F.; BARNES, L. A.; GOFF, P. Cosmological fine-tuning: the view from 2025. *Religious Studies*, publicado en línea el 8-10-2025 (Cambridge University Press, acceso abierto). · FUMAGALLI, R. *Journal for General Philosophy of Science*, 2026 † (el ajuste fino exige explicación). |
+| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2018. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · NABER. *Erkenntnis*, 2026 † (no localizado en la verificación del 21-12-2026; la objeción de «este universo» falla; reabre el multiverso como rival del diseño). · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5). · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110 (problema de normalización). |
 | **Respuesta del marco** | Se acepta el problema de la medida: en (Λ, Q) el resultado es el cociente de los truncamientos elegidos. Y si Λ_física = 1 (física compartida), el ajuste fino **no** puede contarse como evidencia física a favor de T: queda como cuestión filosófica (N4). Además se escribe como condicional, «si Λ es constante…», porque DESI y otros sondeos aún no lo confirman (informe diario, 19-12-2026). |
 
 ## E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3)
@@ -25,7 +25,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | WRIGHT, N. T. *The Resurrection of the Son of God*. Minneapolis: Fortress, 2003 †. · 1 Corintios 15:3-7, fórmula considerada muy temprana. |
+| **A favor** | WRIGHT, N. T. *The Resurrection of the Son of God*. Minneapolis: Fortress, 2003. · 1 Corintios 15:3-7, fórmula considerada muy temprana. |
 | **En contra o crítico** | LÜDEMANN, G. *The Resurrection of Jesus: History, Experience, Theology*. Minneapolis: Fortress, 1994 (visiones). · EHRMAN, B. D. *How Jesus Became God*. New York: HarperOne, 2014. |
 | **Matizado (lectura prioritaria)** | ALLISON, D. C. Jr. *The Resurrection of Jesus: Apologetics, Polemics, History*. London: T&T Clark, 2021. |
 | **Respuesta del marco** | Distinguir: dato textual («Pablo escribió que se le apareció») → hecho probable → explicación causal → conclusión metafísica. Sin Λ hasta tener la red de dependencias y estimaciones de especialistas. |
@@ -40,7 +40,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | SHEA, W. H. *Selected Studies on Prophetic Interpretation*, 1982. · PFANDL, G. *Daniel: The Seer of Babylon*, 2004 †. · Hallazgos de Qumrán: Daniel ya circulaba como Escritura en el siglo II a. C. |
+| **A favor** | SHEA, W. H. *Selected Studies on Prophetic Interpretation*, 1982. · PFANDL, G. *Daniel: The Seer of Babylon*. Hagerstown: Review and Herald, 2004. · Hallazgos de Qumrán: Daniel ya circulaba como Escritura en el siglo II a. C. |
 | **En contra** | COLLINS, J. J. *Daniel: A Commentary on the Book of Daniel* (Hermeneia). Minneapolis: Fortress, 1993: composición macabea (c. 167-164 a. C.), consenso crítico mayoritario. · NEWSOM, C. A.; BREED, B. W. *Daniel: A Commentary* (OTL). Louisville: Westminster John Knox, 2014. · ULRICH, D. R. How early Judaism read Daniel 9:24-27. *Old Testament Essays*, 2014, 27(3), 1062-1083 (las lecturas judías antiguas no fueron uniformes). · Porfirio (siglo III), citado por Jerónimo. |
 | **Respuesta del marco** | Factor integrado ≈ 2,0 (≈ 1,0 si el cumplimiento exacto no es seguro bajo T). Las disputas no son solo la fecha: también el punto de partida, la identidad de los personajes y la división 7 + 62 + 1. PR6 registra qué hallazgo decidiría. |
 
@@ -57,7 +57,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 | | Autores y estudios |
 |---|---|
 | **A favor** | Estudios de salud adventista (AHS-1 y AHS-2) asociados a su reforma pro salud; ABRIS, G. P. y otros. *Am J Clin Nutr*, 2024. |
-| **En contra** | NUMBERS, R. L. *Prophetess of Health*, 1976 (fuentes contemporáneas de sus ideas). · REA, W. *The White Lie*, 1982 (préstamos literarios). · VEITH, F. *The Veltman Report*, 1988 † (préstamos en *El Deseado de todas las gentes*). |
+| **En contra** | NUMBERS, R. L. *Prophetess of Health*, 1976 (fuentes contemporáneas de sus ideas). · REA, W. *The White Lie*, 1982 (préstamos literarios). · VELTMAN, F. *Full Report of the Life of Christ Research Project*. Angwin: Pacific Union College / Asociación General, 1988 (uso de fuentes en *El Deseado de todas las gentes*; corregido: antes decía «Veith»). |
 | **Respuesta del marco** | AHS-2 es una asociación, no prueba causal ni profética; PR1 se limita a datos futuros. Los préstamos literarios se aceptan como hechos (N3). |
 
 ## E6. La física y la fe son compatibles (tesis metodológica, N1-N4)
