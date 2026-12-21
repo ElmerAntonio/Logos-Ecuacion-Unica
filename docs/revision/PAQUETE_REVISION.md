@@ -1,6 +1,6 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit e2b8523 · generado 2026-12-21
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 08a79dd · generado 2026-12-21
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
@@ -180,8 +180,8 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | BARNES, L. A. The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 2012, 29(4), 529-564. doi:10.1071/AS12015. · COLLINS, R. «The teleological argument», en *The Blackwell Companion to Natural Theology*, 2009. · REES, M. *Just Six Numbers*, 1999. · GOFF, P.; LEWIS, G. F.; BARNES, L. A. Cosmological fine-tuning: the view from 2025. *Religious Studies*, 62 †. · FUMAGALLI, R. *Journal for General Philosophy of Science*, 2026 † (el ajuste fino exige explicación). |
-| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2019 †. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · NABER. *Erkenntnis*, 2026 † (la objeción de «este universo» falla; reabre el multiverso como rival del diseño). · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5). · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110 (problema de normalización). |
+| **A favor** | BARNES, L. A. The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 2012, 29(4), 529-564. doi:10.1071/AS12015. · COLLINS, R. «The teleological argument», en *The Blackwell Companion to Natural Theology*, 2009. · REES, M. *Just Six Numbers*, 1999. · LEWIS, G. F.; BARNES, L. A.; GOFF, P. Cosmological fine-tuning: the view from 2025. *Religious Studies*, publicado en línea el 8-10-2025 (Cambridge University Press, acceso abierto). · FUMAGALLI, R. *Journal for General Philosophy of Science*, 2026 † (el ajuste fino exige explicación). |
+| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2018. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · NABER. *Erkenntnis*, 2026 † (no localizado en la verificación del 21-12-2026; la objeción de «este universo» falla; reabre el multiverso como rival del diseño). · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5). · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110 (problema de normalización). |
 | **Respuesta del marco** | Se acepta el problema de la medida: en (Λ, Q) el resultado es el cociente de los truncamientos elegidos. Y si Λ_física = 1 (física compartida), el ajuste fino **no** puede contarse como evidencia física a favor de T: queda como cuestión filosófica (N4). Además se escribe como condicional, «si Λ es constante…», porque DESI y otros sondeos aún no lo confirman (informe diario, 19-12-2026). |
 
 ## E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3)
@@ -196,7 +196,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | WRIGHT, N. T. *The Resurrection of the Son of God*. Minneapolis: Fortress, 2003 †. · 1 Corintios 15:3-7, fórmula considerada muy temprana. |
+| **A favor** | WRIGHT, N. T. *The Resurrection of the Son of God*. Minneapolis: Fortress, 2003. · 1 Corintios 15:3-7, fórmula considerada muy temprana. |
 | **En contra o crítico** | LÜDEMANN, G. *The Resurrection of Jesus: History, Experience, Theology*. Minneapolis: Fortress, 1994 (visiones). · EHRMAN, B. D. *How Jesus Became God*. New York: HarperOne, 2014. |
 | **Matizado (lectura prioritaria)** | ALLISON, D. C. Jr. *The Resurrection of Jesus: Apologetics, Polemics, History*. London: T&T Clark, 2021. |
 | **Respuesta del marco** | Distinguir: dato textual («Pablo escribió que se le apareció») → hecho probable → explicación causal → conclusión metafísica. Sin Λ hasta tener la red de dependencias y estimaciones de especialistas. |
@@ -211,7 +211,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | SHEA, W. H. *Selected Studies on Prophetic Interpretation*, 1982. · PFANDL, G. *Daniel: The Seer of Babylon*, 2004 †. · Hallazgos de Qumrán: Daniel ya circulaba como Escritura en el siglo II a. C. |
+| **A favor** | SHEA, W. H. *Selected Studies on Prophetic Interpretation*, 1982. · PFANDL, G. *Daniel: The Seer of Babylon*. Hagerstown: Review and Herald, 2004. · Hallazgos de Qumrán: Daniel ya circulaba como Escritura en el siglo II a. C. |
 | **En contra** | COLLINS, J. J. *Daniel: A Commentary on the Book of Daniel* (Hermeneia). Minneapolis: Fortress, 1993: composición macabea (c. 167-164 a. C.), consenso crítico mayoritario. · NEWSOM, C. A.; BREED, B. W. *Daniel: A Commentary* (OTL). Louisville: Westminster John Knox, 2014. · ULRICH, D. R. How early Judaism read Daniel 9:24-27. *Old Testament Essays*, 2014, 27(3), 1062-1083 (las lecturas judías antiguas no fueron uniformes). · Porfirio (siglo III), citado por Jerónimo. |
 | **Respuesta del marco** | Factor integrado ≈ 2,0 (≈ 1,0 si el cumplimiento exacto no es seguro bajo T). Las disputas no son solo la fecha: también el punto de partida, la identidad de los personajes y la división 7 + 62 + 1. PR6 registra qué hallazgo decidiría. |
 
@@ -228,7 +228,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 | | Autores y estudios |
 |---|---|
 | **A favor** | Estudios de salud adventista (AHS-1 y AHS-2) asociados a su reforma pro salud; ABRIS, G. P. y otros. *Am J Clin Nutr*, 2024. |
-| **En contra** | NUMBERS, R. L. *Prophetess of Health*, 1976 (fuentes contemporáneas de sus ideas). · REA, W. *The White Lie*, 1982 (préstamos literarios). · VEITH, F. *The Veltman Report*, 1988 † (préstamos en *El Deseado de todas las gentes*). |
+| **En contra** | NUMBERS, R. L. *Prophetess of Health*, 1976 (fuentes contemporáneas de sus ideas). · REA, W. *The White Lie*, 1982 (préstamos literarios). · VELTMAN, F. *Full Report of the Life of Christ Research Project*. Angwin: Pacific Union College / Asociación General, 1988 (uso de fuentes en *El Deseado de todas las gentes*; corregido: antes decía «Veith»). |
 | **Respuesta del marco** | AHS-2 es una asociación, no prueba causal ni profética; PR1 se limita a datos futuros. Los préstamos literarios se aceptan como hechos (N3). |
 
 ## E6. La física y la fe son compatibles (tesis metodológica, N1-N4)
@@ -258,6 +258,41 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 Cada ronda de árbitros y la tarea diaria agregan filas. Una fila nueva necesita: afirmación, nivel, al menos un autor a favor,
 al menos uno en contra, la referencia completa y, si es cuantificable, su Λ con rango.
+
+---
+
+## Archivo: `docs/tesis/E2b_expediente_fuentes.md`
+
+# Expediente de fuentes primarias para E2b (tumba vacía y apariciones)
+
+Primer borrador (Claude, ronda 6). Separa cuatro niveles, como pidió la ronda 5:
+**dato textual** (qué dice la fuente) → **hecho histórico probable** → **explicación causal** → **conclusión metafísica**.
+Este expediente solo trabaja en los dos primeros. Las fechas son los rangos habituales en la crítica académica
+(BROWN, R. E. *An Introduction to the New Testament*. New York: Doubleday, 1997; EHRMAN, B. D. *The New Testament: A Historical Introduction*, ediciones varias);
+cada fila debe revisarla un especialista antes de usarse en la red bayesiana (`red/`).
+
+| Fuente | Fecha probable | Género | Distancia del suceso (c. 30-33 d. C.) | Transmisión y dependencia | Qué afirma (dato textual) | Qué NO establece por sí sola |
+|---|---|---|---|---|---|---|
+| 1 Corintios 15:3-8 | Carta c. 53-55 d. C.; la fórmula de los vv. 3-5 (o 3-7) es anterior y Pablo dice haberla «recibido» | Fórmula de fe transmitida dentro de una carta | Carta ≈ 20-25 años; fórmula probablemente pocos años | Tradición oral fijada; Pablo la recibe (¿Jerusalén o Damasco, c. 35?). Es independiente de los evangelios escritos | Muerte, sepultura, resurrección «al tercer día» y una lista de apariciones (Cefas, los Doce, más de 500, Santiago, todos los apóstoles, Pablo) | No describe la tumba vacía de forma explícita ni la naturaleza de las experiencias |
+| Gálatas 1:11-19 | c. 48-55 d. C. | Carta autobiográfica y polémica | ≈ 15-25 años | Testimonio en primera persona; interés apologético declarado (defender su autoridad) | Pablo persiguió a la Iglesia, recibió una «revelación» de Jesús, visitó a Cefas y a Santiago a los tres años | No detalla qué percibió; el término es «revelación» (*apokálypsis*) |
+| Marcos 16:1-8 | c. 65-75 d. C. | Relato evangélico | ≈ 35-45 años | El texto más antiguo termina en 16:8; 16:9-20 es un añadido posterior (manuscritos Sinaítico y Vaticano lo omiten) | Mujeres encuentran la tumba abierta y vacía; un joven anuncia la resurrección; huyen y no dicen nada | No narra apariciones en el final original |
+| Mateo 28 | c. 80-90 d. C. | Relato evangélico | ≈ 50-60 años | Depende de Marcos; añade material propio (guardia, soborno) | Tumba vacía, aparición a las mujeres y a los Once en Galilea | El material propio (guardia) es más tardío y apologético; su historicidad se discute |
+| Lucas 24 | c. 80-90 d. C. | Relato evangélico | ≈ 50-60 años | Depende de Marcos; material propio (Emaús) | Tumba vacía, apariciones en Jerusalén, énfasis en la corporalidad (comer) | Las diferencias de lugar con Mateo (Jerusalén frente a Galilea) deben explicarse |
+| Juan 20-21 | c. 90-100 d. C. | Relato evangélico | ≈ 60-70 años | Tradición en gran parte independiente de los sinópticos | Tumba vacía (María Magdalena, Pedro y el discípulo amado), apariciones (Tomás) | Es la fuente más tardía y más teológica |
+
+## Dependencias que la red bayesiana debe respetar
+
+1. Mateo y Lucas dependen de Marcos para la tumba vacía: **no** son tres testigos independientes.
+2. 1 Corintios 15 y Gálatas 1 provienen del mismo autor: el relato de Pablo (E2) y su inclusión en la lista (E1) comparten fuente.
+3. Juan es probablemente independiente de los sinópticos, pero tardío.
+4. La convicción de los primeros seguidores (nodo C) es causa común de casi todas las fuentes: es el punto donde más fácilmente se cuenta dos veces la misma evidencia.
+
+## Lecturas obligatorias para el especialista que llene los parámetros
+
+ALLISON, D. C. Jr. *The Resurrection of Jesus: Apologetics, Polemics, History*. London: T&T Clark, 2021 (matizado) ·
+WRIGHT, N. T. *The Resurrection of the Son of God*. Minneapolis: Fortress, 2003 (a favor) ·
+LÜDEMANN, G. *The Resurrection of Jesus*. Minneapolis: Fortress, 1994 (visiones, en contra) ·
+EHRMAN, B. D. *How Jesus Became God*. New York: HarperOne, 2014 (crítico).
 
 ---
 

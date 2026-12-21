@@ -24,7 +24,7 @@ partes = [f"# Paquete de revisión — La Ecuación del Logos\n\nRepositorio: ht
           f"generado {datetime.date.today().isoformat()}\n\nEste archivo reúne todo lo necesario para revisar sin entrar al repositorio: "
           "documentos, el código de las secciones indicadas y su salida real al ejecutarlo.\n",
           "## Resumen de la ejecución\n\n```\n" + salida.strip().splitlines()[-1] + "\n```\n"]
-for doc in ["README.md", "docs/tesis/TESIS.md", "docs/tesis/EVIDENCIA.md"] + sorted(str(p.relative_to(raiz)) for p in (raiz / "docs/rondas").glob("*.md"))[-1:]:
+for doc in ["README.md", "docs/tesis/TESIS.md", "docs/tesis/EVIDENCIA.md", "docs/tesis/E2b_expediente_fuentes.md"] + sorted(str(p.relative_to(raiz)) for p in (raiz / "docs/rondas").glob("*.md"))[-1:]:
     partes.append(f"\n---\n\n## Archivo: `{doc}`\n\n" + (raiz / doc).read_text(encoding="utf-8"))
 for sec in secciones:
     partes.append(f"\n---\n\n## Sección {sec} del verificador\n\n### Código\n\n```python\n{bloque_codigo(sec)}\n```\n\n### Salida real\n\n```\n{bloque_salida(sec)}\n```\n")
