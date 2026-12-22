@@ -22,3 +22,4 @@ El historial de git empieza en el juicio 13; lo anterior se resume aquí.
 | 19 | Pruebas para tumbar las teorías (AO): L1 pierde su señal con el CMB; L2 mejora con parámetros de molestia pero falla la universalidad (≈ 4,9σ); L3 refutable por BMV en todo R₀ hasta 0,1 mm; L4 pasa con distribución gaussiana. 259/259 |
 | 20 | Teoría T0 «Dios como fuente de todo», aparte y con lógica Z3 (sección AP); L2 sin enanas: universalidad recuperada, vínculo cósmico refutado (AQ). 268/268 |
 | 21 | T0 reforzada (AR): no envejece, conoce el futuro, presente en todo tiempo; nada material puede ser Dios; la eternidad resuelve la objeción de Pike; respuesta a Kretzmann; relatividad sin «ahora» universal. 276/276 |
+| 22 | Ronda 7 (Codex y Gemini): Lean 4 (T0, Daniel 9, fuente general, Kretzmann A/B, piedra), CI de Lean; AQ corregido (0,9σ no se reproduce: L2 no concluyente); premisa «todo envejece» retirada; pruebas circulares reetiquetadas. 287/287 |

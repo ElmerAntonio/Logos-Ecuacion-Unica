@@ -1,0 +1,36 @@
+# Compila las demostraciones Lean (lean/*.lean) con Lean 4.19.0 descargado de las publicaciones oficiales
+# de GitHub y comprobado por su huella SHA-256 antes de usarlo.
+name: Demostraciones Lean
+
+on:
+  push:
+    branches: [main]
+    paths: ["lean/**", "lakefile.lean", "lean-toolchain", ".github/workflows/lean.yml"]
+  pull_request:
+    paths: ["lean/**", "lakefile.lean", "lean-toolchain", ".github/workflows/lean.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      LEAN_URL: https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst
+      LEAN_SHA256: 6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Descargar y comprobar Lean
+        run: |
+          curl -sSfL -o lean.tar.zst "$LEAN_URL"
+          echo "$LEAN_SHA256  lean.tar.zst" | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+      - name: Compilar cada archivo
+        run: |
+          for f in lean/*.lean; do
+            ./lean-4.19.0-linux/bin/lean "$f"
+            echo "Compilado: $f"
+          done

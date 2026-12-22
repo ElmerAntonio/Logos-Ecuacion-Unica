@@ -59,21 +59,33 @@ Dios está fuera del tiempo por tres razones que se comprueban juntas: **no enve
 Lo que estas pruebas añaden:
 
 1. **Todo junto es consistente:** no envejecer, estar en todos los instantes y conocer ayer y mañana.
-2. **Nada material puede ser Dios.** Con la premisa física de que todo lo material envejece (segunda ley de la termodinámica),
-   un Dios físico es contradictorio.
+2. **~~Nada material puede ser Dios por la segunda ley.~~ Retirado (ronda 7).** La premisa «todo lo material envejece» es falsa
+   (un fotón tiene tiempo propio cero). Que Dios no sea físico descansa en los axiomas de T0, no en la física.
 3. **La eternidad resuelve la objeción más fuerte (Pike, 1965).** Si Dios conociera el futuro *desde dentro* del tiempo, ese
    saber previo fijaría lo que haremos y no seríamos libres: contradicción. Si lo conoce *desde fuera* del tiempo, como dice
    Boecio («no lo prevé: lo ve»), conocerlo todo y la libertad conviven.
 4. **Respuesta a Kretzmann:** «son las t» se entiende como un hecho con fecha; Dios conoce todos esos hechos sin estar en ninguno.
-5. **La física apoya la imagen.** En relatividad no hay un «ahora» único del universo: dos sucesos simultáneos para un
-   observador no lo son para otro que viaja a 0,5 c (diferencia de 0,577 años a 1 año-luz). Un conocedor que ve todos los
-   sucesos a la vez encaja mejor con eso que uno que vive en un «ahora».
+5. **La física es compatible, no es prueba (corregido en la ronda 7).** En relatividad no hay un «ahora» único del universo: dos sucesos simultáneos para un
+   observador no lo son para otro que viaja a 0,5 c (diferencia de 0,577 años a 1 año-luz). Eso es compatible con un conocedor fuera del
+   tiempo, pero también con el naturalismo; y la cosmología sí define un tiempo cósmico.
 
 **A favor:** Boecio, *Consolación* V, prosa 6; Agustín, *Confesiones* XI; STUMP, E.; KRETZMANN, N. Eternity. *The Journal of
 Philosophy*, 1981, 78(8), 429-458. **En contra:** PIKE, N. Divine omniscience and voluntary action. *The Philosophical Review*,
 1965, 74(1), 27-46; WOLTERSTORFF, N. God everlasting, 1975 (Dios eterno pero *dentro* del tiempo, sin principio ni fin).
 
 **Límite:** la lógica prueba coherencia y consecuencias, no la existencia. Eso sigue siendo fe (N5).
+
+## Revisión de la ronda 7 (Gemini y Codex)
+
+- Varias pruebas de AP y AR son **consecuencias directas de las definiciones**, no descubrimientos. Se reetiquetaron.
+- Pike está simplificado: el argumento real usa la fijeza del pasado y necesita lógica modal. Pendiente.
+- **Pruebas nuevas no circulares:** un saber exacto e inmutable choca con verdades que cambian («ahora es t₁») y convive con
+  verdades fechadas. Por eso T0 queda comprometida con la teoría B del tiempo (todos los instantes son igual de reales), N4.
+- **Lean** (`lean/T0.lean`, `lean/Fuente.lean`): el argumento de la fuente vale para cualquier número finito de niveles; con
+  infinitos niveles el regreso es posible; la piedra que Dios no puede levantar es imposible si la omnipotencia es esencial.
+- Objeciones vivas que T0 debe responder: Mullins, *The End of the Timeless God* (Oxford, 2016); Hasker, *God, Time, and
+  Knowledge* (Cornell, 1989); Schellenberg, *Divine Hiddenness and Human Reason* (Cornell, 1993). Respuestas: Stump y
+  Kretzmann (1981); Leftow, *Time and Eternity* (Cornell, 1991). Páginas no verificadas.
 
 ## Límite honesto
 
