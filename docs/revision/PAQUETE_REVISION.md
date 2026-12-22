@@ -1,12 +1,12 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 42c99b6 · generado 2026-12-21
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 8c01f3f · generado 2026-12-21
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
 
 ```
-225 de 225 pruebas calculadas correctas, más 74 datos registrados (citados, no calculados).
+233 de 233 pruebas calculadas correctas, más 79 datos registrados (citados, no calculados).
 ```
 
 ---
@@ -20,7 +20,7 @@ Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: do
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 225 de 225 pruebas calculadas correctas, 74 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 233 de 233 pruebas calculadas correctas, 79 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -33,7 +33,7 @@ Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *A
 | N4 | Interpretación | se declara; se mide cuánto depende de la elección (Bayes, priors) |
 | N5 | Fe | se declara abiertamente; Z3 comprueba que no está escondida en los datos |
 
-**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(T:N | E) = O₀ · Λ_física · Λ_historia · Λ_hermenéutica (cuánto lo apoya la evidencia), con Λ_física = 1 solo bajo «física compartida» (estipulación con condiciones, no descubrimiento). Ver `docs/tesis/TESIS.md`.
+**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(H:N | E₁…E_k) = O₀ · Π P(E_i | H, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1}) (cuánto lo apoya la evidencia; la forma por niveles es solo una abreviatura), con Λ_física = 1 solo bajo «física compartida» (estipulación con condiciones, no descubrimiento). Ver `docs/tesis/TESIS.md`.
 
 Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y naturalismo; lo que distingue está en la historia (N3) y en compromisos declarados (N4-N5).
 
@@ -41,7 +41,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 
 | Carpeta o archivo | Para qué sirve |
 |---|---|
-| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AF |
+| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AL |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
@@ -111,15 +111,17 @@ Notación simbólica de fe: «todo lo que la física describe (Ĥ) ocurre dentro
 
   O(H:N | E₁…E_k) = O₀(H:N) · Π_i  P(E_i | H, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1})
 
-La forma por niveles O₀ · Λ_física · Λ_historia · Λ_hermenéutica es solo una abreviatura, válida si los bloques son condicionalmente independientes.
+Aquí H es una hipótesis concreta (T₁, T₂ o T₃) y N una rival concreta (N₁…N₅); si N es la unión de rivales, cada término es una mezcla con pesos previos que se actualizan en cada paso. Caso base: i = 1 sin condicionamiento; se exige P(E_i | N, …) > 0.
+
+La forma por niveles O₀ · Λ_física · Λ_historia · Λ_hermenéutica es solo una abreviatura, válida si los bloques son condicionalmente independientes **dado H y dado N**. La hermenéutica no es un bloque de datos: es un parámetro interpretativo φ que se **marginaliza** sobre el mismo texto: Λ_texto = ∫ P(E_texto | H, …, φ) dπ_H(φ) / ∫ P(E_texto | N, …, φ) dπ_N(φ). La Parte A, además de no hacer predicciones, hereda la estructura de la mecánica cuántica estándar (tiempo externo T, evolución unitaria) solo como metáfora.
 
 | Término | Estado tras la ronda 5 | Prueba |
 |---|---|---|
-| O₀ (prior de la cosmovisión) | **No se fija**: se publica la curva. Λ necesario para 50 %: 999 con prior 1/1000, 99 con 1/100, 19 con 1/20, 1 con 1/2 | AH7 |
-| Λ_física | **= 1 solo bajo «física compartida»**: misma verosimilitud y mismo prior sobre los parámetros físicos (teorema H1-H5). Es una estipulación, no un descubrimiento. Costo: T queda sin efectos físicos diferenciales y el ajuste fino no puede usarse a la vez como evidencia | AH4 |
-| Daniel 9 | Factor integrado sobre 81 escenarios ≈ **2,0**; ≈ **1,0** si P(cumplimiento exacto | T) = 0,5. Evidencia débil o nula según ese supuesto | AH5 |
-| Dependencias | Se retira la fórmula de Kish; se usará una red bayesiana explícita (en una red con causa común, el producto ingenuo 5,8 frente al exacto 2,9) | AH6 |
-| Lógica de fe | Guarda anti-panteísmo y monoteísmo añadidos; sus costos observacionales («no todo es H», «H es una sola persona») se declaran en la base N3; conservatividad demostrada en general | AH1-AH3 |
+| O₀ (prior de la cosmovisión) | **No se fija**: se publica la curva. Ojo a la notación: p₀ es probabilidad y O₀ = p₀/(1 − p₀) son *odds*. Λ necesario para 50 % = 1/O₀: 999 con p₀ = 1/1000, 99 con 1/100, 19 con 1/20, 1 con 1/2 (con p₀ = 1/21, O₀ = 1/20 y Λ = 20) | AH7 |
+| Λ_física | **= 1 solo bajo «física compartida»** (teorema H1-H5): misma verosimilitud y mismo prior sobre los parámetros físicos. Es una estipulación, no un descubrimiento, y vale solo para **leyes y constantes nomológicas**: no excluye sucesos históricos singulares como la resurrección (T₁), que se evalúan en el bloque histórico. Costo: el ajuste fino no puede usarse a la vez como evidencia | AH4 |
+| Daniel 9 | Malla de 81 escenarios con mezcla coherente: BF(r) = 1 + r(1/p̄ − 1), **≈ 1,49** con r = 0,5 (AJ). Modelo continuo del desplazamiento Δt (AL3), que sí puede dar BF < 1: BF(T_lit:N) ≈ 8,7 si Δt = 0 años, ≈ 0,1 si Δt = 10 años; BF(T:N) = 1 + r·[BF(T_lit:N) − 1] | AJ, AL3 |
+| Dependencias | Se retira la fórmula de Kish. Red bayesiana explícita (AI, AK): la dependencia puede subir o bajar el factor respecto al producto ingenuo (5,8 frente a 2,9 en AH6; 0,625 frente a 1,0 en AI) | AH6, AI, AK |
+| Lógica de fe | Guarda anti-panteísmo, monoteísmo y exclusividad (solo el Creador crea) añadidos; costos declarados en la base N3 («no todo es H», «H es una sola persona»); conservatividad comprobada por Z3. Limitaciones halladas: con unicidad, «Creador» = H en todo modelo (AL1), y los axiomas permiten un Creador sin propósito (AI); la Trinidad requiere una lógica con varios tipos | AH, AI, AL |
 
 **Resultado honesto:** con lo cuantificado hoy, la evidencia histórica medida (Daniel 9) apenas mueve a un escéptico.
 Lo que el marco aporta no es una prueba de la fe, sino un mapa exacto de qué falta: Λ para T₁ (resurrección), con una red
@@ -137,7 +139,7 @@ de dependencias y estimaciones de especialistas humanos.
 
 ## 5. Resultados (resumen)
 
-- 215 de 215 pruebas calculadas correctas; 70 datos citados.
+- 233 de 233 pruebas calculadas correctas; 79 datos citados (ronda 6).
 - La física medida (constantes, cosmología, QED, simulaciones) se reproduce, pero **no distingue** entre T y N.
 - La historia de Jesús (N3) es sólida en sus hechos mínimos; el paso a «Jesús es el Logos» es un axioma de fe (R, Juan 1:14), y Z3 muestra que es el **único** puente y que está declarado.
 - Daniel 9: factor de Bayes integrado ≈ 2 (débil), ≈ 1 si no se supone cumplimiento exacto bajo T; la datación está en disputa (ver EVIDENCIA.md).
@@ -182,14 +184,14 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 | | Autores y estudios |
 |---|---|
 | **A favor** | BARNES, L. A. The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 2012, 29(4), 529-564. doi:10.1071/AS12015. · COLLINS, R. «The teleological argument», en *The Blackwell Companion to Natural Theology*, 2009. · REES, M. *Just Six Numbers*, 1999. · LEWIS, G. F.; BARNES, L. A.; GOFF, P. Cosmological fine-tuning: the view from 2025. *Religious Studies*, publicado en línea el 8-10-2025 (Cambridge University Press, acceso abierto). · FUMAGALLI, R. *Journal for General Philosophy of Science*, 2026 † (el ajuste fino exige explicación). |
-| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2018. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · NABER. *Erkenntnis*, 2026 † (no localizado en la verificación del 21-12-2026; la objeción de «este universo» falla; reabre el multiverso como rival del diseño). · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5). · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110 (problema de normalización). |
+| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2018. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5), 622-635 †. · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110(440), 1027-1038 (problema de normalización). |
 | **Respuesta del marco** | Se acepta el problema de la medida: en (Λ, Q) el resultado es el cociente de los truncamientos elegidos. Y si Λ_física = 1 (física compartida), el ajuste fino **no** puede contarse como evidencia física a favor de T: queda como cuestión filosófica (N4). Además se escribe como condicional, «si Λ es constante…», porque DESI y otros sondeos aún no lo confirman (informe diario, 19-12-2026). |
 
 ## E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3)
 
 | | Autores y estudios |
 |---|---|
-| **A favor** (consenso amplio) | EHRMAN, B. D. *Did Jesus Exist?* New York: HarperOne, 2012 (agnóstico). · MEIER, J. P. *A Marginal Jew*, vol. 1. New York: Doubleday, 1991. · CASEY, M. *Jesus: Evidence and Argument or Mythicist Myths?* London: T&T Clark, 2014. · Tácito, *Anales* 15.44; Josefo, *Antigüedades* 18.63-64 (con interpolaciones) y 20.200. |
+| **A favor** (consenso amplio) | EHRMAN, B. D. *Did Jesus Exist?* New York: HarperOne, 2012 (agnóstico). · MEIER, J. P. *A Marginal Jew*, vol. 1. New York: Doubleday, 1991. · CASEY, M. *Jesus: Evidence and Argument or Mythicist Myths?* London: T&T Clark, 2014. · Tácito, *Anales* 15.44 (c. 115-117 d. C.; llama «procurador» a Pilato, cuyo título era prefecto según la inscripción de Cesarea). · Josefo, *Antigüedades* 20.200 (autenticidad ampliamente aceptada) y 18.63-64 (*Testimonium Flavianum*, con interpolación cristiana ampliamente aceptada). |
 | **En contra** (minoritario) | CARRIER, R. *On the Historicity of Jesus*, 2014. · PRICE, R. M. *The Christ-Myth Theory and Its Problems*, 2011. |
 | **Respuesta del marco** | N3 sólido. No se traslada a E2b ni a E2c. |
 
@@ -206,15 +208,17 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | |
 |---|---|
-| **Estado** | Afirmación cristológica y metafísica. Ninguna conclusión histórica la prueba; es el axioma R, declarado como fe (Z3: único puente). |
+| **Estado** | Afirmación cristológica y metafísica. Ninguna conclusión histórica la prueba; es el axioma R, declarado como fe (Z3: único puente). Con unicidad, R hace que «Creador» y «el individuo histórico» coincidan en todo modelo (AL1). |
+| **En contra** | EHRMAN, B. D. *How Jesus Became God*. New York: HarperOne, 2014 (la cristología alta como desarrollo posterior). · CASEY, M. *From Jewish Prophet to Gentile God*. Cambridge: James Clarke, 1991 †. |
 
 ## E3. Daniel 9:24-27 se escribió antes de los hechos que describe (N3)
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | SHEA, W. H. *Selected Studies on Prophetic Interpretation*, 1982. · PFANDL, G. *Daniel: The Seer of Babylon*. Hagerstown: Review and Herald, 2004. · Hallazgos de Qumrán: Daniel ya circulaba como Escritura en el siglo II a. C. |
-| **En contra** | COLLINS, J. J. *Daniel: A Commentary on the Book of Daniel* (Hermeneia). Minneapolis: Fortress, 1993: composición macabea (c. 167-164 a. C.), consenso crítico mayoritario. · NEWSOM, C. A.; BREED, B. W. *Daniel: A Commentary* (OTL). Louisville: Westminster John Knox, 2014. · ULRICH, D. R. How early Judaism read Daniel 9:24-27. *Old Testament Essays*, 2014, 27(3), 1062-1083 (las lecturas judías antiguas no fueron uniformes). · Porfirio (siglo III), citado por Jerónimo. |
-| **Respuesta del marco** | Factor integrado ≈ 2,0 (≈ 1,0 si el cumplimiento exacto no es seguro bajo T). Las disputas no son solo la fecha: también el punto de partida, la identidad de los personajes y la división 7 + 62 + 1. PR6 registra qué hallazgo decidiría. |
+| **A favor** | SHEA, W. H. *Selected Studies on Prophetic Interpretation*, 1982. · PFANDL, G. *Daniel: The Seer of Babylon*. Hagerstown: Review and Herald, 2004 (obra confesional adventista, no revisada por pares). · Corregido (Gemini, ronda 6): se retiró Qumrán de esta fila, porque sus fragmentos de Daniel son posteriores a 167 a. C. y compatibles con la datación macabea. |
+| **En contra** | COLLINS, J. J. *Daniel: A Commentary on the Book of Daniel* (Hermeneia). Minneapolis: Fortress, 1993: composición macabea (c. 167-164 a. C.), consenso crítico mayoritario. · NEWSOM, C. A.; BREED, B. W. *Daniel: A Commentary* (OTL). Louisville: Westminster John Knox, 2014. · Porfirio (siglo III), conocido por JERÓNIMO, *Comentario a Daniel* (*In Danielem*), c. 407. |
+| **Matizado** | ULRICH, D. R. How early Judaism read Daniel 9:24-27. *Old Testament Essays*, 2014, 27(3), 1062-1083 † (Dean R. Ulrich, no Eugene Ulrich: describe lecturas antiguas diversas; no defiende por sí mismo la datación macabea). |
+| **Respuesta del marco** | Malla de 81 escenarios: BF(r) = 1 + r(1/p̄ − 1), ≈ 1,49 con r = 0,5 (AJ). Modelo continuo del desplazamiento Δt (AL3): BF(T_lit:N) ≈ 8,7 si Δt = 0 años y < 1 si Δt ≥ 10 años; para el teísmo general BF(T:N) = 1 + r·[BF(T_lit:N) − 1]. Las disputas no son solo la fecha: también el punto de partida, la identidad de los personajes y la división 7 + 62 + 1. PR6 registra qué hallazgo decidiría. |
 
 ## E4. (Adventista, se evalúa aparte) Las 2300 tardes y mañanas terminan en 1844 (N4)
 
@@ -222,7 +226,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 |---|---|
 | **A favor** | Tradición adventista (Miller, Crosier, Edson); HOLBROOK, F. B. (ed.) *Daniel and Revelation Committee Series*, 1986-1992 †. |
 | **En contra** | FORD, D. *Daniel 8:14, the Day of Atonement, and the Investigative Judgment*, 1980. · COTTRELL, R. F. estudios sobre Daniel 8:14 †. · La exégesis histórico-crítica aplica 8:14 a Antíoco IV. |
-| **Respuesta del marco** | El cálculo aritmético (457 a. C. + 2300 = 1844) es N1; el principio día-año y el punto de partida son N4 y se declaran como tales. |
+| **Respuesta del marco** | El cálculo aritmético es N1, pero corregido (Gemini, ronda 6): como no existe el año cero, 457 a. C. es el año astronómico −456 y −456 + 2300 = 1844 (escribir «457 + 2300 = 1844» era un error: daría 1843); el principio día-año y el punto de partida son N4 y se declaran como tales. |
 
 ## E5. (Adventista, se evalúa aparte) Elena G. de White y la ciencia (N3-N4)
 
@@ -238,7 +242,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 |---|---|
 | **A favor** | PLANTINGA, A. *Where the Conflict Really Lies*, 2011. · BARBOUR, I. *Religion and Science*, 1997. · RUSSELL, R. J. *Cosmology from Alpha to Omega*, 2008. |
 | **En contra** | OPPY, G. *Arguing about Gods*, 2006. · DRAPER, P. Pain and pleasure: an evidential problem for theists. *Noûs*, 1989, 23(3). · COYNE, J. A. *Faith versus Fact*, 2015. |
-| **Respuesta del marco** | Λ_física = 1 hace la compatibilidad un resultado formal, pero también concede a Oppy que la física no favorece al teísmo. |
+| **Respuesta del marco** | La compatibilidad lógica la da la conservatividad (H1); Λ_física = 1 es una estipulación probabilística (H1-H5) que concede a Oppy que la física no favorece al teísmo. |
 
 ## E7. Bayes aplicado a la religión (método)
 
@@ -252,7 +256,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | |
 |---|---|
-| **Crítica** | Tradición barthiana (la revelación no es una hipótesis intramundana) y epistemología reformada (PLANTINGA, A. *Warranted Christian Belief*, Oxford University Press, 2000: la creencia en Dios puede ser propiamente básica). |
+| **Crítica** | Tradición barthiana (BARTH, K. *Nein! Antwort an Emil Brunner*. München: Kaiser, 1934; *Church Dogmatics* II/1. Edinburgh: T&T Clark, 1957: la revelación no es una hipótesis intramundana) y epistemología reformada (PLANTINGA, A. *Warranted Christian Belief*, Oxford University Press, 2000: la creencia en Dios puede ser propiamente básica). |
 | **Respuesta del marco** | El marco no deriva la fe del cálculo: la declara (N5) y usa el cálculo solo para no atribuirle a la ciencia lo que no dice. |
 
 ## Cómo se amplía esta matriz
@@ -269,7 +273,7 @@ al menos uno en contra, la referencia completa y, si es cuantificable, su Λ con
 Primer borrador (Claude, ronda 6). Separa cuatro niveles, como pidió la ronda 5:
 **dato textual** (qué dice la fuente) → **hecho histórico probable** → **explicación causal** → **conclusión metafísica**.
 Este expediente solo trabaja en los dos primeros. Las fechas son los rangos habituales en la crítica académica
-(BROWN, R. E. *An Introduction to the New Testament*. New York: Doubleday, 1997; EHRMAN, B. D. *The New Testament: A Historical Introduction*, ediciones varias);
+(BROWN, R. E. *An Introduction to the New Testament*. New York: Doubleday, 1997; EHRMAN, B. D. *The New Testament: A Historical Introduction to the Early Christian Writings*. New York: Oxford University Press, edición vigente †);
 cada fila debe revisarla un especialista antes de usarse en la red bayesiana (`red/`).
 
 | Fuente | Fecha probable | Género | Distancia del suceso (c. 30-33 d. C.) | Transmisión y dependencia | Qué afirma (dato textual) | Qué NO establece por sí sola |
@@ -280,6 +284,18 @@ cada fila debe revisarla un especialista antes de usarse en la red bayesiana (`r
 | Mateo 28 | c. 80-90 d. C. | Relato evangélico | ≈ 50-60 años | Depende de Marcos; añade material propio (guardia, soborno) | Tumba vacía, aparición a las mujeres y a los Once en Galilea | El material propio (guardia) es más tardío y apologético; su historicidad se discute |
 | Lucas 24 | c. 80-90 d. C. | Relato evangélico | ≈ 50-60 años | Depende de Marcos; material propio (Emaús) | Tumba vacía, apariciones en Jerusalén, énfasis en la corporalidad (comer) | Las diferencias de lugar con Mateo (Jerusalén frente a Galilea) deben explicarse |
 | Juan 20-21 | c. 90-100 d. C. | Relato evangélico | ≈ 60-70 años | Tradición en gran parte independiente de los sinópticos | Tumba vacía (María Magdalena, Pedro y el discípulo amado), apariciones (Tomás) | Es la fuente más tardía y más teológica |
+
+## Correcciones de la ronda 6 (Gemini)
+
+| Fuente | Corrección |
+|---|---|
+| 1 Corintios 15 | El núcleo prepaulino suele acotarse a los vv. 3b-5 (quizá 6a y 7); el v. 6b («la mayoría vive todavía») es comentario de Pablo. Pablo usa el mismo verbo, ὤφθη (*ōphthē*, «se apareció / fue visto»), para sí mismo (v. 8) y para Cefas, los Doce y los 500, sin precisar si fueron apariciones corporales o visionarias, y no menciona a las mujeres. La recepción de la fórmula pudo ser en Damasco (c. 32-35) o en Jerusalén (c. 35-38). En la red, E1 = 1 Cor 15:3-7 y E2 = Gálatas 1 + 1 Cor 15:8. |
+| Gálatas | Ampliar a 1:11-20 (el juramento de veracidad está en el v. 20) y 1:23. «A los tres años» se cuenta desde su llamada, no desde la crucifixión. La datación c. 48-55 depende de la hipótesis de Galacia del sur o del norte. Dato clave para la hipótesis visionaria (N₁): 1:16, «revelar a su Hijo **en mí**» (*en emoi*). |
+| Marcos | Incluir 15:42-47 (sepultura por José de Arimatea), de la que depende 16:1-8. El Sinaítico (א) termina en 16:8; el Vaticano (B) también, pero deja una columna en blanco atípica; existen además el «final corto» y el *Logion de Freer* (W). Tensión a registrar: 16:8 («no dijeron nada a nadie») frente a la transmisión posterior. |
+| Mateo | La guardia empieza en 27:62-66. Mateo corrige a Marcos (las mujeres sí corren a avisar), añade terremoto y la piedra removida a la vista, registra la duda (28:17, *edistasan*) y la acusación de robo del cuerpo (28:13-15), usada tanto a favor como en contra de la tumba vacía. |
+| Lucas | 24:12 (carrera de Pedro, ausente en el Códice de Beza D: «no-interpolación occidental») tiene paralelo con Juan 20:3-10; 24:34 (aparición a Simón) converge con 1 Cor 15:5. Lucas reescribe la orden de Galilea de Marcos 16:7 (Lc 24:6-7). Tocar y comer pescado (24:39-43) suele leerse como respuesta anti-docética. |
+| Juan | Juan 21 es, según el consenso mayoritario, un epílogo añadido tras 20:30-31: no es un bloque con el cap. 20. Su independencia de los sinópticos no es consenso cerrado; en la red entra con un parámetro de dependencia δ, no como testigo independiente fijo. |
+| Fuentes que faltaban | Hechos 1-2, 9, 22 y 26; 1 Cor 9:1 y Filipenses 3:4-11 (para E2); *Evangelio de Pedro* (siglo II); JUSTINO MÁRTIR, *Diálogo con Trifón* 108 (acusación de robo); para E4, PLINIO EL JOVEN, *Epístolas* 10.96, y el debate sobre STARK, R. *The Rise of Christianity*. Princeton University Press, 1996. Pendiente: literatura sobre prácticas funerarias de crucificados en Judea (nodo F_B). |
 
 ## Dependencias que la red bayesiana debe respetar
 
@@ -336,40 +352,280 @@ N1 · `red/daniel9_parametros.json` declara P(E|T) y los pesos de los 81 escenar
 
 ---
 
-## Archivo: `docs/rondas/ronda-6-codex.md`
+## Archivo: `red/LEEME_estructurada.md`
 
-# Ronda 6 · Codex
+# Red estructurada de la resurrección
 
-Base consultada en `main`. Las líneas se refieren al verificador anterior a esta ronda. Los resultados de pruebas son N1 y los juicios sobre su alcance son N4.
+N1 · La red enumera los 48 estados de F_B, C, F_P, S_P y D_3 para cada H. E1, E2 y E4 son indicadores binarios de testimonios observados. E3 tiene categorías fuerte, débil y ausente. El cálculo predeterminado condiciona en E1=E2=E4=1 y E3=fuerte. Las otras categorías de E3 se seleccionan con `--tumba`.
 
-| Hallazgo | Línea | Gravedad | Corrección propuesta |
-|---|---|---|---|
-| N4 · AF1 permite varios creadores y no identifica por sí sola el individuo histórico con un nombre concreto. | 1191–1208 | Alta | Probar cardinalidad explícita. AH2 añade unicidad y R. Las nuevas pruebas distinguen ambos casos. |
-| N4 · La conexión con el propósito depende de definir un predicado unario. No identifica el destinatario del propósito ni exige propósito del Creador. | 1191–1208 | Alta | La prueba nueva muestra un Creador sin Propósito2. Definir una relación con destinatario si se requiere esa tesis. |
-| N4 · El núcleo insatisfacible depende de la codificación y puede no ser mínimo. | 1201–1208 | Media | Examinar las premisas y repetir consultas al retirar cada una. |
-| N4 · Las 26 expansiones se construyen con Creadores=H y propósito universal. No son una búsqueda de todos los modelos posibles ni validan la interpretación. | 1223–1233 | Media | Separar demostración constructiva y comprobación finita. |
-| N4 · La comparación espectral reutiliza estimadores y umbrales cercanos a los valores esperados. La concordancia no estima el sesgo sistemático. | 1235–1248 | Media | Justificar tolerancias antes del análisis y contrastar con una referencia independiente. |
-| N4 · AF4 comprueba resultados guardados, incluidos umbrales de más de 100 órdenes y percentiles elegidos. No recalcula el modelo físico desde sus entradas. | 1250–1262 | Alta | Reproducir el cálculo generador y publicar truncamientos y sensibilidad. |
-| N4 · AF5 comprueba cadenas y presencia de campos. No acredita que los criterios sean predictivos ni que estén registrados antes de observar los resultados. | 1265–1272 | Media | Evaluar fechas y contenido de cada registro por separado. |
-| N4 · AG fija la neutralidad física y comprueba la construcción lógica. La igualdad de verosimilitudes requiere el supuesto físico compartido. | 1283–1290 | Alta | Conservar la condición explícita de AH4. |
-| N4 · AG combina un prior ilustrativo con Daniel 9 y usa extremos y mediana como escenarios. El umbral de 20 corresponde al prior concreto 1/21. | 1291–1296 | Media | Distinguir prior global y prior de escenarios. Presentar sensibilidad. |
-| N4 · La fórmula de Kish no da el BF conjunto. La prueba numérica solo verifica su ejemplo. | 1297–1301 | Alta | Usar la regla de la cadena. La red de esta ronda permite ambos órdenes entre BF conjunto e ingenuo. |
-| N4 · AH1–AH2 excluyen los modelos consultados al añadir las guardas y unicidad. La contradicción con la guarda universal es directa. | 1306–1322 | Media | Distinguir supuestos añadidos de consecuencias. |
-| N4 · AH3 verifica una construcción para tamaños finitos de 2 a 50. La prueba numérica no demuestra por sí sola el caso infinito. | 1323–1332 | Media | Conservar el argumento escrito con sus condiciones sobre H. |
-| N4 · AH4 verifica dos cocientes numéricos ilustrativos. | 1333–1338 | Baja | Presentarlos como contraejemplos a la implicación probabilística, con las distribuciones declaradas. |
-| N4 · AH5 fijaba P(E|T)=1 y pesos iguales. El rango y la mediana de la cuadrícula no establecen esas probabilidades. | 1340–1345 | Alta | Parametrizar P(E|T) y los pesos. La cuadrícula sigue siendo ilustrativa. |
-| N4 · AH6 ofrece un caso donde el producto ingenuo excede al conjunto. No establece una desigualdad general. | 1346–1355 | Media | Añadir un caso inverso y pruebas de normalización. |
-| N4 · AH7 calcula umbrales para priors elegidos. No estima un prior a partir de datos. | 1356–1359 | Baja | Declararlos ilustrativos. |
-| N4 · AH8 reproduce la razón de truncamientos en una fila guardada. | 1360–1365 | Media | Comprobar los generadores y sensibilidad antes de generalizar. |
-| N4 · IN1-A calcula la discrepancia con incertidumbres independientes y cifras fijadas. El intervalo 5,3–5,7 solo comprueba ese resultado esperado. | 1371–1378 | Media | Declarar el supuesto de independencia y contrastar las fuentes originales. |
-| N4 · IN1-B transforma intervalos de paralaje y verifica su intersección. La intersección no constituye una prueba de compatibilidad estadística conjunta a 1σ. | 1379–1386 | Alta | Informar el solapamiento de intervalos y modelar errores sistemáticos y covarianzas. |
+N4 · H distingue T₁ y tres alternativas ilustrativas que pueden solaparse históricamente. F_B distingue tumba vacía, ocupada y ausencia de tumba. C representa convicción temprana. F_P representa conversión de Pablo. S_P representa transmisión paulina fiel o distorsionada. D_3 representa independencia o contaminación literaria de la tradición de la tumba. Marcos es la única fuente base para E3. Mateo y Lucas no añaden observaciones independientes.
 
-## Verificación
+## Supuestos
 
-N1 · La copia inicial del verificador con los JSON de simulación produjo 217/217 pruebas y 73 datos citados. La copia propuesta produjo 223/223 y 73 datos. Se ejecutó la red con intervalos no informativos. No hay estimaciones históricas del BF.
+N1 · Se suman las probabilidades de los estados latentes multiplicadas por las probabilidades condicionales de los observables. E1 y E2 pueden depender marginalmente al compartir F_P y S_P. La independencia de los observables condicionada a los latentes es un supuesto del modelo. No se garantiza desigualdad para todos los parámetros. La sección AK incluye un ejemplo sintético con dependencia.
 
-La revisión de seguridad informática queda fuera del alcance de esta ejecución. La comprobación de codificación del repositorio completo queda pendiente. Los cambios se limitan a los archivos de esta rama.
+N4 · La restricción P(C|vacía,H) ≥ P(C|ocupada,H) se implementa mediante una coordenada de brecha. No se ordena P(C|sin tumba,H). Las probabilidades ternarias usan dos coordenadas que generan un simplex. M_soc es la probabilidad basal de crecimiento en una ventana fija, equivalente a una tasa basal mediante m=1−exp(−λt). E4 añade una tasa no negativa mediante una probabilidad adicional. Estas son decisiones de modelado que necesitan revisión especializada.
 
+Los enlaces opcionales F_B→E1, H→S_P y H→E4 se activan respectivamente con `--fb-e1`, `--h-sp` y `--h-e4`. Cuando están desactivados se comparten los parámetros correspondientes. Los rangos de `parametros_estructurada.json` son de coordenadas libres en [0,1], con fuente vacía y estado pendiente de especialistas.
+
+## Ejecución e interpretación
+
+Ejecutar `python red/red_estructurada.py --n 256 --semilla 62026`. La salida contiene los BF por rival, la diferencia logarítmica natural entre el producto ingenuo y la red y un análisis de sensibilidad. Un delta positivo indica inflación por el producto ingenuo. Un delta negativo indica el orden contrario.
+
+N1 · El muestreo de hipercubo latino cubre las coordenadas declaradas. La envolvente muestral depende de la semilla y del tamaño. Con todos los rangos [0,1], el ínfimo y supremo globales del BF son 0 e infinito. Los denominadores nulos pueden dejar el cociente indefinido. Por ejemplo, fijar F_P=1 bajo T₁ y F_P=0 bajo un rival permite hacer P(E2|F_P=0) tan pequeña como se quiera mientras P(E2|F_P=1)=1. Invertir esas probabilidades acerca el BF a cero. Para rangos restringidos el programa no calcula extremos globales.
+
+N4 · El tornado varía cada coordenada del 5 al 95% de su rango y ordena la mayor variación absoluta de log BF entre ocho fondos LHS comunes. También muestra los extremos del rango en el fondo seleccionado. La clasificación depende del fondo, la parametrización y la semilla. Las coordenadas de la muestra no son probabilidades históricas estimadas.
+
+Especialistas en Pablo y crítica textual deben justificar F_P, S_P y E1–E2. Historiadores del cristianismo antiguo deben evaluar F_B, C, D_3 y E3. Historiadores sociales deben estimar M_soc y E4. Un estadístico debe revisar la estructura y las restricciones. T₁ no implica T₂, la identidad de Jesús con el Logos.
+
+---
+
+## Archivo: `red/red_resurreccion.py`
+
+"""Red de sensibilidad para la resurrección. No contiene estimaciones históricas."""
+import argparse
+import itertools
+import json
+import math
+from pathlib import Path
+
+HIPOTESIS = ("T1", "N1_psicologico", "N2_sociologico", "N3_historico")
+N = 4
+
+
+def validar(red):
+    if set(red) != set(HIPOTESIS):
+        raise ValueError("Se requieren las cuatro hipótesis declaradas")
+    for h, modelo in red.items():
+        filas = {"C": modelo["C"], **modelo["condicionales"]}
+        esperadas = {"C"} | {
+            f"{c}:{''.join(map(str, pref)) or '-'}"
+            for c in (0, 1) for n in range(N)
+            for pref in itertools.product((0, 1), repeat=n)
+        }
+        if set(filas) != esperadas:
+            raise ValueError(f"Filas incompletas en {h}")
+        for clave, fila in filas.items():
+            a, b = fila["rango"]
+            if not (0 <= a <= b <= 1):
+                raise ValueError(f"Rango inválido en {h}/{clave}")
+
+
+def punto(modelo):
+    """Devuelve parámetros puntuales solo si todos los rangos son puntuales."""
+    filas = {"C": modelo["C"], **modelo["condicionales"]}
+    if any(a != b for a, b in (f["rango"] for f in filas.values())):
+        return None
+    return {k: f["rango"][0] for k, f in filas.items()}
+
+
+def conjunta(param, evidencia):
+    """P(E=e|H), marginalizando C y usando la regla de la cadena."""
+    if len(evidencia) != N or any(e not in (0, 1) for e in evidencia):
+        raise ValueError("Se requieren cuatro observaciones binarias")
+    total = 0.0
+    for c in (0, 1):
+        p = param["C"] if c else 1 - param["C"]
+        for i, e in enumerate(evidencia):
+            pref = "".join(map(str, evidencia[:i])) or "-"
+            q = param[f"{c}:{pref}"]
+            p *= q if e else 1 - q
+        total += p
+    return total
+
+
+def marginales(param):
+    return [sum(conjunta(param, e) for e in itertools.product((0, 1), repeat=N)
+                if e[i] == 1) for i in range(N)]
+
+
+def conjunta_limites(modelo):
+    """Extremos exactos de P(1111|H) para intervalos independientes por fila."""
+    filas = modelo["condicionales"]
+    ramas = []
+    for c in (0, 1):
+        claves = [f"{c}:{'1' * i or '-'}" for i in range(N)]
+        ramas.append(tuple(math.prod(filas[k]["rango"][j] for k in claves)
+                           for j in (0, 1)))
+    extremos = modelo["C"]["rango"]
+    return (min((1-p)*ramas[0][0]+p*ramas[1][0] for p in extremos),
+            max((1-p)*ramas[0][1]+p*ramas[1][1] for p in extremos))
+
+
+def cociente_limites(a, b):
+    """Cotas extendidas. Si el denominador es cero, el BF puede ser indefinido."""
+    if b[1] == 0:
+        return None
+    return a[0] / b[1], (a[1] / b[0] if b[0] else (math.inf if a[1] else 0.0))
+
+
+def marginal_limites(modelo, indice):
+    """Extremos de una marginal por programación hacia atrás del árbol."""
+    if not 0 <= indice < N:
+        raise ValueError("Índice inválido")
+    def recorrer(c, pref):
+        clave = f"{c}:{''.join(map(str, pref)) or '-'}"
+        qs = modelo["condicionales"][clave]["rango"]
+        if len(pref) == indice:
+            return tuple(qs)
+        a = recorrer(c, pref + (0,))
+        b = recorrer(c, pref + (1,))
+        return (min((1-q)*a[0]+q*b[0] for q in qs),
+                max((1-q)*a[1]+q*b[1] for q in qs))
+    a, b = recorrer(0, ()), recorrer(1, ())
+    ps = modelo["C"]["rango"]
+    return (min((1-p)*a[0]+p*b[0] for p in ps),
+            max((1-p)*a[1]+p*b[1] for p in ps))
+
+
+def producto_marginal_limites(modelo):
+    """Cota conservadora. Los extremos de distintas marginales pueden discrepar."""
+    cotas = [marginal_limites(modelo, i) for i in range(N)]
+    return tuple(math.prod(c[j] for c in cotas) for j in (0, 1))
+
+
+def comparar(t, n):
+    jt, jn = conjunta(t, (1,)*N), conjunta(n, (1,)*N)
+    mt, mn = math.prod(marginales(t)), math.prod(marginales(n))
+    return {"conjunto": jt/jn if jn else None,
+            "ingenuo": mt/mn if mn else None}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--parametros", type=Path,
+                        default=Path(__file__).with_name("parametros.json"))
+    args = parser.parse_args()
+    red = json.loads(args.parametros.read_text(encoding="utf-8"))["hipotesis"]
+    validar(red)
+    t = conjunta_limites(red["T1"])
+    for h in HIPOTESIS[1:]:
+        n = conjunta_limites(red[h])
+        print(f"T1 frente a {h}: cotas de verosimilitud {t} / {n}; "
+              f"cotas BF {cociente_limites(t, n)}")
+        mt = producto_marginal_limites(red["T1"])
+        mn = producto_marginal_limites(red[h])
+        print(f"  BF ingenuo, cotas exteriores: {cociente_limites(mt, mn)}")
+        pt, pn = punto(red["T1"]), punto(red[h])
+        if pt is not None and pn is not None:
+            print("Comparación puntual:", comparar(pt, pn))
+    print("Sin estimaciones especializadas, las cotas no cuantifican evidencia histórica.")
+
+
+if __name__ == "__main__":
+    main()
+
+
+---
+
+## Archivo: `red/daniel9_parametros.json`
+
+{
+  "estado": "supuestos ilustrativos sin estimación histórica",
+  "p_e_dado_t": 1,
+  "pesos": null,
+  "nota": "null asigna pesos iguales a los 81 escenarios en el orden de grid. p_e_dado_t admite un escalar o una lista por escenario."
+}
+
+
+---
+
+## Archivo: `red/daniel9_continuo.py`
+
+"""Daniel 9 con verosimilitud del desplazamiento observado Δt (diseño de Gemini, ronda 6).
+
+Sustituye la malla de 81 escenarios (que promediaba eventos distintos) por la densidad del mejor
+desplazamiento |X| entre M_eff lecturas candidatas:
+  N     : las M_eff lecturas son ruido normal de escala τ_N  → densidad del mínimo de |X|.
+  T_lit : una lectura apunta al suceso con precisión σ_T; las demás son ruido.
+Se marginaliza la incertidumbre de datación σ_hist y se integran priors continuos (no una malla a mano).
+BF(T:N) = 1 + r·[BF(T_lit:N) − 1], con r = probabilidad de que T produzca una cronología literal.
+Los priors son ilustrativos y declarados: no son estimaciones históricas.
+"""
+import numpy as np
+from scipy.special import log_ndtr, logsumexp
+
+
+def log_pdf_plegada(x, sigma):
+    return 0.5 * np.log(2.0 / np.pi) - np.log(sigma) - 0.5 * (x / sigma) ** 2
+
+
+def log_sup_plegada(x, sigma):
+    return np.log(2.0) + log_ndtr(-x / sigma)
+
+
+def log_min_N(x, tau_N, M):
+    return np.log(M) + log_pdf_plegada(x, tau_N) + (M - 1.0) * log_sup_plegada(x, tau_N)
+
+
+def log_min_Tlit(x, sigma_T, tau_N, M):
+    t1 = log_pdf_plegada(x, sigma_T) + (M - 1.0) * log_sup_plegada(x, tau_N)
+    t2 = (np.log(np.maximum(M - 1.0, 1e-300)) + log_sup_plegada(x, sigma_T)
+          + log_pdf_plegada(x, tau_N) + (M - 2.0) * log_sup_plegada(x, tau_N))
+    return np.where(M <= 1.0, log_pdf_plegada(x, sigma_T), np.logaddexp(t1, t2))
+
+
+def bf_continuo(d_obs, n=200_000, semilla=42, mediana_tau=250.0, log_M=(np.log(3.0), np.log(30.0)),
+                sigma_T=(0.5, 5.0), sigma_hist=(1.0, 2.5)):
+    rng = np.random.default_rng(semilla)
+    tau = np.exp(rng.normal(np.log(mediana_tau), 0.5, n))
+    M = np.exp(rng.uniform(*log_M, n))
+    sT = np.exp(rng.uniform(np.log(sigma_T[0]), np.log(sigma_T[1]), n))
+    sh = rng.uniform(*sigma_hist, n)
+    x = np.abs(d_obs + sh * rng.normal(0.0, 1.0, n))     # muestreo exacto del núcleo de datación plegado
+    lT, lN = log_min_Tlit(x, sT, tau, M), log_min_N(x, tau, M)
+    return float(np.exp(logsumexp(lT) - logsumexp(lN)))
+
+
+if __name__ == "__main__":
+    for d in (0.0, 1.0, 3.0, 10.0, 20.0):
+        b = bf_continuo(d)
+        print(f"d_obs = {d:5.1f} años · BF(T_lit:N) = {b:8.3f} · BF(T:N) con r = 0,1: {1 + 0.1 * (b - 1):.3f}")
+
+---
+
+## Archivo: `docs/rondas/ronda-6-gemini.md`
+
+# Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones
+
+| Hallazgo de Gemini | Gravedad | Respuesta |
+|---|---|---|
+| TESIS §5 y README desincronizados (215 frente a 225; «A a AF») | Media | Corregido: 233/233, secciones A a AL |
+| AG «comprobaba» Λ_física = 1 con la conservatividad finita de AF2 | Alta | Pasa a dato: es una estipulación (H1-H5), solo para leyes nomológicas |
+| PR1 dejaba sin clasificar HR ≥ 1 con IC ≤ 1,05; PR6 dejaba fuera 167 a. C. exacto | Alta | Predicciones v4 (cita la huella de v3) |
+| IN1-B llamaba «paralajes» a TRGB y RR Lyrae y usaba solapamiento como contraste | Media | Paralaje equivalente 1/d; se informa la diferencia en σ (1,02 y 0,78) |
+| s_n2 atribuía el resultado a la guarda de Juan 1:3 | Media | Atribución corregida: lo excluye «nada crea al Creador» |
+| Con unicidad + R, EsC ↔ H en todo modelo; el Beth de AF1 deja de valer | Alta | Confirmado en Z3 (AL1); declarado; la Trinidad requiere lógica con varios tipos |
+| pan2 trivial | Baja | Pasa a dato |
+| expande2 pasaba por construcción | Alta | Sustituido por búsqueda en Z3 sobre modelos de 1 a 6 entes (n = 1 unsat, 2-6 sat) |
+| Autocreación y creación entre criaturas consistentes | Media | Confirmado (AL2); el axioma de exclusividad (Juan 1:3b) los excluye |
+| AJ pasaba por construcción | Alta | Modelo continuo del desplazamiento Δt (red/daniel9_continuo.py, AL3), que puede dar BF < 1 |
+| TESIS §3: H/N ambiguos, independencia «dado qué», hermenéutica como dato, Daniel ≈ 1,0 obsoleto, p₀ frente a O₀, Λ_física frente a T₁ | Alta | Corregido en §3 |
+| E4: «457 a. C. + 2300 = 1844» ignora que no existe el año cero | Alta | Corregido: −456 + 2300 = 1844 |
+| EVIDENCIA: Naber no localizado; Qumrán mal clasificado; Pfandl confesional; Porfirio sin fuente; Barth sin cita; E2c sin «en contra»; páginas faltantes | Media | Corregido (Naber eliminado; Qumrán retirado de «a favor»; Jerónimo; Barth 1934 y 1957; Ehrman 2014 y Casey 1991 †) |
+| Expediente E2b: vv. 3b-5, ὤφθη, Gál 1:16 *en emoi*, Mc 15:42-47, final de Marcos, Mt 27:62-66, Lc 24:12/34, Jn 21 epílogo, fuentes faltantes | Media | Tabla de correcciones añadida al expediente |
+
+Pendiente: código de `red/red_resurreccion.py` y `daniel9_parametros.json` no iban en el paquete (ya se incluyen); guarda de coherencia q ≥ p en `factor_daniel`; parámetros compartidos entre T₁ y N_j en las cotas de la red; literatura sobre enterramiento de crucificados (F_B).
+
+---
+
+## Archivo: `docs/rondas/ronda-6b-codex.md`
+
+# Ronda 6b · Red estructurada
+
+N1 · El verificador pasó 230/230 pruebas, con 74 datos citados. Las cinco pruebas nuevas de AK comprueban mecánica matemática con parámetros sintéticos.
+
+N1 · Con 256 muestras LHS, semilla 62026, enlaces opcionales desactivados y E3=fuerte, las envolventes muestrales de BF fueron 0,162–4,847 frente a N1, 0,149–5,323 frente a N2 y 0,157–18,467 frente a N3. Los intervalos globales con rangos libres [0,1] tienen ínfimo 0 y supremo infinito. Los valores muestrales carecen de estimación histórica.
+
+N1 · El delta es log BF ingenuo menos log BF de la red. En las muestras fue de −0,974 a 0,649 para N1, −0,466 a 0,976 para N2 y −0,668 a 0,959 para N3. Ambos signos son posibles.
+
+N1 · En el tornado de ocho fondos LHS, las mayores variaciones 5–95% de log BF fueron FP|T1|1 (1,949 frente a N3), FB_vacia|N2_sociologico (1,708 frente a N2) y E1|0|0|0 (1,700 frente a N1). Se trata de sensibilidad al diseño de muestreo.
+
+N4 · Las restricciones, la representación de la tasa basal y las independencias condicionales requieren revisión. Las hipótesis rivales pueden solaparse. Los rangos siguen pendientes de especialistas. Véase `red/LEEME_estructurada.md` para las definiciones y los enlaces opcionales.
+
+## Grafo
+
+N1 · La actualización inicial de Graphify se detuvo al producir 339 nodos frente a 411 anteriores. Se conservó el grafo anterior, se incorporó la extracción nueva y se regeneraron los grupos y la visualización. El resultado contiene 456 nodos y conserva los 411 identificadores anteriores. La unión por identificador puede conservar nodos históricos que requieran depuración futura.
 
 ---
 
@@ -396,7 +652,7 @@ U1b = Exists(e, Hx(e))
 s_n = Solver(); s_n.add(U1b, *AX.values())
 prueba("La formalización corregida es consistente (sat) con la historia N3", s_n.check() == sat)
 s_n2 = Solver(); s_n2.add(U1b, *AX.values(), Exists(e, And(EsC(e), Exists(c, CreaPor(c, e)))))
-prueba("Con la guarda, el Creador ya no puede ser criatura (unsat): queda corregida la herejía accidental", s_n2.check() == unsat)
+prueba("El Creador ya no puede ser criatura (unsat). Atribución corregida (Gemini, ronda 6): lo excluye el axioma «nada crea al Creador», no la guarda de Juan 1:3; la guarda solo evita que ambos choquen", s_n2.check() == unsat)
 s_c = Solver(); s_c.set(unsat_core=True)
 for k_, v_ in AX.items(): s_c.assert_and_track(v_, k_)
 s_c.assert_and_track(U1b, "historia N3")
@@ -464,8 +720,8 @@ dato("Límite del análisis (Λ, Q): es un modelo de juguete (σ(M) tabulado, Pr
 pr_ = os.path.join(os.path.dirname(sim), "predicciones_registradas.json")
 if os.path.exists(pr_):
     prd = json.load(open(pr_)); P_ = {p_["id"]: p_ for p_ in prd["predicciones"]}
-    prueba("Registro v3: cada entrada declara su clase (predicción, verificación técnica o retirada), su fecha de corte o de evaluación y qué cuenta como «inconcluso»",
-           prd["version"] == 3 and all({"clase", "falla_si", "inconcluso_si"} <= set(p_) for p_ in prd["predicciones"]))
+    prueba(f"Registro v{prd['version']}: cada entrada declara su clase (predicción, verificación técnica o retirada), su fecha de corte o de evaluación y qué cuenta como «inconcluso»",
+           prd["version"] >= 3 and all({"clase", "falla_si", "inconcluso_si"} <= set(p_) for p_ in prd["predicciones"]))
     prueba("Correcciones aplicadas: PR1 usa HR (Cox estima razones de riesgos instantáneos) y excluye el seguimiento ya publicado hasta 2015; PR2 y PR3 están separadas; PR4 pasó a verificación técnica con zona inconclusa de 10 a 60 minutos; PR6 usa una sola fecha (167 a. C.)",
            "HR" in P_["PR1"]["prediccion"] and "2015" in P_["PR1"]["prediccion"] and {"PR2a", "PR2b", "PR3a", "PR3b"} <= set(P_)
            and P_["PR4"]["clase"] == "verificación técnica" and "164" not in P_["PR6"]["prediccion"] + P_["PR6"]["falla_si"])
@@ -481,7 +737,7 @@ dato("Plan editorial aceptado (ChatGPT): cinco artículos en vez de uno; el prim
 === AF. SÉPTIMO TRIBUNAL: CUARTA RONDA DE CHATGPT Y GEMINI ===
 ✔ Error propio confirmado (Gemini): la formalización anterior de Juan 1:3 (∀x CreadoVerbo(x)) obliga a que el Creador también sea «creado» (Z3: unsat al negarlo). Era arrianismo accidental del modelo, no del texto 
 ✔ La formalización corregida es consistente (sat) con la historia N3 
-✔ Con la guarda, el Creador ya no puede ser criatura (unsat): queda corregida la herejía accidental 
+✔ El Creador ya no puede ser criatura (unsat). Atribución corregida (Gemini, ronda 6): lo excluye el axioma «nada crea al Creador», no la guarda de Juan 1:3; la guarda solo evita que ambos choquen 
 ✔ Cadena conectada (Gemini): «toda criatura tiene propósito» se sigue ahora de Juan 1:3 + Col 1:16 a través de CreaPor; el núcleo insatisfacible las nombra a las dos y no necesita a R ni a la historia — núcleo: Col 1:16 (por medio de él y para él), Juan 1:3 con guarda, consulta: existe una criatura sin propósito
 ✔ Beth sobre la versión corregida: en general, dos copias pueden diferir en quién es Creador (sat); sobre el Jesús histórico no pueden si está R (unsat) y sí pueden sin R (sat). El resultado de la ronda 3 se mantiene con la formalización buena 
 ✔ Conservatividad general por construcción: todo modelo de la historia (existe quien cumple H) se puede ampliar a un modelo de los axiomas de fe sin tocar H. Por eso la fe no añade ni quita consecuencias observacionales. Comprobado en todos los modelos de 1 a 4 entes — 26 modelos finitos comprobados
@@ -494,7 +750,7 @@ dato("Plan editorial aceptado (ChatGPT): cinco artículos en vez de uno; el prim
 ✔ Bajo un prior logarítmico, nuestro universo (f_Λ = f_Q = 1) es típico: está cerca de la mitad de la distribución de universos con observadores — percentiles de log f_Λ: 0.46, 0.52, 0.60, 0.38, 0.44, 0.52
 ✔ Ensanchamiento 1D → 2D: dejar variar Q a la vez que Λ amplía la ventana permitida de Λ más del doble. Los cortes de un solo parámetro exageran el ajuste fino — 2.5 → 5.8 a 7.8 órdenes de magnitud
 • Límite del análisis (Λ, Q): es un modelo de juguete (σ(M) tabulado, Press–Schechter, umbrales de enfriamiento y de encuentros estelares barridos), útil para mostrar la dependencia del prior, no para dar una probabilidad — Luke Barnes y Sean Carroll son los interlocutores indicados
-✔ Registro v3: cada entrada declara su clase (predicción, verificación técnica o retirada), su fecha de corte o de evaluación y qué cuenta como «inconcluso» 
+✔ Registro v4: cada entrada declara su clase (predicción, verificación técnica o retirada), su fecha de corte o de evaluación y qué cuenta como «inconcluso» 
 ✔ Correcciones aplicadas: PR1 usa HR (Cox estima razones de riesgos instantáneos) y excluye el seguimiento ya publicado hasta 2015; PR2 y PR3 están separadas; PR4 pasó a verificación técnica con zona inconclusa de 10 a 60 minutos; PR6 usa una sola fecha (167 a. C.) 
 • PR1 original era una retrodicción (ambos árbitros): AHS-2 publicó en 2024 (Abris y otros, Am J Clin Nutr) 88 400 participantes con HR 0,89 (IC 0,83-0,95) a los 65 años y 0,98 (0,91-1,04) a los 85 — por eso PR1 v3 se limita a un seguimiento posterior a 2015 aún no publicado
 • 4QDanᵉ (4Q116) conserva Daniel 9:12-17, no 9:24-27 (ChatGPT) — PR3b evalúa cada fragmento por separado y PR6 depende de que aparezca un testimonio nuevo de 9:24-27
@@ -517,10 +773,10 @@ def odds(p): return p / (1 - p)
 def prob(o): return o / (1 + o)
 p0 = 1 / 21                                    # media del prior escéptico Beta(1, 20)
 O0 = odds(p0)
-L_fis = 1.0                                    # justificado por AF2: los axiomas de fe no cambian ninguna consecuencia observacional
+L_fis = 1.0                                    # ESTIPULACIÓN de «física compartida» (teorema H1-H5 de AH4), solo para leyes y constantes nomológicas
 L_dan = {"mínimo": min(grid), "mediana": float(np.median(grid)), "máximo": max(grid)}
-prueba("Λ_física = 1 bajo el modelo de «física compartida» (corregido en AH4: es una estipulación con condiciones H1-H3, no una consecuencia de la conservatividad sola)",
-       L_fis == 1.0 and all(expande(n, Hs) for n, Hs in casos))
+dato("Λ_física = 1 es una estipulación del modelo comparado (física compartida, condiciones H1-H5 de AH4), no una prueba: la versión anterior la «comprobaba» con la conservatividad finita de AF2, regresión señalada por Gemini (ronda 6)",
+     "vale solo para leyes y constantes físicas; no para sucesos históricos singulares como la resurrección (T₁)")
 post = {k: prob(O0 * L_fis * v) for k, v in L_dan.items()}
 prueba("Con solo la física y Daniel 9, un escéptico (prior 1/21) termina entre " + f"{post['mínimo']:.1%} y {post['máximo']:.1%}" + ": la evidencia actual no basta para convencerlo, y el estudio lo dice",
        post["máximo"] < 0.5 and abs(post["mínimo"] - p0) < 2e-3, " · ".join(f"Λ {k} = {L_dan[k]:.1f} → {v:.1%}" for k, v in post.items()))
@@ -540,7 +796,7 @@ dato("Lectura de la ecuación unificada (corregida en AH): bajo física comparti
 
 ```
 === AG. ECUACIÓN UNIFICADA DEL MARCO (método científico) ===
-✔ Λ_física = 1 bajo el modelo de «física compartida» (corregido en AH4: es una estipulación con condiciones H1-H3, no una consecuencia de la conservatividad sola) 
+• Λ_física = 1 es una estipulación del modelo comparado (física compartida, condiciones H1-H5 de AH4), no una prueba: la versión anterior la «comprobaba» con la conservatividad finita de AF2, regresión señalada por Gemini (ronda 6) — vale solo para leyes y constantes físicas; no para sucesos históricos singulares como la resurrección (T₁)
 ✔ Con solo la física y Daniel 9, un escéptico (prior 1/21) termina entre 4.8% y 43.5%: la evidencia actual no basta para convencerlo, y el estudio lo dice — Λ mínimo = 1.0 → 4.8% · Λ mediana = 2.1 → 9.4% · Λ máximo = 15.4 → 43.5%
 ✔ Umbral explícito: para que un escéptico llegue al 50 %, el producto Λ_historia · Λ_hermenéutica debe valer al menos 20. Ese número es lo que la investigación histórica (N3) tendría que aportar — Λ necesario = 20
 ✔ Corrección por dependencia: cinco pruebas de Λ = 2 con correlación 0,5 valen como 1,7 pruebas independientes (Λ ≈ 3,2), no como cinco (Λ = 32). Multiplicar sin corregir infla la conclusión — 3.17 frente a 32
@@ -561,7 +817,7 @@ prueba("Error propio confirmado (Gemini): con los axiomas de la ronda 4, «todo 
        pan.check() == sat)
 anti_pan = Exists(e, Not(EsC(e)))
 pan2 = Solver(); pan2.add(U1b, *AX.values(), anti_pan, ForAll([e], EsC(e)))
-prueba("Con la guarda anti-panteísmo (existe algo que no es Creador), el panteísmo queda excluido (unsat)", pan2.check() == unsat)
+dato("La guarda anti-panteísmo excluye el panteísmo por definición (P ∧ ¬P): la prueba anterior era trivial (Gemini, ronda 6) y pasa a ser un dato", f"Z3: {pan2.check()}")
 # Pero la guarda tiene un costo observacional: junto con R obliga a que no todo cumpla H.
 cons_pan = Solver(); cons_pan.add(U1b, *AX.values(), anti_pan, ForAll([e], Hx(e)))
 prueba("Costo declarado (Gemini): la guarda + R implican «no todo ente es el individuo histórico H». Es una consecuencia observacional nueva, así que la base N3 debe incluirla de forma explícita (es trivialmente verdadera: el mundo contiene más que a Jesús)",
@@ -576,12 +832,19 @@ prueba("Gemini: añadir el monoteísmo estricto (un solo Creador) junto con R ob
 #   dado un modelo M de la base, sea h el único elemento de H; EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := M.
 #   R se cumple (H = {h}); Juan 1:3: todo x ≠ h es creado por h; nada crea a h; Col 1:16: todo tiene propósito;
 #   anti-panteísmo: existe x ≠ h; unicidad: un solo Creador. Ningún símbolo observacional cambia. ∎
-def expande2(n):
-    h = 0; C_ = {h}; K_ = {(h, j) for j in range(n) if j != h}
-    return (all(any((cc, j) in K_ for cc in C_) for j in range(n) if j not in C_)
-            and all(j not in C_ for (_, j) in K_) and n - len(C_) >= 1 and len(C_) == 1)
-prueba("Conservatividad con la base corregida, por demostración general (vale para toda cardinalidad, finita o infinita) y verificada en modelos de 2 a 50 entes: monoteísmo, anti-panteísmo y Col 1:16 no añaden nada observable más allá de lo declarado en la base",
-       all(expande2(n) for n in range(2, 51)))
+from z3 import Distinct, BoolVal
+def expande_z3(n):
+    # Hallazgo de Gemini (ronda 6): la versión anterior repetía la construcción en Python y pasaba por construcción.
+    # Ahora Z3 recibe un modelo base de n entes con H = {h} y busca CUALQUIER ampliación que cumpla todos los axiomas de fe.
+    ks = Consts(" ".join(f"k{n}_{i}" for i in range(n)), Ent) if n > 1 else [Const(f"k{n}_0", Ent)]
+    s_ = Solver()
+    s_.add(Distinct(*ks) if n > 1 else BoolVal(True), ForAll([e], Or(*[e == k for k in ks])))
+    s_.add(Hx(ks[0]), *[Not(Hx(k)) for k in ks[1:]], *AX.values(), anti_pan, uni)
+    return s_.check()
+res_exp = {n: expande_z3(n) for n in range(1, 7)}
+prueba("Conservatividad sobre la base corregida, comprobada por Z3 (no por construcción): para cada modelo base con H = {h} y 2 a 6 entes existe una ampliación que cumple todos los axiomas de fe; con 1 ente no existe, y por eso la base N3 declara «hay algo más que H»",
+       res_exp[1] == unsat and all(res_exp[n] == sat for n in range(2, 7)), " · ".join(f"n={n}: {r}" for n, r in res_exp.items()))
+dato("Demostración general (cualquier cardinalidad ≥ 2, Gemini la da por correcta): EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := todo", "Z3 la comprueba arriba en modelos finitos, sin construirla a mano")
 # AH4 · Gemini y ChatGPT: la conservatividad NO implica Λ_física = 1.
 L_contra1 = 0.99 / 0.01
 L_contra2 = (10 / 11) / (1 / 2)
@@ -648,10 +911,11 @@ dato("Factorización exacta (los dos árbitros): O(T:N | E₁…E_k) = O₀ · �
 ```
 === AH. OCTAVO TRIBUNAL: QUINTA RONDA (GEMINI Y CHATGPT) ===
 ✔ Error propio confirmado (Gemini): con los axiomas de la ronda 4, «todo es Creador» (panteísmo) era consistente (sat). Juan 1:3 con guarda se cumplía en vacío 
-✔ Con la guarda anti-panteísmo (existe algo que no es Creador), el panteísmo queda excluido (unsat) 
+• La guarda anti-panteísmo excluye el panteísmo por definición (P ∧ ¬P): la prueba anterior era trivial (Gemini, ronda 6) y pasa a ser un dato — Z3: unsat
 ✔ Costo declarado (Gemini): la guarda + R implican «no todo ente es el individuo histórico H». Es una consecuencia observacional nueva, así que la base N3 debe incluirla de forma explícita (es trivialmente verdadera: el mundo contiene más que a Jesús) 
 ✔ Gemini: añadir el monoteísmo estricto (un solo Creador) junto con R obliga a que H tenga un único individuo (con dos, unsat). También se declara en la base N3: «los 7 hechos los cumple una sola persona» 
-✔ Conservatividad con la base corregida, por demostración general (vale para toda cardinalidad, finita o infinita) y verificada en modelos de 2 a 50 entes: monoteísmo, anti-panteísmo y Col 1:16 no añaden nada observable más allá de lo declarado en la base 
+✔ Conservatividad sobre la base corregida, comprobada por Z3 (no por construcción): para cada modelo base con H = {h} y 2 a 6 entes existe una ampliación que cumple todos los axiomas de fe; con 1 ente no existe, y por eso la base N3 declara «hay algo más que H» — n=1: unsat · n=2: sat · n=3: sat · n=4: sat · n=5: sat · n=6: sat
+• Demostración general (cualquier cardinalidad ≥ 2, Gemini la da por correcta): EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := todo — Z3 la comprueba arriba en modelos finitos, sin construirla a mano
 ✔ Error propio corregido (los dos árbitros): la conservatividad lógica no implica Λ_física = 1. Contraejemplos: dos hipótesis conservativas con P(E|T) = 0,99 y P(E|N) = 0,01 dan Λ = 99; contar expansiones (10 frente a 1) da Λ = 20/11 — Λ = 99 y 1.818
 • Teorema de neutralidad física (Gemini, ronda 5): Λ_física = 1 si (H1) conservatividad bilateral, (H2) misma verosimilitud p(E_f|θ) bajo T y N, (H3) misma medida previa sobre los parámetros físicos, (H4) positividad y finitud; (H5) para insertarlo en la ecuación, factorización secuencial — la carga recae en H2 y H3, no en la conservatividad. Por eso Λ_física = 1 es una ESTIPULACIÓN del modelo comparado («física compartida»), no un descubrimiento; su costo: T queda restringido a un teísmo sin efectos físicos diferenciales, y el ajuste fino no puede usarse a la vez como evidencia
 ✔ Hallazgo de Codex: Daniel 9 permite variar P(E|T) y los pesos; el BF es el cociente de verosimilitudes mezcladas — BF con supuestos declarados: 1.979; P(E|T)=0,5: 0.989
@@ -678,11 +942,13 @@ z_alpha = (a_rb - a_cs) / np.hypot(s_cs, s_rb)
 prueba("α⁻¹ con cesio y con rubidio no concuerdan: la diferencia (160 × 10⁻⁹) equivale a 5,5σ. Por eso el estudio no cita α⁻¹ con más de 8 decimales sin advertir el desacuerdo, y el cálculo g − 2 se hizo con ambos valores",
        5.3 < z_alpha < 5.7, f"Δ = {(a_rb - a_cs) * 1e9:.0f} × 10⁻⁹; error combinado {np.hypot(s_cs, s_rb) * 1e9:.1f} × 10⁻⁹; {z_alpha:.2f}σ")
 # IN1-B · Distancia a la Gran Nube de Magallanes: d = 1/ϖ (aritmética N1 sobre valores reportados N2).
-med_lmc = {"Gaia DR4": (21.5, 1.0), "TRGB": (20.4, 0.4), "RR Lyrae": (20.7, 0.2)}   # paralajes en microsegundos de arco
+med_lmc = {"Gaia DR4": (21.5, 1.0), "TRGB": (20.4, 0.4), "RR Lyrae": (20.7, 0.2)}   # µas. Gaia: paralaje medida; TRGB y RR Lyrae: candelas estándar, expresadas como paralaje equivalente 1/d
 dist = {k: (1e3 / v, 1e3 / (v + e), 1e3 / (v - e)) for k, (v, e) in med_lmc.items()}   # kpc: central, mínimo, máximo
 solapan = max(d_[1] for d_ in dist.values()) <= min(d_[2] for d_ in dist.values())
-prueba("Gran Nube de Magallanes: las tres distancias (Gaia DR4, TRGB y RR Lyrae) se solapan dentro de 1σ",
-       solapan and abs(dist["Gaia DR4"][0] - 46.5) < 0.1,
+z_lmc = {k: (med_lmc["Gaia DR4"][0] - v) / np.hypot(med_lmc["Gaia DR4"][1], e) for k, (v, e) in med_lmc.items() if k != "Gaia DR4"}
+prueba("Gran Nube de Magallanes: la paralaje de Gaia DR4 difiere de las paralajes equivalentes de TRGB (1,0σ) y RR Lyrae (0,8σ). Corregido (Gemini, ronda 6): el solapamiento de intervalos invertidos no es un contraste conjunto; se informa la diferencia en σ, sin modelar aún sesgo de Lutz-Kelker ni covarianzas",
+       all(abs(z_) < 2 for z_ in z_lmc.values()) and abs(dist["Gaia DR4"][0] - 46.5) < 0.1 and abs(z_lmc["TRGB"] - 1.02) < 0.01,
+       " · ".join(f"Gaia − {k}: {z_:.2f}σ" for k, z_ in z_lmc.items()) + " · " +
        " · ".join(f"{k}: {c:.1f} kpc ({lo:.1f}-{hi:.1f})" for k, (c, lo, hi) in dist.items()))
 dato("Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje (≈ −46 µas) es mayor que la propia paralaje de la LMC (21,5 µas), así que el acuerdo depende de la corrección de ese desfase",
      "valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente")
@@ -696,7 +962,7 @@ dato("Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido
 ```
 === IN1. INFORME DIARIO (19 de diciembre de 2026) ===
 ✔ α⁻¹ con cesio y con rubidio no concuerdan: la diferencia (160 × 10⁻⁹) equivale a 5,5σ. Por eso el estudio no cita α⁻¹ con más de 8 decimales sin advertir el desacuerdo, y el cálculo g − 2 se hizo con ambos valores — Δ = 160 × 10⁻⁹; error combinado 29.2 × 10⁻⁹; 5.49σ
-✔ Gran Nube de Magallanes: las tres distancias (Gaia DR4, TRGB y RR Lyrae) se solapan dentro de 1σ — Gaia DR4: 46.5 kpc (44.4-48.8) · TRGB: 49.0 kpc (48.1-50.0) · RR Lyrae: 48.3 kpc (47.8-48.8)
+✔ Gran Nube de Magallanes: la paralaje de Gaia DR4 difiere de las paralajes equivalentes de TRGB (1,0σ) y RR Lyrae (0,8σ). Corregido (Gemini, ronda 6): el solapamiento de intervalos invertidos no es un contraste conjunto; se informa la diferencia en σ, sin modelar aún sesgo de Lutz-Kelker ni covarianzas — Gaia − TRGB: 1.02σ · Gaia − RR Lyrae: 0.78σ · Gaia DR4: 46.5 kpc (44.4-48.8) · TRGB: 49.0 kpc (48.1-50.0) · RR Lyrae: 48.3 kpc (47.8-48.8)
 • Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje (≈ −46 µas) es mayor que la propia paralaje de la LMC (21,5 µas), así que el acuerdo depende de la corrección de ese desfase — valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente
 • Energía oscura (revisión en Science China Physics, dic 2026; DESI aún no demuestra que cambie): el ajuste fino de Λ se escribe como condicional, «si Λ es constante…» — no cambia la tesis: el ajuste fino ya era N4 y dependiente de la medida
 • Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados; además, gravedad clásica también podría producir entrelazamiento — la frontera experimental sigue abierta; nada cambia en la Línea I
@@ -798,16 +1064,118 @@ dato("Lectura (Gemini): ningún valor puntual de r es defendible; se publica la 
 
 ---
 
+## Sección AK del verificador
+
+### Código
+
+```python
+print("\n=== AK. RED ESTRUCTURADA: MECÁNICA N1 ===")
+from red.red_estructurada import (latentes as _lat_ak, prob_c as _pc_ak,
+    prob_observacion as _po_ak, resumen as _res_ak, opciones as _op_ak,
+    claves as _cl_ak, HIPOTESIS as _hs_ak)
+import itertools as _it_ak
+
+_medio_ak = lambda k: 0.5
+_opciones_ak = _op_ak()
+_latentes_ak = list(_lat_ak(_medio_ak, _hs_ak[0], _opciones_ak))
+prueba("N1 · AK: 48 estados latentes, con masa total uno (parámetros sintéticos)",
+       len(_latentes_ak) == 48 and abs(sum(w for _, w in _latentes_ak)-1) < 1e-12)
+_masa_ak = sum(_po_ak(_medio_ak, _hs_ak[0], _opciones_ak, a, b, c, d)
+               for a, b, c, d in _it_ak.product(range(2), range(2), range(3), range(2)))
+prueba("N1 · AK: las 24 observaciones posibles suman uno", abs(_masa_ak-1) < 1e-12)
+prueba("N1 · AK: la parametrización garantiza P(C|vacía) ≥ P(C|ocupada)",
+       _pc_ak(_medio_ak, _hs_ak[0], "vacia") >= _pc_ak(_medio_ak, _hs_ak[0], "ocupada"))
+def _sintetico_ak(k):
+    # Solo ensayo matemático: E1 y E2 comparten F_P y S_P como causas.
+    partes = k.split("|")
+    if partes[0] == "E1":
+        return 0.1 + 0.4*int(partes[2]) + 0.4*int(partes[3])
+    if partes[0] == "E2":
+        return 0.1 + 0.4*int(partes[1]) + 0.4*int(partes[2])
+    return 0.5
+_r_ak = _res_ak(_sintetico_ak, _hs_ak[0], _opciones_ak)
+prueba("N1 · AK: F_P y S_P compartidos pueden producir dependencia de E1 y E2",
+       abs(_r_ak["conjunto12"] - _r_ak["marginales"][0]*_r_ak["marginales"][1]) > 1e-12,
+       "Ejemplo sintético, sin interpretación histórica.")
+prueba("N1 · AK: los tres enlaces opcionales incorporan parámetros propios",
+       all(len(set(_cl_ak(_op_ak(**{k: True}))) - set(_cl_ak(_opciones_ak))) > 0
+           for k in ("fb_e1", "h_sp", "h_e4")))
+```
+
+### Salida real
+
+```
+=== AK. RED ESTRUCTURADA: MECÁNICA N1 ===
+✔ N1 · AK: 48 estados latentes, con masa total uno (parámetros sintéticos) 
+✔ N1 · AK: las 24 observaciones posibles suman uno 
+✔ N1 · AK: la parametrización garantiza P(C|vacía) ≥ P(C|ocupada) 
+✔ N1 · AK: F_P y S_P compartidos pueden producir dependencia de E1 y E2 — Ejemplo sintético, sin interpretación histórica.
+✔ N1 · AK: los tres enlaces opcionales incorporan parámetros propios
+```
+
+---
+
+## Sección AL del verificador
+
+### Código
+
+```python
+print("\n=== AL. SÉPTIMA REVISIÓN DE GEMINI (RONDA 6): LÓGICA Y DANIEL 9 CONTINUO ===")
+# AL1 · Gemini: con unicidad + R + existe H, el predicado de fe queda DEFINIDO por el histórico: ∀x (EsC(x) ↔ H(x)).
+s_def = Solver(); s_def.add(U1b, *AX.values(), anti_pan, uni, Exists(e, EsC(e) != Hx(e)))
+prueba("Hallazgo de Gemini, confirmado: con unicidad y R, «Creador» y «el individuo histórico H» coinciden en todo modelo (unsat al buscar una diferencia). El resultado de Beth de AF1 («dos copias pueden diferir») deja de valer en la versión vigente: la fe queda implícitamente definida por la historia a través de R",
+       s_def.check() == unsat)
+dato("Lectura: no es circularidad escondida, porque el puente R (Juan 1:14) está declarado como fe (N5); pero sí significa que, con monoteísmo estricto en una lógica de un solo tipo, el marco no puede distinguir personas divinas (Trinidad) ni separar la naturaleza divina del individuo histórico",
+     "para representar la Trinidad hace falta una lógica con varios tipos (personas y naturaleza), pendiente")
+# AL2 · Modelos no deseados que siguen siendo consistentes.
+y_, z_ = Consts("al_y al_z", Ent)
+auto = Solver(); auto.add(U1b, *AX.values(), anti_pan, uni, Not(EsC(y_)), CreaPor(y_, y_))
+cria = Solver(); cria.add(U1b, *AX.values(), anti_pan, uni, Not(EsC(y_)), Not(EsC(z_)), y_ != z_, CreaPor(z_, y_))
+prueba("Hallazgo de Gemini, confirmado: los axiomas permiten que una criatura se cree a sí misma y que una criatura cree a otra (ambos sat)",
+       auto.check() == sat and cria.check() == sat)
+exclusiva = ForAll([c, e], Implies(CreaPor(c, e), EsC(c)))      # «sin él nada de lo que ha sido hecho fue hecho» (Juan 1:3b)
+auto2 = Solver(); auto2.add(U1b, *AX.values(), anti_pan, uni, exclusiva, Not(EsC(y_)), CreaPor(y_, y_))
+cria2 = Solver(); cria2.add(U1b, *AX.values(), anti_pan, uni, exclusiva, Not(EsC(y_)), Not(EsC(z_)), y_ != z_, CreaPor(z_, y_))
+cons_ex = Solver(); cons_ex.add(U1b, *AX.values(), anti_pan, uni, exclusiva)
+prueba("Con el axioma de exclusividad (solo el Creador crea, Juan 1:3b) ambos modelos quedan excluidos y el conjunto sigue siendo consistente",
+       auto2.check() == unsat and cria2.check() == unsat and cons_ex.check() == sat)
+# AL3 · Daniel 9 con verosimilitud del desplazamiento Δt (sustituye la malla de 81 escenarios).
+from red.daniel9_continuo import bf_continuo
+bf_d = {d: bf_continuo(d, n=100_000) for d in (0.0, 3.0, 10.0, 20.0)}
+prueba("Daniel 9 continuo (diseño de Gemini): la prueba PUEDE fallar. Si el mejor desplazamiento observado es grande (10 o 20 años), BF(T_lit:N) < 1 y la lectura literal queda penalizada; si es pequeño, BF > 1",
+       bf_d[0.0] > 1 and bf_d[3.0] > 1 and bf_d[10.0] < 1 and bf_d[20.0] < 1 and bf_d[0.0] > bf_d[3.0] > bf_d[10.0],
+       " · ".join(f"Δt = {d:.0f} años: BF(T_lit:N) = {b:.2f}" for d, b in bf_d.items()))
+prueba("Del literalismo al teísmo general: BF(T:N) = 1 + r·[BF(T_lit:N) − 1]; con Δt = 0 y r = 0,1, BF(T:N) ≈ " + f"{1 + 0.1 * (bf_d[0.0] - 1):.2f}. Ningún r puntual es defendible: se publica la curva",
+       abs((1 + 0.0 * (bf_d[0.0] - 1)) - 1) < 1e-12 and 1 < 1 + 0.1 * (bf_d[0.0] - 1) < bf_d[0.0])
+dato("Priors del modelo continuo (ilustrativos y declarados, no estimaciones): log τ_N ~ N(log 250 años, 0,5²); log σ_T ~ U(log 0,5, log 5); log M_eff ~ U(log 3, log 30); σ_hist ~ U(1; 2,5) años",
+     "el valor de Δt y de M_eff (cuántas lecturas se probaron) debe fijarse ex ante; si la lectura se eligió por exégesis independiente, M_eff = 1")
+```
+
+### Salida real
+
+```
+=== AL. SÉPTIMA REVISIÓN DE GEMINI (RONDA 6): LÓGICA Y DANIEL 9 CONTINUO ===
+✔ Hallazgo de Gemini, confirmado: con unicidad y R, «Creador» y «el individuo histórico H» coinciden en todo modelo (unsat al buscar una diferencia). El resultado de Beth de AF1 («dos copias pueden diferir») deja de valer en la versión vigente: la fe queda implícitamente definida por la historia a través de R 
+• Lectura: no es circularidad escondida, porque el puente R (Juan 1:14) está declarado como fe (N5); pero sí significa que, con monoteísmo estricto en una lógica de un solo tipo, el marco no puede distinguir personas divinas (Trinidad) ni separar la naturaleza divina del individuo histórico — para representar la Trinidad hace falta una lógica con varios tipos (personas y naturaleza), pendiente
+✔ Hallazgo de Gemini, confirmado: los axiomas permiten que una criatura se cree a sí misma y que una criatura cree a otra (ambos sat) 
+✔ Con el axioma de exclusividad (solo el Creador crea, Juan 1:3b) ambos modelos quedan excluidos y el conjunto sigue siendo consistente 
+✔ Daniel 9 continuo (diseño de Gemini): la prueba PUEDE fallar. Si el mejor desplazamiento observado es grande (10 o 20 años), BF(T_lit:N) < 1 y la lectura literal queda penalizada; si es pequeño, BF > 1 — Δt = 0 años: BF(T_lit:N) = 8.71 · Δt = 3 años: BF(T_lit:N) = 3.91 · Δt = 10 años: BF(T_lit:N) = 0.11 · Δt = 20 años: BF(T_lit:N) = 0.00
+✔ Del literalismo al teísmo general: BF(T:N) = 1 + r·[BF(T_lit:N) − 1]; con Δt = 0 y r = 0,1, BF(T:N) ≈ 1.77. Ningún r puntual es defendible: se publica la curva 
+• Priors del modelo continuo (ilustrativos y declarados, no estimaciones): log τ_N ~ N(log 250 años, 0,5²); log σ_T ~ U(log 0,5, log 5); log M_eff ~ U(log 3, log 30); σ_hist ~ U(1; 2,5) años — el valor de Δt y de M_eff (cuántas lecturas se probaron) debe fijarse ex ante; si la lectura se eligió por exégesis independiente, M_eff = 1
+```
+
+---
+
 ## Archivo: `predicciones_registradas.json`
 
 ```json
 {
- "version": 3,
- "fecha_registro": "2026-12-19",
+ "version": 4,
+ "fecha_registro": "2026-12-21",
  "reemplaza": {
-  "version": 2,
-  "sha256": "6b9776c91e9a95f14cb668f34f5a92b1d93889f8f0a0bf62da20afac1c500379",
-  "motivo": "Ronda 4 de ChatGPT y Gemini: PR1 era una retrodicción (AHS-2 publicó en 2024); PR2 y PR3 se separan; PR4 pasa a verificación técnica; PR6 usa una sola fecha y cláusula de variantes; se añade PR7, una predicción sobre el propio método."
+  "version": 3,
+  "sha256": "3f54245b3b02bb87a315c4306a480569296b787440d21b991c943908208b76d8",
+  "motivo": "Ronda 6 (Gemini): PR1 dejaba sin clasificar el caso HR ≥ 1,00 con IC superior ≤ 1,05; PR6 dejaba fuera la fecha exacta de 167 a. C. y no contemplaba manuscritos fragmentarios o de procedencia discutida."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -817,8 +1185,8 @@ dato("Lectura (Gemini): ningún valor puntual de r es defendible; se publica la 
    "clase": "predicción",
    "area": "salud (N2)",
    "prediccion": "En la primera publicación revisada por pares de AHS-2 que use un seguimiento de mortalidad posterior a 2015 (aún no publicado a la fecha de registro), con modelo de Cox definido en el propio artículo, el HR de mortalidad por todas las causas de los vegetarianos combinados frente a los no vegetarianos, estimado a los 65 años, será < 1,00 con límite superior del IC 95 % ≤ 1,05.",
-   "falla_si": "HR ≥ 1,00 con límite superior del IC 95 % > 1,05.",
-   "inconcluso_si": "HR < 1,00 pero límite superior > 1,05, o el artículo no da una estimación a los 65 años.",
+   "falla_si": "HR ≥ 1,00, cualquiera que sea el intervalo de confianza.",
+   "inconcluso_si": "HR < 1,00 pero límite superior del IC 95 % > 1,05, o el artículo no da una estimación a los 65 años.",
    "naturalista_firmaria": true,
    "nota": "Es una asociación epidemiológica; no evalúa ninguna intervención divina. Los resultados publicados hasta 2015 (Abris y otros, 2024) no cuentan."
   },
@@ -881,9 +1249,9 @@ dato("Lectura (Gemini): ningún valor puntual de r es defendible; se publica la 
    "id": "PR6",
    "clase": "predicción",
    "area": "texto de Daniel (N3)",
-   "prediccion": "Hipótesis textual: antes de 167 a. C. circulaba una forma de Daniel 9:24-27 que contenía sustancialmente las setenta semanas, la división 7 + 62 + 1, el Mesías Príncipe (māšîaḥ nāgîd) y su eliminación (yikkārēt). Cuenta como apoyo un testimonio manuscrito autenticado, con procedencia verificable, cuyo límite cronológico más reciente sea anterior a 167 a. C. y que conserve material suficiente para comprobar esos elementos.",
-   "falla_si": "se establece, con evidencia manuscrita y análisis crítico independiente, que esa forma textual se incorporó después de 167 a. C. Una variante aislada, una diferencia de traducción (TM, griego antiguo, Teodoción) o una omisión en un fragmento incompleto no cuentan como falsación.",
-   "inconcluso_si": "no aparece ningún testimonio anterior a 167 a. C. (el estado actual).",
+   "prediccion": "Hipótesis textual: antes de 167 a. C. circulaba una forma de Daniel 9:24-27 que contenía sustancialmente las setenta semanas, la división 7 + 62 + 1, el Mesías Príncipe (māšîaḥ nāgîd) y su eliminación (yikkārēt). Cuenta como apoyo un testimonio manuscrito autenticado, con procedencia verificable, cuyo límite cronológico más reciente sea estrictamente anterior a 167 a. C. (el año 167 a. C. ya cuenta como «no anterior») y que conserve material suficiente para comprobar esos elementos.",
+   "falla_si": "se establece, con evidencia manuscrita y análisis crítico independiente, que esa forma textual se incorporó en 167 a. C. o después Una variante aislada, una diferencia de traducción (TM, griego antiguo, Teodoción) o una omisión en un fragmento incompleto no cuentan como falsación.",
+   "inconcluso_si": "no aparece ningún testimonio estrictamente anterior a 167 a. C. (el estado actual), o el que aparece es demasiado fragmentario para comprobar los elementos, o su procedencia o datación están en disputa entre especialistas.",
    "naturalista_firmaria": false,
    "nota": "Aunque se confirmara, mostraría que el texto es anterior a 167 a. C., no que se refiera a Jesús."
   },

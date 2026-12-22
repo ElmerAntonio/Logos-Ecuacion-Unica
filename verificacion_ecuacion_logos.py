@@ -1197,7 +1197,7 @@ U1b = Exists(e, Hx(e))
 s_n = Solver(); s_n.add(U1b, *AX.values())
 prueba("La formalización corregida es consistente (sat) con la historia N3", s_n.check() == sat)
 s_n2 = Solver(); s_n2.add(U1b, *AX.values(), Exists(e, And(EsC(e), Exists(c, CreaPor(c, e)))))
-prueba("Con la guarda, el Creador ya no puede ser criatura (unsat): queda corregida la herejía accidental", s_n2.check() == unsat)
+prueba("El Creador ya no puede ser criatura (unsat). Atribución corregida (Gemini, ronda 6): lo excluye el axioma «nada crea al Creador», no la guarda de Juan 1:3; la guarda solo evita que ambos choquen", s_n2.check() == unsat)
 s_c = Solver(); s_c.set(unsat_core=True)
 for k_, v_ in AX.items(): s_c.assert_and_track(v_, k_)
 s_c.assert_and_track(U1b, "historia N3")
@@ -1265,8 +1265,8 @@ dato("Límite del análisis (Λ, Q): es un modelo de juguete (σ(M) tabulado, Pr
 pr_ = os.path.join(os.path.dirname(sim), "predicciones_registradas.json")
 if os.path.exists(pr_):
     prd = json.load(open(pr_)); P_ = {p_["id"]: p_ for p_ in prd["predicciones"]}
-    prueba("Registro v3: cada entrada declara su clase (predicción, verificación técnica o retirada), su fecha de corte o de evaluación y qué cuenta como «inconcluso»",
-           prd["version"] == 3 and all({"clase", "falla_si", "inconcluso_si"} <= set(p_) for p_ in prd["predicciones"]))
+    prueba(f"Registro v{prd['version']}: cada entrada declara su clase (predicción, verificación técnica o retirada), su fecha de corte o de evaluación y qué cuenta como «inconcluso»",
+           prd["version"] >= 3 and all({"clase", "falla_si", "inconcluso_si"} <= set(p_) for p_ in prd["predicciones"]))
     prueba("Correcciones aplicadas: PR1 usa HR (Cox estima razones de riesgos instantáneos) y excluye el seguimiento ya publicado hasta 2015; PR2 y PR3 están separadas; PR4 pasó a verificación técnica con zona inconclusa de 10 a 60 minutos; PR6 usa una sola fecha (167 a. C.)",
            "HR" in P_["PR1"]["prediccion"] and "2015" in P_["PR1"]["prediccion"] and {"PR2a", "PR2b", "PR3a", "PR3b"} <= set(P_)
            and P_["PR4"]["clase"] == "verificación técnica" and "164" not in P_["PR6"]["prediccion"] + P_["PR6"]["falla_si"])
@@ -1284,10 +1284,10 @@ def odds(p): return p / (1 - p)
 def prob(o): return o / (1 + o)
 p0 = 1 / 21                                    # media del prior escéptico Beta(1, 20)
 O0 = odds(p0)
-L_fis = 1.0                                    # justificado por AF2: los axiomas de fe no cambian ninguna consecuencia observacional
+L_fis = 1.0                                    # ESTIPULACIÓN de «física compartida» (teorema H1-H5 de AH4), solo para leyes y constantes nomológicas
 L_dan = {"mínimo": min(grid), "mediana": float(np.median(grid)), "máximo": max(grid)}
-prueba("Λ_física = 1 bajo el modelo de «física compartida» (corregido en AH4: es una estipulación con condiciones H1-H3, no una consecuencia de la conservatividad sola)",
-       L_fis == 1.0 and all(expande(n, Hs) for n, Hs in casos))
+dato("Λ_física = 1 es una estipulación del modelo comparado (física compartida, condiciones H1-H5 de AH4), no una prueba: la versión anterior la «comprobaba» con la conservatividad finita de AF2, regresión señalada por Gemini (ronda 6)",
+     "vale solo para leyes y constantes físicas; no para sucesos históricos singulares como la resurrección (T₁)")
 post = {k: prob(O0 * L_fis * v) for k, v in L_dan.items()}
 prueba("Con solo la física y Daniel 9, un escéptico (prior 1/21) termina entre " + f"{post['mínimo']:.1%} y {post['máximo']:.1%}" + ": la evidencia actual no basta para convencerlo, y el estudio lo dice",
        post["máximo"] < 0.5 and abs(post["mínimo"] - p0) < 2e-3, " · ".join(f"Λ {k} = {L_dan[k]:.1f} → {v:.1%}" for k, v in post.items()))
@@ -1309,7 +1309,7 @@ prueba("Error propio confirmado (Gemini): con los axiomas de la ronda 4, «todo 
        pan.check() == sat)
 anti_pan = Exists(e, Not(EsC(e)))
 pan2 = Solver(); pan2.add(U1b, *AX.values(), anti_pan, ForAll([e], EsC(e)))
-prueba("Con la guarda anti-panteísmo (existe algo que no es Creador), el panteísmo queda excluido (unsat)", pan2.check() == unsat)
+dato("La guarda anti-panteísmo excluye el panteísmo por definición (P ∧ ¬P): la prueba anterior era trivial (Gemini, ronda 6) y pasa a ser un dato", f"Z3: {pan2.check()}")
 # Pero la guarda tiene un costo observacional: junto con R obliga a que no todo cumpla H.
 cons_pan = Solver(); cons_pan.add(U1b, *AX.values(), anti_pan, ForAll([e], Hx(e)))
 prueba("Costo declarado (Gemini): la guarda + R implican «no todo ente es el individuo histórico H». Es una consecuencia observacional nueva, así que la base N3 debe incluirla de forma explícita (es trivialmente verdadera: el mundo contiene más que a Jesús)",
@@ -1324,12 +1324,19 @@ prueba("Gemini: añadir el monoteísmo estricto (un solo Creador) junto con R ob
 #   dado un modelo M de la base, sea h el único elemento de H; EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := M.
 #   R se cumple (H = {h}); Juan 1:3: todo x ≠ h es creado por h; nada crea a h; Col 1:16: todo tiene propósito;
 #   anti-panteísmo: existe x ≠ h; unicidad: un solo Creador. Ningún símbolo observacional cambia. ∎
-def expande2(n):
-    h = 0; C_ = {h}; K_ = {(h, j) for j in range(n) if j != h}
-    return (all(any((cc, j) in K_ for cc in C_) for j in range(n) if j not in C_)
-            and all(j not in C_ for (_, j) in K_) and n - len(C_) >= 1 and len(C_) == 1)
-prueba("Conservatividad con la base corregida, por demostración general (vale para toda cardinalidad, finita o infinita) y verificada en modelos de 2 a 50 entes: monoteísmo, anti-panteísmo y Col 1:16 no añaden nada observable más allá de lo declarado en la base",
-       all(expande2(n) for n in range(2, 51)))
+from z3 import Distinct, BoolVal
+def expande_z3(n):
+    # Hallazgo de Gemini (ronda 6): la versión anterior repetía la construcción en Python y pasaba por construcción.
+    # Ahora Z3 recibe un modelo base de n entes con H = {h} y busca CUALQUIER ampliación que cumpla todos los axiomas de fe.
+    ks = Consts(" ".join(f"k{n}_{i}" for i in range(n)), Ent) if n > 1 else [Const(f"k{n}_0", Ent)]
+    s_ = Solver()
+    s_.add(Distinct(*ks) if n > 1 else BoolVal(True), ForAll([e], Or(*[e == k for k in ks])))
+    s_.add(Hx(ks[0]), *[Not(Hx(k)) for k in ks[1:]], *AX.values(), anti_pan, uni)
+    return s_.check()
+res_exp = {n: expande_z3(n) for n in range(1, 7)}
+prueba("Conservatividad sobre la base corregida, comprobada por Z3 (no por construcción): para cada modelo base con H = {h} y 2 a 6 entes existe una ampliación que cumple todos los axiomas de fe; con 1 ente no existe, y por eso la base N3 declara «hay algo más que H»",
+       res_exp[1] == unsat and all(res_exp[n] == sat for n in range(2, 7)), " · ".join(f"n={n}: {r}" for n, r in res_exp.items()))
+dato("Demostración general (cualquier cardinalidad ≥ 2, Gemini la da por correcta): EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := todo", "Z3 la comprueba arriba en modelos finitos, sin construirla a mano")
 # AH4 · Gemini y ChatGPT: la conservatividad NO implica Λ_física = 1.
 L_contra1 = 0.99 / 0.01
 L_contra2 = (10 / 11) / (1 / 2)
@@ -1398,11 +1405,13 @@ z_alpha = (a_rb - a_cs) / np.hypot(s_cs, s_rb)
 prueba("α⁻¹ con cesio y con rubidio no concuerdan: la diferencia (160 × 10⁻⁹) equivale a 5,5σ. Por eso el estudio no cita α⁻¹ con más de 8 decimales sin advertir el desacuerdo, y el cálculo g − 2 se hizo con ambos valores",
        5.3 < z_alpha < 5.7, f"Δ = {(a_rb - a_cs) * 1e9:.0f} × 10⁻⁹; error combinado {np.hypot(s_cs, s_rb) * 1e9:.1f} × 10⁻⁹; {z_alpha:.2f}σ")
 # IN1-B · Distancia a la Gran Nube de Magallanes: d = 1/ϖ (aritmética N1 sobre valores reportados N2).
-med_lmc = {"Gaia DR4": (21.5, 1.0), "TRGB": (20.4, 0.4), "RR Lyrae": (20.7, 0.2)}   # paralajes en microsegundos de arco
+med_lmc = {"Gaia DR4": (21.5, 1.0), "TRGB": (20.4, 0.4), "RR Lyrae": (20.7, 0.2)}   # µas. Gaia: paralaje medida; TRGB y RR Lyrae: candelas estándar, expresadas como paralaje equivalente 1/d
 dist = {k: (1e3 / v, 1e3 / (v + e), 1e3 / (v - e)) for k, (v, e) in med_lmc.items()}   # kpc: central, mínimo, máximo
 solapan = max(d_[1] for d_ in dist.values()) <= min(d_[2] for d_ in dist.values())
-prueba("Gran Nube de Magallanes: las tres distancias (Gaia DR4, TRGB y RR Lyrae) se solapan dentro de 1σ",
-       solapan and abs(dist["Gaia DR4"][0] - 46.5) < 0.1,
+z_lmc = {k: (med_lmc["Gaia DR4"][0] - v) / np.hypot(med_lmc["Gaia DR4"][1], e) for k, (v, e) in med_lmc.items() if k != "Gaia DR4"}
+prueba("Gran Nube de Magallanes: la paralaje de Gaia DR4 difiere de las paralajes equivalentes de TRGB (1,0σ) y RR Lyrae (0,8σ). Corregido (Gemini, ronda 6): el solapamiento de intervalos invertidos no es un contraste conjunto; se informa la diferencia en σ, sin modelar aún sesgo de Lutz-Kelker ni covarianzas",
+       all(abs(z_) < 2 for z_ in z_lmc.values()) and abs(dist["Gaia DR4"][0] - 46.5) < 0.1 and abs(z_lmc["TRGB"] - 1.02) < 0.01,
+       " · ".join(f"Gaia − {k}: {z_:.2f}σ" for k, z_ in z_lmc.items()) + " · " +
        " · ".join(f"{k}: {c:.1f} kpc ({lo:.1f}-{hi:.1f})" for k, (c, lo, hi) in dist.items()))
 dato("Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje (≈ −46 µas) es mayor que la propia paralaje de la LMC (21,5 µas), así que el acuerdo depende de la corrección de ese desfase",
      "valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente")
@@ -1466,6 +1475,68 @@ prueba("Con la mezcla q = r + (1 − r)·p, la tesis nunca predice peor que el a
        f"p̄ = {p_bar:.3f}; BF(0) = 1; BF(0,25) = {BF_r(0.25):.2f}; BF(0,5) = {BF_r(0.5):.2f}; BF(1) = {BF_r(1):.2f}")
 dato("Lectura (Gemini): ningún valor puntual de r es defendible; se publica la curva BF(r). Un r cercano a 1 solo vale para una sub-hipótesis de literalismo cronológico (T_lit), no para el teísmo general T",
      "pendiente: los 81 escenarios cambian el evento (ventanas de 5, 8 y 10 años); lo correcto es modelar el desplazamiento observado Δt, no promediar eventos distintos, y los pesos iguales sobre una malla elegida a mano no son un prior neutro")
+
+print("\n=== AK. RED ESTRUCTURADA: MECÁNICA N1 ===")
+from red.red_estructurada import (latentes as _lat_ak, prob_c as _pc_ak,
+    prob_observacion as _po_ak, resumen as _res_ak, opciones as _op_ak,
+    claves as _cl_ak, HIPOTESIS as _hs_ak)
+import itertools as _it_ak
+
+_medio_ak = lambda k: 0.5
+_opciones_ak = _op_ak()
+_latentes_ak = list(_lat_ak(_medio_ak, _hs_ak[0], _opciones_ak))
+prueba("N1 · AK: 48 estados latentes, con masa total uno (parámetros sintéticos)",
+       len(_latentes_ak) == 48 and abs(sum(w for _, w in _latentes_ak)-1) < 1e-12)
+_masa_ak = sum(_po_ak(_medio_ak, _hs_ak[0], _opciones_ak, a, b, c, d)
+               for a, b, c, d in _it_ak.product(range(2), range(2), range(3), range(2)))
+prueba("N1 · AK: las 24 observaciones posibles suman uno", abs(_masa_ak-1) < 1e-12)
+prueba("N1 · AK: la parametrización garantiza P(C|vacía) ≥ P(C|ocupada)",
+       _pc_ak(_medio_ak, _hs_ak[0], "vacia") >= _pc_ak(_medio_ak, _hs_ak[0], "ocupada"))
+def _sintetico_ak(k):
+    # Solo ensayo matemático: E1 y E2 comparten F_P y S_P como causas.
+    partes = k.split("|")
+    if partes[0] == "E1":
+        return 0.1 + 0.4*int(partes[2]) + 0.4*int(partes[3])
+    if partes[0] == "E2":
+        return 0.1 + 0.4*int(partes[1]) + 0.4*int(partes[2])
+    return 0.5
+_r_ak = _res_ak(_sintetico_ak, _hs_ak[0], _opciones_ak)
+prueba("N1 · AK: F_P y S_P compartidos pueden producir dependencia de E1 y E2",
+       abs(_r_ak["conjunto12"] - _r_ak["marginales"][0]*_r_ak["marginales"][1]) > 1e-12,
+       "Ejemplo sintético, sin interpretación histórica.")
+prueba("N1 · AK: los tres enlaces opcionales incorporan parámetros propios",
+       all(len(set(_cl_ak(_op_ak(**{k: True}))) - set(_cl_ak(_opciones_ak))) > 0
+           for k in ("fb_e1", "h_sp", "h_e4")))
+
+print("\n=== AL. SÉPTIMA REVISIÓN DE GEMINI (RONDA 6): LÓGICA Y DANIEL 9 CONTINUO ===")
+# AL1 · Gemini: con unicidad + R + existe H, el predicado de fe queda DEFINIDO por el histórico: ∀x (EsC(x) ↔ H(x)).
+s_def = Solver(); s_def.add(U1b, *AX.values(), anti_pan, uni, Exists(e, EsC(e) != Hx(e)))
+prueba("Hallazgo de Gemini, confirmado: con unicidad y R, «Creador» y «el individuo histórico H» coinciden en todo modelo (unsat al buscar una diferencia). El resultado de Beth de AF1 («dos copias pueden diferir») deja de valer en la versión vigente: la fe queda implícitamente definida por la historia a través de R",
+       s_def.check() == unsat)
+dato("Lectura: no es circularidad escondida, porque el puente R (Juan 1:14) está declarado como fe (N5); pero sí significa que, con monoteísmo estricto en una lógica de un solo tipo, el marco no puede distinguir personas divinas (Trinidad) ni separar la naturaleza divina del individuo histórico",
+     "para representar la Trinidad hace falta una lógica con varios tipos (personas y naturaleza), pendiente")
+# AL2 · Modelos no deseados que siguen siendo consistentes.
+y_, z_ = Consts("al_y al_z", Ent)
+auto = Solver(); auto.add(U1b, *AX.values(), anti_pan, uni, Not(EsC(y_)), CreaPor(y_, y_))
+cria = Solver(); cria.add(U1b, *AX.values(), anti_pan, uni, Not(EsC(y_)), Not(EsC(z_)), y_ != z_, CreaPor(z_, y_))
+prueba("Hallazgo de Gemini, confirmado: los axiomas permiten que una criatura se cree a sí misma y que una criatura cree a otra (ambos sat)",
+       auto.check() == sat and cria.check() == sat)
+exclusiva = ForAll([c, e], Implies(CreaPor(c, e), EsC(c)))      # «sin él nada de lo que ha sido hecho fue hecho» (Juan 1:3b)
+auto2 = Solver(); auto2.add(U1b, *AX.values(), anti_pan, uni, exclusiva, Not(EsC(y_)), CreaPor(y_, y_))
+cria2 = Solver(); cria2.add(U1b, *AX.values(), anti_pan, uni, exclusiva, Not(EsC(y_)), Not(EsC(z_)), y_ != z_, CreaPor(z_, y_))
+cons_ex = Solver(); cons_ex.add(U1b, *AX.values(), anti_pan, uni, exclusiva)
+prueba("Con el axioma de exclusividad (solo el Creador crea, Juan 1:3b) ambos modelos quedan excluidos y el conjunto sigue siendo consistente",
+       auto2.check() == unsat and cria2.check() == unsat and cons_ex.check() == sat)
+# AL3 · Daniel 9 con verosimilitud del desplazamiento Δt (sustituye la malla de 81 escenarios).
+from red.daniel9_continuo import bf_continuo
+bf_d = {d: bf_continuo(d, n=100_000) for d in (0.0, 3.0, 10.0, 20.0)}
+prueba("Daniel 9 continuo (diseño de Gemini): la prueba PUEDE fallar. Si el mejor desplazamiento observado es grande (10 o 20 años), BF(T_lit:N) < 1 y la lectura literal queda penalizada; si es pequeño, BF > 1",
+       bf_d[0.0] > 1 and bf_d[3.0] > 1 and bf_d[10.0] < 1 and bf_d[20.0] < 1 and bf_d[0.0] > bf_d[3.0] > bf_d[10.0],
+       " · ".join(f"Δt = {d:.0f} años: BF(T_lit:N) = {b:.2f}" for d, b in bf_d.items()))
+prueba("Del literalismo al teísmo general: BF(T:N) = 1 + r·[BF(T_lit:N) − 1]; con Δt = 0 y r = 0,1, BF(T:N) ≈ " + f"{1 + 0.1 * (bf_d[0.0] - 1):.2f}. Ningún r puntual es defendible: se publica la curva",
+       abs((1 + 0.0 * (bf_d[0.0] - 1)) - 1) < 1e-12 and 1 < 1 + 0.1 * (bf_d[0.0] - 1) < bf_d[0.0])
+dato("Priors del modelo continuo (ilustrativos y declarados, no estimaciones): log τ_N ~ N(log 250 años, 0,5²); log σ_T ~ U(log 0,5, log 5); log M_eff ~ U(log 3, log 30); σ_hist ~ U(1; 2,5) años",
+     "el valor de Δt y de M_eff (cuántas lecturas se probaron) debe fijarse ex ante; si la lectura se eligió por exégesis independiente, M_eff = 1")
 
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)

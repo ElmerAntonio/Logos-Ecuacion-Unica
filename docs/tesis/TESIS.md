@@ -34,15 +34,17 @@ Notación simbólica de fe: «todo lo que la física describe (Ĥ) ocurre dentro
 
   O(H:N | E₁…E_k) = O₀(H:N) · Π_i  P(E_i | H, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1})
 
-La forma por niveles O₀ · Λ_física · Λ_historia · Λ_hermenéutica es solo una abreviatura, válida si los bloques son condicionalmente independientes.
+Aquí H es una hipótesis concreta (T₁, T₂ o T₃) y N una rival concreta (N₁…N₅); si N es la unión de rivales, cada término es una mezcla con pesos previos que se actualizan en cada paso. Caso base: i = 1 sin condicionamiento; se exige P(E_i | N, …) > 0.
+
+La forma por niveles O₀ · Λ_física · Λ_historia · Λ_hermenéutica es solo una abreviatura, válida si los bloques son condicionalmente independientes **dado H y dado N**. La hermenéutica no es un bloque de datos: es un parámetro interpretativo φ que se **marginaliza** sobre el mismo texto: Λ_texto = ∫ P(E_texto | H, …, φ) dπ_H(φ) / ∫ P(E_texto | N, …, φ) dπ_N(φ). La Parte A, además de no hacer predicciones, hereda la estructura de la mecánica cuántica estándar (tiempo externo T, evolución unitaria) solo como metáfora.
 
 | Término | Estado tras la ronda 5 | Prueba |
 |---|---|---|
-| O₀ (prior de la cosmovisión) | **No se fija**: se publica la curva. Λ necesario para 50 %: 999 con prior 1/1000, 99 con 1/100, 19 con 1/20, 1 con 1/2 | AH7 |
-| Λ_física | **= 1 solo bajo «física compartida»**: misma verosimilitud y mismo prior sobre los parámetros físicos (teorema H1-H5). Es una estipulación, no un descubrimiento. Costo: T queda sin efectos físicos diferenciales y el ajuste fino no puede usarse a la vez como evidencia | AH4 |
-| Daniel 9 | Factor integrado sobre 81 escenarios ≈ **2,0**; ≈ **1,0** si P(cumplimiento exacto | T) = 0,5. Evidencia débil o nula según ese supuesto | AH5 |
-| Dependencias | Se retira la fórmula de Kish; se usará una red bayesiana explícita (en una red con causa común, el producto ingenuo 5,8 frente al exacto 2,9) | AH6 |
-| Lógica de fe | Guarda anti-panteísmo y monoteísmo añadidos; sus costos observacionales («no todo es H», «H es una sola persona») se declaran en la base N3; conservatividad demostrada en general | AH1-AH3 |
+| O₀ (prior de la cosmovisión) | **No se fija**: se publica la curva. Ojo a la notación: p₀ es probabilidad y O₀ = p₀/(1 − p₀) son *odds*. Λ necesario para 50 % = 1/O₀: 999 con p₀ = 1/1000, 99 con 1/100, 19 con 1/20, 1 con 1/2 (con p₀ = 1/21, O₀ = 1/20 y Λ = 20) | AH7 |
+| Λ_física | **= 1 solo bajo «física compartida»** (teorema H1-H5): misma verosimilitud y mismo prior sobre los parámetros físicos. Es una estipulación, no un descubrimiento, y vale solo para **leyes y constantes nomológicas**: no excluye sucesos históricos singulares como la resurrección (T₁), que se evalúan en el bloque histórico. Costo: el ajuste fino no puede usarse a la vez como evidencia | AH4 |
+| Daniel 9 | Malla de 81 escenarios con mezcla coherente: BF(r) = 1 + r(1/p̄ − 1), **≈ 1,49** con r = 0,5 (AJ). Modelo continuo del desplazamiento Δt (AL3), que sí puede dar BF < 1: BF(T_lit:N) ≈ 8,7 si Δt = 0 años, ≈ 0,1 si Δt = 10 años; BF(T:N) = 1 + r·[BF(T_lit:N) − 1] | AJ, AL3 |
+| Dependencias | Se retira la fórmula de Kish. Red bayesiana explícita (AI, AK): la dependencia puede subir o bajar el factor respecto al producto ingenuo (5,8 frente a 2,9 en AH6; 0,625 frente a 1,0 en AI) | AH6, AI, AK |
+| Lógica de fe | Guarda anti-panteísmo, monoteísmo y exclusividad (solo el Creador crea) añadidos; costos declarados en la base N3 («no todo es H», «H es una sola persona»); conservatividad comprobada por Z3. Limitaciones halladas: con unicidad, «Creador» = H en todo modelo (AL1), y los axiomas permiten un Creador sin propósito (AI); la Trinidad requiere una lógica con varios tipos | AH, AI, AL |
 
 **Resultado honesto:** con lo cuantificado hoy, la evidencia histórica medida (Daniel 9) apenas mueve a un escéptico.
 Lo que el marco aporta no es una prueba de la fe, sino un mapa exacto de qué falta: Λ para T₁ (resurrección), con una red
@@ -60,7 +62,7 @@ de dependencias y estimaciones de especialistas humanos.
 
 ## 5. Resultados (resumen)
 
-- 215 de 215 pruebas calculadas correctas; 70 datos citados.
+- 233 de 233 pruebas calculadas correctas; 79 datos citados (ronda 6).
 - La física medida (constantes, cosmología, QED, simulaciones) se reproduce, pero **no distingue** entre T y N.
 - La historia de Jesús (N3) es sólida en sus hechos mínimos; el paso a «Jesús es el Logos» es un axioma de fe (R, Juan 1:14), y Z3 muestra que es el **único** puente y que está declarado.
 - Daniel 9: factor de Bayes integrado ≈ 2 (débil), ≈ 1 si no se supone cumplimiento exacto bajo T; la datación está en disputa (ver EVIDENCIA.md).

@@ -1,0 +1,933 @@
+{
+  "nota": "Coordenadas libres en [0,1], sin estimaciones históricas.",
+  "parametros": {
+    "C_brecha_vacia|N1_psicologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_brecha_vacia|N2_sociologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_brecha_vacia|N3_historico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_brecha_vacia|T1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_ocupada|N1_psicologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_ocupada|N2_sociologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_ocupada|N3_historico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_ocupada|T1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_sin_tumba|N1_psicologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_sin_tumba|N2_sociologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_sin_tumba|N3_historico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "C_sin_tumba|T1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "D3_contaminado|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "D3_contaminado|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|0|0|ocupada": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|0|0|sin_tumba": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|0|0|vacia": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|0|1|ocupada": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|0|1|sin_tumba": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|0|1|vacia": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|1|0|ocupada": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|1|0|sin_tumba": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|1|0|vacia": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|1|1|ocupada": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|1|1|sin_tumba": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|0|1|1|vacia": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|0|0|ocupada": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|0|0|sin_tumba": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|0|0|vacia": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|0|1|ocupada": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|0|1|sin_tumba": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|0|1|vacia": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|1|0|ocupada": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|1|0|sin_tumba": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|1|0|vacia": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|1|1|ocupada": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|1|1|sin_tumba": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E1|1|1|1|vacia": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E2|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E2|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E2|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E2|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|ocupada|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|ocupada|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|ocupada|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|ocupada|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|sin_tumba|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|sin_tumba|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|sin_tumba|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|sin_tumba|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|vacia|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|vacia|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|vacia|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_debil_resto|vacia|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|ocupada|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|ocupada|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|ocupada|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|ocupada|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|sin_tumba|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|sin_tumba|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|sin_tumba|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|sin_tumba|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|vacia|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|vacia|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|vacia|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E3_fuerte|vacia|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N1_psicologico|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N1_psicologico|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N1_psicologico|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N1_psicologico|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N2_sociologico|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N2_sociologico|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N2_sociologico|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N2_sociologico|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N3_historico|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N3_historico|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N3_historico|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|N3_historico|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|T1|0|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|T1|0|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|T1|1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "E4_extra|T1|1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FB_ocupada_resto|N1_psicologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FB_ocupada_resto|N2_sociologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FB_ocupada_resto|N3_historico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FB_ocupada_resto|T1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FB_vacia|N1_psicologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FB_vacia|N2_sociologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FB_vacia|N3_historico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FB_vacia|T1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FP|N1_psicologico|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FP|N1_psicologico|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FP|N2_sociologico|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FP|N2_sociologico|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FP|N3_historico|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FP|N3_historico|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FP|T1|0": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "FP|T1|1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "M_soc": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "SP_fiel": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "SP_fiel|N1_psicologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "SP_fiel|N2_sociologico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "SP_fiel|N3_historico": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    },
+    "SP_fiel|T1": {
+      "rango": [
+        0,
+        1
+      ],
+      "fuente": "",
+      "estado": "pendiente de especialistas"
+    }
+  }
+}

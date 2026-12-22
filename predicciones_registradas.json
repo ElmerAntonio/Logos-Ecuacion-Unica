@@ -1,10 +1,10 @@
 {
- "version": 3,
- "fecha_registro": "2026-12-19",
+ "version": 4,
+ "fecha_registro": "2026-12-21",
  "reemplaza": {
-  "version": 2,
-  "sha256": "6b9776c91e9a95f14cb668f34f5a92b1d93889f8f0a0bf62da20afac1c500379",
-  "motivo": "Ronda 4 de ChatGPT y Gemini: PR1 era una retrodicción (AHS-2 publicó en 2024); PR2 y PR3 se separan; PR4 pasa a verificación técnica; PR6 usa una sola fecha y cláusula de variantes; se añade PR7, una predicción sobre el propio método."
+  "version": 3,
+  "sha256": "3f54245b3b02bb87a315c4306a480569296b787440d21b991c943908208b76d8",
+  "motivo": "Ronda 6 (Gemini): PR1 dejaba sin clasificar el caso HR ≥ 1,00 con IC superior ≤ 1,05; PR6 dejaba fuera la fecha exacta de 167 a. C. y no contemplaba manuscritos fragmentarios o de procedencia discutida."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -14,8 +14,8 @@
    "clase": "predicción",
    "area": "salud (N2)",
    "prediccion": "En la primera publicación revisada por pares de AHS-2 que use un seguimiento de mortalidad posterior a 2015 (aún no publicado a la fecha de registro), con modelo de Cox definido en el propio artículo, el HR de mortalidad por todas las causas de los vegetarianos combinados frente a los no vegetarianos, estimado a los 65 años, será < 1,00 con límite superior del IC 95 % ≤ 1,05.",
-   "falla_si": "HR ≥ 1,00 con límite superior del IC 95 % > 1,05.",
-   "inconcluso_si": "HR < 1,00 pero límite superior > 1,05, o el artículo no da una estimación a los 65 años.",
+   "falla_si": "HR ≥ 1,00, cualquiera que sea el intervalo de confianza.",
+   "inconcluso_si": "HR < 1,00 pero límite superior del IC 95 % > 1,05, o el artículo no da una estimación a los 65 años.",
    "naturalista_firmaria": true,
    "nota": "Es una asociación epidemiológica; no evalúa ninguna intervención divina. Los resultados publicados hasta 2015 (Abris y otros, 2024) no cuentan."
   },
@@ -78,9 +78,9 @@
    "id": "PR6",
    "clase": "predicción",
    "area": "texto de Daniel (N3)",
-   "prediccion": "Hipótesis textual: antes de 167 a. C. circulaba una forma de Daniel 9:24-27 que contenía sustancialmente las setenta semanas, la división 7 + 62 + 1, el Mesías Príncipe (māšîaḥ nāgîd) y su eliminación (yikkārēt). Cuenta como apoyo un testimonio manuscrito autenticado, con procedencia verificable, cuyo límite cronológico más reciente sea anterior a 167 a. C. y que conserve material suficiente para comprobar esos elementos.",
-   "falla_si": "se establece, con evidencia manuscrita y análisis crítico independiente, que esa forma textual se incorporó después de 167 a. C. Una variante aislada, una diferencia de traducción (TM, griego antiguo, Teodoción) o una omisión en un fragmento incompleto no cuentan como falsación.",
-   "inconcluso_si": "no aparece ningún testimonio anterior a 167 a. C. (el estado actual).",
+   "prediccion": "Hipótesis textual: antes de 167 a. C. circulaba una forma de Daniel 9:24-27 que contenía sustancialmente las setenta semanas, la división 7 + 62 + 1, el Mesías Príncipe (māšîaḥ nāgîd) y su eliminación (yikkārēt). Cuenta como apoyo un testimonio manuscrito autenticado, con procedencia verificable, cuyo límite cronológico más reciente sea estrictamente anterior a 167 a. C. (el año 167 a. C. ya cuenta como «no anterior») y que conserve material suficiente para comprobar esos elementos.",
+   "falla_si": "se establece, con evidencia manuscrita y análisis crítico independiente, que esa forma textual se incorporó en 167 a. C. o después Una variante aislada, una diferencia de traducción (TM, griego antiguo, Teodoción) o una omisión en un fragmento incompleto no cuentan como falsación.",
+   "inconcluso_si": "no aparece ningún testimonio estrictamente anterior a 167 a. C. (el estado actual), o el que aparece es demasiado fragmentario para comprobar los elementos, o su procedencia o datación están en disputa entre especialistas.",
    "naturalista_firmaria": false,
    "nota": "Aunque se confirmara, mostraría que el texto es anterior a 167 a. C., no que se refiera a Jesús."
   },

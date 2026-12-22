@@ -10,14 +10,14 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 | | Autores y estudios |
 |---|---|
 | **A favor** | BARNES, L. A. The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 2012, 29(4), 529-564. doi:10.1071/AS12015. · COLLINS, R. «The teleological argument», en *The Blackwell Companion to Natural Theology*, 2009. · REES, M. *Just Six Numbers*, 1999. · LEWIS, G. F.; BARNES, L. A.; GOFF, P. Cosmological fine-tuning: the view from 2025. *Religious Studies*, publicado en línea el 8-10-2025 (Cambridge University Press, acceso abierto). · FUMAGALLI, R. *Journal for General Philosophy of Science*, 2026 † (el ajuste fino exige explicación). |
-| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2018. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · NABER. *Erkenntnis*, 2026 † (no localizado en la verificación del 21-12-2026; la objeción de «este universo» falla; reabre el multiverso como rival del diseño). · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5). · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110 (problema de normalización). |
+| **En contra o matizado** | STENGER, V. J. *The Fallacy of Fine-Tuning*, 2011. · ADAMS, F. C. The degree of fine-tuning in our universe — and others. *Physics Reports*, 2019, 807 (matizado: muestra que la habitabilidad se mantiene bajo variaciones amplias; no es un simple refutador). · SOBER, E. *The Design Argument*. Cambridge University Press (Elements in the Philosophy of Religion), 2018. · WHITE, R. Fine-tuning and multiple universes. *Noûs*, 2000, 34(2), 260-276. · CARROLL, S. M. Why (almost all) cosmologists are atheists. *Faith and Philosophy*, 2005, 22(5), 622-635 †. · McGREW, T.; McGREW, L.; VESTRUP, E. Probabilities and the fine-tuning argument: a sceptical view. *Mind*, 2001, 110(440), 1027-1038 (problema de normalización). |
 | **Respuesta del marco** | Se acepta el problema de la medida: en (Λ, Q) el resultado es el cociente de los truncamientos elegidos. Y si Λ_física = 1 (física compartida), el ajuste fino **no** puede contarse como evidencia física a favor de T: queda como cuestión filosófica (N4). Además se escribe como condicional, «si Λ es constante…», porque DESI y otros sondeos aún no lo confirman (informe diario, 19-12-2026). |
 
 ## E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3)
 
 | | Autores y estudios |
 |---|---|
-| **A favor** (consenso amplio) | EHRMAN, B. D. *Did Jesus Exist?* New York: HarperOne, 2012 (agnóstico). · MEIER, J. P. *A Marginal Jew*, vol. 1. New York: Doubleday, 1991. · CASEY, M. *Jesus: Evidence and Argument or Mythicist Myths?* London: T&T Clark, 2014. · Tácito, *Anales* 15.44; Josefo, *Antigüedades* 18.63-64 (con interpolaciones) y 20.200. |
+| **A favor** (consenso amplio) | EHRMAN, B. D. *Did Jesus Exist?* New York: HarperOne, 2012 (agnóstico). · MEIER, J. P. *A Marginal Jew*, vol. 1. New York: Doubleday, 1991. · CASEY, M. *Jesus: Evidence and Argument or Mythicist Myths?* London: T&T Clark, 2014. · Tácito, *Anales* 15.44 (c. 115-117 d. C.; llama «procurador» a Pilato, cuyo título era prefecto según la inscripción de Cesarea). · Josefo, *Antigüedades* 20.200 (autenticidad ampliamente aceptada) y 18.63-64 (*Testimonium Flavianum*, con interpolación cristiana ampliamente aceptada). |
 | **En contra** (minoritario) | CARRIER, R. *On the Historicity of Jesus*, 2014. · PRICE, R. M. *The Christ-Myth Theory and Its Problems*, 2011. |
 | **Respuesta del marco** | N3 sólido. No se traslada a E2b ni a E2c. |
 
@@ -34,15 +34,17 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | |
 |---|---|
-| **Estado** | Afirmación cristológica y metafísica. Ninguna conclusión histórica la prueba; es el axioma R, declarado como fe (Z3: único puente). |
+| **Estado** | Afirmación cristológica y metafísica. Ninguna conclusión histórica la prueba; es el axioma R, declarado como fe (Z3: único puente). Con unicidad, R hace que «Creador» y «el individuo histórico» coincidan en todo modelo (AL1). |
+| **En contra** | EHRMAN, B. D. *How Jesus Became God*. New York: HarperOne, 2014 (la cristología alta como desarrollo posterior). · CASEY, M. *From Jewish Prophet to Gentile God*. Cambridge: James Clarke, 1991 †. |
 
 ## E3. Daniel 9:24-27 se escribió antes de los hechos que describe (N3)
 
 | | Autores y estudios |
 |---|---|
-| **A favor** | SHEA, W. H. *Selected Studies on Prophetic Interpretation*, 1982. · PFANDL, G. *Daniel: The Seer of Babylon*. Hagerstown: Review and Herald, 2004. · Hallazgos de Qumrán: Daniel ya circulaba como Escritura en el siglo II a. C. |
-| **En contra** | COLLINS, J. J. *Daniel: A Commentary on the Book of Daniel* (Hermeneia). Minneapolis: Fortress, 1993: composición macabea (c. 167-164 a. C.), consenso crítico mayoritario. · NEWSOM, C. A.; BREED, B. W. *Daniel: A Commentary* (OTL). Louisville: Westminster John Knox, 2014. · ULRICH, D. R. How early Judaism read Daniel 9:24-27. *Old Testament Essays*, 2014, 27(3), 1062-1083 (las lecturas judías antiguas no fueron uniformes). · Porfirio (siglo III), citado por Jerónimo. |
-| **Respuesta del marco** | Factor integrado ≈ 2,0 (≈ 1,0 si el cumplimiento exacto no es seguro bajo T). Las disputas no son solo la fecha: también el punto de partida, la identidad de los personajes y la división 7 + 62 + 1. PR6 registra qué hallazgo decidiría. |
+| **A favor** | SHEA, W. H. *Selected Studies on Prophetic Interpretation*, 1982. · PFANDL, G. *Daniel: The Seer of Babylon*. Hagerstown: Review and Herald, 2004 (obra confesional adventista, no revisada por pares). · Corregido (Gemini, ronda 6): se retiró Qumrán de esta fila, porque sus fragmentos de Daniel son posteriores a 167 a. C. y compatibles con la datación macabea. |
+| **En contra** | COLLINS, J. J. *Daniel: A Commentary on the Book of Daniel* (Hermeneia). Minneapolis: Fortress, 1993: composición macabea (c. 167-164 a. C.), consenso crítico mayoritario. · NEWSOM, C. A.; BREED, B. W. *Daniel: A Commentary* (OTL). Louisville: Westminster John Knox, 2014. · Porfirio (siglo III), conocido por JERÓNIMO, *Comentario a Daniel* (*In Danielem*), c. 407. |
+| **Matizado** | ULRICH, D. R. How early Judaism read Daniel 9:24-27. *Old Testament Essays*, 2014, 27(3), 1062-1083 † (Dean R. Ulrich, no Eugene Ulrich: describe lecturas antiguas diversas; no defiende por sí mismo la datación macabea). |
+| **Respuesta del marco** | Malla de 81 escenarios: BF(r) = 1 + r(1/p̄ − 1), ≈ 1,49 con r = 0,5 (AJ). Modelo continuo del desplazamiento Δt (AL3): BF(T_lit:N) ≈ 8,7 si Δt = 0 años y < 1 si Δt ≥ 10 años; para el teísmo general BF(T:N) = 1 + r·[BF(T_lit:N) − 1]. Las disputas no son solo la fecha: también el punto de partida, la identidad de los personajes y la división 7 + 62 + 1. PR6 registra qué hallazgo decidiría. |
 
 ## E4. (Adventista, se evalúa aparte) Las 2300 tardes y mañanas terminan en 1844 (N4)
 
@@ -50,7 +52,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 |---|---|
 | **A favor** | Tradición adventista (Miller, Crosier, Edson); HOLBROOK, F. B. (ed.) *Daniel and Revelation Committee Series*, 1986-1992 †. |
 | **En contra** | FORD, D. *Daniel 8:14, the Day of Atonement, and the Investigative Judgment*, 1980. · COTTRELL, R. F. estudios sobre Daniel 8:14 †. · La exégesis histórico-crítica aplica 8:14 a Antíoco IV. |
-| **Respuesta del marco** | El cálculo aritmético (457 a. C. + 2300 = 1844) es N1; el principio día-año y el punto de partida son N4 y se declaran como tales. |
+| **Respuesta del marco** | El cálculo aritmético es N1, pero corregido (Gemini, ronda 6): como no existe el año cero, 457 a. C. es el año astronómico −456 y −456 + 2300 = 1844 (escribir «457 + 2300 = 1844» era un error: daría 1843); el principio día-año y el punto de partida son N4 y se declaran como tales. |
 
 ## E5. (Adventista, se evalúa aparte) Elena G. de White y la ciencia (N3-N4)
 
@@ -66,7 +68,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 |---|---|
 | **A favor** | PLANTINGA, A. *Where the Conflict Really Lies*, 2011. · BARBOUR, I. *Religion and Science*, 1997. · RUSSELL, R. J. *Cosmology from Alpha to Omega*, 2008. |
 | **En contra** | OPPY, G. *Arguing about Gods*, 2006. · DRAPER, P. Pain and pleasure: an evidential problem for theists. *Noûs*, 1989, 23(3). · COYNE, J. A. *Faith versus Fact*, 2015. |
-| **Respuesta del marco** | Λ_física = 1 hace la compatibilidad un resultado formal, pero también concede a Oppy que la física no favorece al teísmo. |
+| **Respuesta del marco** | La compatibilidad lógica la da la conservatividad (H1); Λ_física = 1 es una estipulación probabilística (H1-H5) que concede a Oppy que la física no favorece al teísmo. |
 
 ## E7. Bayes aplicado a la religión (método)
 
@@ -80,7 +82,7 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 
 | | |
 |---|---|
-| **Crítica** | Tradición barthiana (la revelación no es una hipótesis intramundana) y epistemología reformada (PLANTINGA, A. *Warranted Christian Belief*, Oxford University Press, 2000: la creencia en Dios puede ser propiamente básica). |
+| **Crítica** | Tradición barthiana (BARTH, K. *Nein! Antwort an Emil Brunner*. München: Kaiser, 1934; *Church Dogmatics* II/1. Edinburgh: T&T Clark, 1957: la revelación no es una hipótesis intramundana) y epistemología reformada (PLANTINGA, A. *Warranted Christian Belief*, Oxford University Press, 2000: la creencia en Dios puede ser propiamente básica). |
 | **Respuesta del marco** | El marco no deriva la fe del cálculo: la declara (N5) y usa el cálculo solo para no atribuirle a la ciencia lo que no dice. |
 
 ## Cómo se amplía esta matriz
