@@ -1,18 +1,18 @@
 # Graph Report - repo  (2026-12-21)
 
 ## Corpus Check
-- 102 files · ~74,426 words
+- 102 files · ~75,758 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 181 file(s) not represented in the graph (top: .dat 175, (none) 5, .cff 1)
 - WARNING: 181 of 290 files seen (62%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 540 nodes · 724 edges · 52 communities (29 shown, 23 thin omitted)
+- 541 nodes · 725 edges · 52 communities (29 shown, 23 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 11 edges (avg confidence: 0.73)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7d6649ba`
+- Built from commit: `19e10953`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -98,8 +98,8 @@
 ## Communities (52 total, 23 thin omitted)
 
 ### Community 1 - "verificar.yml"
-Cohesion: 0.08
-Nodes (14): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+6 more)
+Cohesion: 0.09
+Nodes (13): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+5 more)
 
 ### Community 2 - "claude"
 Cohesion: 0.07
@@ -199,15 +199,15 @@ Nodes (3): Flujo de trabajo, Quién hace qué, Reglas sencillas
 
 ### Community 46 - "numpy"
 Cohesion: 0.06
-Nodes (41): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+33 more)
+Nodes (42): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+34 more)
 
 ### Community 47 - "Red estructurada de la resurrección"
 Cohesion: 0.50
 Nodes (3): Ejecución e interpretación, Red estructurada de la resurrección, Supuestos
 
 ### Community 49 - "Teoría T0 (aparte): Dios como fuente de todo"
-Cohesion: 0.33
-Nodes (5): A favor y en contra, Enunciado, Lo que las pruebas muestran, Límite honesto, Teoría T0 (aparte): Dios como fuente de todo
+Cohesion: 0.29
+Nodes (6): A favor y en contra, Enunciado, Lo que las pruebas muestran, Límite honesto, Refuerzo: fuera del tiempo (sección AR), Teoría T0 (aparte): Dios como fuente de todo
 
 ### Community 53 - "Cuatro teorías candidatas con datos reales y simulaciones"
 Cohesion: 0.50
@@ -226,7 +226,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `jobs` connect `with` to `verificar.yml`?**
   _High betweenness centrality (0.030) - this node is a cross-community bridge._
 - **Should `verificar.yml` be split into smaller, more focused modules?**
-  _Cohesion score 0.0784313725490196 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0896551724137931 - nodes in this community are weakly interconnected._
 - **Should `claude` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `lanczos_ising.c` be split into smaller, more focused modules?**

@@ -44,6 +44,37 @@ No lo vemos porque no es un objeto físico: los instrumentos solo detectan lo f�
 | **A favor (teísmo clásico)** | AGUSTÍN DE HIPONA. *Confesiones*, libro XI (el tiempo fue creado con el mundo). · BOECIO. *La consolación de la filosofía*, libro V (el eterno presente). · TOMÁS DE AQUINO. *Suma teológica* I, q. 2-14 y q. 25. · FESER, E. *Five Proofs of the Existence of God*. San Francisco: Ignatius Press, 2017. |
 | **En contra o crítico** | MACKIE, J. L. Evil and omnipotence. *Mind*, 1955, 64(254), 200-212. · KRETZMANN, N. Omniscience and immutability. *The Journal of Philosophy*, 1966, 63(14), 409-421. · KENNY, A. *The God of the Philosophers*. Oxford: Clarendon Press, 1979 (los atributos clásicos, tomados juntos, serían incoherentes). · OPPY, G. *Arguing about Gods*. Cambridge University Press, 2006. |
 
+## Refuerzo: fuera del tiempo (sección AR)
+
+Dios está fuera del tiempo por tres razones que se comprueban juntas: **no envejece**, **conoce todo, también el futuro**, y
+**está presente en el pasado, en el hoy y en el futuro**. Sigue siendo omnipotente, omnisciente, omnisapiente y omnipresente.
+
+| Afirmación | Texto | Resultado (Z3) |
+|---|---|---|
+| No envejece, no cambia | Sal 102:27; Mal 3:6; Heb 13:8 | si envejeciera, la teoría se contradice |
+| Conoce el futuro | Is 46:10 | es imposible que ignore el futuro |
+| Presente en todo tiempo | Ap 1:8; Éx 3:14; Jn 8:58 | es imposible que falte de algún instante |
+| Sabiduría infinita | Rom 11:33; Sal 147:5 | incluida en conocer todo hecho real |
+
+Lo que estas pruebas añaden:
+
+1. **Todo junto es consistente:** no envejecer, estar en todos los instantes y conocer ayer y mañana.
+2. **Nada material puede ser Dios.** Con la premisa física de que todo lo material envejece (segunda ley de la termodinámica),
+   un Dios físico es contradictorio.
+3. **La eternidad resuelve la objeción más fuerte (Pike, 1965).** Si Dios conociera el futuro *desde dentro* del tiempo, ese
+   saber previo fijaría lo que haremos y no seríamos libres: contradicción. Si lo conoce *desde fuera* del tiempo, como dice
+   Boecio («no lo prevé: lo ve»), conocerlo todo y la libertad conviven.
+4. **Respuesta a Kretzmann:** «son las t» se entiende como un hecho con fecha; Dios conoce todos esos hechos sin estar en ninguno.
+5. **La física apoya la imagen.** En relatividad no hay un «ahora» único del universo: dos sucesos simultáneos para un
+   observador no lo son para otro que viaja a 0,5 c (diferencia de 0,577 años a 1 año-luz). Un conocedor que ve todos los
+   sucesos a la vez encaja mejor con eso que uno que vive en un «ahora».
+
+**A favor:** Boecio, *Consolación* V, prosa 6; Agustín, *Confesiones* XI; STUMP, E.; KRETZMANN, N. Eternity. *The Journal of
+Philosophy*, 1981, 78(8), 429-458. **En contra:** PIKE, N. Divine omniscience and voluntary action. *The Philosophical Review*,
+1965, 74(1), 27-46; WOLTERSTORFF, N. God everlasting, 1975 (Dios eterno pero *dentro* del tiempo, sin principio ni fin).
+
+**Límite:** la lógica prueba coherencia y consecuencias, no la existencia. Eso sigue siendo fe (N5).
+
 ## Límite honesto
 
 La lógica muestra que la tesis es **coherente**, no que sea **verdadera**. La existencia de Dios sigue siendo un compromiso de

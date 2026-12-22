@@ -21,3 +21,4 @@ El historial de git empieza en el juicio 13; lo anterior se resume aquí.
 | 18 | Cuatro teorías candidatas (AN) con Pantheon+, DESI DR2 y SPARC: L1 mejora Δχ² = −5 (no gana por BIC), L2 en tensión, L3 con prueba decisiva BMV, L4 reproduce Kuramoto. Predicciones v5 (PR8, PR9). 250/250 |
 | 19 | Pruebas para tumbar las teorías (AO): L1 pierde su señal con el CMB; L2 mejora con parámetros de molestia pero falla la universalidad (≈ 4,9σ); L3 refutable por BMV en todo R₀ hasta 0,1 mm; L4 pasa con distribución gaussiana. 259/259 |
 | 20 | Teoría T0 «Dios como fuente de todo», aparte y con lógica Z3 (sección AP); L2 sin enanas: universalidad recuperada, vínculo cósmico refutado (AQ). 268/268 |
+| 21 | T0 reforzada (AR): no envejece, conoce el futuro, presente en todo tiempo; nada material puede ser Dios; la eternidad resuelve la objeción de Pike; respuesta a Kretzmann; relatividad sin «ahora» universal. 276/276 |

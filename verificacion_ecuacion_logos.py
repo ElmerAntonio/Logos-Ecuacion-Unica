@@ -1736,6 +1736,64 @@ prueba("Pero entonces el valor común es a₀ ≈ 1,5 × 10⁻¹⁰ m/s², unas 
        _se["todas_sin_enanas"]["a0"] > 1.3e-10 and _se["L2_chi2_extra_H0_67.4"] > 25,
        f"a₀ = {_se['todas_sin_enanas']['a0']:.2e} · Δχ²(L2): {_se['L2_chi2_extra_H0_67.4']:.0f} y {_se['L2_chi2_extra_H0_73.0']:.0f}")
 
+print("\n=== AR. T0 REFORZADA: ETERNIDAD, PRESCIENCIA Y PRESENCIA EN TODO TIEMPO ===")
+from z3 import DeclareSort as _DS3, Function as _F3, Const as _C3, Consts as _Cs3, BoolSort as _B3, IntSort as _I3, ForAll as _FA3, Exists as _EX3
+Ser, Inst, Hecho = _DS3("Ser_AR"), _DS3("Instante_AR"), _DS3("Hecho_AR")
+D = _F3("Dios_AR", Ser, _B3()); EnT = _F3("EnTiempo_AR", Ser, _B3())
+Edad = _F3("Edad_AR", Ser, Inst, _I3())                        # «envejecer» = una propiedad que cambia de un instante a otro
+Antes = _F3("Antes_AR", Inst, Inst, _B3())
+Ocurre = _F3("Ocurre_AR", Hecho, Inst, _B3()); Conoce = _F3("Conoce_AR", Ser, Hecho, _B3())
+Presente = _F3("Presente_AR", Ser, Inst, _B3()); Real = _F3("Real_AR", Hecho, _B3())
+s_, i_, j_, h_ = _C3("s_", Ser), _C3("i_", Inst), _C3("j_", Inst), _C3("h_", Hecho)
+hoy, manana, ayer = _Cs3("hoy manana ayer", Inst)
+ETERNO = [
+  _EX3([s_], D(s_)),
+  _FA3([s_], Implies(D(s_), Not(EnT(s_)))),                                                   # Sal 90:2
+  _FA3([s_, i_, j_], Implies(D(s_), Edad(s_, i_) == Edad(s_, j_))),                           # no envejece: Sal 102:27; Mal 3:6; Heb 13:8
+  _FA3([s_, i_], Implies(D(s_), Presente(s_, i_))),                                           # «el que es, y que era, y que ha de venir» (Ap 1:8)
+  _FA3([s_, h_], Implies(And(D(s_), Real(h_)), Conoce(s_, h_))),                              # conoce todo hecho real, de cualquier instante
+  _FA3([h_, i_], Implies(Ocurre(h_, i_), Real(h_))),
+  Antes(ayer, hoy), Antes(hoy, manana), _FA3([i_], Not(Antes(i_, i_))),
+]
+futuro = _C3("hecho_de_manana", Hecho); pasado = _C3("hecho_de_ayer", Hecho)
+hechos = [Ocurre(futuro, manana), Ocurre(pasado, ayer)]
+sE = Solver(); sE.add(*ETERNO, *hechos)
+prueba("T0 reforzada es consistente: Dios no envejece, está presente en el pasado, el hoy y el futuro, y conoce lo que ocurrió ayer y lo que ocurrirá mañana (Z3: sat)", sE.check() == sat)
+sE2 = Solver(); sE2.add(*ETERNO, *hechos, _EX3([s_], And(D(s_), Not(Conoce(s_, futuro)))))
+prueba("Consecuencia: es imposible que Dios ignore el futuro (unsat). «Anuncio lo por venir desde el principio» (Is 46:10)", sE2.check() == unsat)
+sE3 = Solver(); sE3.add(*ETERNO, *hechos, _EX3([s_], And(D(s_), Not(Presente(s_, ayer)))))
+prueba("Consecuencia: es imposible que Dios esté ausente de algún instante, pasado o futuro (unsat). Omnipresente también en el tiempo", sE3.check() == unsat)
+# Un ser que envejece no puede ser Dios: lo envejecido cambia de un instante a otro.
+sE4 = Solver(); sE4.add(*ETERNO, _EX3([s_], And(D(s_), Edad(s_, manana) > Edad(s_, hoy))))
+prueba("Si Dios envejeciera, la teoría se contradice (unsat): no envejecer es lo mismo que no estar sometido al paso del tiempo", sE4.check() == unsat)
+# Todo ser físico envejece (segunda ley: la entropía de un sistema aislado no disminuye). Por eso nada físico puede ser Dios.
+Fis3 = _F3("Fisico_AR", Ser, _B3())
+envejece = _FA3([s_], Implies(Fis3(s_), Edad(s_, manana) > Edad(s_, hoy)))
+sE5 = Solver(); sE5.add(*ETERNO, envejece, _EX3([s_], And(D(s_), Fis3(s_))))
+prueba("Con la premisa física «todo lo material envejece» (segunda ley), ningún ser físico puede ser Dios (unsat). Refuerza la separación de T0 respecto de la física", sE5.check() == unsat)
+# Objeción clásica: presciencia contra libertad (Pike 1965). Premisa: «saber ANTES fija el hecho».
+Libre = _F3("Libre_AR", Hecho, _B3()); SabeAntes = _F3("SabeAntes_AR", Ser, Hecho, _B3()); Fijo = _F3("Fijo_AR", Hecho, _B3())
+pike = [_FA3([s_, h_], Implies(SabeAntes(s_, h_), Fijo(h_))), _FA3([h_], Implies(Fijo(h_), Not(Libre(h_)))), Libre(futuro)]
+temporal = _FA3([s_, h_], Implies(And(D(s_), Conoce(s_, h_)), SabeAntes(s_, h_)))          # si Dios conociera «desde dentro» del tiempo
+sE6 = Solver(); sE6.add(*ETERNO, *hechos, *pike, temporal)
+sE7 = Solver(); sE7.add(*ETERNO, *hechos, *pike, _FA3([s_, h_], Implies(D(s_), Not(SabeAntes(s_, h_)))))
+prueba("Presciencia y libertad (Pike 1965): si Dios conociera el futuro DESDE DENTRO del tiempo, el acto libre de mañana sería imposible (unsat); si lo conoce desde fuera del tiempo (Boecio: lo ve, no lo prevé), conocerlo todo y la libertad conviven (sat). La eternidad de T0 resuelve la objeción",
+       sE6.check() == unsat and sE7.check() == sat)
+# Respuesta a Kretzmann: conocer «qué hora es» como hechos fechados, sin estar en el tiempo.
+EsHora = _F3("EsLaHora_AR", Inst, Hecho)
+sE8 = Solver(); sE8.add(*ETERNO, _FA3([i_], Ocurre(EsHora(i_), i_)), _EX3([s_, i_], And(D(s_), Not(Conoce(s_, EsHora(i_))))))
+prueba("Respuesta a Kretzmann: si «son las t» se entiende como un hecho fechado para cada instante t, Dios los conoce todos sin estar en ninguno (lo contrario es unsat)",
+       sE8.check() == unsat)
+# Física: el «ahora» no es universal (relatividad especial). Dos sucesos simultáneos para un observador no lo son para otro.
+_v = 0.5; _g = 1 / math.sqrt(1 - _v**2)
+_tB = _g * (0.0 - _v * 1.0)                       # suceso B: t = 0, x = 1 año-luz; observador a 0,5 c (unidades c = 1)
+prueba("Relatividad: dos sucesos simultáneos a 1 año-luz de distancia dejan de serlo para quien viaja a 0,5 c (diferencia −0,577 años). No hay un «presente» único del universo: un conocedor fuera del tiempo, que ve todos los sucesos a la vez, encaja mejor con la física que uno que vive en un «ahora»",
+       abs(_tB + 0.57735) < 1e-4, f"t'_B = {_tB:.4f} años")
+dato("Textos de la eternidad: Sal 90:2 (desde el siglo y hasta el siglo); Sal 102:27 (tú eres el mismo, tus años no se acabarán); Mal 3:6 (yo no cambio); Heb 13:8; Is 46:10 (anuncio lo por venir desde el principio); Ap 1:8 (el que es, y que era, y que ha de venir); Éx 3:14 (Yo soy); Jn 8:58 (antes que Abraham fuese, yo soy); 2 Pe 3:8; Rom 11:33 (profundidad de la sabiduría)",
+     "N5 la tesis; N1 su consistencia (arriba)")
+dato("Autores: Boecio, Consolación V, pr. 6 (eternidad = posesión total, simultánea y perfecta de una vida sin término); Agustín, Confesiones XI; Stump y Kretzmann, «Eternity», J. Philosophy 78(8), 1981, 429-458 (a favor). En contra: Pike, «Divine omniscience and voluntary action», Philosophical Review 74(1), 1965, 27-46; Wolterstorff, «God everlasting», 1975 (Dios en el tiempo, sin principio ni fin)",
+     "N4")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

@@ -1,18 +1,18 @@
 # Graph Report - repo  (2026-12-21)
 
 ## Corpus Check
-- 100 files · ~72,493 words
+- 102 files · ~74,426 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 181 file(s) not represented in the graph (top: .dat 175, (none) 5, .cff 1)
-- WARNING: 181 of 288 files seen (63%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- WARNING: 181 of 290 files seen (62%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 533 nodes · 718 edges · 52 communities (29 shown, 23 thin omitted)
+- 540 nodes · 724 edges · 52 communities (29 shown, 23 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 11 edges (avg confidence: 0.73)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `38260dc5`
+- Built from commit: `7d6649ba`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -26,7 +26,7 @@
 - Ronda 6b · Red estructurada
 - revision-dependencias.yml
 - with
-- Matriz de evidencia a favor y en contra
+- Tesis: La Ecuación del Logos
 - Matriz de evidencia a favor y en contra
 - La frontera: lo que la física todavía no explica y sus teorías candidatas
 - Tesis: La Ecuación del Logos
@@ -64,7 +64,7 @@
 - numpy
 - Red estructurada de la resurrección
 - ronda-6b-codex.md
-- galaxias.py
+- Teoría T0 (aparte): Dios como fuente de todo
 - Cuatro teorías candidatas con datos reales y simulaciones
 - obtener_datos.sh
 
@@ -77,17 +77,17 @@
 6. `claves()` - 7 edges
 7. `main()` - 7 edges
 8. `with` - 7 edges
-9. `chi2_cmb()` - 6 edges
-10. `chi2_sn()` - 6 edges
+9. `chi2_sn()` - 6 edges
+10. `chi2_cmb()` - 6 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones` --references--> `factor_daniel()`  [INFERRED]
   docs/revision/PAQUETE_REVISION.md → verificacion_ecuacion_logos.py
 - `Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones` --references--> `factor_daniel()`  [INFERRED]
   docs/rondas/ronda-6-gemini.md → verificacion_ecuacion_logos.py
-- `Ez()` --calls--> `rho_de()`  [EXTRACTED]
-  teoria/energia_oscura_cmb.py → teoria/energia_oscura.py
 - `chi2_bao()` --calls--> `chi2_bao()`  [EXTRACTED]
+  teoria/energia_oscura_cmb.py → teoria/energia_oscura.py
+- `f()` --calls--> `chi2_sn()`  [EXTRACTED]
   teoria/energia_oscura_cmb.py → teoria/energia_oscura.py
 - `chi2_bao()` --calls--> `comovil()`  [EXTRACTED]
   teoria/energia_oscura_cmb.py → teoria/energia_oscura.py
@@ -98,8 +98,8 @@
 ## Communities (52 total, 23 thin omitted)
 
 ### Community 1 - "verificar.yml"
-Cohesion: 0.09
-Nodes (13): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+5 more)
+Cohesion: 0.08
+Nodes (14): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+6 more)
 
 ### Community 2 - "claude"
 Cohesion: 0.07
@@ -114,8 +114,8 @@ Cohesion: 0.08
 Nodes (24): permissions, runs-on, steps, strategy, timeout-minutes, jobs, analizar, lenguaje (+16 more)
 
 ### Community 5 - "Tesis: La Ecuación del Logos"
-Cohesion: 0.05
-Nodes (42): 1. Pregunta de investigación, 2. Hipótesis (separadas tras la ronda 5), 3. La ecuación, 4. Método, 5. Resultados (resumen), 6. Evidencia a favor y en contra, 7. Discusión, 8. Limitaciones (+34 more)
+Cohesion: 0.04
+Nodes (44): Alcance, Archivo: `docs/rondas/ronda-6-gemini.md`, Archivo: `docs/rondas/ronda-6b-codex.md`, Archivo: `docs/tesis/E2b_expediente_fuentes.md`, Archivo: `docs/tesis/TESIS.md`, Archivo: `README.md`, Archivo: `red/daniel9_continuo.py`, Archivo: `red/daniel9_parametros.json` (+36 more)
 
 ### Community 6 - "red_estructurada.py"
 Cohesion: 0.09
@@ -123,7 +123,7 @@ Nodes (28): analizar(), clave(), claves(), evaluar(), exponenciar(), latentes(),
 
 ### Community 7 - "Ronda 6b · Red estructurada"
 Cohesion: 0.22
-Nodes (9): Archivo: `predicciones_registradas.json`, Código, Código, Grafo, Ronda 6b · Red estructurada, Salida real, Salida real, Sección AM del verificador (+1 more)
+Nodes (9): Archivo: `predicciones_registradas.json`, Código, Código, Grafo, Ronda 6b · Red estructurada, Salida real, Salida real, Sección AN del verificador (+1 more)
 
 ### Community 8 - "revision-dependencias.yml"
 Cohesion: 0.13
@@ -133,9 +133,9 @@ Nodes (14): jobs, revisar, name, on, permissions, contents, runs-on, steps (+6 m
 Cohesion: 0.13
 Nodes (15): jobs, verificar, name, run, uses, with, runs-on, steps (+7 more)
 
-### Community 10 - "Matriz de evidencia a favor y en contra"
-Cohesion: 0.15
-Nodes (13): Archivo: `docs/tesis/E2b_expediente_fuentes.md`, Cómo se amplía esta matriz, E1. El universo tiene leyes ordenadas y está «ajustado» para la vida (N2 → N4), E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3), E2b. Tumba vacía y apariciones (T₁, N3 → N4), E2c. Jesús es el Logos (T₂, N5), E3. Daniel 9:24-27 se escribió antes de los hechos que describe (N3), E4. (Adventista, se evalúa aparte) Las 2300 tardes y mañanas terminan en 1844 (N4) (+5 more)
+### Community 10 - "Tesis: La Ecuación del Logos"
+Cohesion: 0.18
+Nodes (11): 1. Pregunta de investigación, 2. Hipótesis (separadas tras la ronda 5), 3. La ecuación, 4. Método, 5. Resultados (resumen), 6. Evidencia a favor y en contra, 7. Discusión, 8. Limitaciones (+3 more)
 
 ### Community 11 - "Matriz de evidencia a favor y en contra"
 Cohesion: 0.15
@@ -198,16 +198,16 @@ Cohesion: 0.50
 Nodes (3): Flujo de trabajo, Quién hace qué, Reglas sencillas
 
 ### Community 46 - "numpy"
-Cohesion: 0.08
-Nodes (30): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+22 more)
+Cohesion: 0.06
+Nodes (41): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+33 more)
 
 ### Community 47 - "Red estructurada de la resurrección"
 Cohesion: 0.50
 Nodes (3): Ejecución e interpretación, Red estructurada de la resurrección, Supuestos
 
-### Community 49 - "galaxias.py"
-Cohesion: 0.12
-Nodes (12): cargar(), cargar_crudo(), chi2_nfw(), chi2_rar(), chi2_rar_Y(), a0_de(), chi2_gal(), chi2_tot() (+4 more)
+### Community 49 - "Teoría T0 (aparte): Dios como fuente de todo"
+Cohesion: 0.33
+Nodes (5): A favor y en contra, Enunciado, Lo que las pruebas muestran, Límite honesto, Teoría T0 (aparte): Dios como fuente de todo
 
 ### Community 53 - "Cuatro teorías candidatas con datos reales y simulaciones"
 Cohesion: 0.50
@@ -220,13 +220,13 @@ Nodes (3): Cuatro teorías candidatas con datos reales y simulaciones, Lo que fa
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `factor_daniel()` connect `Tesis: La Ecuación del Logos` to `verificacion_ecuacion_logos.py`?**
-  _High betweenness centrality (0.122) - this node is a cross-community bridge._
+  _High betweenness centrality (0.119) - this node is a cross-community bridge._
 - **Should `verificacion_ecuacion_logos.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.037037037037037035 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.03636363636363636 - nodes in this community are weakly interconnected._
 - **Why does `jobs` connect `with` to `verificar.yml`?**
-  _High betweenness centrality (0.031) - this node is a cross-community bridge._
+  _High betweenness centrality (0.030) - this node is a cross-community bridge._
 - **Should `verificar.yml` be split into smaller, more focused modules?**
-  _Cohesion score 0.09247311827956989 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0784313725490196 - nodes in this community are weakly interconnected._
 - **Should `claude` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `lanczos_ising.c` be split into smaller, more focused modules?**

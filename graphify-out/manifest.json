@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1797900998.812175,
-    "seen": 1797901035.8201063,
-    "ast_hash": "73e1382beca64e1eef205397309eb8a4",
+    "mtime": 1797902038.407962,
+    "seen": 1797902073.5294862,
+    "ast_hash": "164a876ac02f2828f1aec1b871c58f9b",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1797899806.8408434,
-    "seen": 1797899810.0400128,
-    "ast_hash": "037c7daaf40b330ad92708557c1480f1",
+    "mtime": 1797902068.2229471,
+    "seen": 1797902073.5294905,
+    "ast_hash": "60303fab273bcd8f04729ad03099f86a",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797901030.246135,
-    "seen": 1797901035.820124,
-    "ast_hash": "eacb386741b0c9a48c6d622c760c31f8",
+    "mtime": 1797902068.2229471,
+    "seen": 1797902073.529497,
+    "ast_hash": "256070fb0b6d3ab97190bdbcf46072a0",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -648,9 +648,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/T0_DIOS_FUENTE.md": {
-    "mtime": 1797900998.8168252,
-    "seen": 1797901035.8201537,
-    "ast_hash": "85be4b979a6c33448a5edd0cc07d9cce",
+    "mtime": 1797902068.2190068,
+    "seen": 1797902073.5295138,
+    "ast_hash": "073f81f8a15f457a9f213f050478e13a",
     "semantic_hash": ""
   }
 }

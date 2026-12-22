@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1797899766.674411,
-    "seen": 1797899810.0400088,
-    "ast_hash": "67ec57807e9692436c6201487a6203ee",
+    "mtime": 1797900998.812175,
+    "seen": 1797901035.8201063,
+    "ast_hash": "73e1382beca64e1eef205397309eb8a4",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797899806.840661,
-    "seen": 1797899810.0400198,
-    "ast_hash": "5cd05917db1bc684c7e6b4b203d251b6",
+    "mtime": 1797901030.246135,
+    "seen": 1797901035.820124,
+    "ast_hash": "eacb386741b0c9a48c6d622c760c31f8",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -396,9 +396,9 @@
     "semantic_hash": ""
   },
   "docs/revision/PAQUETE_REVISION.md": {
-    "mtime": 1797898910.472556,
-    "seen": 1797899810.0400283,
-    "ast_hash": "62f8b049b365ae5943af4442d16a818c",
+    "mtime": 1797899825.8078456,
+    "seen": 1797901035.8201394,
+    "ast_hash": "2ace3e436b30d5869658661609841846",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-4.md": {
@@ -576,9 +576,9 @@
     "semantic_hash": ""
   },
   "teoria/LEEME.md": {
-    "mtime": 1797899806.8339217,
-    "seen": 1797899810.0400448,
-    "ast_hash": "18089ce2a450605cf5e85bb6c3615af3",
+    "mtime": 1797901030.2261133,
+    "seen": 1797901035.8201697,
+    "ast_hash": "98e64685f7988476010573e8679f16a1",
     "semantic_hash": ""
   },
   "teoria/datos/desi_gaussian_bao_ALL_GCcomb_cov.txt": {
@@ -639,6 +639,18 @@
     "mtime": 1797899631.799295,
     "seen": 1797899810.0400074,
     "ast_hash": "5fc78276889f0a857d54ff7275f0955e",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_galaxias_sin_enanas.json": {
+    "mtime": 1797900970.0641549,
+    "seen": 1797901035.8201,
+    "ast_hash": "e7ea35d551fd2dd8ddf92fe3d7cf4b37",
+    "semantic_hash": ""
+  },
+  "docs/tesis/T0_DIOS_FUENTE.md": {
+    "mtime": 1797900998.8168252,
+    "seen": 1797901035.8201537,
+    "ast_hash": "85be4b979a6c33448a5edd0cc07d9cce",
     "semantic_hash": ""
   }
 }
