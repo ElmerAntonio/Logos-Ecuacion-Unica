@@ -1794,6 +1794,36 @@ dato("Textos de la eternidad: Sal 90:2 (desde el siglo y hasta el siglo); Sal 10
 dato("Autores: Boecio, Consolación V, pr. 6 (eternidad = posesión total, simultánea y perfecta de una vida sin término); Agustín, Confesiones XI; Stump y Kretzmann, «Eternity», J. Philosophy 78(8), 1981, 429-458 (a favor). En contra: Pike, «Divine omniscience and voluntary action», Philosophical Review 74(1), 1965, 27-46; Wolterstorff, «God everlasting», 1975 (Dios en el tiempo, sin principio ni fin)",
      "N4")
 
+print("\n=== AS. REVISIÓN CRÍTICA DE PREMISAS (N1) ===")
+_sin_edad_fisica = Solver(); _sin_edad_fisica.add(*ETERNO, _EX3([s_], And(D(s_), Fis3(s_))))
+prueba("Sin el puente físico-edad, AR admite un Dios físico en su vocabulario local",
+       _sin_edad_fisica.check() == sat)
+_sin_libertad = Solver(); _sin_libertad.add(*ETERNO, *hechos, *pike[:2], temporal, Not(Libre(futuro)))
+prueba("Sin exigir libertad, la presciencia temporal y los puentes admiten un modelo",
+       _sin_libertad.check() == sat)
+_sin_antes = Solver(); _sin_antes.add(*ETERNO, *hechos, *pike, _FA3([s_, h_], Not(SabeAntes(s_, h_))))
+prueba("Sin el puente temporal, conocer y libertad son compatibles en el modelo estipulado",
+       _sin_antes.check() == sat)
+_sin_fuera = [v for k, v in T0.items() if not k.startswith("fuera del tiempo")]
+_temporal = Solver(); _temporal.add(*_sin_fuera, *mundo, _EX([g2], And(Dios_(g2), Tiempo(g2))))
+prueba("Al retirar el axioma de atemporalidad, un Dios temporal no contradice AP",
+       _temporal.check() == sat)
+_plural = Solver(); _plural.add(*(v for k, v in T0.items() if k != "unicidad"), *mundo,
+                                 _EX([x2, y2], And(Dios_(x2), Dios_(y2), x2 != y2)))
+prueba("Al retirar unicidad, dos dioses son compatibles con las otras premisas de AP",
+       _plural.check() == sat)
+_fisico_divino = Solver(); _fisico_divino.add(
+    *(v for k, v in T0.items() if not k.startswith(("fuera del tiempo", "no sujeto a las leyes"))),
+    *mundo, _FA([x2], Dios_(x2) == Fis(x2)))
+prueba("Al retirar los dos axiomas de separación, AP admite identificar lo físico con lo divino",
+       _fisico_divino.check() == sat)
+_cortes = json.load(open(os.path.join(_T, "resultados_cortes_codex.json"), encoding="utf-8"))
+prueba("AQ: cada corte conserva el número de galaxias de sus dos grupos",
+       all(sum(v["n_grupos"]) == v["n"] for v in _cortes.values()))
+prueba("AQ: las diferencias normalizadas coinciden con los ajustes y errores publicados",
+       all(math.isclose(v["sigma"], abs(v["a0"][0]-v["a0"][1]) / math.hypot(*v["error_bootstrap"]))
+           for v in _cortes.values()))
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
