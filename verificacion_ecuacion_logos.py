@@ -1538,6 +1538,45 @@ prueba("Del literalismo al teísmo general: BF(T:N) = 1 + r·[BF(T_lit:N) − 1]
 dato("Priors del modelo continuo (ilustrativos y declarados, no estimaciones): log τ_N ~ N(log 250 años, 0,5²); log σ_T ~ U(log 0,5, log 5); log M_eff ~ U(log 3, log 30); σ_hist ~ U(1; 2,5) años",
      "el valor de Δt y de M_eff (cuántas lecturas se probaron) debe fijarse ex ante; si la lectura se eligió por exégesis independiente, M_eff = 1")
 
+print("\n=== AM. DESPLIEGUE DE LA TEORÍA CENTRAL: FENÓMENOS OBSERVADOS (N1 calculado frente a N2 medido) ===")
+# La ecuación no añade física nueva: aquí se muestra que la parte física (Ĥ_TeoríaCentral = Modelo Estándar + relatividad general)
+# reproduce fenómenos medidos. Cada prueba calcula desde la teoría y compara con la medición publicada.
+G_, c_, Msol, pc_ = 6.67430e-11, 299792458.0, 1.98847e30, 3.0856775814913673e16
+uas = np.pi / 180 / 3600 * 1e-6
+def sombra_uas(M_sol, D_pc):          # diámetro angular de la sombra de un agujero negro de Schwarzschild: 2√27·GM/(c²D)
+    return 2 * np.sqrt(27) * G_ * M_sol * Msol / (c_**2 * D_pc * pc_) / uas
+s_m87 = sombra_uas(6.5e9, 16.8e6)
+prueba("Agujero negro M87*: la relatividad general predice una sombra de ≈ 40 µas para 6,5 mil millones de masas solares a 16,8 Mpc; el Event Horizon Telescope midió un anillo de 42 ± 3 µas (2019)",
+       abs(s_m87 - 42) < 2 * 3 + 2, f"predicho {s_m87:.1f} µas · medido 42 ± 3 µas")
+s_sga = sombra_uas(4.297e6, 8277)
+prueba("Agujero negro Sagitario A*, en el centro de nuestra galaxia: con la masa y la distancia medidas por GRAVITY, la relatividad general predice ≈ 53 µas; el Event Horizon Telescope midió 51,8 ± 2,3 µas (2022)",
+       abs(s_sga - 51.8) < 2 * 2.3 + 1, f"predicho {s_sga:.1f} µas · medido 51,8 ± 2,3 µas")
+eta_s = 1 - np.sqrt(8 / 9); eta_k = 1 - 1 / np.sqrt(3)
+prueba("Cuásares: la relatividad general fija cuánta energía libera la materia al caer en un agujero negro: 5,7 % de su masa (sin giro) hasta 42 % (giro máximo). Por eso un cuásar brilla más que una galaxia entera: la fusión nuclear del Sol libera solo 0,7 %",
+       abs(eta_s - 0.0572) < 1e-3 and abs(eta_k - 0.4226) < 1e-3, f"η = {eta_s:.2%} (Schwarzschild) a {eta_k:.2%} (Kerr máximo); fusión H→He ≈ 0,7 %")
+L_edd = 4 * np.pi * G_ * 1e9 * Msol * c_ * 1.67262192e-27 / 6.6524587e-29
+prueba("Límite de Eddington: un cuásar con un agujero negro de mil millones de masas solares puede brillar hasta ≈ 1,3 × 10⁴⁰ W, unos 33 billones de veces el Sol; es el orden de brillo observado en los cuásares más potentes",
+       abs(L_edd / 1.257e40 - 1) < 0.01, f"L_Edd = {L_edd:.3e} W = {L_edd / 3.828e26:.2e} soles")
+T_H = 1.0545718e-34 * c_**3 / (8 * np.pi * G_ * Msol * 1.380649e-23)
+prueba("Radiación de Hawking (predicción teórica, N1, no observada): un agujero negro de una masa solar tendría 6 × 10⁻⁸ K, mucho más frío que el fondo cósmico (2,7 K); por eso todavía no se puede medir",
+       abs(T_H / 6.17e-8 - 1) < 0.01, f"T_H = {T_H:.2e} K")
+# Mercurio: precesión del perihelio por relatividad general.
+a_m, e_m, P_m = 5.7909e10, 0.205630, 87.9691
+dphi = 6 * np.pi * G_ * Msol / (c_**2 * a_m * (1 - e_m**2))
+prec = dphi * (36525 / P_m) * 180 / np.pi * 3600
+prueba("Mercurio: la relatividad general explica los 43″ por siglo de avance del perihelio que Newton no explicaba (observado: 42,98 ± 0,04″)",
+       abs(prec - 42.98) < 0.1, f"calculado {prec:.2f}″/siglo")
+# Entrelazamiento cuántico: desigualdad de Bell (CHSH) calculada con la mecánica cuántica.
+sx = np.array([[0, 1], [1, 0]]); sz = np.array([[1, 0], [0, -1]])
+psi = np.array([0, 1, -1, 0]) / np.sqrt(2)                       # estado singlete
+op = lambda t: np.cos(t) * sz + np.sin(t) * sx
+E = lambda a, b: float(psi @ np.kron(op(a), op(b)) @ psi)
+S = abs(E(0, np.pi / 4) - E(0, 3 * np.pi / 4) + E(np.pi / 2, np.pi / 4) + E(np.pi / 2, 3 * np.pi / 4))
+prueba("Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la prueba de Bell; ninguna teoría local clásica pasa de 2. El experimento sin lagunas de Hensen y otros (2015) midió 2,42 ± 0,20, por encima de 2",
+       abs(S - 2 * np.sqrt(2)) < 1e-12 and 2.42 - 2 * 0.20 > 2 and 2.42 <= S, f"S cuántico = {S:.4f} · límite clásico 2 · medido 2,42 ± 0,20")
+dato("Lo que este despliegue NO hace: no explica la materia oscura, la energía oscura ni la gravedad cuántica; nadie las ha resuelto. Esas piezas están en docs/tesis/FRONTERA.md como teorías candidatas, cada una con la prueba que la confirmaría o la descartaría",
+     "unir no es resolver: la ecuación reúne lo que se sabe y marca lo que falta")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

@@ -62,7 +62,8 @@ de dependencias y estimaciones de especialistas humanos.
 
 ## 5. Resultados (resumen)
 
-- 233 de 233 pruebas calculadas correctas; 79 datos citados (ronda 6).
+- 240 de 240 pruebas calculadas correctas; 80 datos citados.
+- La parte física reproduce fenómenos medidos (sección AM): sombras de M87* y Sagitario A*, eficiencia de los cuásares, precesión de Mercurio y violación de la desigualdad de Bell. Lo no resuelto está en `FRONTERA.md`.
 - La física medida (constantes, cosmología, QED, simulaciones) se reproduce, pero **no distingue** entre T y N.
 - La historia de Jesús (N3) es sólida en sus hechos mínimos; el paso a «Jesús es el Logos» es un axioma de fe (R, Juan 1:14), y Z3 muestra que es el **único** puente y que está declarado.
 - Daniel 9: factor de Bayes integrado ≈ 2 (débil), ≈ 1 si no se supone cumplimiento exacto bajo T; la datación está en disputa (ver EVIDENCIA.md).

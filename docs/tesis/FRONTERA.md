@@ -1,0 +1,31 @@
+# La frontera: lo que la física todavía no explica y sus teorías candidatas
+
+La ecuación del Logos usa como parte física la **Teoría Central** (Modelo Estándar + relatividad general). La sección AM del
+verificador muestra que esa teoría reproduce fenómenos medidos: las sombras de los agujeros negros M87* y Sagitario A*,
+el brillo de los cuásares, la precesión de Mercurio y el entrelazamiento cuántico (prueba de Bell).
+
+Lo que sigue **no está resuelto por nadie**. Para cada problema se registran las teorías candidatas y **la observación que
+confirmaría o descartaría cada una**. Ninguna se presenta como verdadera: entran a la ecuación solo cuando un experimento decida.
+Nivel de todo este documento: N4 (hipótesis científicas abiertas), salvo los datos medidos (N2).
+
+| Problema abierto | Qué se sabe (N2) | Candidatas | Qué las confirmaría o descartaría |
+|---|---|---|---|
+| **Materia oscura** | Unas cinco veces más masa que la materia ordinaria; se ve por su gravedad (rotación de galaxias, lentes gravitacionales, fondo cósmico) | Partículas masivas débiles (WIMP); axiones; neutrinos estériles; agujeros negros primordiales; gravedad modificada (MOND) como alternativa | WIMP: detectores subterráneos de xenón (LZ, XENONnT) y el LHC. Axiones: cavidades resonantes (ADMX). Neutrinos estériles: líneas de rayos X. Agujeros negros primordiales: microlentes y ondas gravitacionales. MOND: binarias estelares abiertas y el cúmulo Bala, que hoy la contradice |
+| **Energía oscura** | La expansión del universo se acelera; Λ explica los datos, pero DESI sugiere que podría cambiar con el tiempo | Constante cosmológica Λ; quintaesencia (un campo que evoluciona) | Parámetros w₀ y w_a con DESI, Euclid y Rubin: si w = −1 siempre, es Λ |
+| **Gravedad cuántica** | Ningún experimento ha visto efectos cuánticos de la gravedad; la velocidad de las ondas gravitacionales iguala a la de la luz (GW170817) | Cuerdas; gravedad cuántica de lazos; seguridad asintótica; gravedad emergente | Entrelazamiento inducido por gravedad entre masas pequeñas (propuesta BMV); dispersión de fotones de alta energía en estallidos de rayos gamma; ecos de ondas gravitacionales. Advertencia: algunos modelos de gravedad clásica también podrían producir entrelazamiento |
+| **Información en agujeros negros** | La radiación de Hawking es una predicción, no una observación (≈ 6 × 10⁻⁸ K para una masa solar, sección AM) | Unitariedad con islas y curva de Page; remanentes; violación de la unitariedad | Análogos de laboratorio (agujeros negros acústicos); coherencia de la teoría |
+| **Asimetría materia-antimateria** | Hay mucha más materia que antimateria | Leptogénesis; violación de CP en neutrinos | DUNE y Hyper-Kamiokande midiendo la violación de CP en neutrinos |
+| **Masa de los neutrinos** | Tienen masa (oscilaciones), pero el Modelo Estándar original no la incluye | Mecanismo de balancín; neutrinos de Majorana | Desintegración doble beta sin neutrinos |
+
+## Qué puede y qué no puede hacer la ecuación aquí
+
+- **Puede:** reunir en un solo marco lo que está medido, ordenar lo abierto y fijar de antemano qué observación decidiría cada caso.
+  Cuando un experimento confirme una candidata, se incorpora a Ĥ sin romper nada.
+- **No puede:** resolver estos problemas por sí misma ni crear una física nueva sin datos. Una teoría física nueva necesita una
+  predicción propia y medible que las teorías actuales no hagan; si el estudio la inventara sin esa prueba, sería especulación,
+  y cualquier revisor la rechazaría.
+
+## Siguiente paso posible
+
+Registrar, como predicciones verificables del propio marco, qué esperamos de cada experimento en curso (por ejemplo, DESI
+sobre w₀ y w_a), con fecha y condición de fallo, igual que en `predicciones_registradas.json`.

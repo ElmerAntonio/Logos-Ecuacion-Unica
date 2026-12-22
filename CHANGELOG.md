@@ -17,3 +17,4 @@ El historial de git empieza en el juicio 13; lo anterior se resume aquí.
 | 14.1 | Informe diario del 19-12-2026: tensión de 5,5σ en α (cesio frente a rubidio); distancias a la LMC con Gaia DR4; Λ como condicional. 217/217 |
 | 15 (ronda 6) | PR #3 de Codex (red bayesiana, auditoría). Daniel 9 con mezcla coherente (Gemini): BF(r) = 1 + r(1/p̄ − 1), BF(0,5) ≈ 1,49. Referencias verificadas; expediente E2b; grafo graphify. 225/225 |
 | 16 (ronda 6b) | PR #4 de Codex (red estructurada de 48 estados, AK) + correcciones de Gemini sobre el texto real (AL): EsC ↔ H con unicidad, exclusividad, Daniel 9 continuo con Δt, predicciones v4, año cero en 1844. 233/233 |
+| 17 | Despliegue de la Teoría Central (AM): agujeros negros, cuásares, Mercurio, Bell; FRONTERA.md con teorías candidatas y sus pruebas decisivas. 240/240 |

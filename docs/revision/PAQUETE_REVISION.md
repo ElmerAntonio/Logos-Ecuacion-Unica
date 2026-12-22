@@ -1,12 +1,12 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 8c01f3f · generado 2026-12-21
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit b10c1ce · generado 2026-12-21
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
 
 ```
-233 de 233 pruebas calculadas correctas, más 79 datos registrados (citados, no calculados).
+240 de 240 pruebas calculadas correctas, más 80 datos registrados (citados, no calculados).
 ```
 
 ---
@@ -20,7 +20,7 @@ Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: do
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 233 de 233 pruebas calculadas correctas, 79 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 240 de 240 pruebas calculadas correctas, 80 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -41,12 +41,13 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 
 | Carpeta o archivo | Para qué sirve |
 |---|---|
-| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AL |
+| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AM |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
 | `P159/` | Paquete de reproducibilidad con casos ocultos sellados |
 | `pagina/` + `construir_pagina.py` | La página «La ecuación en marcha» |
+| `docs/tesis/FRONTERA.md` | Lo que la física aún no explica (materia oscura, energía oscura, gravedad cuántica…) y qué experimento decidiría cada candidata |
 | `docs/tesis/` | Tesis según el método científico, la ecuación unificada y la matriz de evidencia a favor y en contra |
 | `docs/articulos/` | Plan de cinco artículos; el primero, con resumen en inglés y bibliografía |
 | `docs/rondas/` | Qué pidió cada ronda de árbitros y qué se cambió |
@@ -139,7 +140,8 @@ de dependencias y estimaciones de especialistas humanos.
 
 ## 5. Resultados (resumen)
 
-- 233 de 233 pruebas calculadas correctas; 79 datos citados (ronda 6).
+- 240 de 240 pruebas calculadas correctas; 80 datos citados.
+- La parte física reproduce fenómenos medidos (sección AM): sombras de M87* y Sagitario A*, eficiencia de los cuásares, precesión de Mercurio y violación de la desigualdad de Bell. Lo no resuelto está en `FRONTERA.md`.
 - La física medida (constantes, cosmología, QED, simulaciones) se reproduce, pero **no distingue** entre T y N.
 - La historia de Jesús (N3) es sólida en sus hechos mínimos; el paso a «Jesús es el Logos» es un axioma de fe (R, Juan 1:14), y Z3 muestra que es el **único** puente y que está declarado.
 - Daniel 9: factor de Bayes integrado ≈ 2 (débil), ≈ 1 si no se supone cumplimiento exacto bajo T; la datación está en disputa (ver EVIDENCIA.md).
@@ -629,182 +631,6 @@ N1 · La actualización inicial de Graphify se detuvo al producir 339 nodos fren
 
 ---
 
-## Sección AF del verificador
-
-### Código
-
-```python
-print("\n=== AF. SÉPTIMO TRIBUNAL: CUARTA RONDA DE CHATGPT Y GEMINI ===")
-# AF1 · Gemini: con Juan 1:3 = ∀x CreadoVerbo(x) en un dominio sin tipos, el propio Creador sale «creado» (arrianismo accidental).
-Ent = DeclareSort("Ente"); e, c, d = Consts("e c d", Ent)
-Hx = Function("H_hist", Ent, BoolSort()); EsC = Function("EsCreador", Ent, BoolSort())
-CreadoV = Function("CreadoVerbo_viejo", Ent, BoolSort())
-s_v = Solver(); s_v.add(ForAll([e], CreadoV(e)), Exists(e, And(Hx(e), EsC(e))), Not(Exists(e, And(EsC(e), CreadoV(e)))))
-prueba("Error propio confirmado (Gemini): la formalización anterior de Juan 1:3 (∀x CreadoVerbo(x)) obliga a que el Creador también sea «creado» (Z3: unsat al negarlo). Era arrianismo accidental del modelo, no del texto",
-       s_v.check() == unsat)
-# Formalización corregida: guarda explícita y relación binaria CreaPor(c, x) que enlaza la agencia con la creación.
-CreaPor = Function("CreaPor", Ent, Ent, BoolSort()); Prop = Function("Proposito2", Ent, BoolSort())
-AX = {"R (Juan 1:14)": ForAll([e], Implies(Hx(e), EsC(e))),
-      "Juan 1:3 con guarda": ForAll([e], Implies(Not(EsC(e)), Exists(c, And(EsC(c), CreaPor(c, e))))),
-      "Col 1:16 (por medio de él y para él)": ForAll([c, e], Implies(And(EsC(c), CreaPor(c, e)), Prop(e))),
-      "nada crea al Creador": ForAll([c, e], Implies(CreaPor(c, e), Not(EsC(e))))}
-U1b = Exists(e, Hx(e))
-s_n = Solver(); s_n.add(U1b, *AX.values())
-prueba("La formalización corregida es consistente (sat) con la historia N3", s_n.check() == sat)
-s_n2 = Solver(); s_n2.add(U1b, *AX.values(), Exists(e, And(EsC(e), Exists(c, CreaPor(c, e)))))
-prueba("El Creador ya no puede ser criatura (unsat). Atribución corregida (Gemini, ronda 6): lo excluye el axioma «nada crea al Creador», no la guarda de Juan 1:3; la guarda solo evita que ambos choquen", s_n2.check() == unsat)
-s_c = Solver(); s_c.set(unsat_core=True)
-for k_, v_ in AX.items(): s_c.assert_and_track(v_, k_)
-s_c.assert_and_track(U1b, "historia N3")
-s_c.assert_and_track(Exists(e, And(Not(EsC(e)), Not(Prop(e)))), "consulta: existe una criatura sin propósito")
-r_c = s_c.check(); nuc = sorted(str(z) for z in s_c.unsat_core()) if r_c == unsat else []
-prueba("Cadena conectada (Gemini): «toda criatura tiene propósito» se sigue ahora de Juan 1:3 + Col 1:16 a través de CreaPor; el núcleo insatisfacible las nombra a las dos y no necesita a R ni a la historia",
-       r_c == unsat and "Juan 1:3 con guarda" in nuc and "Col 1:16 (por medio de él y para él)" in nuc and "R (Juan 1:14)" not in nuc and "historia N3" not in nuc,
-       "núcleo: " + ", ".join(nuc))
-# Beth repetido sobre la versión corregida.
-def copia(t):
-    C_ = Function("EsC_" + t, Ent, BoolSort()); K_ = Function("CreaPor_" + t, Ent, Ent, BoolSort()); P_ = Function("Prop_" + t, Ent, BoolSort())
-    return C_, [ForAll([e], Implies(Hx(e), C_(e))), ForAll([e], Implies(Not(C_(e)), Exists(c, And(C_(c), K_(c, e))))),
-                ForAll([c, e], Implies(And(C_(c), K_(c, e)), P_(e))), ForAll([c, e], Implies(K_(c, e), Not(C_(e))))]
-CA2, axA = copia("A"); CB2, axB = copia("B")
-def beth2(con_R, dif):
-    s_ = Solver(); s_.add(U1b, *(axA if con_R else axA[1:]), *(axB if con_R else axB[1:]), dif); return s_.check()
-prueba("Beth sobre la versión corregida: en general, dos copias pueden diferir en quién es Creador (sat); sobre el Jesús histórico no pueden si está R (unsat) y sí pueden sin R (sat). El resultado de la ronda 3 se mantiene con la formalización buena",
-       beth2(True, Exists(e, CA2(e) != CB2(e))) == sat and beth2(True, Exists(e, And(Hx(e), CA2(e) != CB2(e)))) == unsat
-       and beth2(False, Exists(e, And(Hx(e), CA2(e) != CB2(e)))) == sat)
-# AF2 · Conservatividad general (Gemini): no basta con tres consultas. Argumento estructural por expansión de modelos,
-# comprobado exhaustivamente en todos los modelos finitos de 1 a 4 entes.
-import itertools as _it
-def expande(n, Hset):
-    # construcción: Creadores = H; cada no-creador es creado por un ente de H; todo tiene propósito
-    C_ = set(Hset); h0 = min(Hset)
-    K_ = {(h0, j) for j in range(n) if j not in C_}
-    ok_ = all(i in C_ for i in Hset)                                           # R
-    ok_ &= all(any((cc, j) in K_ for cc in C_) for j in range(n) if j not in C_) # Juan 1:3 con guarda
-    ok_ &= all(j not in C_ for (_, j) in K_)                                   # nada crea al Creador
-    return ok_                                                                 # Col 1:16 se cumple con Propósito = todo
-casos = [(n, Hs) for n in range(1, 5) for k_ in range(1, n + 1) for Hs in _it.combinations(range(n), k_)]
-prueba("Conservatividad general por construcción: todo modelo de la historia (existe quien cumple H) se puede ampliar a un modelo de los axiomas de fe sin tocar H. Por eso la fe no añade ni quita consecuencias observacionales. Comprobado en todos los modelos de 1 a 4 entes",
-       all(expande(n, Hs) for n, Hs in casos), f"{len(casos)} modelos finitos comprobados")
-# AF3 · Órbitas: método espectral, unidades y qué significa 423 000 años (ChatGPT y Gemini).
-cm_ = os.path.join(sim, "convergencia_metodos.json")
-if os.path.exists(cm_):
-    cm = json.load(open(cm_))
-    g2r = {k: v["rectangular"][0] for k, v in cm.items()}; g2h = {k: v["hanning"][0] for k, v in cm.items()}
-    ext = lambda g: g["conv_dt025.txt"] + (g["conv_dt025.txt"] - g["conv_dt05.txt"]) / 15
-    g2_lo, g2_hi = sorted((ext(g2r), ext(g2h)))
-    g5_ = np.mean([v["rectangular"][1] for v in cm.values()] + [v["hanning"][1] for v in cm.values()])
-    prueba("Dos métodos espectrales (ventana rectangular y de Hanning, ambos con interpolación del máximo) dan el mismo g₂ extrapolado dentro de 0,015″/año. Los pasos dt son en DÍAS (1, 0,5 y 0,25)",
-           g2_hi - g2_lo < 0.015, f"g₂ = {g2_lo:.3f} a {g2_hi:.3f}″/año; resolución de Rayleigh con 2 millones de años: 1 296 000/2·10⁶ = 0,648″/año")
-    prueba("Corrección de ChatGPT: 423 000 años NO es el período de g₂ (ese es ~177 000 años), sino el del batido g₂ − g₅, que es el ciclo de excentricidad",
-           abs(1296000 / g2_lo / 1000 - 177) < 1.5 and 419 < 1296000 / (g2_hi - g5_) / 1000 < 424,
-           f"P(g₂) = {1296000 / g2_lo / 1000:.0f} mil años; P(g₂ − g₅) = {1296000 / (g2_hi - g5_) / 1000:.0f} a {1296000 / (g2_lo - g5_) / 1000:.0f} mil años")
-    prueba("Diagnóstico (ChatGPT): g₅ coincide con Laskar 2004 (4,2575″/año) al 0,3 %, pero g₂ difiere un 1,8-1,9 % de 7,452″/año. El error está en la frecuencia de Venus, no en Júpiter; la relatividad general es una prueba pendiente, no una explicación anticipada",
-           abs(g5_ / 4.257452 - 1) < 0.003 and 0.015 < 1 - g2_hi / 7.452 < 0.021, f"g₅ = {g5_:.4f}; g₂/7,452 − 1 = {g2_lo / 7.452 - 1:.2%} a {g2_hi / 7.452 - 1:.2%}")
-# AF4 · Análisis multidimensional (Λ, Q), diseño de Gemini.
-lq_ = os.path.join(sim, "lambda_q.json")
-if os.path.exists(lq_):
-    lq = json.load(open(lq_)); esc = lq["escenarios"]
-    prueba("Integral de Heath: el crecimiento asintótico de las estructuras escala exactamente como f_Λ^(−1/3), como dedujo Gemini",
-           all(abs(x_ + 1 / 3) < 1e-3 for x_ in lq["exponentes_Dinf"]), ", ".join(f"{x_:.4f}" for x_ in lq["exponentes_Dinf"]))
-    prueba("Degeneración exacta: a lo largo de la curva f_Λ = f_Q³, la fracción de masa en galaxias no cambia. Subir Λ se compensa subiendo Q",
-           max(lq["degeneracion_P"]) - min(lq["degeneracion_P"]) < 1e-9, f"P = {lq['degeneracion_P'][0]:.4f} en f_Q = 0,5; 1; 2; 4")
-    prueba("Problema de la medida, cuantificado: con el MISMO modelo físico, cambiar solo el prior cambia la fracción «viable» en más de 100 órdenes de magnitud. La rareza del ajuste fino depende de la medida elegida (N4), no de la física",
-           all(r_["log10_Wmax_Wmin"] > 100 for r_ in esc), f"log₁₀(W_max/W_min) = {min(r_['log10_Wmax_Wmin'] for r_ in esc):.0f} a {max(r_['log10_Wmax_Wmin'] for r_ in esc):.0f} en 6 escenarios")
-    prueba("Bajo un prior logarítmico, nuestro universo (f_Λ = f_Q = 1) es típico: está cerca de la mitad de la distribución de universos con observadores",
-           all(0.3 < r_["percentil_logfL"] < 0.75 for r_ in esc), "percentiles de log f_Λ: " + ", ".join(f"{r_['percentil_logfL']:.2f}" for r_ in esc))
-    prueba("Ensanchamiento 1D → 2D: dejar variar Q a la vez que Λ amplía la ventana permitida de Λ más del doble. Los cortes de un solo parámetro exageran el ajuste fino",
-           all(r_["ancho_2D_dex"] > 2 * r_["ancho_1D_dex"] for r_ in esc), f"{esc[0]['ancho_1D_dex']:.1f} → {min(r_['ancho_2D_dex'] for r_ in esc):.1f} a {max(r_['ancho_2D_dex'] for r_ in esc):.1f} órdenes de magnitud")
-dato("Límite del análisis (Λ, Q): es un modelo de juguete (σ(M) tabulado, Press–Schechter, umbrales de enfriamiento y de encuentros estelares barridos), útil para mostrar la dependencia del prior, no para dar una probabilidad", "Luke Barnes y Sean Carroll son los interlocutores indicados")
-# AF5 · Predicciones, versión 3.
-pr_ = os.path.join(os.path.dirname(sim), "predicciones_registradas.json")
-if os.path.exists(pr_):
-    prd = json.load(open(pr_)); P_ = {p_["id"]: p_ for p_ in prd["predicciones"]}
-    prueba(f"Registro v{prd['version']}: cada entrada declara su clase (predicción, verificación técnica o retirada), su fecha de corte o de evaluación y qué cuenta como «inconcluso»",
-           prd["version"] >= 3 and all({"clase", "falla_si", "inconcluso_si"} <= set(p_) for p_ in prd["predicciones"]))
-    prueba("Correcciones aplicadas: PR1 usa HR (Cox estima razones de riesgos instantáneos) y excluye el seguimiento ya publicado hasta 2015; PR2 y PR3 están separadas; PR4 pasó a verificación técnica con zona inconclusa de 10 a 60 minutos; PR6 usa una sola fecha (167 a. C.)",
-           "HR" in P_["PR1"]["prediccion"] and "2015" in P_["PR1"]["prediccion"] and {"PR2a", "PR2b", "PR3a", "PR3b"} <= set(P_)
-           and P_["PR4"]["clase"] == "verificación técnica" and "164" not in P_["PR6"]["prediccion"] + P_["PR6"]["falla_si"])
-dato("PR1 original era una retrodicción (ambos árbitros): AHS-2 publicó en 2024 (Abris y otros, Am J Clin Nutr) 88 400 participantes con HR 0,89 (IC 0,83-0,95) a los 65 años y 0,98 (0,91-1,04) a los 85",
-     "por eso PR1 v3 se limita a un seguimiento posterior a 2015 aún no publicado")
-dato("4QDanᵉ (4Q116) conserva Daniel 9:12-17, no 9:24-27 (ChatGPT)", "PR3b evalúa cada fragmento por separado y PR6 depende de que aparezca un testimonio nuevo de 9:24-27")
-dato("Plan editorial aceptado (ChatGPT): cinco artículos en vez de uno; el primero es el marco epistemológico N1-N5", "resumen en inglés de 198 palabras (Gemini) para Theology and Science, en el repositorio")
-```
-
-### Salida real
-
-```
-=== AF. SÉPTIMO TRIBUNAL: CUARTA RONDA DE CHATGPT Y GEMINI ===
-✔ Error propio confirmado (Gemini): la formalización anterior de Juan 1:3 (∀x CreadoVerbo(x)) obliga a que el Creador también sea «creado» (Z3: unsat al negarlo). Era arrianismo accidental del modelo, no del texto 
-✔ La formalización corregida es consistente (sat) con la historia N3 
-✔ El Creador ya no puede ser criatura (unsat). Atribución corregida (Gemini, ronda 6): lo excluye el axioma «nada crea al Creador», no la guarda de Juan 1:3; la guarda solo evita que ambos choquen 
-✔ Cadena conectada (Gemini): «toda criatura tiene propósito» se sigue ahora de Juan 1:3 + Col 1:16 a través de CreaPor; el núcleo insatisfacible las nombra a las dos y no necesita a R ni a la historia — núcleo: Col 1:16 (por medio de él y para él), Juan 1:3 con guarda, consulta: existe una criatura sin propósito
-✔ Beth sobre la versión corregida: en general, dos copias pueden diferir en quién es Creador (sat); sobre el Jesús histórico no pueden si está R (unsat) y sí pueden sin R (sat). El resultado de la ronda 3 se mantiene con la formalización buena 
-✔ Conservatividad general por construcción: todo modelo de la historia (existe quien cumple H) se puede ampliar a un modelo de los axiomas de fe sin tocar H. Por eso la fe no añade ni quita consecuencias observacionales. Comprobado en todos los modelos de 1 a 4 entes — 26 modelos finitos comprobados
-✔ Dos métodos espectrales (ventana rectangular y de Hanning, ambos con interpolación del máximo) dan el mismo g₂ extrapolado dentro de 0,015″/año. Los pasos dt son en DÍAS (1, 0,5 y 0,25) — g₂ = 7.311 a 7.323″/año; resolución de Rayleigh con 2 millones de años: 1 296 000/2·10⁶ = 0,648″/año
-✔ Corrección de ChatGPT: 423 000 años NO es el período de g₂ (ese es ~177 000 años), sino el del batido g₂ − g₅, que es el ciclo de excentricidad — P(g₂) = 177 mil años; P(g₂ − g₅) = 422 a 423 mil años
-✔ Diagnóstico (ChatGPT): g₅ coincide con Laskar 2004 (4,2575″/año) al 0,3 %, pero g₂ difiere un 1,8-1,9 % de 7,452″/año. El error está en la frecuencia de Venus, no en Júpiter; la relatividad general es una prueba pendiente, no una explicación anticipada — g₅ = 4.2487; g₂/7,452 − 1 = -1.89% a -1.73%
-✔ Integral de Heath: el crecimiento asintótico de las estructuras escala exactamente como f_Λ^(−1/3), como dedujo Gemini — -0.3333, -0.3333, -0.3333
-✔ Degeneración exacta: a lo largo de la curva f_Λ = f_Q³, la fracción de masa en galaxias no cambia. Subir Λ se compensa subiendo Q — P = 0.3144 en f_Q = 0,5; 1; 2; 4
-✔ Problema de la medida, cuantificado: con el MISMO modelo físico, cambiar solo el prior cambia la fracción «viable» en más de 100 órdenes de magnitud. La rareza del ajuste fino depende de la medida elegida (N4), no de la física — log₁₀(W_max/W_min) = 117 a 119 en 6 escenarios
-✔ Bajo un prior logarítmico, nuestro universo (f_Λ = f_Q = 1) es típico: está cerca de la mitad de la distribución de universos con observadores — percentiles de log f_Λ: 0.46, 0.52, 0.60, 0.38, 0.44, 0.52
-✔ Ensanchamiento 1D → 2D: dejar variar Q a la vez que Λ amplía la ventana permitida de Λ más del doble. Los cortes de un solo parámetro exageran el ajuste fino — 2.5 → 5.8 a 7.8 órdenes de magnitud
-• Límite del análisis (Λ, Q): es un modelo de juguete (σ(M) tabulado, Press–Schechter, umbrales de enfriamiento y de encuentros estelares barridos), útil para mostrar la dependencia del prior, no para dar una probabilidad — Luke Barnes y Sean Carroll son los interlocutores indicados
-✔ Registro v4: cada entrada declara su clase (predicción, verificación técnica o retirada), su fecha de corte o de evaluación y qué cuenta como «inconcluso» 
-✔ Correcciones aplicadas: PR1 usa HR (Cox estima razones de riesgos instantáneos) y excluye el seguimiento ya publicado hasta 2015; PR2 y PR3 están separadas; PR4 pasó a verificación técnica con zona inconclusa de 10 a 60 minutos; PR6 usa una sola fecha (167 a. C.) 
-• PR1 original era una retrodicción (ambos árbitros): AHS-2 publicó en 2024 (Abris y otros, Am J Clin Nutr) 88 400 participantes con HR 0,89 (IC 0,83-0,95) a los 65 años y 0,98 (0,91-1,04) a los 85 — por eso PR1 v3 se limita a un seguimiento posterior a 2015 aún no publicado
-• 4QDanᵉ (4Q116) conserva Daniel 9:12-17, no 9:24-27 (ChatGPT) — PR3b evalúa cada fragmento por separado y PR6 depende de que aparezca un testimonio nuevo de 9:24-27
-• Plan editorial aceptado (ChatGPT): cinco artículos en vez de uno; el primero es el marco epistemológico N1-N5 — resumen en inglés de 198 palabras (Gemini) para Theology and Science, en el repositorio
-```
-
----
-
-## Sección AG del verificador
-
-### Código
-
-```python
-print("\n=== AG. ECUACIÓN UNIFICADA DEL MARCO (método científico) ===")
-# La ecuación que toma todo en cuenta. En forma de razón de probabilidades (odds) entre la tesis T (teísmo cristiano)
-# y su rival N (naturalismo), con la evidencia separada por niveles:
-#   O(T:N | E) = O₀(T:N) · Λ_física · Λ_historia · Λ_hermenéutica
-# donde Λ_k = P(E_k | T) / P(E_k | N). La línea del Logos (sección I) dice QUÉ se cree; esta ecuación dice CUÁNTO lo apoya la evidencia.
-def odds(p): return p / (1 - p)
-def prob(o): return o / (1 + o)
-p0 = 1 / 21                                    # media del prior escéptico Beta(1, 20)
-O0 = odds(p0)
-L_fis = 1.0                                    # ESTIPULACIÓN de «física compartida» (teorema H1-H5 de AH4), solo para leyes y constantes nomológicas
-L_dan = {"mínimo": min(grid), "mediana": float(np.median(grid)), "máximo": max(grid)}
-dato("Λ_física = 1 es una estipulación del modelo comparado (física compartida, condiciones H1-H5 de AH4), no una prueba: la versión anterior la «comprobaba» con la conservatividad finita de AF2, regresión señalada por Gemini (ronda 6)",
-     "vale solo para leyes y constantes físicas; no para sucesos históricos singulares como la resurrección (T₁)")
-post = {k: prob(O0 * L_fis * v) for k, v in L_dan.items()}
-prueba("Con solo la física y Daniel 9, un escéptico (prior 1/21) termina entre " + f"{post['mínimo']:.1%} y {post['máximo']:.1%}" + ": la evidencia actual no basta para convencerlo, y el estudio lo dice",
-       post["máximo"] < 0.5 and abs(post["mínimo"] - p0) < 2e-3, " · ".join(f"Λ {k} = {L_dan[k]:.1f} → {v:.1%}" for k, v in post.items()))
-L_nec = 1 / O0
-prueba("Umbral explícito: para que un escéptico llegue al 50 %, el producto Λ_historia · Λ_hermenéutica debe valer al menos 20. Ese número es lo que la investigación histórica (N3) tendría que aportar",
-       abs(L_nec - 20) < 1e-9, f"Λ necesario = {L_nec:.0f}")
-# Dependencias: evidencias correlacionadas no se pueden multiplicar como si fueran independientes.
-L_ind, rho, n_items = 2.0, 0.5, 5
-L_corr = L_ind ** (n_items / (1 + (n_items - 1) * rho))   # número efectivo de pruebas independientes (n_ef = n / (1 + (n−1)ρ))
-prueba("Corrección por dependencia: cinco pruebas de Λ = 2 con correlación 0,5 valen como 1,7 pruebas independientes (Λ ≈ 3,2), no como cinco (Λ = 32). Multiplicar sin corregir infla la conclusión",
-       abs(L_corr - 2 ** (5 / 3)) < 1e-9 and L_corr < L_ind ** n_items / 9, f"{L_corr:.2f} frente a {L_ind ** n_items:.0f}")
-dato("Lectura de la ecuación unificada (corregida en AH): bajo física compartida (Λ = 1) la física es compatible con T y con N; la decisión depende del prior (N4) y de la evidencia histórica y hermenéutica (N3-N5)",
-     "cada Λ se publica con su rango, sus fuentes a favor y en contra y su corrección por dependencia (docs/tesis/EVIDENCIA.md)")
-```
-
-### Salida real
-
-```
-=== AG. ECUACIÓN UNIFICADA DEL MARCO (método científico) ===
-• Λ_física = 1 es una estipulación del modelo comparado (física compartida, condiciones H1-H5 de AH4), no una prueba: la versión anterior la «comprobaba» con la conservatividad finita de AF2, regresión señalada por Gemini (ronda 6) — vale solo para leyes y constantes físicas; no para sucesos históricos singulares como la resurrección (T₁)
-✔ Con solo la física y Daniel 9, un escéptico (prior 1/21) termina entre 4.8% y 43.5%: la evidencia actual no basta para convencerlo, y el estudio lo dice — Λ mínimo = 1.0 → 4.8% · Λ mediana = 2.1 → 9.4% · Λ máximo = 15.4 → 43.5%
-✔ Umbral explícito: para que un escéptico llegue al 50 %, el producto Λ_historia · Λ_hermenéutica debe valer al menos 20. Ese número es lo que la investigación histórica (N3) tendría que aportar — Λ necesario = 20
-✔ Corrección por dependencia: cinco pruebas de Λ = 2 con correlación 0,5 valen como 1,7 pruebas independientes (Λ ≈ 3,2), no como cinco (Λ = 32). Multiplicar sin corregir infla la conclusión — 3.17 frente a 32
-• Lectura de la ecuación unificada (corregida en AH): bajo física compartida (Λ = 1) la física es compatible con T y con N; la decisión depende del prior (N4) y de la evidencia histórica y hermenéutica (N3-N5) — cada Λ se publica con su rango, sus fuentes a favor y en contra y su corrección por dependencia (docs/tesis/EVIDENCIA.md)
-```
-
----
-
 ## Sección AH del verificador
 
 ### Código
@@ -1162,6 +988,67 @@ dato("Priors del modelo continuo (ilustrativos y declarados, no estimaciones): l
 ✔ Daniel 9 continuo (diseño de Gemini): la prueba PUEDE fallar. Si el mejor desplazamiento observado es grande (10 o 20 años), BF(T_lit:N) < 1 y la lectura literal queda penalizada; si es pequeño, BF > 1 — Δt = 0 años: BF(T_lit:N) = 8.71 · Δt = 3 años: BF(T_lit:N) = 3.91 · Δt = 10 años: BF(T_lit:N) = 0.11 · Δt = 20 años: BF(T_lit:N) = 0.00
 ✔ Del literalismo al teísmo general: BF(T:N) = 1 + r·[BF(T_lit:N) − 1]; con Δt = 0 y r = 0,1, BF(T:N) ≈ 1.77. Ningún r puntual es defendible: se publica la curva 
 • Priors del modelo continuo (ilustrativos y declarados, no estimaciones): log τ_N ~ N(log 250 años, 0,5²); log σ_T ~ U(log 0,5, log 5); log M_eff ~ U(log 3, log 30); σ_hist ~ U(1; 2,5) años — el valor de Δt y de M_eff (cuántas lecturas se probaron) debe fijarse ex ante; si la lectura se eligió por exégesis independiente, M_eff = 1
+```
+
+---
+
+## Sección AM del verificador
+
+### Código
+
+```python
+print("\n=== AM. DESPLIEGUE DE LA TEORÍA CENTRAL: FENÓMENOS OBSERVADOS (N1 calculado frente a N2 medido) ===")
+# La ecuación no añade física nueva: aquí se muestra que la parte física (Ĥ_TeoríaCentral = Modelo Estándar + relatividad general)
+# reproduce fenómenos medidos. Cada prueba calcula desde la teoría y compara con la medición publicada.
+G_, c_, Msol, pc_ = 6.67430e-11, 299792458.0, 1.98847e30, 3.0856775814913673e16
+uas = np.pi / 180 / 3600 * 1e-6
+def sombra_uas(M_sol, D_pc):          # diámetro angular de la sombra de un agujero negro de Schwarzschild: 2√27·GM/(c²D)
+    return 2 * np.sqrt(27) * G_ * M_sol * Msol / (c_**2 * D_pc * pc_) / uas
+s_m87 = sombra_uas(6.5e9, 16.8e6)
+prueba("Agujero negro M87*: la relatividad general predice una sombra de ≈ 40 µas para 6,5 mil millones de masas solares a 16,8 Mpc; el Event Horizon Telescope midió un anillo de 42 ± 3 µas (2019)",
+       abs(s_m87 - 42) < 2 * 3 + 2, f"predicho {s_m87:.1f} µas · medido 42 ± 3 µas")
+s_sga = sombra_uas(4.297e6, 8277)
+prueba("Agujero negro Sagitario A*, en el centro de nuestra galaxia: con la masa y la distancia medidas por GRAVITY, la relatividad general predice ≈ 53 µas; el Event Horizon Telescope midió 51,8 ± 2,3 µas (2022)",
+       abs(s_sga - 51.8) < 2 * 2.3 + 1, f"predicho {s_sga:.1f} µas · medido 51,8 ± 2,3 µas")
+eta_s = 1 - np.sqrt(8 / 9); eta_k = 1 - 1 / np.sqrt(3)
+prueba("Cuásares: la relatividad general fija cuánta energía libera la materia al caer en un agujero negro: 5,7 % de su masa (sin giro) hasta 42 % (giro máximo). Por eso un cuásar brilla más que una galaxia entera: la fusión nuclear del Sol libera solo 0,7 %",
+       abs(eta_s - 0.0572) < 1e-3 and abs(eta_k - 0.4226) < 1e-3, f"η = {eta_s:.2%} (Schwarzschild) a {eta_k:.2%} (Kerr máximo); fusión H→He ≈ 0,7 %")
+L_edd = 4 * np.pi * G_ * 1e9 * Msol * c_ * 1.67262192e-27 / 6.6524587e-29
+prueba("Límite de Eddington: un cuásar con un agujero negro de mil millones de masas solares puede brillar hasta ≈ 1,3 × 10⁴⁰ W, unos 33 billones de veces el Sol; es el orden de brillo observado en los cuásares más potentes",
+       abs(L_edd / 1.257e40 - 1) < 0.01, f"L_Edd = {L_edd:.3e} W = {L_edd / 3.828e26:.2e} soles")
+T_H = 1.0545718e-34 * c_**3 / (8 * np.pi * G_ * Msol * 1.380649e-23)
+prueba("Radiación de Hawking (predicción teórica, N1, no observada): un agujero negro de una masa solar tendría 6 × 10⁻⁸ K, mucho más frío que el fondo cósmico (2,7 K); por eso todavía no se puede medir",
+       abs(T_H / 6.17e-8 - 1) < 0.01, f"T_H = {T_H:.2e} K")
+# Mercurio: precesión del perihelio por relatividad general.
+a_m, e_m, P_m = 5.7909e10, 0.205630, 87.9691
+dphi = 6 * np.pi * G_ * Msol / (c_**2 * a_m * (1 - e_m**2))
+prec = dphi * (36525 / P_m) * 180 / np.pi * 3600
+prueba("Mercurio: la relatividad general explica los 43″ por siglo de avance del perihelio que Newton no explicaba (observado: 42,98 ± 0,04″)",
+       abs(prec - 42.98) < 0.1, f"calculado {prec:.2f}″/siglo")
+# Entrelazamiento cuántico: desigualdad de Bell (CHSH) calculada con la mecánica cuántica.
+sx = np.array([[0, 1], [1, 0]]); sz = np.array([[1, 0], [0, -1]])
+psi = np.array([0, 1, -1, 0]) / np.sqrt(2)                       # estado singlete
+op = lambda t: np.cos(t) * sz + np.sin(t) * sx
+E = lambda a, b: float(psi @ np.kron(op(a), op(b)) @ psi)
+S = abs(E(0, np.pi / 4) - E(0, 3 * np.pi / 4) + E(np.pi / 2, np.pi / 4) + E(np.pi / 2, 3 * np.pi / 4))
+prueba("Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la prueba de Bell; ninguna teoría local clásica pasa de 2. El experimento sin lagunas de Hensen y otros (2015) midió 2,42 ± 0,20, por encima de 2",
+       abs(S - 2 * np.sqrt(2)) < 1e-12 and 2.42 - 2 * 0.20 > 2 and 2.42 <= S, f"S cuántico = {S:.4f} · límite clásico 2 · medido 2,42 ± 0,20")
+dato("Lo que este despliegue NO hace: no explica la materia oscura, la energía oscura ni la gravedad cuántica; nadie las ha resuelto. Esas piezas están en docs/tesis/FRONTERA.md como teorías candidatas, cada una con la prueba que la confirmaría o la descartaría",
+     "unir no es resolver: la ecuación reúne lo que se sabe y marca lo que falta")
+```
+
+### Salida real
+
+```
+=== AM. DESPLIEGUE DE LA TEORÍA CENTRAL: FENÓMENOS OBSERVADOS (N1 calculado frente a N2 medido) ===
+✔ Agujero negro M87*: la relatividad general predice una sombra de ≈ 40 µas para 6,5 mil millones de masas solares a 16,8 Mpc; el Event Horizon Telescope midió un anillo de 42 ± 3 µas (2019) — predicho 39.7 µas · medido 42 ± 3 µas
+✔ Agujero negro Sagitario A*, en el centro de nuestra galaxia: con la masa y la distancia medidas por GRAVITY, la relatividad general predice ≈ 53 µas; el Event Horizon Telescope midió 51,8 ± 2,3 µas (2022) — predicho 53.3 µas · medido 51,8 ± 2,3 µas
+✔ Cuásares: la relatividad general fija cuánta energía libera la materia al caer en un agujero negro: 5,7 % de su masa (sin giro) hasta 42 % (giro máximo). Por eso un cuásar brilla más que una galaxia entera: la fusión nuclear del Sol libera solo 0,7 % — η = 5.72% (Schwarzschild) a 42.26% (Kerr máximo); fusión H→He ≈ 0,7 %
+✔ Límite de Eddington: un cuásar con un agujero negro de mil millones de masas solares puede brillar hasta ≈ 1,3 × 10⁴⁰ W, unos 33 billones de veces el Sol; es el orden de brillo observado en los cuásares más potentes — L_Edd = 1.257e+40 W = 3.28e+13 soles
+✔ Radiación de Hawking (predicción teórica, N1, no observada): un agujero negro de una masa solar tendría 6 × 10⁻⁸ K, mucho más frío que el fondo cósmico (2,7 K); por eso todavía no se puede medir — T_H = 6.17e-08 K
+✔ Mercurio: la relatividad general explica los 43″ por siglo de avance del perihelio que Newton no explicaba (observado: 42,98 ± 0,04″) — calculado 42.98″/siglo
+✔ Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la prueba de Bell; ninguna teoría local clásica pasa de 2. El experimento sin lagunas de Hensen y otros (2015) midió 2,42 ± 0,20, por encima de 2 — S cuántico = 2.8284 · límite clásico 2 · medido 2,42 ± 0,20
+• Lo que este despliegue NO hace: no explica la materia oscura, la energía oscura ni la gravedad cuántica; nadie las ha resuelto. Esas piezas están en docs/tesis/FRONTERA.md como teorías candidatas, cada una con la prueba que la confirmaría o la descartaría — unir no es resolver: la ecuación reúne lo que se sabe y marca lo que falta
 ```
 
 ---
