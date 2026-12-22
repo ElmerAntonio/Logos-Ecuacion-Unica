@@ -1583,7 +1583,7 @@ _T = os.path.join(os.path.dirname(os.path.abspath(__file__)), "teoria")
 _eo = json.load(open(os.path.join(_T, "resultados_energia_oscura.json")))
 d_chi_L1 = _eo["L1"]["chi2"] - _eo["LCDM"]["chi2"]; d_bic_L1 = _eo["L1"]["BIC"] - _eo["LCDM"]["BIC"]
 d_bic_CPL = _eo["CPL"]["BIC"] - _eo["LCDM"]["BIC"]
-prueba("Teoría L1 (energía oscura que despierta), contrastada con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos",
+prueba("Teoría L1 (energía oscura que despierta), primera prueba con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2, SIN fondo cósmico: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos",
        d_chi_L1 < -4 and abs(d_chi_L1 - (_eo["CPL"]["chi2"] - _eo["LCDM"]["chi2"])) < 1,
        f"Δχ²(L1 − ΛCDM) = {d_chi_L1:.2f}; Δχ²(CPL − ΛCDM) = {_eo['CPL']['chi2'] - _eo['LCDM']['chi2']:.2f}; α = {_eo['L1']['param'][2]:.3f} (1σ: {_eo['L1']['alfa_1sigma'][0]:.3f} a {_eo['L1']['alfa_1sigma'][1]:.3f}); w₀ = {-1 + _eo['L1']['param'][2]:.3f}")
 prueba("Resultado honesto de L1: por el criterio BIC (que penaliza cada parámetro) ΛCDM sigue ligeramente preferido (ΔBIC = +2,4), aunque L1 supera a CPL por 7 puntos. La evidencia es sugerente, no decisiva; falta el fondo cósmico de microondas",
@@ -1632,6 +1632,38 @@ prueba("Orden desde el caos (Kuramoto, N1): por debajo del umbral K_c = 2γ los 
        _r_bajo < 0.1 and abs(_r_alto - np.sqrt(0.5)) < 0.02, f"K = 0,5: r = {_r_bajo:.3f} (teoría 0) · K = 2: r = {_r_alto:.3f} (teoría {np.sqrt(0.5):.3f})")
 dato("Balance de las cuatro teorías candidatas: L1 (energía oscura) mejora el ajuste pero no gana por BIC; L2 (galaxias) queda en tensión con los datos; L3 (gravedad cuántica) es coherente y tiene una prueba decisiva pendiente (BMV); L4 es matemática y reproduce su fórmula",
      "ninguna se presenta como verdadera: son hipótesis N4 con su prueba registrada")
+
+print("\n=== AO. PRUEBAS PARA TUMBAR LAS TEORÍAS CANDIDATAS (lo que podría hacerlas caer) ===")
+_cm = json.load(open(os.path.join(_T, "resultados_energia_oscura_cmb.json")))
+prueba("L1 frente a la prueba más exigente (supernovas + BAO + fondo cósmico de Planck 2018): la señal DESAPARECE. α = 0,003, compatible con cero (1σ: −0,025 a 0,05); L1 y ΛCDM empatan (Δχ² ≈ 0). L1 ya no mejora nada: queda sin apoyo",
+       abs(_cm["L1"]["x"][3]) < 0.03 and _cm["L1"]["alfa_1sigma"][0] < 0 < _cm["L1"]["alfa_1sigma"][1] and abs(_cm["L1"]["chi2"] - _cm["LCDM"]["chi2"]) < 1,
+       f"α = {_cm['L1']['x'][3]:.4f}; Δχ²(L1 − ΛCDM) = {_cm['L1']['chi2'] - _cm['LCDM']['chi2']:.2f}; Δχ²(CPL − ΛCDM) = {_cm['CPL']['chi2'] - _cm['LCDM']['chi2']:.2f}")
+prueba("Por qué cae L1: las sondas no están de acuerdo. Las supernovas piden α > 0 y BAO + CMB piden α < 0, que L1 no puede dar sin cruzar w = −1; los datos que insinúan energía oscura dinámica parecen pedir un cruce que L1 no tiene",
+       _cm["solo_SN"] > 0.03 and _cm["solo_BAO_CMB"] < -0.03, f"solo supernovas α = {_cm['solo_SN']:.3f} · BAO + CMB α = {_cm['solo_BAO_CMB']:.3f}")
+prueba("Jackknife (quitar cada uno de los 13 datos de DESI, uno a la vez): con el CMB incluido, ningún dato aislado vuelve a dar a L1 una señal de α > 0,05",
+       max(_cm["jackknife"]) < 0.05, "α al quitar cada dato: " + ", ".join(f"{x:.3f}" for x in _cm["jackknife"]))
+dato("Limitación de la prueba con CMB: los priors comprimidos de Planck (Chen, Huang y Wang 2019) se derivaron suponiendo ΛCDM; un análisis completo con los espectros del CMB podría mover algo el resultado",
+     "aun así, la tensión entre supernovas y BAO + CMB es el criterio de fallo que se buscaba")
+_gp = json.load(open(os.path.join(_T, "resultados_galaxias_pruebas.json")))
+prueba("Prueba de universalidad para L2: si a₀ es una constante cósmica, debe salir igual en galaxias grandes y pequeñas. En este análisis sale distinta a 4,3σ (1,31 frente a 0,67 × 10⁻¹⁰) y también entre galaxias pobres y ricas en gas (3,5σ). L2, en su forma simple, falla esta prueba",
+       _gp["tension_tamano_sigma"] > 3 and _gp["tension_gas_sigma"] > 3,
+       f"grandes {_gp['grandes (V_max > mediana)']['a0']:.2e} · pequeñas {_gp['pequeñas (V_max ≤ mediana)']['a0']:.2e} · tensión {_gp['tension_tamano_sigma']:.1f}σ y {_gp['tension_gas_sigma']:.1f}σ")
+dato("Advertencia sobre la prueba de L2: el análisis no trata la distancia, la inclinación ni el soporte por presión de las galaxias enanas; con esos parámetros de molestia la literatura (Li y otros, A&A 615, A3, 2018) encuentra un a₀ compatible con universal",
+     f"pendiente de repetir así; Tully-Fisher bariónica aproximada: pendiente {_gp['tully_fisher']['pendiente']:.2f} (se esperaba 4; el estimador de masa usado aquí es tosco)")
+_gm = json.load(open(os.path.join(_T, "resultados_galaxias_molestia.json")))
+prueba("Intento de resolver L2 (distancia ±20 % y masa-luz ±0,1 dex por galaxia, como Li y otros 2018): el a₀ global sube a 1,14 × 10⁻¹⁰ y queda muy cerca de cH₀/2π; el castigo por fijarlo baja de Δχ² ≈ 215 a ≈ 28 (H₀ = 67,4) y ≈ 8 (H₀ = 73). L2 mejora mucho",
+       1.0e-10 < _gm["todas"]["a0"] < 1.25e-10 and _gm["L2_chi2_extra"] < 60 and _gm["L2_chi2_extra_H0_73"] < _gm["L2_chi2_extra"],
+       f"a₀ = {_gm['todas']['a0']:.3e} · Δχ²(L2, H₀ = 67,4) = {_gm['L2_chi2_extra']:.1f} · Δχ²(L2, H₀ = 73) = {_gm['L2_chi2_extra_H0_73']:.1f}")
+prueba("Pero la prueba de universalidad sigue fallando con esos parámetros: grandes 1,64 frente a pequeñas 0,70 × 10⁻¹⁰ (≈ 4,9σ). Falta modelar el soporte por presión de las enanas y las inclinaciones; mientras tanto, L2 queda en tensión",
+       _gm["tension_sigma"] > 3, f"tensión {_gm['tension_sigma']:.1f}σ")
+_pe = json.load(open(os.path.join(_T, "resultados_pruebas_extra.json")))
+prueba("L3 se puede poner a prueba en casi todo su rango: el experimento BMV la refutaría para cualquier resolución R₀ entre el mínimo permitido (4 Å) y ≈ 0,1 mm; solo si R₀ fuera mayor que eso escaparía",
+       4e-10 < 1e-6 < _pe["L3"]["R0_maximo_comprobable_m"] < 1e-3, f"R₀ máximo comprobable ≈ {_pe['L3']['R0_maximo_comprobable_m'] * 1e3:.2f} mm; τ con R₀ = 1 mm: {_pe['L3']['tau_si_R0_1mm_s']:.0f} s")
+prueba("L4 con otra distribución (gaussiana): la teoría predice el umbral K_c = σ√(8/π) ≈ 0,80; la simulación lo encuentra entre 0,80 y 0,85. Pasa una prueba que podía fallar",
+       0.75 <= _pe["L4_gauss"]["Kc_simulado_aprox"] <= 0.85 + 1e-9 and abs(_pe["L4_gauss"]["Kc_teorico"] - 0.7979) < 1e-3,
+       f"teoría {_pe['L4_gauss']['Kc_teorico']:.3f} · simulación ≈ {_pe['L4_gauss']['Kc_simulado_aprox']:.2f}")
+prueba("L4, tamaño finito: por debajo del umbral, el «orden» que queda es ruido y cae como 1/√N (pendiente −0,5); la simulación da −0,47",
+       abs(_pe["L4_tamano"]["pendiente_loglog"] + 0.5) < 0.1, f"pendiente = {_pe['L4_tamano']['pendiente_loglog']:.2f}")
 
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)

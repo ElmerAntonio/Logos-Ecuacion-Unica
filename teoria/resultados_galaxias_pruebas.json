@@ -1,0 +1,28 @@
+{
+ "grandes (V_max > mediana)": {
+  "n": 87,
+  "a0": 1.3079512205187445e-10,
+  "error_bootstrap": 1.3016140458340847e-11
+ },
+ "pequeñas (V_max ≤ mediana)": {
+  "n": 88,
+  "a0": 6.653147208022512e-11,
+  "error_bootstrap": 7.098763650955839e-12
+ },
+ "pobres en gas": {
+  "n": 88,
+  "a0": 1.317611708175504e-10,
+  "error_bootstrap": 1.4897846884733987e-11
+ },
+ "ricas en gas": {
+  "n": 87,
+  "a0": 7.127078679175879e-11,
+  "error_bootstrap": 8.524035665909357e-12
+ },
+ "tension_tamano_sigma": 4.3345032818144675,
+ "tension_gas_sigma": 3.524246409289782,
+ "tully_fisher": {
+  "n": 165,
+  "pendiente": 3.1579373916132796
+ }
+}

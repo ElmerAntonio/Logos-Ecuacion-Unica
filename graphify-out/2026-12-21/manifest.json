@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/verificar.yml": {
-    "mtime": 1797721695.3334923,
-    "seen": 1797898326.2076645,
-    "ast_hash": "4b9df41f27c70be6f4512b1ba9b621b8",
+    "mtime": 1797898875.179724,
+    "seen": 1797898894.7805314,
+    "ast_hash": "28d01ca72b74c905e9178caf6384aae1",
     "semantic_hash": ""
   },
   "P159/P159_respuestas_SELLADAS.json": {
@@ -144,9 +144,9 @@
     "semantic_hash": ""
   },
   "predicciones_registradas.json": {
-    "mtime": 1797897949.4511213,
-    "seen": 1797898326.207699,
-    "ast_hash": "38ae70a6cc40857f0da7c8e46922ff3c",
+    "mtime": 1797898875.1541102,
+    "seen": 1797898894.7805574,
+    "ast_hash": "6d3cc4e25bcf006befd564b78746542e",
     "semantic_hash": ""
   },
   "red/daniel9_parametros.json": {
@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1797898306.5223477,
-    "seen": 1797898326.2077396,
-    "ast_hash": "9915ce9c6c8b721e50b7844b2a1c4b5d",
+    "mtime": 1797898821.3125346,
+    "seen": 1797898894.7805996,
+    "ast_hash": "ac4b27b9b46067adfc8fe62c0b56ab16",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1797898306.5611184,
-    "seen": 1797898326.207746,
-    "ast_hash": "90eed84af73d3bb43a071c146a3f9323",
+    "mtime": 1797898875.1742089,
+    "seen": 1797898894.7806041,
+    "ast_hash": "a64dba6c81318bb3edde1b63db46e654",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797898306.5606594,
-    "seen": 1797898326.2077565,
-    "ast_hash": "a3dfcbc95758adf62af7aa8430a5b4c6",
+    "mtime": 1797898875.1740146,
+    "seen": 1797898894.7806125,
+    "ast_hash": "3f8489a52c92e453c1ec0266dac87c17",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -396,9 +396,9 @@
     "semantic_hash": ""
   },
   "docs/revision/PAQUETE_REVISION.md": {
-    "mtime": 1797897949.4471214,
-    "seen": 1797898326.2077694,
-    "ast_hash": "54d57161fa5dcf6afdc1c612cccefb0a",
+    "mtime": 1797898342.4735036,
+    "seen": 1797898894.780622,
+    "ast_hash": "4520a8291504e739b2a9e3eeb6b6c450",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-4.md": {
@@ -519,6 +519,78 @@
     "mtime": 1797898306.525702,
     "seen": 1797898326.2077837,
     "ast_hash": "44adbb9db5dc409b7c19b2bd2509d89e",
+    "semantic_hash": ""
+  },
+  "teoria/decoherencia_gravitacional.py": {
+    "mtime": 1797898758.1132421,
+    "seen": 1797898894.7805884,
+    "ast_hash": "40e8ec431f0abcadfe9226cfc9163bef",
+    "semantic_hash": ""
+  },
+  "teoria/energia_oscura.py": {
+    "mtime": 1797898640.4777231,
+    "seen": 1797898894.7805898,
+    "ast_hash": "5a10d64ac09993cf4221569ebacc26e4",
+    "semantic_hash": ""
+  },
+  "teoria/galaxias.py": {
+    "mtime": 1797898705.786453,
+    "seen": 1797898894.780591,
+    "ast_hash": "7c62326f76add53732e3d275d484a399",
+    "semantic_hash": ""
+  },
+  "teoria/obtener_datos.sh": {
+    "mtime": 1797898780.4963753,
+    "seen": 1797898894.7805924,
+    "ast_hash": "29c13fcc6a9b347aa36388202ab4795b",
+    "semantic_hash": ""
+  },
+  "teoria/orden_desde_el_caos.py": {
+    "mtime": 1797898758.1144953,
+    "seen": 1797898894.7805934,
+    "ast_hash": "821a3a438154007a90b705168219ca9a",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_decoherencia.json": {
+    "mtime": 1797898759.1547155,
+    "seen": 1797898894.7805943,
+    "ast_hash": "77d094426507a5e1c6984076df4b9bdb",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_energia_oscura.json": {
+    "mtime": 1797898647.4839246,
+    "seen": 1797898894.780596,
+    "ast_hash": "adbda41f960d2452c64b13296bcb4c6f",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_galaxias.json": {
+    "mtime": 1797898708.6391704,
+    "seen": 1797898894.7805967,
+    "ast_hash": "5848977940de91ed1f8badd5bcf42733",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_orden.json": {
+    "mtime": 1797898766.675265,
+    "seen": 1797898894.7805977,
+    "ast_hash": "1616b21f0de7eabe5b832489ae78b4b3",
+    "semantic_hash": ""
+  },
+  "teoria/LEEME.md": {
+    "mtime": 1797898875.159187,
+    "seen": 1797898894.7806416,
+    "ast_hash": "bb765c55eca4646db006f8b3d63fb5c4",
+    "semantic_hash": ""
+  },
+  "teoria/datos/desi_gaussian_bao_ALL_GCcomb_cov.txt": {
+    "mtime": 1797898640.4736662,
+    "seen": 1797898894.7806425,
+    "ast_hash": "c58dbe4b2d0cbd2b261e64c85cd211a7",
+    "semantic_hash": ""
+  },
+  "teoria/datos/desi_gaussian_bao_ALL_GCcomb_mean.txt": {
+    "mtime": 1797898640.473638,
+    "seen": 1797898894.7806437,
+    "ast_hash": "9c2d2c029e7cd58562cb5b9bf2abf5ff",
     "semantic_hash": ""
   }
 }

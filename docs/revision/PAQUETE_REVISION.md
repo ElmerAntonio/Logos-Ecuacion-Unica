@@ -1,12 +1,12 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit a2bbfc5 · generado 2026-12-21
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit 38260dc · generado 2026-12-21
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
 
 ```
-250 de 250 pruebas calculadas correctas, más 81 datos registrados (citados, no calculados).
+259 de 259 pruebas calculadas correctas, más 83 datos registrados (citados, no calculados).
 ```
 
 ---
@@ -20,7 +20,7 @@ Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: do
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 250 de 250 pruebas calculadas correctas, 81 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 259 de 259 pruebas calculadas correctas, 83 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -41,7 +41,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 
 | Carpeta o archivo | Para qué sirve |
 |---|---|
-| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AN |
+| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AO |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
@@ -632,67 +632,6 @@ N1 · La actualización inicial de Graphify se detuvo al producir 339 nodos fren
 
 ---
 
-## Sección AM del verificador
-
-### Código
-
-```python
-print("\n=== AM. DESPLIEGUE DE LA TEORÍA CENTRAL: FENÓMENOS OBSERVADOS (N1 calculado frente a N2 medido) ===")
-# La ecuación no añade física nueva: aquí se muestra que la parte física (Ĥ_TeoríaCentral = Modelo Estándar + relatividad general)
-# reproduce fenómenos medidos. Cada prueba calcula desde la teoría y compara con la medición publicada.
-G_, c_, Msol, pc_ = 6.67430e-11, 299792458.0, 1.98847e30, 3.0856775814913673e16
-uas = np.pi / 180 / 3600 * 1e-6
-def sombra_uas(M_sol, D_pc):          # diámetro angular de la sombra de un agujero negro de Schwarzschild: 2√27·GM/(c²D)
-    return 2 * np.sqrt(27) * G_ * M_sol * Msol / (c_**2 * D_pc * pc_) / uas
-s_m87 = sombra_uas(6.5e9, 16.8e6)
-prueba("Agujero negro M87*: la relatividad general predice una sombra de ≈ 40 µas para 6,5 mil millones de masas solares a 16,8 Mpc; el Event Horizon Telescope midió un anillo de 42 ± 3 µas (2019)",
-       abs(s_m87 - 42) < 2 * 3 + 2, f"predicho {s_m87:.1f} µas · medido 42 ± 3 µas")
-s_sga = sombra_uas(4.297e6, 8277)
-prueba("Agujero negro Sagitario A*, en el centro de nuestra galaxia: con la masa y la distancia medidas por GRAVITY, la relatividad general predice ≈ 53 µas; el Event Horizon Telescope midió 51,8 ± 2,3 µas (2022)",
-       abs(s_sga - 51.8) < 2 * 2.3 + 1, f"predicho {s_sga:.1f} µas · medido 51,8 ± 2,3 µas")
-eta_s = 1 - np.sqrt(8 / 9); eta_k = 1 - 1 / np.sqrt(3)
-prueba("Cuásares: la relatividad general fija cuánta energía libera la materia al caer en un agujero negro: 5,7 % de su masa (sin giro) hasta 42 % (giro máximo). Por eso un cuásar brilla más que una galaxia entera: la fusión nuclear del Sol libera solo 0,7 %",
-       abs(eta_s - 0.0572) < 1e-3 and abs(eta_k - 0.4226) < 1e-3, f"η = {eta_s:.2%} (Schwarzschild) a {eta_k:.2%} (Kerr máximo); fusión H→He ≈ 0,7 %")
-L_edd = 4 * np.pi * G_ * 1e9 * Msol * c_ * 1.67262192e-27 / 6.6524587e-29
-prueba("Límite de Eddington: un cuásar con un agujero negro de mil millones de masas solares puede brillar hasta ≈ 1,3 × 10⁴⁰ W, unos 33 billones de veces el Sol; es el orden de brillo observado en los cuásares más potentes",
-       abs(L_edd / 1.257e40 - 1) < 0.01, f"L_Edd = {L_edd:.3e} W = {L_edd / 3.828e26:.2e} soles")
-T_H = 1.0545718e-34 * c_**3 / (8 * np.pi * G_ * Msol * 1.380649e-23)
-prueba("Radiación de Hawking (predicción teórica, N1, no observada): un agujero negro de una masa solar tendría 6 × 10⁻⁸ K, mucho más frío que el fondo cósmico (2,7 K); por eso todavía no se puede medir",
-       abs(T_H / 6.17e-8 - 1) < 0.01, f"T_H = {T_H:.2e} K")
-# Mercurio: precesión del perihelio por relatividad general.
-a_m, e_m, P_m = 5.7909e10, 0.205630, 87.9691
-dphi = 6 * np.pi * G_ * Msol / (c_**2 * a_m * (1 - e_m**2))
-prec = dphi * (36525 / P_m) * 180 / np.pi * 3600
-prueba("Mercurio: la relatividad general explica los 43″ por siglo de avance del perihelio que Newton no explicaba (observado: 42,98 ± 0,04″)",
-       abs(prec - 42.98) < 0.1, f"calculado {prec:.2f}″/siglo")
-# Entrelazamiento cuántico: desigualdad de Bell (CHSH) calculada con la mecánica cuántica.
-sx = np.array([[0, 1], [1, 0]]); sz = np.array([[1, 0], [0, -1]])
-psi = np.array([0, 1, -1, 0]) / np.sqrt(2)                       # estado singlete
-op = lambda t: np.cos(t) * sz + np.sin(t) * sx
-E = lambda a, b: float(psi @ np.kron(op(a), op(b)) @ psi)
-S = abs(E(0, np.pi / 4) - E(0, 3 * np.pi / 4) + E(np.pi / 2, np.pi / 4) + E(np.pi / 2, 3 * np.pi / 4))
-prueba("Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la prueba de Bell; ninguna teoría local clásica pasa de 2. El experimento sin lagunas de Hensen y otros (2015) midió 2,42 ± 0,20, por encima de 2",
-       abs(S - 2 * np.sqrt(2)) < 1e-12 and 2.42 - 2 * 0.20 > 2 and 2.42 <= S, f"S cuántico = {S:.4f} · límite clásico 2 · medido 2,42 ± 0,20")
-dato("Lo que este despliegue NO hace: no explica la materia oscura, la energía oscura ni la gravedad cuántica; nadie las ha resuelto. Esas piezas están en docs/tesis/FRONTERA.md como teorías candidatas, cada una con la prueba que la confirmaría o la descartaría",
-     "unir no es resolver: la ecuación reúne lo que se sabe y marca lo que falta")
-```
-
-### Salida real
-
-```
-=== AM. DESPLIEGUE DE LA TEORÍA CENTRAL: FENÓMENOS OBSERVADOS (N1 calculado frente a N2 medido) ===
-✔ Agujero negro M87*: la relatividad general predice una sombra de ≈ 40 µas para 6,5 mil millones de masas solares a 16,8 Mpc; el Event Horizon Telescope midió un anillo de 42 ± 3 µas (2019) — predicho 39.7 µas · medido 42 ± 3 µas
-✔ Agujero negro Sagitario A*, en el centro de nuestra galaxia: con la masa y la distancia medidas por GRAVITY, la relatividad general predice ≈ 53 µas; el Event Horizon Telescope midió 51,8 ± 2,3 µas (2022) — predicho 53.3 µas · medido 51,8 ± 2,3 µas
-✔ Cuásares: la relatividad general fija cuánta energía libera la materia al caer en un agujero negro: 5,7 % de su masa (sin giro) hasta 42 % (giro máximo). Por eso un cuásar brilla más que una galaxia entera: la fusión nuclear del Sol libera solo 0,7 % — η = 5.72% (Schwarzschild) a 42.26% (Kerr máximo); fusión H→He ≈ 0,7 %
-✔ Límite de Eddington: un cuásar con un agujero negro de mil millones de masas solares puede brillar hasta ≈ 1,3 × 10⁴⁰ W, unos 33 billones de veces el Sol; es el orden de brillo observado en los cuásares más potentes — L_Edd = 1.257e+40 W = 3.28e+13 soles
-✔ Radiación de Hawking (predicción teórica, N1, no observada): un agujero negro de una masa solar tendría 6 × 10⁻⁸ K, mucho más frío que el fondo cósmico (2,7 K); por eso todavía no se puede medir — T_H = 6.17e-08 K
-✔ Mercurio: la relatividad general explica los 43″ por siglo de avance del perihelio que Newton no explicaba (observado: 42,98 ± 0,04″) — calculado 42.98″/siglo
-✔ Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la prueba de Bell; ninguna teoría local clásica pasa de 2. El experimento sin lagunas de Hensen y otros (2015) midió 2,42 ± 0,20, por encima de 2 — S cuántico = 2.8284 · límite clásico 2 · medido 2,42 ± 0,20
-• Lo que este despliegue NO hace: no explica la materia oscura, la energía oscura ni la gravedad cuántica; nadie las ha resuelto. Esas piezas están en docs/tesis/FRONTERA.md como teorías candidatas, cada una con la prueba que la confirmaría o la descartaría — unir no es resolver: la ecuación reúne lo que se sabe y marca lo que falta
-```
-
----
-
 ## Sección AN del verificador
 
 ### Código
@@ -704,7 +643,7 @@ _T = os.path.join(os.path.dirname(os.path.abspath(__file__)), "teoria")
 _eo = json.load(open(os.path.join(_T, "resultados_energia_oscura.json")))
 d_chi_L1 = _eo["L1"]["chi2"] - _eo["LCDM"]["chi2"]; d_bic_L1 = _eo["L1"]["BIC"] - _eo["LCDM"]["BIC"]
 d_bic_CPL = _eo["CPL"]["BIC"] - _eo["LCDM"]["BIC"]
-prueba("Teoría L1 (energía oscura que despierta), contrastada con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos",
+prueba("Teoría L1 (energía oscura que despierta), primera prueba con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2, SIN fondo cósmico: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos",
        d_chi_L1 < -4 and abs(d_chi_L1 - (_eo["CPL"]["chi2"] - _eo["LCDM"]["chi2"])) < 1,
        f"Δχ²(L1 − ΛCDM) = {d_chi_L1:.2f}; Δχ²(CPL − ΛCDM) = {_eo['CPL']['chi2'] - _eo['LCDM']['chi2']:.2f}; α = {_eo['L1']['param'][2]:.3f} (1σ: {_eo['L1']['alfa_1sigma'][0]:.3f} a {_eo['L1']['alfa_1sigma'][1]:.3f}); w₀ = {-1 + _eo['L1']['param'][2]:.3f}")
 prueba("Resultado honesto de L1: por el criterio BIC (que penaliza cada parámetro) ΛCDM sigue ligeramente preferido (ΔBIC = +2,4), aunque L1 supera a CPL por 7 puntos. La evidencia es sugerente, no decisiva; falta el fondo cósmico de microondas",
@@ -759,7 +698,7 @@ dato("Balance de las cuatro teorías candidatas: L1 (energía oscura) mejora el 
 
 ```
 === AN. CUATRO TEORÍAS CANDIDATAS CON DATOS REALES Y SIMULACIONES (N4 la hipótesis; N1-N2 las pruebas) ===
-✔ Teoría L1 (energía oscura que despierta), contrastada con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos — Δχ²(L1 − ΛCDM) = -4.96; Δχ²(CPL − ΛCDM) = -5.11; α = 0.126 (1σ: 0.075 a 0.175); w₀ = -0.874
+✔ Teoría L1 (energía oscura que despierta), primera prueba con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2, SIN fondo cósmico: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos — Δχ²(L1 − ΛCDM) = -4.96; Δχ²(CPL − ΛCDM) = -5.11; α = 0.126 (1σ: 0.075 a 0.175); w₀ = -0.874
 ✔ Resultado honesto de L1: por el criterio BIC (que penaliza cada parámetro) ΛCDM sigue ligeramente preferido (ΔBIC = +2,4), aunque L1 supera a CPL por 7 puntos. La evidencia es sugerente, no decisiva; falta el fondo cósmico de microondas — ΔBIC(L1) = 2.42 · ΔBIC(CPL) = 9.64
 ✔ Recomprobación independiente con los 13 datos de DESI guardados en el repositorio: en sus parámetros de mejor ajuste, L1 también reduce el χ² de BAO frente a ΛCDM — χ²_BAO: L1 = 8.80 · ΛCDM = 10.92
 ✔ Teoría L2 (la aceleración de las galaxias la fija la expansión del universo, a₀ = cH₀/2π): con H₀ = 67,4 predice a₀ = 1,04 × 10⁻¹⁰ m/s², dentro del rango que dan las 175 galaxias SPARC según el cociente masa-luz (0,75 a 1,14 × 10⁻¹⁰) — a₀ ajustado = 8.926e-11 · predicho = 1.042e-10 · rango sistemático 7.47e-11 a 1.14e-10
@@ -770,6 +709,63 @@ dato("Balance de las cuatro teorías candidatas: L1 (energía oscura) mejora el 
 ✔ Predicción decisiva de L3: en el experimento propuesto BMV (microdiamante de 10⁻¹⁴ kg separado 250 µm) la superposición colapsaría en ≈ 12 ms, mucho antes de los segundos que necesita BMV. Si BMV mantiene la coherencia, L3 queda refutada — τ(BMV) = 11.6 ms
 ✔ Orden desde el caos (Kuramoto, N1): por debajo del umbral K_c = 2γ los osciladores siguen desordenados; por encima surge el orden con r = √(1 − K_c/K). La simulación reproduce la fórmula — K = 0,5: r = 0.031 (teoría 0) · K = 2: r = 0.705 (teoría 0.707)
 • Balance de las cuatro teorías candidatas: L1 (energía oscura) mejora el ajuste pero no gana por BIC; L2 (galaxias) queda en tensión con los datos; L3 (gravedad cuántica) es coherente y tiene una prueba decisiva pendiente (BMV); L4 es matemática y reproduce su fórmula — ninguna se presenta como verdadera: son hipótesis N4 con su prueba registrada
+```
+
+---
+
+## Sección AO del verificador
+
+### Código
+
+```python
+print("\n=== AO. PRUEBAS PARA TUMBAR LAS TEORÍAS CANDIDATAS (lo que podría hacerlas caer) ===")
+_cm = json.load(open(os.path.join(_T, "resultados_energia_oscura_cmb.json")))
+prueba("L1 frente a la prueba más exigente (supernovas + BAO + fondo cósmico de Planck 2018): la señal DESAPARECE. α = 0,003, compatible con cero (1σ: −0,025 a 0,05); L1 y ΛCDM empatan (Δχ² ≈ 0). L1 ya no mejora nada: queda sin apoyo",
+       abs(_cm["L1"]["x"][3]) < 0.03 and _cm["L1"]["alfa_1sigma"][0] < 0 < _cm["L1"]["alfa_1sigma"][1] and abs(_cm["L1"]["chi2"] - _cm["LCDM"]["chi2"]) < 1,
+       f"α = {_cm['L1']['x'][3]:.4f}; Δχ²(L1 − ΛCDM) = {_cm['L1']['chi2'] - _cm['LCDM']['chi2']:.2f}; Δχ²(CPL − ΛCDM) = {_cm['CPL']['chi2'] - _cm['LCDM']['chi2']:.2f}")
+prueba("Por qué cae L1: las sondas no están de acuerdo. Las supernovas piden α > 0 y BAO + CMB piden α < 0, que L1 no puede dar sin cruzar w = −1; los datos que insinúan energía oscura dinámica parecen pedir un cruce que L1 no tiene",
+       _cm["solo_SN"] > 0.03 and _cm["solo_BAO_CMB"] < -0.03, f"solo supernovas α = {_cm['solo_SN']:.3f} · BAO + CMB α = {_cm['solo_BAO_CMB']:.3f}")
+prueba("Jackknife (quitar cada uno de los 13 datos de DESI, uno a la vez): con el CMB incluido, ningún dato aislado vuelve a dar a L1 una señal de α > 0,05",
+       max(_cm["jackknife"]) < 0.05, "α al quitar cada dato: " + ", ".join(f"{x:.3f}" for x in _cm["jackknife"]))
+dato("Limitación de la prueba con CMB: los priors comprimidos de Planck (Chen, Huang y Wang 2019) se derivaron suponiendo ΛCDM; un análisis completo con los espectros del CMB podría mover algo el resultado",
+     "aun así, la tensión entre supernovas y BAO + CMB es el criterio de fallo que se buscaba")
+_gp = json.load(open(os.path.join(_T, "resultados_galaxias_pruebas.json")))
+prueba("Prueba de universalidad para L2: si a₀ es una constante cósmica, debe salir igual en galaxias grandes y pequeñas. En este análisis sale distinta a 4,3σ (1,31 frente a 0,67 × 10⁻¹⁰) y también entre galaxias pobres y ricas en gas (3,5σ). L2, en su forma simple, falla esta prueba",
+       _gp["tension_tamano_sigma"] > 3 and _gp["tension_gas_sigma"] > 3,
+       f"grandes {_gp['grandes (V_max > mediana)']['a0']:.2e} · pequeñas {_gp['pequeñas (V_max ≤ mediana)']['a0']:.2e} · tensión {_gp['tension_tamano_sigma']:.1f}σ y {_gp['tension_gas_sigma']:.1f}σ")
+dato("Advertencia sobre la prueba de L2: el análisis no trata la distancia, la inclinación ni el soporte por presión de las galaxias enanas; con esos parámetros de molestia la literatura (Li y otros, A&A 615, A3, 2018) encuentra un a₀ compatible con universal",
+     f"pendiente de repetir así; Tully-Fisher bariónica aproximada: pendiente {_gp['tully_fisher']['pendiente']:.2f} (se esperaba 4; el estimador de masa usado aquí es tosco)")
+_gm = json.load(open(os.path.join(_T, "resultados_galaxias_molestia.json")))
+prueba("Intento de resolver L2 (distancia ±20 % y masa-luz ±0,1 dex por galaxia, como Li y otros 2018): el a₀ global sube a 1,14 × 10⁻¹⁰ y queda muy cerca de cH₀/2π; el castigo por fijarlo baja de Δχ² ≈ 215 a ≈ 28 (H₀ = 67,4) y ≈ 8 (H₀ = 73). L2 mejora mucho",
+       1.0e-10 < _gm["todas"]["a0"] < 1.25e-10 and _gm["L2_chi2_extra"] < 60 and _gm["L2_chi2_extra_H0_73"] < _gm["L2_chi2_extra"],
+       f"a₀ = {_gm['todas']['a0']:.3e} · Δχ²(L2, H₀ = 67,4) = {_gm['L2_chi2_extra']:.1f} · Δχ²(L2, H₀ = 73) = {_gm['L2_chi2_extra_H0_73']:.1f}")
+prueba("Pero la prueba de universalidad sigue fallando con esos parámetros: grandes 1,64 frente a pequeñas 0,70 × 10⁻¹⁰ (≈ 4,9σ). Falta modelar el soporte por presión de las enanas y las inclinaciones; mientras tanto, L2 queda en tensión",
+       _gm["tension_sigma"] > 3, f"tensión {_gm['tension_sigma']:.1f}σ")
+_pe = json.load(open(os.path.join(_T, "resultados_pruebas_extra.json")))
+prueba("L3 se puede poner a prueba en casi todo su rango: el experimento BMV la refutaría para cualquier resolución R₀ entre el mínimo permitido (4 Å) y ≈ 0,1 mm; solo si R₀ fuera mayor que eso escaparía",
+       4e-10 < 1e-6 < _pe["L3"]["R0_maximo_comprobable_m"] < 1e-3, f"R₀ máximo comprobable ≈ {_pe['L3']['R0_maximo_comprobable_m'] * 1e3:.2f} mm; τ con R₀ = 1 mm: {_pe['L3']['tau_si_R0_1mm_s']:.0f} s")
+prueba("L4 con otra distribución (gaussiana): la teoría predice el umbral K_c = σ√(8/π) ≈ 0,80; la simulación lo encuentra entre 0,80 y 0,85. Pasa una prueba que podía fallar",
+       0.75 <= _pe["L4_gauss"]["Kc_simulado_aprox"] <= 0.85 + 1e-9 and abs(_pe["L4_gauss"]["Kc_teorico"] - 0.7979) < 1e-3,
+       f"teoría {_pe['L4_gauss']['Kc_teorico']:.3f} · simulación ≈ {_pe['L4_gauss']['Kc_simulado_aprox']:.2f}")
+prueba("L4, tamaño finito: por debajo del umbral, el «orden» que queda es ruido y cae como 1/√N (pendiente −0,5); la simulación da −0,47",
+       abs(_pe["L4_tamano"]["pendiente_loglog"] + 0.5) < 0.1, f"pendiente = {_pe['L4_tamano']['pendiente_loglog']:.2f}")
+```
+
+### Salida real
+
+```
+=== AO. PRUEBAS PARA TUMBAR LAS TEORÍAS CANDIDATAS (lo que podría hacerlas caer) ===
+✔ L1 frente a la prueba más exigente (supernovas + BAO + fondo cósmico de Planck 2018): la señal DESAPARECE. α = 0,003, compatible con cero (1σ: −0,025 a 0,05); L1 y ΛCDM empatan (Δχ² ≈ 0). L1 ya no mejora nada: queda sin apoyo — α = 0.0032; Δχ²(L1 − ΛCDM) = -0.00; Δχ²(CPL − ΛCDM) = -2.15
+✔ Por qué cae L1: las sondas no están de acuerdo. Las supernovas piden α > 0 y BAO + CMB piden α < 0, que L1 no puede dar sin cruzar w = −1; los datos que insinúan energía oscura dinámica parecen pedir un cruce que L1 no tiene — solo supernovas α = 0.092 · BAO + CMB α = -0.126
+✔ Jackknife (quitar cada uno de los 13 datos de DESI, uno a la vez): con el CMB incluido, ningún dato aislado vuelve a dar a L1 una señal de α > 0,05 — α al quitar cada dato: 0.004, 0.003, 0.001, 0.000, -0.005, 0.007, 0.027, 0.008, 0.015, 0.006, 0.006, 0.008, 0.010
+• Limitación de la prueba con CMB: los priors comprimidos de Planck (Chen, Huang y Wang 2019) se derivaron suponiendo ΛCDM; un análisis completo con los espectros del CMB podría mover algo el resultado — aun así, la tensión entre supernovas y BAO + CMB es el criterio de fallo que se buscaba
+✔ Prueba de universalidad para L2: si a₀ es una constante cósmica, debe salir igual en galaxias grandes y pequeñas. En este análisis sale distinta a 4,3σ (1,31 frente a 0,67 × 10⁻¹⁰) y también entre galaxias pobres y ricas en gas (3,5σ). L2, en su forma simple, falla esta prueba — grandes 1.31e-10 · pequeñas 6.65e-11 · tensión 4.3σ y 3.5σ
+• Advertencia sobre la prueba de L2: el análisis no trata la distancia, la inclinación ni el soporte por presión de las galaxias enanas; con esos parámetros de molestia la literatura (Li y otros, A&A 615, A3, 2018) encuentra un a₀ compatible con universal — pendiente de repetir así; Tully-Fisher bariónica aproximada: pendiente 3.16 (se esperaba 4; el estimador de masa usado aquí es tosco)
+✔ Intento de resolver L2 (distancia ±20 % y masa-luz ±0,1 dex por galaxia, como Li y otros 2018): el a₀ global sube a 1,14 × 10⁻¹⁰ y queda muy cerca de cH₀/2π; el castigo por fijarlo baja de Δχ² ≈ 215 a ≈ 28 (H₀ = 67,4) y ≈ 8 (H₀ = 73). L2 mejora mucho — a₀ = 1.136e-10 · Δχ²(L2, H₀ = 67,4) = 27.7 · Δχ²(L2, H₀ = 73) = 7.6
+✔ Pero la prueba de universalidad sigue fallando con esos parámetros: grandes 1,64 frente a pequeñas 0,70 × 10⁻¹⁰ (≈ 4,9σ). Falta modelar el soporte por presión de las enanas y las inclinaciones; mientras tanto, L2 queda en tensión — tensión 4.9σ
+✔ L3 se puede poner a prueba en casi todo su rango: el experimento BMV la refutaría para cualquier resolución R₀ entre el mínimo permitido (4 Å) y ≈ 0,1 mm; solo si R₀ fuera mayor que eso escaparía — R₀ máximo comprobable ≈ 0.11 mm; τ con R₀ = 1 mm: 558 s
+✔ L4 con otra distribución (gaussiana): la teoría predice el umbral K_c = σ√(8/π) ≈ 0,80; la simulación lo encuentra entre 0,80 y 0,85. Pasa una prueba que podía fallar — teoría 0.798 · simulación ≈ 0.85
+✔ L4, tamaño finito: por debajo del umbral, el «orden» que queda es ruido y cae como 1/√N (pendiente −0,5); la simulación da −0,47 — pendiente = -0.47
 ```
 
 ---

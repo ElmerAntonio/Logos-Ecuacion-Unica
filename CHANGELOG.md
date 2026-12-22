@@ -19,3 +19,4 @@ El historial de git empieza en el juicio 13; lo anterior se resume aquí.
 | 16 (ronda 6b) | PR #4 de Codex (red estructurada de 48 estados, AK) + correcciones de Gemini sobre el texto real (AL): EsC ↔ H con unicidad, exclusividad, Daniel 9 continuo con Δt, predicciones v4, año cero en 1844. 233/233 |
 | 17 | Despliegue de la Teoría Central (AM): agujeros negros, cuásares, Mercurio, Bell; FRONTERA.md con teorías candidatas y sus pruebas decisivas. 240/240 |
 | 18 | Cuatro teorías candidatas (AN) con Pantheon+, DESI DR2 y SPARC: L1 mejora Δχ² = −5 (no gana por BIC), L2 en tensión, L3 con prueba decisiva BMV, L4 reproduce Kuramoto. Predicciones v5 (PR8, PR9). 250/250 |
+| 19 | Pruebas para tumbar las teorías (AO): L1 pierde su señal con el CMB; L2 mejora con parámetros de molestia pero falla la universalidad (≈ 4,9σ); L3 refutable por BMV en todo R₀ hasta 0,1 mm; L4 pasa con distribución gaussiana. 259/259 |

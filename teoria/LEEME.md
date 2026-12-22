@@ -3,25 +3,33 @@
 Cada teoría es una **hipótesis (N4)**: se escribe con matemática, se contrasta con datos públicos o simulaciones y se registra
 qué la refutaría. Ninguna se presenta como verdadera. Resultados comprobados en la sección AN del verificador.
 
-| Teoría | Idea | Datos o simulación | Resultado honesto | Prueba decisiva |
+| Teoría | Idea | Pruebas hechas | Estado honesto (21-12-2026) | Prueba decisiva |
 |---|---|---|---|---|
-| **L1 · Energía oscura que despierta** | w(a) = −1 + α·a³: fue una constante y empieza a cambiar cuando la materia se diluye. Un solo parámetro nuevo | 1701 supernovas Pantheon+ (covarianza completa) y 13 medidas BAO de DESI DR2 | Mejora a ΛCDM en Δχ² = −5,0 (≈ 2,2σ) con α = 0,126 ± 0,05, casi como CPL con dos parámetros; por BIC ΛCDM sigue ligeramente preferido (+2,4) | PR8: datos finales de DESI + fondo cósmico |
-| **L2 · Galaxias regidas por la expansión** | Relación radial de aceleración con a₀ = c·H₀/(2π): cero parámetros galácticos | 175 curvas de rotación SPARC | a₀ predicho (1,04 × 10⁻¹⁰) cae dentro del rango sistemático, pero fijarlo empeora el ajuste (Δχ² ≈ +215) y NFW gana por BIC. **En tensión: no se confirma** | Distancias e inclinaciones mejores; lentes débiles |
-| **L3 · La gravedad colapsa las superposiciones** | τ = ħ/ΔE_G (tipo Diósi-Penrose), densidad uniforme, R₀ ≳ 4 Å | Monte Carlo de ΔE_G frente a la fórmula exacta; ecuación de Lindblad; cotas de Gran Sasso | Coherente con la interferencia de moléculas grandes; predice colapso en ≈ 12 ms en el diseño BMV | PR9: experimento BMV u otro con 10⁻¹⁴ kg y 100 µm |
-| **L4 · Orden desde el caos** | Kuramoto: el orden aparece de golpe al pasar K_c = 2γ, con r = √(1 − K_c/K) | Simulación de 4000 osciladores | La simulación reproduce la fórmula exacta (N1). Es matemática, no prueba ni refuta un Diseñador | — |
+| **L1 · Energía oscura que despierta** | w(a) = −1 + α·a³; un parámetro | Pantheon+ (1701) y DESI DR2 (13); después **+ fondo cósmico de Planck**, sondas por separado y jackknife | Sin CMB parecía mejorar (Δχ² = −5). **Con el CMB la señal desaparece**: α = 0,003 ± 0,04, empate con ΛCDM. Las supernovas piden α > 0 y BAO + CMB piden α < 0: L1 no puede reconciliarlas sin cruzar w = −1. **Sin apoyo** | PR8; un análisis con los espectros completos del CMB |
+| **L2 · Galaxias regidas por la expansión** | a₀ = c·H₀/(2π); cero parámetros galácticos | 175 galaxias SPARC; universalidad por tamaño y por gas; después con distancia y masa-luz por galaxia | Con parámetros de molestia el a₀ global (1,14 × 10⁻¹⁰) queda muy cerca de cH₀/2π (castigo Δχ² ≈ 8 con H₀ = 73). Pero a₀ **no sale universal**: 1,64 en galaxias grandes frente a 0,70 en pequeñas (≈ 4,9σ). **En tensión** | Modelar soporte por presión e inclinación; lentes débiles |
+| **L3 · La gravedad colapsa las superposiciones** | τ = ħ/ΔE_G (tipo Diósi-Penrose) | Monte Carlo de ΔE_G, ecuación de Lindblad, interferencia de moléculas, barrido de R₀ | Coherente con todo lo observado. Predice colapso en ≈ 12 ms en BMV, y BMV podría refutarla para cualquier R₀ entre 4 Å y ≈ 0,1 mm. **Viva y refutable** | PR9: experimento BMV |
+| **L4 · Orden desde el caos** | Kuramoto: el orden aparece al pasar K_c | Distribución de Lorentz y gaussiana; escala de tamaño finito | Reproduce la fórmula exacta en las dos distribuciones (K_c gaussiano 0,80) y el ruido 1/√N por debajo del umbral. **Confirmada (es matemática, N1)** | — |
+
+**Lección del método:** una teoría solo se vuelve fuerte si sobrevive a las pruebas que podrían tumbarla. L1 parecía buena con
+dos tipos de datos y cayó con el tercero; L2 mejora al tratar bien los datos pero falla la universalidad. Eso no es un fracaso
+del estudio: es exactamente lo que el método debe mostrar.
 
 ## Reproducir
 
 ```bash
 sh teoria/obtener_datos.sh          # baja Pantheon+ (32 MB) desde su repositorio oficial en GitHub
-python teoria/energia_oscura.py     # L1
+python teoria/energia_oscura.py     # L1 (supernovas + BAO)
+python teoria/energia_oscura_cmb.py # L1 con fondo cósmico, sondas separadas y jackknife
 python teoria/galaxias.py           # L2 (datos SPARC incluidos)
+python teoria/galaxias_pruebas.py   # universalidad de a₀ y Tully-Fisher
+python teoria/galaxias_molestia.py  # L2 con distancia y masa-luz por galaxia
 python teoria/decoherencia_gravitacional.py   # L3
 python teoria/orden_desde_el_caos.py          # L4
+python teoria/pruebas_extra.py                # L3 (barrido de R₀) y L4 (gaussiana, tamaño finito)
 ```
 
 Fuentes de datos: Pantheon+ (Scolnic y otros, 2022; Brout y otros, 2022), DESI DR2 BAO (vía CobayaSampler/bao_data),
-SPARC (Lelli, McGaugh y Schombert, *AJ* 152, 157, 2016). Límite del modelo L3: Donadi y otros, *Nature Physics* 17, 74-78, 2021.
+SPARC (Lelli, McGaugh y Schombert, *AJ* 152, 157, 2016). Límite del modelo L3: Donadi y otros, *Nature Physics* 17, 74-78, 2021. Priors del CMB: Chen, Huang y Wang, *JCAP* 02, 028, 2019. Parámetros de molestia: Li y otros, *A&A* 615, A3, 2018.
 
 ## Lo que falta para que alguna sea una teoría física de verdad
 
