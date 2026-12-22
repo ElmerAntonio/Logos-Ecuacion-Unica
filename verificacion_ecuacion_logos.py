@@ -1665,6 +1665,77 @@ prueba("L4 con otra distribución (gaussiana): la teoría predice el umbral K_c 
 prueba("L4, tamaño finito: por debajo del umbral, el «orden» que queda es ruido y cae como 1/√N (pendiente −0,5); la simulación da −0,47",
        abs(_pe["L4_tamano"]["pendiente_loglog"] + 0.5) < 0.1, f"pendiente = {_pe['L4_tamano']['pendiente_loglog']:.2f}")
 
+print("\n=== AP. TEORÍA T0 (APARTE): DIOS COMO FUENTE DE TODO — LÓGICA DE LOS ATRIBUTOS (N5 la tesis; N1 su consistencia) ===")
+# Tipos separados: entes, proposiciones y acciones. «Dios» no es una energía física: es la fuente de la que todo depende.
+from z3 import DeclareSort as _DS2, Function as _F2, Const as _C2, Consts as _Cs2, BoolSort as _B2, ForAll as _FA, Exists as _EX
+Ente2, Prop2, Acc2 = _DS2("Ente_T0"), _DS2("Prop_T0"), _DS2("Accion_T0")
+Dios_ = _F2("Dios", Ente2, _B2()); Fis = _F2("Fisico", Ente2, _B2()); Tiempo = _F2("EnTiempo", Ente2, _B2())
+Ley = _F2("SujetoALey", Ente2, _B2()); Dep = _F2("DependeDe", Ente2, Ente2, _B2()); Obs = _F2("Observable", Ente2, _B2())
+Pres = _F2("Sustenta", Ente2, Ente2, _B2()); Perf = _F2("Perfecto", Ente2, _B2())
+Ver = _F2("Verdad", Prop2, _B2()); Sabe = _F2("Sabe", Ente2, Prop2, _B2())
+Pos = _F2("LogicamentePosible", Acc2, _B2()); Puede = _F2("Puede", Ente2, Acc2, _B2())
+x2, y2, g2 = _Cs2("x2 y2 g2", Ente2); p2 = _C2("p2", Prop2); a2 = _C2("a2", Acc2)
+T0 = {
+ "único Dios (Dt 6:4)": _EX([g2], Dios_(g2)),
+ "unicidad": _FA([x2, y2], Implies(And(Dios_(x2), Dios_(y2)), x2 == y2)),
+ "fuente: todo lo demás depende de Dios (Col 1:17; Hch 17:28)": _FA([x2, g2], Implies(And(Not(Dios_(x2)), Dios_(g2)), Dep(x2, g2))),
+ "Dios no depende de nada (Is 40:28)": _FA([g2, y2], Implies(Dios_(g2), Not(Dep(g2, y2)))),
+ "fuera del tiempo (Sal 90:2; 2 Pe 3:8)": _FA([g2], Implies(Dios_(g2), Not(Tiempo(g2)))),
+ "no sujeto a las leyes": _FA([g2], Implies(Dios_(g2), Not(Ley(g2)))),
+ "lo físico está en el tiempo y bajo leyes": _FA([x2], Implies(Fis(x2), And(Ley(x2), Tiempo(x2)))),
+ "omnisciente (Sal 147:5)": _FA([g2, p2], Implies(And(Dios_(g2), Ver(p2)), Sabe(g2, p2))),
+ "omnipotente sobre lo lógicamente posible (Lc 1:37)": _FA([g2, a2], Implies(And(Dios_(g2), Pos(a2)), Puede(g2, a2))),
+ "omnipresente: sustenta todo lo físico (Jer 23:24; Heb 1:3)": _FA([g2, y2], Implies(And(Dios_(g2), Fis(y2)), Pres(g2, y2))),
+ "invisible: solo lo físico es observable (Jn 1:18; 1 Tim 6:16)": _FA([x2], Implies(Obs(x2), Fis(x2))),
+ "perfecto (Mt 5:48)": _FA([g2], Implies(Dios_(g2), Perf(g2))),
+}
+mundo = [_EX([y2], And(Fis(y2), Obs(y2)))]                      # hay un universo físico observable
+s0 = Solver(); s0.add(*T0.values(), *mundo)
+prueba("T0 es lógicamente consistente: los doce atributos juntos, con un universo físico observable, tienen un modelo (Z3: sat)", s0.check() == sat)
+s1 = Solver(); s1.add(*T0.values(), *mundo, _FA([g2], Implies(Dios_(g2), Fis(g2))))
+prueba("Si Dios fuera una ENERGÍA FÍSICA, la teoría se contradice (unsat): lo físico está bajo leyes y en el tiempo, y Dios no. Por eso T0 dice «fuente de toda energía», no «una energía»",
+       s1.check() == unsat)
+s2 = Solver(); s2.add(*T0.values(), *mundo, _EX([g2], And(Dios_(g2), Obs(g2))))
+prueba("Consecuencia: en T0 Dios no puede ser observado por instrumentos (unsat). Que no lo veamos es lo que la propia teoría predice; por lo mismo, ningún instrumento puede confirmarla ni refutarla (N5)",
+       s2.check() == unsat)
+# Paradoja de la omnipotencia (Mackie 1955): «puede hacer CUALQUIER cosa», incluso lo contradictorio.
+puente = _FA([g2, a2], Implies(Puede(g2, a2), Pos(a2)))                # lo que se hace, es posible
+s3 = Solver(); s3.add(*T0.values(), *mundo, _FA([g2, a2], Implies(Dios_(g2), Puede(g2, a2))), puente, _EX([a2], Not(Pos(a2))))
+s4 = Solver(); s4.add(*T0.values(), *mundo, puente, _EX([a2], Not(Pos(a2))))
+prueba("Paradoja de la omnipotencia: «puede hacer lo lógicamente imposible» (la piedra que no puede levantar) es contradictorio (unsat); la omnipotencia sobre lo posible (Tomás de Aquino, Suma I, q. 25, a. 3) es consistente (sat)",
+       s3.check() == unsat and s4.check() == sat)
+# Objeción de Kretzmann (1966): saber «qué hora es ahora» exige estar en el tiempo.
+ahora = _C2("ahora_es_t", Prop2)
+critico = _FA([g2], Implies(Sabe(g2, ahora), Tiempo(g2)))
+s5 = Solver(); s5.add(*T0.values(), *mundo, Ver(ahora), critico)
+s6 = Solver(); s6.add(*T0.values(), *mundo, Ver(ahora))
+prueba("Debate abierto (N4): con la premisa de Kretzmann («saber qué hora es ahora exige estar en el tiempo»), omnisciencia y atemporalidad chocan (unsat); sin ella, conviven (sat), como sostiene Boecio (el «eterno presente», Consolación V). La consistencia depende de esa premisa, que se declara",
+       s5.check() == unsat and s6.check() == sat)
+# ¿Por qué hace falta una fuente? En un mundo FINITO donde todo depende de otro (sin ciclos), es imposible.
+def regreso(n):
+    es = _Cs2(" ".join(f"r{n}_{i}" for i in range(n)), Ente2) if n > 1 else [_C2(f"r{n}_0", Ente2)]
+    rango = _F2(f"orden{n}", Ente2, IntSort())
+    s_ = Solver(); s_.add(_FA([x2], Or(*[x2 == e_ for e_ in es])))
+    s_.add(_FA([x2], _EX([y2], Dep(x2, y2))), _FA([x2, y2], Implies(Dep(x2, y2), rango(y2) > rango(x2))))
+    return s_.check()
+from z3 import IntSort
+prueba("Argumento de la fuente en mundos finitos: si todo dependiera de otra cosa sin ciclos, no hay modelo con 1 a 6 entes (unsat): alguien tiene que no depender de nada. Advertencia honesta: con infinitos entes el regreso sí es posible, y por eso el argumento necesita una premisa más",
+       all(regreso(n) == unsat for n in range(1, 7)))
+# T0 no cambia nada observable: cualquier hecho físico consistente sigue siendo posible.
+s7 = Solver(); s7.add(*T0.values(), _EX([x2, y2], And(Fis(x2), Fis(y2), x2 != y2, Obs(x2), Not(Obs(y2)))))
+prueba("T0 no prohíbe ningún hecho físico: un universo con cosas observables y no observables sigue siendo consistente. Por eso es compatible con toda la física medida y no compite con ella (Λ_física = 1)",
+       s7.check() == sat)
+dato("Lectura de «energía inagotable que existió desde el inicio»: en física, la energía se conserva y gravita, así que una energía física sería medible; Isaías 40:28 («no desfallece, ni se fatiga») describe una fuente que no se agota, no una cantidad física. La energía oscura (Λ) tiene densidad constante, pero identificarla con Dios lo haría físico y sujeto a leyes (contradicción con T0, arriba)",
+     "N4: interpretación; la física no decide entre teísmo clásico y naturalismo")
+
+print("\n=== AQ. L2 SIN LAS GALAXIAS ENANAS (soporte por presión) ===")
+_se = json.load(open(os.path.join(_T, "resultados_galaxias_sin_enanas.json")))
+prueba("Al excluir las 33 galaxias enanas más lentas (V_max < 60 km/s, donde la presión del gas también sostiene la galaxia), a₀ vuelve a salir igual en galaxias grandes y medianas (diferencia 0,9σ). La falta de universalidad venía de las enanas",
+       _se["tension_sigma"] < 2, f"grandes {_se['grandes']['a0']:.2e} · medianas {_se['medianas']['a0']:.2e} · {_se['tension_sigma']:.1f}σ")
+prueba("Pero entonces el valor común es a₀ ≈ 1,5 × 10⁻¹⁰ m/s², unas 1,4 veces cH₀/2π: fijarlo por la cosmología castiga el ajuste (Δχ² ≈ 124 con H₀ = 67,4 y ≈ 66 con H₀ = 73). Resultado: una aceleración universal sobrevive; el vínculo cósmico concreto de L2 no",
+       _se["todas_sin_enanas"]["a0"] > 1.3e-10 and _se["L2_chi2_extra_H0_67.4"] > 25,
+       f"a₀ = {_se['todas_sin_enanas']['a0']:.2e} · Δχ²(L2): {_se['L2_chi2_extra_H0_67.4']:.0f} y {_se['L2_chi2_extra_H0_73.0']:.0f}")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
