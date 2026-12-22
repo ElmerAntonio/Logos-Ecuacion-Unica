@@ -1577,6 +1577,62 @@ prueba("Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la
 dato("Lo que este despliegue NO hace: no explica la materia oscura, la energía oscura ni la gravedad cuántica; nadie las ha resuelto. Esas piezas están en docs/tesis/FRONTERA.md como teorías candidatas, cada una con la prueba que la confirmaría o la descartaría",
      "unir no es resolver: la ecuación reúne lo que se sabe y marca lo que falta")
 
+print("\n=== AN. CUATRO TEORÍAS CANDIDATAS CON DATOS REALES Y SIMULACIONES (N4 la hipótesis; N1-N2 las pruebas) ===")
+_T = os.path.join(os.path.dirname(os.path.abspath(__file__)), "teoria")
+# AN1 · Energía oscura que despierta (L1): w(a) = −1 + α·a³, un parámetro nuevo.
+_eo = json.load(open(os.path.join(_T, "resultados_energia_oscura.json")))
+d_chi_L1 = _eo["L1"]["chi2"] - _eo["LCDM"]["chi2"]; d_bic_L1 = _eo["L1"]["BIC"] - _eo["LCDM"]["BIC"]
+d_bic_CPL = _eo["CPL"]["BIC"] - _eo["LCDM"]["BIC"]
+prueba("Teoría L1 (energía oscura que despierta), contrastada con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos",
+       d_chi_L1 < -4 and abs(d_chi_L1 - (_eo["CPL"]["chi2"] - _eo["LCDM"]["chi2"])) < 1,
+       f"Δχ²(L1 − ΛCDM) = {d_chi_L1:.2f}; Δχ²(CPL − ΛCDM) = {_eo['CPL']['chi2'] - _eo['LCDM']['chi2']:.2f}; α = {_eo['L1']['param'][2]:.3f} (1σ: {_eo['L1']['alfa_1sigma'][0]:.3f} a {_eo['L1']['alfa_1sigma'][1]:.3f}); w₀ = {-1 + _eo['L1']['param'][2]:.3f}")
+prueba("Resultado honesto de L1: por el criterio BIC (que penaliza cada parámetro) ΛCDM sigue ligeramente preferido (ΔBIC = +2,4), aunque L1 supera a CPL por 7 puntos. La evidencia es sugerente, no decisiva; falta el fondo cósmico de microondas",
+       0 < d_bic_L1 < 6 and d_bic_CPL - d_bic_L1 > 5, f"ΔBIC(L1) = {d_bic_L1:.2f} · ΔBIC(CPL) = {d_bic_CPL:.2f}")
+# Recomprobación independiente con los datos BAO del repositorio (no depende del archivo de resultados).
+import importlib.util as _ilu
+_bao = [l.split() for l in open(os.path.join(_T, "datos", "desi_gaussian_bao_ALL_GCcomb_mean.txt")) if not l.startswith("#")]
+_zb = np.array([float(r[0]) for r in _bao]); _yb = np.array([float(r[1]) for r in _bao]); _qb = np.array([r[2] for r in _bao])
+_Cbi = np.linalg.inv(np.loadtxt(os.path.join(_T, "datos", "desi_gaussian_bao_ALL_GCcomb_cov.txt")))
+def _chi2_bao(om, hrd, al):
+    zg = np.concatenate([[0.0], np.geomspace(1e-4, 2.5, 4000)])
+    Eg = lambda z: np.sqrt(om * (1 + z)**3 + 9e-5 * (1 + z)**4 + (1 - om - 9e-5) * np.exp(al * (1 - (1 + z)**-3)))
+    from scipy.integrate import cumulative_trapezoid as _ct
+    I = np.interp(_zb, zg, _ct(1 / Eg(zg), zg, initial=0))
+    dm, dh = hrd * I, hrd / Eg(_zb); dv = (_zb * dm**2 * dh)**(1 / 3)
+    r = _yb - np.where(_qb == "DM_over_rs", dm, np.where(_qb == "DH_over_rs", dh, dv)); return float(r @ _Cbi @ r)
+_cL = _chi2_bao(*_eo["L1"]["param"]); _cA = _chi2_bao(_eo["LCDM"]["param"][0], _eo["LCDM"]["param"][1], 0.0)
+prueba("Recomprobación independiente con los 13 datos de DESI guardados en el repositorio: en sus parámetros de mejor ajuste, L1 también reduce el χ² de BAO frente a ΛCDM",
+       _cL < _cA, f"χ²_BAO: L1 = {_cL:.2f} · ΛCDM = {_cA:.2f}")
+# AN2 · Galaxias (L2): a₀ = c·H₀/(2π), sin parámetros galácticos.
+_ga = json.load(open(os.path.join(_T, "resultados_galaxias.json")))
+a0f = _ga["a0_libre_con_Y_por_galaxia"]; a0c = _ga["a0_cosmo"]["67.4"]; lo_, hi_ = sorted(_ga["a0_rango_Ydisco_0.4_0.6"])
+prueba("Teoría L2 (la aceleración de las galaxias la fija la expansión del universo, a₀ = cH₀/2π): con H₀ = 67,4 predice a₀ = 1,04 × 10⁻¹⁰ m/s², dentro del rango que dan las 175 galaxias SPARC según el cociente masa-luz (0,75 a 1,14 × 10⁻¹⁰)",
+       lo_ < a0c < hi_, f"a₀ ajustado = {a0f:.3e} · predicho = {a0c:.3e} · rango sistemático {lo_:.2e} a {hi_:.2e}")
+dchi_L2 = _ga["chi2"]["L2_H0_67.4_Y_por_galaxia"] - _ga["chi2"]["RAR_a0_libre_Y_por_galaxia"]
+prueba("Resultado honesto de L2: fijar a₀ por la cosmología empeora el ajuste frente a dejarlo libre (Δχ² ≈ +215 en 3389 puntos), y el halo de materia oscura NFW ajustado galaxia por galaxia sigue siendo el mejor por BIC. L2 queda en tensión: no se confirma",
+       dchi_L2 > 100 and _ga["BIC"]["NFW_por_galaxia"] < _ga["BIC"]["L2_H0_67.4_Y_por_galaxia"],
+       f"Δχ²(L2 − a₀ libre) = {dchi_L2:.0f} · BIC: NFW {_ga['BIC']['NFW_por_galaxia']:.0f}, RAR libre {_ga['BIC']['RAR_a0_libre_Y_por_galaxia']:.0f}, L2 {_ga['BIC']['L2_H0_67.4_Y_por_galaxia']:.0f}")
+# AN3 · Decoherencia gravitacional (L3).
+_spec = _ilu.spec_from_file_location("dg", os.path.join(_T, "decoherencia_gravitacional.py")); _dg = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_dg)
+_w0, _ = _dg.W_mc(0.0, n=150_000); _w2, _ = _dg.W_mc(2.0, n=150_000, semilla=3)
+prueba("Simulación Monte Carlo de la energía gravitacional de dos esferas superpuestas: coincide con la fórmula exacta (0,700 G m²/R para d = 2R)",
+       abs((_w0 - _w2) - 0.7) < 0.01, f"MC = {_w0 - _w2:.4f} · exacta = 0,7000")
+prueba("Simulación de la ecuación maestra de Lindblad: la coherencia decae exactamente como e^(−t/τ)",
+       abs(_dg.lindblad(1.0, 1.0, pasos=4000) - np.exp(-1)) < 1e-6)
+_dc = json.load(open(os.path.join(_T, "resultados_decoherencia.json")))["predicciones"]
+_bmv = [v for k, v in _dc.items() if "BMV" in k][0]["tau_s"]; _mol = [v for k, v in _dc.items() if "Molécula" in k][0]["tau_s"]
+prueba("Teoría L3 coherente con lo observado: para las moléculas más grandes que ya mostraron interferencia, predice un colapso en ≈ 10¹¹ s, mucho más que la duración del experimento (milisegundos); no la refuta",
+       _mol > 1e3, f"τ(molécula) = {_mol:.1e} s")
+prueba("Predicción decisiva de L3: en el experimento propuesto BMV (microdiamante de 10⁻¹⁴ kg separado 250 µm) la superposición colapsaría en ≈ 12 ms, mucho antes de los segundos que necesita BMV. Si BMV mantiene la coherencia, L3 queda refutada",
+       0.001 < _bmv < 0.1, f"τ(BMV) = {_bmv * 1e3:.1f} ms")
+# AN4 · Orden desde el caos (Kuramoto).
+_spec = _ilu.spec_from_file_location("oc", os.path.join(_T, "orden_desde_el_caos.py")); _oc = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_oc)
+_r_bajo = _oc.simular(0.5, N=2000, T=100); _r_alto = _oc.simular(2.0, N=2000, T=100)
+prueba("Orden desde el caos (Kuramoto, N1): por debajo del umbral K_c = 2γ los osciladores siguen desordenados; por encima surge el orden con r = √(1 − K_c/K). La simulación reproduce la fórmula",
+       _r_bajo < 0.1 and abs(_r_alto - np.sqrt(0.5)) < 0.02, f"K = 0,5: r = {_r_bajo:.3f} (teoría 0) · K = 2: r = {_r_alto:.3f} (teoría {np.sqrt(0.5):.3f})")
+dato("Balance de las cuatro teorías candidatas: L1 (energía oscura) mejora el ajuste pero no gana por BIC; L2 (galaxias) queda en tensión con los datos; L3 (gravedad cuántica) es coherente y tiene una prueba decisiva pendiente (BMV); L4 es matemática y reproduce su fórmula",
+     "ninguna se presenta como verdadera: son hipótesis N4 con su prueba registrada")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

@@ -1,0 +1,59 @@
+{
+ "mc": [
+  {
+   "d_sobre_R": 0.5,
+   "mc": 0.10422691933472095,
+   "error_mc": 0.0018514403692613032,
+   "exacta": 0.1017578125
+  },
+  {
+   "d_sobre_R": 1.0,
+   "mc": 0.3187200455568946,
+   "error_mc": 0.0017325651665966134,
+   "exacta": 0.31875
+  },
+  {
+   "d_sobre_R": 2.0,
+   "mc": 0.7010035140651611,
+   "error_mc": 0.0014347876704145419,
+   "exacta": 0.7
+  },
+  {
+   "d_sobre_R": 4.0,
+   "mc": 0.9509501721552978,
+   "error_mc": 0.001404345794397438,
+   "exacta": 0.9499999999999998
+  }
+ ],
+ "lindblad": {
+  "t_sobre_tau": 2.0,
+  "simulada": 0.1353352832366151,
+  "analitica": 0.1353352832366127
+ },
+ "predicciones": {
+  "Esfera de sílice de 1 µm de radio, separación 1 µm": {
+   "masa_kg": 9.215338450530058e-15,
+   "radio_m": 1e-06,
+   "separacion_m": 1e-06,
+   "tau_s": 0.05837107121294938
+  },
+  "Microdiamante BMV (1e-14 kg, separación 250 µm)": {
+   "masa_kg": 1e-14,
+   "radio_m": 8.794302999328026e-07,
+   "separacion_m": 0.00025,
+   "tau_s": 0.0116135659703866
+  },
+  "Molécula grande (oligoporfirina, ≈ 4,6e-23 kg; récord de interferencia 2019), separación 0,3 µm": {
+   "masa_kg": 4.6e-23,
+   "radio_m": 1e-09,
+   "separacion_m": 3e-07,
+   "tau_s": 623995675561.5046
+  },
+  "Gato de Schrödinger de 1 kg de agua, separación 1 mm": {
+   "masa_kg": 1.0,
+   "radio_m": 0.06203504908994001,
+   "separacion_m": 0.001,
+   "tau_s": 7.59005747771393e-22
+  }
+ }
+}

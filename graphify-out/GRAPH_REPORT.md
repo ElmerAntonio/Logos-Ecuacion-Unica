@@ -1,17 +1,18 @@
 # Graph Report - repo  (2026-12-21)
 
 ## Corpus Check
-- 82 files · ~70,358 words
+- 92 files · ~72,986 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 6 file(s) not represented in the graph (top: (none) 5, .cff 1)
+- Unclassified: 181 file(s) not represented in the graph (top: .dat 175, (none) 5, .cff 1)
+- WARNING: 181 of 280 files seen (65%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 487 nodes · 592 edges · 49 communities (27 shown, 22 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 8 edges (avg confidence: 0.69)
+- 523 nodes · 666 edges · 56 communities (32 shown, 24 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.68)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `b10c1ce8`
+- Built from commit: `a2bbfc59`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -20,7 +21,7 @@
 - claude
 - lanczos_ising.c
 - analizar
-- Tesis: La Ecuación del Logos
+- PAQUETE_REVISION.md
 - red_estructurada.py
 - Ronda 6b · Red estructurada
 - revision-dependencias.yml
@@ -60,21 +61,28 @@
 - conjuncion_local
 - dato
 - equinoccio
-- lambda_q.py
+- numpy
 - Red estructurada de la resurrección
 - ronda-6b-codex.md
+- Tesis: La Ecuación del Logos
+- Red de dependencias de la resurrección
+- Red estructurada de la resurrección
+- Expediente de fuentes primarias para E2b (tumba vacía y apariciones)
+- Cuatro teorías candidatas con datos reales y simulaciones
+- factor_daniel
+- obtener_datos.sh
 
 ## God Nodes (most connected - your core abstractions)
 1. `latentes()` - 9 edges
 2. `main()` - 9 edges
 3. `resumen()` - 8 edges
-4. `claves()` - 7 edges
-5. `main()` - 7 edges
-6. `with` - 7 edges
-7. `analizar()` - 6 edges
-8. `comparar()` - 6 edges
-9. `claude` - 6 edges
-10. `analizar` - 6 edges
+4. `with` - 7 edges
+5. `claves()` - 7 edges
+6. `main()` - 7 edges
+7. `chi2_bao()` - 6 edges
+8. `analizar()` - 6 edges
+9. `comparar()` - 6 edges
+10. `claude` - 6 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones` --references--> `factor_daniel()`  [INFERRED]
@@ -85,11 +93,11 @@
 ## Import Cycles
 - None detected.
 
-## Communities (49 total, 22 thin omitted)
+## Communities (56 total, 24 thin omitted)
 
 ### Community 1 - "verificar.yml"
-Cohesion: 0.09
-Nodes (13): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+5 more)
+Cohesion: 0.08
+Nodes (14): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+6 more)
 
 ### Community 2 - "claude"
 Cohesion: 0.07
@@ -103,17 +111,17 @@ Nodes (17): main(), nx(), plaq(), u01(), main(), nx(), u01(), dot() (+9 more)
 Cohesion: 0.08
 Nodes (24): permissions, runs-on, steps, strategy, timeout-minutes, jobs, analizar, lenguaje (+16 more)
 
-### Community 5 - "Tesis: La Ecuación del Logos"
-Cohesion: 0.05
-Nodes (42): 1. Pregunta de investigación, 2. Hipótesis (separadas tras la ronda 5), 3. La ecuación, 4. Método, 5. Resultados (resumen), 6. Evidencia a favor y en contra, 7. Discusión, 8. Limitaciones (+34 more)
+### Community 5 - "PAQUETE_REVISION.md"
+Cohesion: 0.18
+Nodes (10): Archivo: `docs/rondas/ronda-6b-codex.md`, Archivo: `docs/tesis/TESIS.md`, Archivo: `README.md`, Ejecutar, La Ecuación del Logos, Los cinco niveles, Mapa, Paquete de revisión — La Ecuación del Logos (+2 more)
 
 ### Community 6 - "red_estructurada.py"
 Cohesion: 0.09
 Nodes (28): analizar(), clave(), claves(), evaluar(), exponenciar(), latentes(), lhs(), limites() (+20 more)
 
 ### Community 7 - "Ronda 6b · Red estructurada"
-Cohesion: 0.07
-Nodes (27): Archivo: `predicciones_registradas.json`, Código, Código, Código, Código, Código, Código, Código (+19 more)
+Cohesion: 0.08
+Nodes (24): Archivo: `predicciones_registradas.json`, Código, Código, Código, Código, Código, Código, Código (+16 more)
 
 ### Community 8 - "revision-dependencias.yml"
 Cohesion: 0.13
@@ -187,31 +195,51 @@ Nodes (4): Correcciones de la ronda 6 (Gemini), Dependencias que la red bayesian
 Cohesion: 0.50
 Nodes (3): Flujo de trabajo, Quién hace qué, Reglas sencillas
 
-### Community 46 - "lambda_q.py"
-Cohesion: 0.20
-Nodes (9): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+1 more)
+### Community 46 - "numpy"
+Cohesion: 0.08
+Nodes (25): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+17 more)
 
 ### Community 47 - "Red estructurada de la resurrección"
 Cohesion: 0.50
 Nodes (3): Ejecución e interpretación, Red estructurada de la resurrección, Supuestos
 
+### Community 49 - "Tesis: La Ecuación del Logos"
+Cohesion: 0.18
+Nodes (11): 1. Pregunta de investigación, 2. Hipótesis (separadas tras la ronda 5), 3. La ecuación, 4. Método, 5. Resultados (resumen), 6. Evidencia a favor y en contra, 7. Discusión, 8. Limitaciones (+3 more)
+
+### Community 50 - "Red de dependencias de la resurrección"
+Cohesion: 0.29
+Nodes (7): Alcance, Archivo: `red/LEEME_estructurada.md`, Cálculo, Daniel 9, Parámetros y especialistas, Red de dependencias de la resurrección, Uso
+
+### Community 51 - "Red estructurada de la resurrección"
+Cohesion: 0.29
+Nodes (7): Archivo: `docs/rondas/ronda-6-gemini.md`, Archivo: `red/daniel9_continuo.py`, Archivo: `red/daniel9_parametros.json`, Archivo: `red/red_resurreccion.py`, Ejecución e interpretación, Red estructurada de la resurrección, Supuestos
+
+### Community 52 - "Expediente de fuentes primarias para E2b (tumba vacía y apariciones)"
+Cohesion: 0.40
+Nodes (5): Archivo: `red/LEEME.md`, Correcciones de la ronda 6 (Gemini), Dependencias que la red bayesiana debe respetar, Expediente de fuentes primarias para E2b (tumba vacía y apariciones), Lecturas obligatorias para el especialista que llene los parámetros
+
+### Community 53 - "Cuatro teorías candidatas con datos reales y simulaciones"
+Cohesion: 0.50
+Nodes (3): Cuatro teorías candidatas con datos reales y simulaciones, Lo que falta para que alguna sea una teoría física de verdad, Reproducir
+
 ## Knowledge Gaps
-- **22 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `factor_daniel()` connect `Tesis: La Ecuación del Logos` to `verificacion_ecuacion_logos.py`?**
-  _High betweenness centrality (0.146) - this node is a cross-community bridge._
+- **Why does `factor_daniel()` connect `factor_daniel` to `verificacion_ecuacion_logos.py`, `PAQUETE_REVISION.md`?**
+  _High betweenness centrality (0.141) - this node is a cross-community bridge._
 - **Should `verificacion_ecuacion_logos.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.038461538461538464 - nodes in this community are weakly interconnected._
-- **Why does `Ronda 6b · Red estructurada` connect `Ronda 6b · Red estructurada` to `Tesis: La Ecuación del Logos`?**
-  _High betweenness centrality (0.060) - this node is a cross-community bridge._
+  _Cohesion score 0.037037037037037035 - nodes in this community are weakly interconnected._
+- **Why does `Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones` connect `PAQUETE_REVISION.md` to `factor_daniel`?**
+  _High betweenness centrality (0.137) - this node is a cross-community bridge._
 - **Should `verificar.yml` be split into smaller, more focused modules?**
-  _Cohesion score 0.08522727272727272 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08143939393939394 - nodes in this community are weakly interconnected._
+- **Why does `Ronda 6b · Red estructurada` connect `Ronda 6b · Red estructurada` to `PAQUETE_REVISION.md`?**
+  _High betweenness centrality (0.052) - this node is a cross-community bridge._
 - **Should `claude` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `lanczos_ising.c` be split into smaller, more focused modules?**
   _Cohesion score 0.13230769230769232 - nodes in this community are weakly interconnected._
-- **Should `analizar` be split into smaller, more focused modules?**
-  _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._

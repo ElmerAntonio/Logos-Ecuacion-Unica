@@ -1,12 +1,12 @@
 # Paquete de revisión — La Ecuación del Logos
 
-Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit b10c1ce · generado 2026-12-21
+Repositorio: https://github.com/ElmerAntonio/Logos-Ecuacion-Unica · commit a2bbfc5 · generado 2026-12-21
 
 Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: documentos, el código de las secciones indicadas y su salida real al ejecutarlo.
 ## Resumen de la ejecución
 
 ```
-240 de 240 pruebas calculadas correctas, más 80 datos registrados (citados, no calculados).
+250 de 250 pruebas calculadas correctas, más 81 datos registrados (citados, no calculados).
 ```
 
 ---
@@ -20,7 +20,7 @@ Este archivo reúne todo lo necesario para revisar sin entrar al repositorio: do
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 240 de 240 pruebas calculadas correctas, 80 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 250 de 250 pruebas calculadas correctas, 81 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -41,12 +41,13 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 
 | Carpeta o archivo | Para qué sirve |
 |---|---|
-| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AM |
+| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a AN |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
 | `P159/` | Paquete de reproducibilidad con casos ocultos sellados |
 | `pagina/` + `construir_pagina.py` | La página «La ecuación en marcha» |
+| `teoria/` | Cuatro teorías candidatas (energía oscura, galaxias, gravedad cuántica, orden desde el caos) con datos reales y simulaciones |
 | `docs/tesis/FRONTERA.md` | Lo que la física aún no explica (materia oscura, energía oscura, gravedad cuántica…) y qué experimento decidiría cada candidata |
 | `docs/tesis/` | Tesis según el método científico, la ecuación unificada y la matriz de evidencia a favor y en contra |
 | `docs/articulos/` | Plan de cinco artículos; el primero, con resumen en inglés y bibliografía |
@@ -631,367 +632,6 @@ N1 · La actualización inicial de Graphify se detuvo al producir 339 nodos fren
 
 ---
 
-## Sección AH del verificador
-
-### Código
-
-```python
-print("\n=== AH. OCTAVO TRIBUNAL: QUINTA RONDA (GEMINI Y CHATGPT) ===")
-# AH1 · Gemini: los axiomas de fe admitían el panteísmo (todo es Creador) de forma vacua.
-pan = Solver(); pan.add(U1b, *AX.values(), ForAll([e], EsC(e)))
-prueba("Error propio confirmado (Gemini): con los axiomas de la ronda 4, «todo es Creador» (panteísmo) era consistente (sat). Juan 1:3 con guarda se cumplía en vacío",
-       pan.check() == sat)
-anti_pan = Exists(e, Not(EsC(e)))
-pan2 = Solver(); pan2.add(U1b, *AX.values(), anti_pan, ForAll([e], EsC(e)))
-dato("La guarda anti-panteísmo excluye el panteísmo por definición (P ∧ ¬P): la prueba anterior era trivial (Gemini, ronda 6) y pasa a ser un dato", f"Z3: {pan2.check()}")
-# Pero la guarda tiene un costo observacional: junto con R obliga a que no todo cumpla H.
-cons_pan = Solver(); cons_pan.add(U1b, *AX.values(), anti_pan, ForAll([e], Hx(e)))
-prueba("Costo declarado (Gemini): la guarda + R implican «no todo ente es el individuo histórico H». Es una consecuencia observacional nueva, así que la base N3 debe incluirla de forma explícita (es trivialmente verdadera: el mundo contiene más que a Jesús)",
-       cons_pan.check() == unsat)
-# AH2 · Unicidad del Creador + R ⇒ a lo sumo un individuo cumple H.
-uni = ForAll([c, d], Implies(And(EsC(c), EsC(d)), c == d))
-a_, b_ = Consts("a_ b_", Ent)
-s_uni = Solver(); s_uni.add(a_ != b_, Hx(a_), Hx(b_), *AX.values(), anti_pan, uni)
-prueba("Gemini: añadir el monoteísmo estricto (un solo Creador) junto con R obliga a que H tenga un único individuo (con dos, unsat). También se declara en la base N3: «los 7 hechos los cumple una sola persona»",
-       s_uni.check() == unsat)
-# AH3 · Conservatividad sobre la base N3 ampliada: H no vacío, único, y no todo es H. Prueba general (cualquier cardinalidad):
-#   dado un modelo M de la base, sea h el único elemento de H; EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := M.
-#   R se cumple (H = {h}); Juan 1:3: todo x ≠ h es creado por h; nada crea a h; Col 1:16: todo tiene propósito;
-#   anti-panteísmo: existe x ≠ h; unicidad: un solo Creador. Ningún símbolo observacional cambia. ∎
-from z3 import Distinct, BoolVal
-def expande_z3(n):
-    # Hallazgo de Gemini (ronda 6): la versión anterior repetía la construcción en Python y pasaba por construcción.
-    # Ahora Z3 recibe un modelo base de n entes con H = {h} y busca CUALQUIER ampliación que cumpla todos los axiomas de fe.
-    ks = Consts(" ".join(f"k{n}_{i}" for i in range(n)), Ent) if n > 1 else [Const(f"k{n}_0", Ent)]
-    s_ = Solver()
-    s_.add(Distinct(*ks) if n > 1 else BoolVal(True), ForAll([e], Or(*[e == k for k in ks])))
-    s_.add(Hx(ks[0]), *[Not(Hx(k)) for k in ks[1:]], *AX.values(), anti_pan, uni)
-    return s_.check()
-res_exp = {n: expande_z3(n) for n in range(1, 7)}
-prueba("Conservatividad sobre la base corregida, comprobada por Z3 (no por construcción): para cada modelo base con H = {h} y 2 a 6 entes existe una ampliación que cumple todos los axiomas de fe; con 1 ente no existe, y por eso la base N3 declara «hay algo más que H»",
-       res_exp[1] == unsat and all(res_exp[n] == sat for n in range(2, 7)), " · ".join(f"n={n}: {r}" for n, r in res_exp.items()))
-dato("Demostración general (cualquier cardinalidad ≥ 2, Gemini la da por correcta): EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := todo", "Z3 la comprueba arriba en modelos finitos, sin construirla a mano")
-# AH4 · Gemini y ChatGPT: la conservatividad NO implica Λ_física = 1.
-L_contra1 = 0.99 / 0.01
-L_contra2 = (10 / 11) / (1 / 2)
-prueba("Error propio corregido (los dos árbitros): la conservatividad lógica no implica Λ_física = 1. Contraejemplos: dos hipótesis conservativas con P(E|T) = 0,99 y P(E|N) = 0,01 dan Λ = 99; contar expansiones (10 frente a 1) da Λ = 20/11",
-       abs(L_contra1 - 99) < 1e-9 and abs(L_contra2 - 20 / 11) < 1e-12, f"Λ = {L_contra1:.0f} y {L_contra2:.3f}")
-dato("Teorema de neutralidad física (Gemini, ronda 5): Λ_física = 1 si (H1) conservatividad bilateral, (H2) misma verosimilitud p(E_f|θ) bajo T y N, (H3) misma medida previa sobre los parámetros físicos, (H4) positividad y finitud; (H5) para insertarlo en la ecuación, factorización secuencial",
-     "la carga recae en H2 y H3, no en la conservatividad. Por eso Λ_física = 1 es una ESTIPULACIÓN del modelo comparado («física compartida»), no un descubrimiento; su costo: T queda restringido a un teísmo sin efectos físicos diferenciales, y el ajuste fino no puede usarse a la vez como evidencia")
-# AH5 · Daniel 9. La mezcla requiere probabilidades bajo ambas hipótesis.
-def factor_daniel(p_n, p_t, pesos=None):
-    p_n = list(p_n)
-    p_t = [p_t] * len(p_n) if np.isscalar(p_t) else list(p_t)
-    pesos = [1.0] * len(p_n) if pesos is None else list(pesos)
-    if not p_n or len(p_t) != len(p_n) or len(pesos) != len(p_n):
-        raise ValueError("Daniel 9: dimensiones incompatibles")
-    if any(not math.isfinite(x) or not 0 <= x <= 1 for x in p_n + p_t):
-        raise ValueError("Daniel 9: probabilidades inválidas")
-    if any(not math.isfinite(w) or w < 0 for w in pesos) or sum(pesos) <= 0:
-        raise ValueError("Daniel 9: pesos inválidos")
-    den = sum(w * p for w, p in zip(pesos, p_n))
-    if den <= 0:
-        raise ValueError("Daniel 9: verosimilitud nula bajo N")
-    return sum(w * p for w, p in zip(pesos, p_t)) / den
-
-import json as _json_d, os as _os_d
-_dpath = _os_d.path.join(_os_d.path.dirname(__file__), "red", "daniel9_parametros.json")
-with open(_dpath, encoding="utf-8") as _f_d:
-    _dpar = _json_d.load(_f_d)
-_pn = [1 / l for l in grid]
-BF_int = factor_daniel(_pn, _dpar["p_e_dado_t"], _dpar["pesos"])
-BF_int_half = factor_daniel(_pn, 0.5, _dpar["pesos"])
-prueba("Hallazgo de Codex: Daniel 9 permite variar P(E|T) y los pesos; el BF es el cociente de verosimilitudes mezcladas",
-       abs(factor_daniel([0.2, 0.8], [0.4, 0.6], [3, 1]) - 9/7) < 1e-12
-       and abs(factor_daniel(_pn, 0.5, _dpar["pesos"]) -
-               0.5 * factor_daniel(_pn, 1.0, _dpar["pesos"])) < 1e-12,
-       f"BF con supuestos declarados: {BF_int:.3f}; P(E|T)=0,5: {BF_int_half:.3f}")
-# AH6 · Los dos: la fórmula de Kish no es una corrección general de factores de Bayes. Contraejemplo con causa común exacta.
-def lr_red(pC, fid=0.9, k=2):
-    # C ~ Bernoulli(pC); cada E_i copia C con fidelidad fid; se observa E_1 = … = E_k = 1
-    return pC * fid**k + (1 - pC) * (1 - fid)**k
-pT, pN = 0.9, 0.3
-marg = lr_red(pT, k=1) / lr_red(pN, k=1)
-exacto = lr_red(pT, k=2) / lr_red(pN, k=2)
-ingenuo = marg ** 2
-prueba("Error propio corregido: la fórmula de Kish (n_ef) no corrige factores de Bayes en general. En una red con causa común, el factor conjunto exacto difiere del producto ingenuo y no se obtiene de una correlación. Se retira como corrección y queda como ilustración; se usará una red bayesiana explícita",
-       abs(exacto - ingenuo) > 0.1 and exacto < ingenuo, f"marginal {marg:.3f}; producto ingenuo {ingenuo:.3f}; exacto {exacto:.3f}")
-# AH7 · Gemini: Beta(1,20) era el prior de Daniel 9, no el de la cosmovisión. Se separan y se barre el prior global.
-barrido = {f"1/{int(1 / p_)}" if p_ < 1 else "1": 1 / (p_ / (1 - p_)) if p_ < 1 else 1 for p_ in (0.001, 0.01, 0.05, 0.2, 0.5)}
-prueba("Prior de la cosmovisión separado del de Daniel y barrido en lugar de fijado: el Λ necesario para llegar al 50 % va de 999 (prior 1/1000) a 1 (prior 1/2). Se publica la curva, no un número",
-       abs(barrido["1/1000"] - 999) < 1e-6 and abs(barrido["1/2"] - 1) < 1e-9, " · ".join(f"prior {k}: Λ necesario {v:.0f}" for k, v in barrido.items()))
-# AH8 · Gemini: los 117-119 órdenes del análisis (Λ, Q) son, sobre todo, el cociente de los truncamientos elegidos.
-if os.path.exists(lq_):
-    Wv = esc[0]["W"]
-    r_tr = np.log10(Wv["π1 lineal-lineal, F_Λ=1e4"] / Wv["π1 lineal-lineal, F_Λ=1e120"])
-    prueba("Lectura corregida (Gemini): el cambio entre priors lineales de 10⁴ y 10¹²⁰ es exactamente el cociente de los truncamientos (116 órdenes). No mide un rasgo del universo, sino la elección de la medida. Los percentiles 0,38-0,60 están en escala de 0 a 1 (38 % a 60 %)",
-           abs(r_tr - 116) < 1e-6, f"log₁₀(W(10⁴)/W(10¹²⁰)) = {r_tr:.6f}")
-dato("g₂ (Gemini): la diferencia entre ventana rectangular y de Hanning acota la variación del estimador, no el sesgo sistemático (acoplamientos seculares, relatividad); el valor de soluciones completas es ≈ 7,45″/año", "P163-B sigue pendiente")
-dato("Hipótesis separadas (ChatGPT): T₁ resurrección, T₂ Jesús es el Logos, T₃ teísmo general; rivales N₁ psicológico, N₂ sociológico, N₃ histórico, N₄ fraude, N₅ modelos no considerados. Las tesis adventistas (1844, Elena G. de White) se evalúan aparte del cristianismo histórico",
-     "ninguna conclusión sobre T₁ prueba T₂; ver docs/tesis/TESIS.md")
-dato("Factorización exacta (los dos árbitros): O(T:N | E₁…E_k) = O₀ · Π P(E_i | T, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1})", "la forma multiplicativa por niveles es solo una abreviatura válida con independencia condicional")
-```
-
-### Salida real
-
-```
-=== AH. OCTAVO TRIBUNAL: QUINTA RONDA (GEMINI Y CHATGPT) ===
-✔ Error propio confirmado (Gemini): con los axiomas de la ronda 4, «todo es Creador» (panteísmo) era consistente (sat). Juan 1:3 con guarda se cumplía en vacío 
-• La guarda anti-panteísmo excluye el panteísmo por definición (P ∧ ¬P): la prueba anterior era trivial (Gemini, ronda 6) y pasa a ser un dato — Z3: unsat
-✔ Costo declarado (Gemini): la guarda + R implican «no todo ente es el individuo histórico H». Es una consecuencia observacional nueva, así que la base N3 debe incluirla de forma explícita (es trivialmente verdadera: el mundo contiene más que a Jesús) 
-✔ Gemini: añadir el monoteísmo estricto (un solo Creador) junto con R obliga a que H tenga un único individuo (con dos, unsat). También se declara en la base N3: «los 7 hechos los cumple una sola persona» 
-✔ Conservatividad sobre la base corregida, comprobada por Z3 (no por construcción): para cada modelo base con H = {h} y 2 a 6 entes existe una ampliación que cumple todos los axiomas de fe; con 1 ente no existe, y por eso la base N3 declara «hay algo más que H» — n=1: unsat · n=2: sat · n=3: sat · n=4: sat · n=5: sat · n=6: sat
-• Demostración general (cualquier cardinalidad ≥ 2, Gemini la da por correcta): EsCreador := {h}; CreaPor := {(h, x) : x ≠ h}; Propósito := todo — Z3 la comprueba arriba en modelos finitos, sin construirla a mano
-✔ Error propio corregido (los dos árbitros): la conservatividad lógica no implica Λ_física = 1. Contraejemplos: dos hipótesis conservativas con P(E|T) = 0,99 y P(E|N) = 0,01 dan Λ = 99; contar expansiones (10 frente a 1) da Λ = 20/11 — Λ = 99 y 1.818
-• Teorema de neutralidad física (Gemini, ronda 5): Λ_física = 1 si (H1) conservatividad bilateral, (H2) misma verosimilitud p(E_f|θ) bajo T y N, (H3) misma medida previa sobre los parámetros físicos, (H4) positividad y finitud; (H5) para insertarlo en la ecuación, factorización secuencial — la carga recae en H2 y H3, no en la conservatividad. Por eso Λ_física = 1 es una ESTIPULACIÓN del modelo comparado («física compartida»), no un descubrimiento; su costo: T queda restringido a un teísmo sin efectos físicos diferenciales, y el ajuste fino no puede usarse a la vez como evidencia
-✔ Hallazgo de Codex: Daniel 9 permite variar P(E|T) y los pesos; el BF es el cociente de verosimilitudes mezcladas — BF con supuestos declarados: 1.979; P(E|T)=0,5: 0.989
-✔ Error propio corregido: la fórmula de Kish (n_ef) no corrige factores de Bayes en general. En una red con causa común, el factor conjunto exacto difiere del producto ingenuo y no se obtiene de una correlación. Se retira como corrección y queda como ilustración; se usará una red bayesiana explícita — marginal 2.412; producto ingenuo 5.817; exacto 2.920
-✔ Prior de la cosmovisión separado del de Daniel y barrido en lugar de fijado: el Λ necesario para llegar al 50 % va de 999 (prior 1/1000) a 1 (prior 1/2). Se publica la curva, no un número — prior 1/1000: Λ necesario 999 · prior 1/100: Λ necesario 99 · prior 1/20: Λ necesario 19 · prior 1/5: Λ necesario 4 · prior 1/2: Λ necesario 1
-✔ Lectura corregida (Gemini): el cambio entre priors lineales de 10⁴ y 10¹²⁰ es exactamente el cociente de los truncamientos (116 órdenes). No mide un rasgo del universo, sino la elección de la medida. Los percentiles 0,38-0,60 están en escala de 0 a 1 (38 % a 60 %) — log₁₀(W(10⁴)/W(10¹²⁰)) = 116.000000
-• g₂ (Gemini): la diferencia entre ventana rectangular y de Hanning acota la variación del estimador, no el sesgo sistemático (acoplamientos seculares, relatividad); el valor de soluciones completas es ≈ 7,45″/año — P163-B sigue pendiente
-• Hipótesis separadas (ChatGPT): T₁ resurrección, T₂ Jesús es el Logos, T₃ teísmo general; rivales N₁ psicológico, N₂ sociológico, N₃ histórico, N₄ fraude, N₅ modelos no considerados. Las tesis adventistas (1844, Elena G. de White) se evalúan aparte del cristianismo histórico — ninguna conclusión sobre T₁ prueba T₂; ver docs/tesis/TESIS.md
-• Factorización exacta (los dos árbitros): O(T:N | E₁…E_k) = O₀ · Π P(E_i | T, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1}) — la forma multiplicativa por niveles es solo una abreviatura válida con independencia condicional
-```
-
----
-
-## Sección IN1 del verificador
-
-### Código
-
-```python
-print("\n=== IN1. INFORME DIARIO (19 de diciembre de 2026) ===")
-# IN1-A · Tensión entre las dos mejores mediciones de α (estructura fina).
-a_cs, s_cs = 137.035999046, 0.000000027     # Parker y otros, Science 2018 (cesio)
-a_rb, s_rb = 137.035999206, 0.000000011     # Morel y otros, Nature 2020 (rubidio)
-z_alpha = (a_rb - a_cs) / np.hypot(s_cs, s_rb)
-prueba("α⁻¹ con cesio y con rubidio no concuerdan: la diferencia (160 × 10⁻⁹) equivale a 5,5σ. Por eso el estudio no cita α⁻¹ con más de 8 decimales sin advertir el desacuerdo, y el cálculo g − 2 se hizo con ambos valores",
-       5.3 < z_alpha < 5.7, f"Δ = {(a_rb - a_cs) * 1e9:.0f} × 10⁻⁹; error combinado {np.hypot(s_cs, s_rb) * 1e9:.1f} × 10⁻⁹; {z_alpha:.2f}σ")
-# IN1-B · Distancia a la Gran Nube de Magallanes: d = 1/ϖ (aritmética N1 sobre valores reportados N2).
-med_lmc = {"Gaia DR4": (21.5, 1.0), "TRGB": (20.4, 0.4), "RR Lyrae": (20.7, 0.2)}   # µas. Gaia: paralaje medida; TRGB y RR Lyrae: candelas estándar, expresadas como paralaje equivalente 1/d
-dist = {k: (1e3 / v, 1e3 / (v + e), 1e3 / (v - e)) for k, (v, e) in med_lmc.items()}   # kpc: central, mínimo, máximo
-solapan = max(d_[1] for d_ in dist.values()) <= min(d_[2] for d_ in dist.values())
-z_lmc = {k: (med_lmc["Gaia DR4"][0] - v) / np.hypot(med_lmc["Gaia DR4"][1], e) for k, (v, e) in med_lmc.items() if k != "Gaia DR4"}
-prueba("Gran Nube de Magallanes: la paralaje de Gaia DR4 difiere de las paralajes equivalentes de TRGB (1,0σ) y RR Lyrae (0,8σ). Corregido (Gemini, ronda 6): el solapamiento de intervalos invertidos no es un contraste conjunto; se informa la diferencia en σ, sin modelar aún sesgo de Lutz-Kelker ni covarianzas",
-       all(abs(z_) < 2 for z_ in z_lmc.values()) and abs(dist["Gaia DR4"][0] - 46.5) < 0.1 and abs(z_lmc["TRGB"] - 1.02) < 0.01,
-       " · ".join(f"Gaia − {k}: {z_:.2f}σ" for k, z_ in z_lmc.items()) + " · " +
-       " · ".join(f"{k}: {c:.1f} kpc ({lo:.1f}-{hi:.1f})" for k, (c, lo, hi) in dist.items()))
-dato("Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje (≈ −46 µas) es mayor que la propia paralaje de la LMC (21,5 µas), así que el acuerdo depende de la corrección de ese desfase",
-     "valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente")
-dato("Energía oscura (revisión en Science China Physics, dic 2026; DESI aún no demuestra que cambie): el ajuste fino de Λ se escribe como condicional, «si Λ es constante…»",
-     "no cambia la tesis: el ajuste fino ya era N4 y dependiente de la medida")
-dato("Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados; además, gravedad clásica también podría producir entrelazamiento", "la frontera experimental sigue abierta; nada cambia en la Línea I")
-```
-
-### Salida real
-
-```
-=== IN1. INFORME DIARIO (19 de diciembre de 2026) ===
-✔ α⁻¹ con cesio y con rubidio no concuerdan: la diferencia (160 × 10⁻⁹) equivale a 5,5σ. Por eso el estudio no cita α⁻¹ con más de 8 decimales sin advertir el desacuerdo, y el cálculo g − 2 se hizo con ambos valores — Δ = 160 × 10⁻⁹; error combinado 29.2 × 10⁻⁹; 5.49σ
-✔ Gran Nube de Magallanes: la paralaje de Gaia DR4 difiere de las paralajes equivalentes de TRGB (1,0σ) y RR Lyrae (0,8σ). Corregido (Gemini, ronda 6): el solapamiento de intervalos invertidos no es un contraste conjunto; se informa la diferencia en σ, sin modelar aún sesgo de Lutz-Kelker ni covarianzas — Gaia − TRGB: 1.02σ · Gaia − RR Lyrae: 0.78σ · Gaia DR4: 46.5 kpc (44.4-48.8) · TRGB: 49.0 kpc (48.1-50.0) · RR Lyrae: 48.3 kpc (47.8-48.8)
-• Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje (≈ −46 µas) es mayor que la propia paralaje de la LMC (21,5 µas), así que el acuerdo depende de la corrección de ese desfase — valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente
-• Energía oscura (revisión en Science China Physics, dic 2026; DESI aún no demuestra que cambie): el ajuste fino de Λ se escribe como condicional, «si Λ es constante…» — no cambia la tesis: el ajuste fino ya era N4 y dependiente de la medida
-• Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados; además, gravedad clásica también podría producir entrelazamiento — la frontera experimental sigue abierta; nada cambia en la Línea I
-```
-
----
-
-## Sección AI del verificador
-
-### Código
-
-```python
-print("\n=== AI. RED BAYESIANA Y HALLAZGOS DE CODEX ===")
-from red.red_resurreccion import conjunta, marginales, comparar, conjunta_limites, marginal_limites
-import itertools as _it_ai
-
-def modelo_ensayo(dependiente=False):
-    # N1: números sintéticos para probar el algoritmo, sin valor histórico.
-    p = {"C": 0.5}
-    for c in (0, 1):
-        for i in range(4):
-            for pref in _it_ai.product((0, 1), repeat=i):
-                clave = "".join(map(str, pref)) or "-"
-                p[f"{c}:{clave}"] = (0.8 if pref[0] else 0.2) if dependiente and i == 1 else 0.5
-    return p
-
-_ind = modelo_ensayo()
-_dep = modelo_ensayo(True)
-_puntual = {"C": {"rango": [_dep["C"], _dep["C"]]},
-            "condicionales": {k: {"rango": [v, v]} for k, v in _dep.items() if k != "C"}}
-_jl = conjunta_limites(_puntual)
-_ml = [marginal_limites(_puntual, i) for i in range(4)]
-prueba("Hallazgo de Codex: las cotas puntuales coinciden con las probabilidades calculadas",
-       all(abs(v - conjunta(_dep, (1,)*4)) < 1e-12 for v in _jl)
-       and all(abs(v - marginales(_dep)[i]) < 1e-12 for i, par in enumerate(_ml) for v in par))
-prueba("Hallazgo de Codex: la distribución conjunta suma uno (N1, parámetros sintéticos)",
-       abs(sum(conjunta(_dep, e) for e in _it_ai.product((0, 1), repeat=4)) - 1) < 1e-12)
-_bi = comparar(_ind, _ind)
-prueba("Hallazgo de Codex: bajo independencia el factor conjunto coincide con el producto marginal",
-       abs(_bi["conjunto"] - _bi["ingenuo"]) < 1e-12)
-_bt, _bn = comparar(_dep, _ind), comparar(_ind, _dep)
-prueba("Hallazgo de Codex: con dependencia el factor conjunto puede superar al ingenuo y también quedar por debajo",
-       _bt["conjunto"] > _bt["ingenuo"] and _bn["conjunto"] < _bn["ingenuo"],
-       f"ejemplo sintético: {_bt}; hipótesis invertidas: {_bn}")
-
-# AF/AH: modelos adicionales permitidos por los axiomas explícitos.
-_ca, _cb = Consts("codex_ca codex_cb", Ent)
-_mult = Solver(); _mult.add(U1b, *AX.values(), anti_pan, _ca != _cb, EsC(_ca), EsC(_cb))
-_mult_uni = Solver(); _mult_uni.add(U1b, *AX.values(), anti_pan, uni, _ca != _cb, EsC(_ca), EsC(_cb))
-prueba("Hallazgo de Codex: AF sin unicidad permite dos creadores; AH2 con unicidad los excluye",
-       _mult.check() == sat and _mult_uni.check() == unsat)
-_sinpro = Solver(); _sinpro.add(U1b, *AX.values(), anti_pan, uni, Exists(e, And(EsC(e), Not(Prop(e)))))
-prueba("Hallazgo de Codex: los axiomas permiten un Creador sin Propósito2",
-       _sinpro.check() == sat, "La conclusión universal sobre propósito requiere otra premisa.")
-```
-
-### Salida real
-
-```
-=== AI. RED BAYESIANA Y HALLAZGOS DE CODEX ===
-✔ Hallazgo de Codex: las cotas puntuales coinciden con las probabilidades calculadas 
-✔ Hallazgo de Codex: la distribución conjunta suma uno (N1, parámetros sintéticos) 
-✔ Hallazgo de Codex: bajo independencia el factor conjunto coincide con el producto marginal 
-✔ Hallazgo de Codex: con dependencia el factor conjunto puede superar al ingenuo y también quedar por debajo — ejemplo sintético: {'conjunto': 1.6, 'ingenuo': 1.0}; hipótesis invertidas: {'conjunto': 0.625, 'ingenuo': 1.0}
-✔ Hallazgo de Codex: AF sin unicidad permite dos creadores; AH2 con unicidad los excluye 
-✔ Hallazgo de Codex: los axiomas permiten un Creador sin Propósito2 — La conclusión universal sobre propósito requiere otra premisa.
-```
-
----
-
-## Sección AJ del verificador
-
-### Código
-
-```python
-print("\n=== AJ. DANIEL 9 CON MEZCLA COHERENTE (GEMINI, RONDA 6) ===")
-# Bajo T, el acierto ocurre por intención con probabilidad r; si no, sigue operando el azar de N:
-#   q_k = r + (1 − r)·p_k ≥ p_k   ⇒   BF(r) = 1 + r·(1/p̄ − 1)   (pesos iguales bajo T y N)
-p_bar = sum(_pn) / len(_pn)
-BF_r = lambda r: 1 + r * (1 / p_bar - 1)
-prueba("Error propio corregido (Gemini): un P(E|T) fijo de 0,5 era incoherente, porque en los escenarios donde el azar ya da p > 0,5 la fe tendría MENOS probabilidad de acierto que el azar",
-       any(p > 0.5 for p in _pn) and sum(1 for p in _pn if p > 0.5) > 0, f"{sum(1 for p in _pn if p > 0.5)} de {len(_pn)} escenarios tienen p > 0,5")
-q_mix = [0.5 + 0.5 * p for p in _pn]
-prueba("Con la mezcla q = r + (1 − r)·p, la tesis nunca predice peor que el azar (q ≥ p en los 81 escenarios) y el factor coincide con la fórmula cerrada BF(r) = 1 + r(1/p̄ − 1)",
-       all(q >= p for q, p in zip(q_mix, _pn)) and abs(factor_daniel(_pn, q_mix) - BF_r(0.5)) < 1e-12,
-       f"p̄ = {p_bar:.3f}; BF(0) = 1; BF(0,25) = {BF_r(0.25):.2f}; BF(0,5) = {BF_r(0.5):.2f}; BF(1) = {BF_r(1):.2f}")
-dato("Lectura (Gemini): ningún valor puntual de r es defendible; se publica la curva BF(r). Un r cercano a 1 solo vale para una sub-hipótesis de literalismo cronológico (T_lit), no para el teísmo general T",
-     "pendiente: los 81 escenarios cambian el evento (ventanas de 5, 8 y 10 años); lo correcto es modelar el desplazamiento observado Δt, no promediar eventos distintos, y los pesos iguales sobre una malla elegida a mano no son un prior neutro")
-```
-
-### Salida real
-
-```
-=== AJ. DANIEL 9 CON MEZCLA COHERENTE (GEMINI, RONDA 6) ===
-✔ Error propio corregido (Gemini): un P(E|T) fijo de 0,5 era incoherente, porque en los escenarios donde el azar ya da p > 0,5 la fe tendría MENOS probabilidad de acierto que el azar — 37 de 81 escenarios tienen p > 0,5
-✔ Con la mezcla q = r + (1 − r)·p, la tesis nunca predice peor que el azar (q ≥ p en los 81 escenarios) y el factor coincide con la fórmula cerrada BF(r) = 1 + r(1/p̄ − 1) — p̄ = 0.505; BF(0) = 1; BF(0,25) = 1.24; BF(0,5) = 1.49; BF(1) = 1.98
-• Lectura (Gemini): ningún valor puntual de r es defendible; se publica la curva BF(r). Un r cercano a 1 solo vale para una sub-hipótesis de literalismo cronológico (T_lit), no para el teísmo general T — pendiente: los 81 escenarios cambian el evento (ventanas de 5, 8 y 10 años); lo correcto es modelar el desplazamiento observado Δt, no promediar eventos distintos, y los pesos iguales sobre una malla elegida a mano no son un prior neutro
-```
-
----
-
-## Sección AK del verificador
-
-### Código
-
-```python
-print("\n=== AK. RED ESTRUCTURADA: MECÁNICA N1 ===")
-from red.red_estructurada import (latentes as _lat_ak, prob_c as _pc_ak,
-    prob_observacion as _po_ak, resumen as _res_ak, opciones as _op_ak,
-    claves as _cl_ak, HIPOTESIS as _hs_ak)
-import itertools as _it_ak
-
-_medio_ak = lambda k: 0.5
-_opciones_ak = _op_ak()
-_latentes_ak = list(_lat_ak(_medio_ak, _hs_ak[0], _opciones_ak))
-prueba("N1 · AK: 48 estados latentes, con masa total uno (parámetros sintéticos)",
-       len(_latentes_ak) == 48 and abs(sum(w for _, w in _latentes_ak)-1) < 1e-12)
-_masa_ak = sum(_po_ak(_medio_ak, _hs_ak[0], _opciones_ak, a, b, c, d)
-               for a, b, c, d in _it_ak.product(range(2), range(2), range(3), range(2)))
-prueba("N1 · AK: las 24 observaciones posibles suman uno", abs(_masa_ak-1) < 1e-12)
-prueba("N1 · AK: la parametrización garantiza P(C|vacía) ≥ P(C|ocupada)",
-       _pc_ak(_medio_ak, _hs_ak[0], "vacia") >= _pc_ak(_medio_ak, _hs_ak[0], "ocupada"))
-def _sintetico_ak(k):
-    # Solo ensayo matemático: E1 y E2 comparten F_P y S_P como causas.
-    partes = k.split("|")
-    if partes[0] == "E1":
-        return 0.1 + 0.4*int(partes[2]) + 0.4*int(partes[3])
-    if partes[0] == "E2":
-        return 0.1 + 0.4*int(partes[1]) + 0.4*int(partes[2])
-    return 0.5
-_r_ak = _res_ak(_sintetico_ak, _hs_ak[0], _opciones_ak)
-prueba("N1 · AK: F_P y S_P compartidos pueden producir dependencia de E1 y E2",
-       abs(_r_ak["conjunto12"] - _r_ak["marginales"][0]*_r_ak["marginales"][1]) > 1e-12,
-       "Ejemplo sintético, sin interpretación histórica.")
-prueba("N1 · AK: los tres enlaces opcionales incorporan parámetros propios",
-       all(len(set(_cl_ak(_op_ak(**{k: True}))) - set(_cl_ak(_opciones_ak))) > 0
-           for k in ("fb_e1", "h_sp", "h_e4")))
-```
-
-### Salida real
-
-```
-=== AK. RED ESTRUCTURADA: MECÁNICA N1 ===
-✔ N1 · AK: 48 estados latentes, con masa total uno (parámetros sintéticos) 
-✔ N1 · AK: las 24 observaciones posibles suman uno 
-✔ N1 · AK: la parametrización garantiza P(C|vacía) ≥ P(C|ocupada) 
-✔ N1 · AK: F_P y S_P compartidos pueden producir dependencia de E1 y E2 — Ejemplo sintético, sin interpretación histórica.
-✔ N1 · AK: los tres enlaces opcionales incorporan parámetros propios
-```
-
----
-
-## Sección AL del verificador
-
-### Código
-
-```python
-print("\n=== AL. SÉPTIMA REVISIÓN DE GEMINI (RONDA 6): LÓGICA Y DANIEL 9 CONTINUO ===")
-# AL1 · Gemini: con unicidad + R + existe H, el predicado de fe queda DEFINIDO por el histórico: ∀x (EsC(x) ↔ H(x)).
-s_def = Solver(); s_def.add(U1b, *AX.values(), anti_pan, uni, Exists(e, EsC(e) != Hx(e)))
-prueba("Hallazgo de Gemini, confirmado: con unicidad y R, «Creador» y «el individuo histórico H» coinciden en todo modelo (unsat al buscar una diferencia). El resultado de Beth de AF1 («dos copias pueden diferir») deja de valer en la versión vigente: la fe queda implícitamente definida por la historia a través de R",
-       s_def.check() == unsat)
-dato("Lectura: no es circularidad escondida, porque el puente R (Juan 1:14) está declarado como fe (N5); pero sí significa que, con monoteísmo estricto en una lógica de un solo tipo, el marco no puede distinguir personas divinas (Trinidad) ni separar la naturaleza divina del individuo histórico",
-     "para representar la Trinidad hace falta una lógica con varios tipos (personas y naturaleza), pendiente")
-# AL2 · Modelos no deseados que siguen siendo consistentes.
-y_, z_ = Consts("al_y al_z", Ent)
-auto = Solver(); auto.add(U1b, *AX.values(), anti_pan, uni, Not(EsC(y_)), CreaPor(y_, y_))
-cria = Solver(); cria.add(U1b, *AX.values(), anti_pan, uni, Not(EsC(y_)), Not(EsC(z_)), y_ != z_, CreaPor(z_, y_))
-prueba("Hallazgo de Gemini, confirmado: los axiomas permiten que una criatura se cree a sí misma y que una criatura cree a otra (ambos sat)",
-       auto.check() == sat and cria.check() == sat)
-exclusiva = ForAll([c, e], Implies(CreaPor(c, e), EsC(c)))      # «sin él nada de lo que ha sido hecho fue hecho» (Juan 1:3b)
-auto2 = Solver(); auto2.add(U1b, *AX.values(), anti_pan, uni, exclusiva, Not(EsC(y_)), CreaPor(y_, y_))
-cria2 = Solver(); cria2.add(U1b, *AX.values(), anti_pan, uni, exclusiva, Not(EsC(y_)), Not(EsC(z_)), y_ != z_, CreaPor(z_, y_))
-cons_ex = Solver(); cons_ex.add(U1b, *AX.values(), anti_pan, uni, exclusiva)
-prueba("Con el axioma de exclusividad (solo el Creador crea, Juan 1:3b) ambos modelos quedan excluidos y el conjunto sigue siendo consistente",
-       auto2.check() == unsat and cria2.check() == unsat and cons_ex.check() == sat)
-# AL3 · Daniel 9 con verosimilitud del desplazamiento Δt (sustituye la malla de 81 escenarios).
-from red.daniel9_continuo import bf_continuo
-bf_d = {d: bf_continuo(d, n=100_000) for d in (0.0, 3.0, 10.0, 20.0)}
-prueba("Daniel 9 continuo (diseño de Gemini): la prueba PUEDE fallar. Si el mejor desplazamiento observado es grande (10 o 20 años), BF(T_lit:N) < 1 y la lectura literal queda penalizada; si es pequeño, BF > 1",
-       bf_d[0.0] > 1 and bf_d[3.0] > 1 and bf_d[10.0] < 1 and bf_d[20.0] < 1 and bf_d[0.0] > bf_d[3.0] > bf_d[10.0],
-       " · ".join(f"Δt = {d:.0f} años: BF(T_lit:N) = {b:.2f}" for d, b in bf_d.items()))
-prueba("Del literalismo al teísmo general: BF(T:N) = 1 + r·[BF(T_lit:N) − 1]; con Δt = 0 y r = 0,1, BF(T:N) ≈ " + f"{1 + 0.1 * (bf_d[0.0] - 1):.2f}. Ningún r puntual es defendible: se publica la curva",
-       abs((1 + 0.0 * (bf_d[0.0] - 1)) - 1) < 1e-12 and 1 < 1 + 0.1 * (bf_d[0.0] - 1) < bf_d[0.0])
-dato("Priors del modelo continuo (ilustrativos y declarados, no estimaciones): log τ_N ~ N(log 250 años, 0,5²); log σ_T ~ U(log 0,5, log 5); log M_eff ~ U(log 3, log 30); σ_hist ~ U(1; 2,5) años",
-     "el valor de Δt y de M_eff (cuántas lecturas se probaron) debe fijarse ex ante; si la lectura se eligió por exégesis independiente, M_eff = 1")
-```
-
-### Salida real
-
-```
-=== AL. SÉPTIMA REVISIÓN DE GEMINI (RONDA 6): LÓGICA Y DANIEL 9 CONTINUO ===
-✔ Hallazgo de Gemini, confirmado: con unicidad y R, «Creador» y «el individuo histórico H» coinciden en todo modelo (unsat al buscar una diferencia). El resultado de Beth de AF1 («dos copias pueden diferir») deja de valer en la versión vigente: la fe queda implícitamente definida por la historia a través de R 
-• Lectura: no es circularidad escondida, porque el puente R (Juan 1:14) está declarado como fe (N5); pero sí significa que, con monoteísmo estricto en una lógica de un solo tipo, el marco no puede distinguir personas divinas (Trinidad) ni separar la naturaleza divina del individuo histórico — para representar la Trinidad hace falta una lógica con varios tipos (personas y naturaleza), pendiente
-✔ Hallazgo de Gemini, confirmado: los axiomas permiten que una criatura se cree a sí misma y que una criatura cree a otra (ambos sat) 
-✔ Con el axioma de exclusividad (solo el Creador crea, Juan 1:3b) ambos modelos quedan excluidos y el conjunto sigue siendo consistente 
-✔ Daniel 9 continuo (diseño de Gemini): la prueba PUEDE fallar. Si el mejor desplazamiento observado es grande (10 o 20 años), BF(T_lit:N) < 1 y la lectura literal queda penalizada; si es pequeño, BF > 1 — Δt = 0 años: BF(T_lit:N) = 8.71 · Δt = 3 años: BF(T_lit:N) = 3.91 · Δt = 10 años: BF(T_lit:N) = 0.11 · Δt = 20 años: BF(T_lit:N) = 0.00
-✔ Del literalismo al teísmo general: BF(T:N) = 1 + r·[BF(T_lit:N) − 1]; con Δt = 0 y r = 0,1, BF(T:N) ≈ 1.77. Ningún r puntual es defendible: se publica la curva 
-• Priors del modelo continuo (ilustrativos y declarados, no estimaciones): log τ_N ~ N(log 250 años, 0,5²); log σ_T ~ U(log 0,5, log 5); log M_eff ~ U(log 3, log 30); σ_hist ~ U(1; 2,5) años — el valor de Δt y de M_eff (cuántas lecturas se probaron) debe fijarse ex ante; si la lectura se eligió por exégesis independiente, M_eff = 1
-```
-
----
-
 ## Sección AM del verificador
 
 ### Código
@@ -1053,16 +693,97 @@ dato("Lo que este despliegue NO hace: no explica la materia oscura, la energía 
 
 ---
 
+## Sección AN del verificador
+
+### Código
+
+```python
+print("\n=== AN. CUATRO TEORÍAS CANDIDATAS CON DATOS REALES Y SIMULACIONES (N4 la hipótesis; N1-N2 las pruebas) ===")
+_T = os.path.join(os.path.dirname(os.path.abspath(__file__)), "teoria")
+# AN1 · Energía oscura que despierta (L1): w(a) = −1 + α·a³, un parámetro nuevo.
+_eo = json.load(open(os.path.join(_T, "resultados_energia_oscura.json")))
+d_chi_L1 = _eo["L1"]["chi2"] - _eo["LCDM"]["chi2"]; d_bic_L1 = _eo["L1"]["BIC"] - _eo["LCDM"]["BIC"]
+d_bic_CPL = _eo["CPL"]["BIC"] - _eo["LCDM"]["BIC"]
+prueba("Teoría L1 (energía oscura que despierta), contrastada con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos",
+       d_chi_L1 < -4 and abs(d_chi_L1 - (_eo["CPL"]["chi2"] - _eo["LCDM"]["chi2"])) < 1,
+       f"Δχ²(L1 − ΛCDM) = {d_chi_L1:.2f}; Δχ²(CPL − ΛCDM) = {_eo['CPL']['chi2'] - _eo['LCDM']['chi2']:.2f}; α = {_eo['L1']['param'][2]:.3f} (1σ: {_eo['L1']['alfa_1sigma'][0]:.3f} a {_eo['L1']['alfa_1sigma'][1]:.3f}); w₀ = {-1 + _eo['L1']['param'][2]:.3f}")
+prueba("Resultado honesto de L1: por el criterio BIC (que penaliza cada parámetro) ΛCDM sigue ligeramente preferido (ΔBIC = +2,4), aunque L1 supera a CPL por 7 puntos. La evidencia es sugerente, no decisiva; falta el fondo cósmico de microondas",
+       0 < d_bic_L1 < 6 and d_bic_CPL - d_bic_L1 > 5, f"ΔBIC(L1) = {d_bic_L1:.2f} · ΔBIC(CPL) = {d_bic_CPL:.2f}")
+# Recomprobación independiente con los datos BAO del repositorio (no depende del archivo de resultados).
+import importlib.util as _ilu
+_bao = [l.split() for l in open(os.path.join(_T, "datos", "desi_gaussian_bao_ALL_GCcomb_mean.txt")) if not l.startswith("#")]
+_zb = np.array([float(r[0]) for r in _bao]); _yb = np.array([float(r[1]) for r in _bao]); _qb = np.array([r[2] for r in _bao])
+_Cbi = np.linalg.inv(np.loadtxt(os.path.join(_T, "datos", "desi_gaussian_bao_ALL_GCcomb_cov.txt")))
+def _chi2_bao(om, hrd, al):
+    zg = np.concatenate([[0.0], np.geomspace(1e-4, 2.5, 4000)])
+    Eg = lambda z: np.sqrt(om * (1 + z)**3 + 9e-5 * (1 + z)**4 + (1 - om - 9e-5) * np.exp(al * (1 - (1 + z)**-3)))
+    from scipy.integrate import cumulative_trapezoid as _ct
+    I = np.interp(_zb, zg, _ct(1 / Eg(zg), zg, initial=0))
+    dm, dh = hrd * I, hrd / Eg(_zb); dv = (_zb * dm**2 * dh)**(1 / 3)
+    r = _yb - np.where(_qb == "DM_over_rs", dm, np.where(_qb == "DH_over_rs", dh, dv)); return float(r @ _Cbi @ r)
+_cL = _chi2_bao(*_eo["L1"]["param"]); _cA = _chi2_bao(_eo["LCDM"]["param"][0], _eo["LCDM"]["param"][1], 0.0)
+prueba("Recomprobación independiente con los 13 datos de DESI guardados en el repositorio: en sus parámetros de mejor ajuste, L1 también reduce el χ² de BAO frente a ΛCDM",
+       _cL < _cA, f"χ²_BAO: L1 = {_cL:.2f} · ΛCDM = {_cA:.2f}")
+# AN2 · Galaxias (L2): a₀ = c·H₀/(2π), sin parámetros galácticos.
+_ga = json.load(open(os.path.join(_T, "resultados_galaxias.json")))
+a0f = _ga["a0_libre_con_Y_por_galaxia"]; a0c = _ga["a0_cosmo"]["67.4"]; lo_, hi_ = sorted(_ga["a0_rango_Ydisco_0.4_0.6"])
+prueba("Teoría L2 (la aceleración de las galaxias la fija la expansión del universo, a₀ = cH₀/2π): con H₀ = 67,4 predice a₀ = 1,04 × 10⁻¹⁰ m/s², dentro del rango que dan las 175 galaxias SPARC según el cociente masa-luz (0,75 a 1,14 × 10⁻¹⁰)",
+       lo_ < a0c < hi_, f"a₀ ajustado = {a0f:.3e} · predicho = {a0c:.3e} · rango sistemático {lo_:.2e} a {hi_:.2e}")
+dchi_L2 = _ga["chi2"]["L2_H0_67.4_Y_por_galaxia"] - _ga["chi2"]["RAR_a0_libre_Y_por_galaxia"]
+prueba("Resultado honesto de L2: fijar a₀ por la cosmología empeora el ajuste frente a dejarlo libre (Δχ² ≈ +215 en 3389 puntos), y el halo de materia oscura NFW ajustado galaxia por galaxia sigue siendo el mejor por BIC. L2 queda en tensión: no se confirma",
+       dchi_L2 > 100 and _ga["BIC"]["NFW_por_galaxia"] < _ga["BIC"]["L2_H0_67.4_Y_por_galaxia"],
+       f"Δχ²(L2 − a₀ libre) = {dchi_L2:.0f} · BIC: NFW {_ga['BIC']['NFW_por_galaxia']:.0f}, RAR libre {_ga['BIC']['RAR_a0_libre_Y_por_galaxia']:.0f}, L2 {_ga['BIC']['L2_H0_67.4_Y_por_galaxia']:.0f}")
+# AN3 · Decoherencia gravitacional (L3).
+_spec = _ilu.spec_from_file_location("dg", os.path.join(_T, "decoherencia_gravitacional.py")); _dg = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_dg)
+_w0, _ = _dg.W_mc(0.0, n=150_000); _w2, _ = _dg.W_mc(2.0, n=150_000, semilla=3)
+prueba("Simulación Monte Carlo de la energía gravitacional de dos esferas superpuestas: coincide con la fórmula exacta (0,700 G m²/R para d = 2R)",
+       abs((_w0 - _w2) - 0.7) < 0.01, f"MC = {_w0 - _w2:.4f} · exacta = 0,7000")
+prueba("Simulación de la ecuación maestra de Lindblad: la coherencia decae exactamente como e^(−t/τ)",
+       abs(_dg.lindblad(1.0, 1.0, pasos=4000) - np.exp(-1)) < 1e-6)
+_dc = json.load(open(os.path.join(_T, "resultados_decoherencia.json")))["predicciones"]
+_bmv = [v for k, v in _dc.items() if "BMV" in k][0]["tau_s"]; _mol = [v for k, v in _dc.items() if "Molécula" in k][0]["tau_s"]
+prueba("Teoría L3 coherente con lo observado: para las moléculas más grandes que ya mostraron interferencia, predice un colapso en ≈ 10¹¹ s, mucho más que la duración del experimento (milisegundos); no la refuta",
+       _mol > 1e3, f"τ(molécula) = {_mol:.1e} s")
+prueba("Predicción decisiva de L3: en el experimento propuesto BMV (microdiamante de 10⁻¹⁴ kg separado 250 µm) la superposición colapsaría en ≈ 12 ms, mucho antes de los segundos que necesita BMV. Si BMV mantiene la coherencia, L3 queda refutada",
+       0.001 < _bmv < 0.1, f"τ(BMV) = {_bmv * 1e3:.1f} ms")
+# AN4 · Orden desde el caos (Kuramoto).
+_spec = _ilu.spec_from_file_location("oc", os.path.join(_T, "orden_desde_el_caos.py")); _oc = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_oc)
+_r_bajo = _oc.simular(0.5, N=2000, T=100); _r_alto = _oc.simular(2.0, N=2000, T=100)
+prueba("Orden desde el caos (Kuramoto, N1): por debajo del umbral K_c = 2γ los osciladores siguen desordenados; por encima surge el orden con r = √(1 − K_c/K). La simulación reproduce la fórmula",
+       _r_bajo < 0.1 and abs(_r_alto - np.sqrt(0.5)) < 0.02, f"K = 0,5: r = {_r_bajo:.3f} (teoría 0) · K = 2: r = {_r_alto:.3f} (teoría {np.sqrt(0.5):.3f})")
+dato("Balance de las cuatro teorías candidatas: L1 (energía oscura) mejora el ajuste pero no gana por BIC; L2 (galaxias) queda en tensión con los datos; L3 (gravedad cuántica) es coherente y tiene una prueba decisiva pendiente (BMV); L4 es matemática y reproduce su fórmula",
+     "ninguna se presenta como verdadera: son hipótesis N4 con su prueba registrada")
+```
+
+### Salida real
+
+```
+=== AN. CUATRO TEORÍAS CANDIDATAS CON DATOS REALES Y SIMULACIONES (N4 la hipótesis; N1-N2 las pruebas) ===
+✔ Teoría L1 (energía oscura que despierta), contrastada con 1701 supernovas Pantheon+ y 13 medidas BAO de DESI DR2: con UN parámetro mejora el ajuste de ΛCDM en Δχ² ≈ −5 (≈ 2,2σ), casi igual que la parametrización CPL con dos — Δχ²(L1 − ΛCDM) = -4.96; Δχ²(CPL − ΛCDM) = -5.11; α = 0.126 (1σ: 0.075 a 0.175); w₀ = -0.874
+✔ Resultado honesto de L1: por el criterio BIC (que penaliza cada parámetro) ΛCDM sigue ligeramente preferido (ΔBIC = +2,4), aunque L1 supera a CPL por 7 puntos. La evidencia es sugerente, no decisiva; falta el fondo cósmico de microondas — ΔBIC(L1) = 2.42 · ΔBIC(CPL) = 9.64
+✔ Recomprobación independiente con los 13 datos de DESI guardados en el repositorio: en sus parámetros de mejor ajuste, L1 también reduce el χ² de BAO frente a ΛCDM — χ²_BAO: L1 = 8.80 · ΛCDM = 10.92
+✔ Teoría L2 (la aceleración de las galaxias la fija la expansión del universo, a₀ = cH₀/2π): con H₀ = 67,4 predice a₀ = 1,04 × 10⁻¹⁰ m/s², dentro del rango que dan las 175 galaxias SPARC según el cociente masa-luz (0,75 a 1,14 × 10⁻¹⁰) — a₀ ajustado = 8.926e-11 · predicho = 1.042e-10 · rango sistemático 7.47e-11 a 1.14e-10
+✔ Resultado honesto de L2: fijar a₀ por la cosmología empeora el ajuste frente a dejarlo libre (Δχ² ≈ +215 en 3389 puntos), y el halo de materia oscura NFW ajustado galaxia por galaxia sigue siendo el mejor por BIC. L2 queda en tensión: no se confirma — Δχ²(L2 − a₀ libre) = 215 · BIC: NFW 7921, RAR libre 9697, L2 9904
+✔ Simulación Monte Carlo de la energía gravitacional de dos esferas superpuestas: coincide con la fórmula exacta (0,700 G m²/R para d = 2R) — MC = 0.7010 · exacta = 0,7000
+✔ Simulación de la ecuación maestra de Lindblad: la coherencia decae exactamente como e^(−t/τ) 
+✔ Teoría L3 coherente con lo observado: para las moléculas más grandes que ya mostraron interferencia, predice un colapso en ≈ 10¹¹ s, mucho más que la duración del experimento (milisegundos); no la refuta — τ(molécula) = 6.2e+11 s
+✔ Predicción decisiva de L3: en el experimento propuesto BMV (microdiamante de 10⁻¹⁴ kg separado 250 µm) la superposición colapsaría en ≈ 12 ms, mucho antes de los segundos que necesita BMV. Si BMV mantiene la coherencia, L3 queda refutada — τ(BMV) = 11.6 ms
+✔ Orden desde el caos (Kuramoto, N1): por debajo del umbral K_c = 2γ los osciladores siguen desordenados; por encima surge el orden con r = √(1 − K_c/K). La simulación reproduce la fórmula — K = 0,5: r = 0.031 (teoría 0) · K = 2: r = 0.705 (teoría 0.707)
+• Balance de las cuatro teorías candidatas: L1 (energía oscura) mejora el ajuste pero no gana por BIC; L2 (galaxias) queda en tensión con los datos; L3 (gravedad cuántica) es coherente y tiene una prueba decisiva pendiente (BMV); L4 es matemática y reproduce su fórmula — ninguna se presenta como verdadera: son hipótesis N4 con su prueba registrada
+```
+
+---
+
 ## Archivo: `predicciones_registradas.json`
 
 ```json
 {
- "version": 4,
+ "version": 5,
  "fecha_registro": "2026-12-21",
  "reemplaza": {
-  "version": 3,
-  "sha256": "3f54245b3b02bb87a315c4306a480569296b787440d21b991c943908208b76d8",
-  "motivo": "Ronda 6 (Gemini): PR1 dejaba sin clasificar el caso HR ≥ 1,00 con IC superior ≤ 1,05; PR6 dejaba fuera la fecha exacta de 167 a. C. y no contemplaba manuscritos fragmentarios o de procedencia discutida."
+  "version": 4,
+  "sha256": "c762c75e90861681d2802538bb0653290dde9d741ec1fd7a5de4a319cbacbe6a",
+  "motivo": "Se añaden las predicciones de las teorías candidatas L1 (energía oscura) y L3 (decoherencia gravitacional)."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -1151,6 +872,26 @@ dato("Lo que este despliegue NO hace: no explica la materia oscura, la energía 
    "inconcluso_si": "no se pueden formalizar al menos 10 inferencias.",
    "naturalista_firmaria": true,
    "nota": "Pone a prueba el método, no la fe: si falla, el detector de contrabando de este marco no está midiendo lo que dice."
+  },
+  {
+   "id": "PR8",
+   "clase": "predicción",
+   "area": "cosmología (N4), teoría L1",
+   "prediccion": "Con los datos BAO finales de DESI combinados con supernovas y fondo cósmico de microondas, el parámetro α del modelo L1 (w = −1 + α·a³) será positivo con al menos 3σ.",
+   "falla_si": "α es compatible con 0 a 2σ y su error es ≤ 0,03, o α < 0 con 2σ.",
+   "inconcluso_si": "α > 0 con menos de 3σ, o el error de α es > 0,03.",
+   "naturalista_firmaria": true,
+   "nota": "Ajuste actual (Pantheon+ y DESI DR2, sin fondo cósmico): α = 0,126, intervalo 1σ 0,075 a 0,175. Es física, no teología."
+  },
+  {
+   "id": "PR9",
+   "clase": "predicción",
+   "area": "gravedad cuántica (N4), teoría L3",
+   "prediccion": "Una masa de al menos 10⁻¹⁴ kg en superposición de posiciones separadas al menos 100 µm perderá la coherencia en un tiempo del orden de τ = ħ/ΔE_G (≈ 12 ms para el diseño BMV), aunque el entorno esté aislado.",
+   "falla_si": "un experimento así mantiene la coherencia durante 0,1 s o más.",
+   "inconcluso_si": "el experimento no alcanza esas masas o separaciones, o no puede separar la decoherencia ambiental.",
+   "naturalista_firmaria": true,
+   "nota": "Aproximación de densidad uniforme, válida si el parámetro R₀ del modelo Diósi-Penrose es ≳ 4 Å."
   }
  ]
 }

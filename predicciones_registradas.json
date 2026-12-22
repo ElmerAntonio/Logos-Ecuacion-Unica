@@ -1,10 +1,10 @@
 {
- "version": 4,
+ "version": 5,
  "fecha_registro": "2026-12-21",
  "reemplaza": {
-  "version": 3,
-  "sha256": "3f54245b3b02bb87a315c4306a480569296b787440d21b991c943908208b76d8",
-  "motivo": "Ronda 6 (Gemini): PR1 dejaba sin clasificar el caso HR ≥ 1,00 con IC superior ≤ 1,05; PR6 dejaba fuera la fecha exacta de 167 a. C. y no contemplaba manuscritos fragmentarios o de procedencia discutida."
+  "version": 4,
+  "sha256": "c762c75e90861681d2802538bb0653290dde9d741ec1fd7a5de4a319cbacbe6a",
+  "motivo": "Se añaden las predicciones de las teorías candidatas L1 (energía oscura) y L3 (decoherencia gravitacional)."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -93,6 +93,26 @@
    "inconcluso_si": "no se pueden formalizar al menos 10 inferencias.",
    "naturalista_firmaria": true,
    "nota": "Pone a prueba el método, no la fe: si falla, el detector de contrabando de este marco no está midiendo lo que dice."
+  },
+  {
+   "id": "PR8",
+   "clase": "predicción",
+   "area": "cosmología (N4), teoría L1",
+   "prediccion": "Con los datos BAO finales de DESI combinados con supernovas y fondo cósmico de microondas, el parámetro α del modelo L1 (w = −1 + α·a³) será positivo con al menos 3σ.",
+   "falla_si": "α es compatible con 0 a 2σ y su error es ≤ 0,03, o α < 0 con 2σ.",
+   "inconcluso_si": "α > 0 con menos de 3σ, o el error de α es > 0,03.",
+   "naturalista_firmaria": true,
+   "nota": "Ajuste actual (Pantheon+ y DESI DR2, sin fondo cósmico): α = 0,126, intervalo 1σ 0,075 a 0,175. Es física, no teología."
+  },
+  {
+   "id": "PR9",
+   "clase": "predicción",
+   "area": "gravedad cuántica (N4), teoría L3",
+   "prediccion": "Una masa de al menos 10⁻¹⁴ kg en superposición de posiciones separadas al menos 100 µm perderá la coherencia en un tiempo del orden de τ = ħ/ΔE_G (≈ 12 ms para el diseño BMV), aunque el entorno esté aislado.",
+   "falla_si": "un experimento así mantiene la coherencia durante 0,1 s o más.",
+   "inconcluso_si": "el experimento no alcanza esas masas o separaciones, o no puede separar la decoherencia ambiental.",
+   "naturalista_firmaria": true,
+   "nota": "Aproximación de densidad uniforme, válida si el parámetro R₀ del modelo Diósi-Penrose es ≳ 4 Å."
   }
  ]
 }

@@ -16,3 +16,7 @@ __pycache__/
 
 # Grafo de conocimiento (graphify): se guarda el grafo, no la caché
 graphify-out/cache/
+
+# Datos grandes de Pantheon+ (se descargan con teoria/obtener_datos.sh)
+teoria/datos/Pantheon+SH0ES.dat
+teoria/datos/Pantheon+SH0ES_STAT+SYS.cov
