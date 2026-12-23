@@ -78,7 +78,11 @@ Philosophy*, 1981, 78(8), 429-458. **En contra:** PIKE, N. Divine omniscience an
 ## Revisión de la ronda 7 (Gemini y Codex)
 
 - Varias pruebas de AP y AR son **consecuencias directas de las definiciones**, no descubrimientos. Se reetiquetaron.
-- Pike está simplificado: el argumento real usa la fijeza del pasado y necesita lógica modal. Pendiente.
+- **Pike, ya con mundos posibles (`lean/Pike.lean`, 22-12-2026).** Si el saber de Dios es infalible y además *fijo* (no puede
+  ser distinto en los mundos que siguen abiertos), no hay libertad, y eso vale igual si el saber es pasado o eterno: estar
+  fuera del tiempo, **solo**, no basta. Lo que sí responde es la tesis de Boecio: el saber eterno **depende** de lo que ocurre
+  («lo ve, no lo prevé»), así que no es fijo; Lean construye un modelo con saber infalible y libertad. T0 asume ese compromiso
+  de forma explícita (N4; Zagzebski 1991 lo discute).
 - **Pruebas nuevas no circulares:** un saber exacto e inmutable choca con verdades que cambian («ahora es t₁») y convive con
   verdades fechadas. Por eso T0 queda comprometida con la teoría B del tiempo (todos los instantes son igual de reales), N4.
 - **Lean** (`lean/T0.lean`, `lean/Fuente.lean`): el argumento de la fuente vale para cualquier número finito de niveles; con

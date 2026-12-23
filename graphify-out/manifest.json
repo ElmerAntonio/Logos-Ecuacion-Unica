@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1797904122.1708176,
-    "seen": 1797904172.1932962,
-    "ast_hash": "ab0167297b08960bfc4195d11186062b",
+    "mtime": 1798001248.6570406,
+    "seen": 1798001329.5044844,
+    "ast_hash": "7b2a6c7f4b73dd5537f2f69e5b5f7876",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1797904161.8942552,
-    "seen": 1797904172.1932998,
-    "ast_hash": "77a2eb4bc89dccc8ecf4c3944fc6fc46",
+    "mtime": 1798001321.8599803,
+    "seen": 1798001329.5044894,
+    "ast_hash": "a6405b85bfd784294c765c9806de1495",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797904161.8942552,
-    "seen": 1797904172.1933064,
-    "ast_hash": "6f0083a49659e598fee34f07230fb56e",
+    "mtime": 1798001321.8599803,
+    "seen": 1798001329.5044982,
+    "ast_hash": "c83b39311d86a2c9ea0c7fe4d3c1a160",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -426,9 +426,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/EVIDENCIA.md": {
-    "mtime": 1797897949.4471214,
-    "seen": 1797904172.1933224,
-    "ast_hash": "7a951a8abf8f385dfc834bdb15258ce8",
+    "mtime": 1798001194.617726,
+    "seen": 1798001329.50452,
+    "ast_hash": "3c0a5b7bfda9457d3772603b17c5bc4c",
     "semantic_hash": ""
   },
   "docs/tesis/TESIS.md": {
@@ -516,9 +516,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/FRONTERA.md": {
-    "mtime": 1797898306.525702,
-    "seen": 1797904172.1933236,
-    "ast_hash": "44adbb9db5dc409b7c19b2bd2509d89e",
+    "mtime": 1798001288.4107826,
+    "seen": 1798001329.504521,
+    "ast_hash": "69056f9efd44b79dfc40186ff870e3df",
     "semantic_hash": ""
   },
   "teoria/decoherencia_gravitacional.py": {
@@ -576,8 +576,8 @@
     "semantic_hash": ""
   },
   "teoria/LEEME.md": {
-    "mtime": 1797904161.883861,
-    "seen": 1797904172.1933322,
+    "mtime": 1798001163.5676908,
+    "seen": 1798001329.5045333,
     "ast_hash": "9a32a7665fa02a2f039f2e73b71b485b",
     "semantic_hash": ""
   },
@@ -642,51 +642,51 @@
     "semantic_hash": ""
   },
   "teoria/resultados_galaxias_sin_enanas.json": {
-    "mtime": 1797904080.226921,
-    "seen": 1797904172.1932936,
+    "mtime": 1798001163.5676908,
+    "seen": 1798001329.5044806,
     "ast_hash": "7a3301c8aa3204a49b64b648a47efd93",
     "semantic_hash": ""
   },
   "docs/tesis/T0_DIOS_FUENTE.md": {
-    "mtime": 1797904161.8762383,
-    "seen": 1797904172.1933243,
-    "ast_hash": "067f1c211f6026a5f5dedf3efb7d7e0b",
+    "mtime": 1798001321.8558817,
+    "seen": 1798001329.5045223,
+    "ast_hash": "85aece20850c311b955565dfcf00548a",
     "semantic_hash": ""
   },
   "teoria/cortes_codex.py": {
-    "mtime": 1797903969.0916448,
-    "seen": 1797904172.1932783,
+    "mtime": 1798001163.5676908,
+    "seen": 1798001329.504455,
     "ast_hash": "5148df3a245e56fa5104933dbdc196f4",
     "semantic_hash": ""
   },
   "teoria/resultados_cortes_codex.json": {
-    "mtime": 1797903969.0916448,
-    "seen": 1797904172.1932878,
+    "mtime": 1798001163.5676908,
+    "seen": 1798001329.5044708,
     "ast_hash": "86229e406ca598ad96a4dbf6e452293c",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-7-codex.md": {
-    "mtime": 1797903969.0856547,
-    "seen": 1797904172.19332,
+    "mtime": 1798001163.5613747,
+    "seen": 1798001329.5045161,
     "ast_hash": "fe32649f0ae5131d306a67e2ab1bd284",
     "semantic_hash": ""
   },
   ".github/workflows/lean.yml": {
-    "mtime": 1797904082.6616588,
-    "seen": 1797904172.193236,
+    "mtime": 1798001163.5573745,
+    "seen": 1798001329.5043294,
     "ast_hash": "628e59fe70970c40f65b0018cbda257d",
     "semantic_hash": ""
   },
   "teoria/galaxias_sin_enanas.py": {
-    "mtime": 1797903996.7736557,
-    "seen": 1797904172.1932847,
+    "mtime": 1798001163.5676908,
+    "seen": 1798001329.5044656,
     "ast_hash": "8845055a2eb548ce35ac8ad72142b248",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-7-gemini.md": {
-    "mtime": 1797904161.852465,
-    "seen": 1797904172.193321,
-    "ast_hash": "3ed14411f75add0892f0aa1a06ea5eef",
+    "mtime": 1798001163.5613747,
+    "seen": 1798001329.5045173,
+    "ast_hash": "5c7129cc00736e883ede93bbd079d4b4",
     "semantic_hash": ""
   }
 }

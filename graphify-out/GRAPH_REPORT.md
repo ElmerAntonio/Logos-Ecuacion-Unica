@@ -1,10 +1,10 @@
-# Graph Report - repo  (2026-12-21)
+# Graph Report - repo  (2026-12-22)
 
 ## Corpus Check
-- 108 files · ~84,099 words
+- 108 files · ~85,108 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 186 file(s) not represented in the graph (top: .dat 175, (none) 6, .lean 4)
-- WARNING: 186 of 301 files seen (62%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- Unclassified: 187 file(s) not represented in the graph (top: .dat 175, (none) 6, .lean 5)
+- WARNING: 187 of 302 files seen (62%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
 - 602 nodes · 801 edges · 60 communities (36 shown, 24 thin omitted)
@@ -12,7 +12,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8d2f0806`
+- Built from commit: `76afcc9e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -86,7 +86,7 @@
 7. `claves()` - 7 edges
 8. `main()` - 7 edges
 9. `with` - 7 edges
-10. `chi2_sn()` - 6 edges
+10. `analizar()` - 6 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `3. AQ · se debilita` --references--> `chi2_rar_Y()`  [INFERRED]
@@ -98,7 +98,7 @@
 - `central()` --calls--> `chi2_rar_Y()`  [EXTRACTED]
   teoria/cortes_codex.py → teoria/galaxias.py
 - `analizar()` --calls--> `cargar_crudo()`  [EXTRACTED]
-  teoria/galaxias_sin_enanas.py → teoria/galaxias.py
+  teoria/cortes_codex.py → teoria/galaxias.py
 
 ## Import Cycles
 - None detected.
