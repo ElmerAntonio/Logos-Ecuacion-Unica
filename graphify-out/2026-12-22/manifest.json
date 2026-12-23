@@ -1,0 +1,692 @@
+{
+  ".github/dependabot.yml": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1932256,
+    "ast_hash": "28376af4c330d9293bc9bfbf41c97c51",
+    "semantic_hash": ""
+  },
+  ".github/workflows/claude.yml": {
+    "mtime": 1797721854.665201,
+    "seen": 1797904172.1932318,
+    "ast_hash": "95515210b612d0b20acea7f2f48234b3",
+    "semantic_hash": ""
+  },
+  ".github/workflows/codeql.yml": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1932342,
+    "ast_hash": "307303494b9f696908ed4cb04eaddd14",
+    "semantic_hash": ""
+  },
+  ".github/workflows/revision-dependencias.yml": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1932387,
+    "ast_hash": "9a0e9e2c66a9bb11e3f043fe4c9bcce5",
+    "semantic_hash": ""
+  },
+  ".github/workflows/verificar.yml": {
+    "mtime": 1797898875.179724,
+    "seen": 1797904172.1932397,
+    "ast_hash": "28d01ca72b74c905e9178caf6384aae1",
+    "semantic_hash": ""
+  },
+  "P159/P159_respuestas_SELLADAS.json": {
+    "mtime": 1797718782.116938,
+    "seen": 1797904172.1932406,
+    "ast_hash": "bc60c8cc617bb1765fb115e7be091517",
+    "semantic_hash": ""
+  },
+  "P159/casos_ocultos_entradas.json": {
+    "mtime": 1797718782.115257,
+    "seen": 1797904172.1932418,
+    "ast_hash": "ccde1d99cf822472f5250f9f5ce8cc4f",
+    "semantic_hash": ""
+  },
+  "construir_pagina.py": {
+    "mtime": 1797718787.0466912,
+    "seen": 1797904172.1932428,
+    "ast_hash": "8df38917104cf9107cb11e3332eee742",
+    "semantic_hash": ""
+  },
+  "cuantico/ed.json": {
+    "mtime": 1797718782.113275,
+    "seen": 1797904172.1932437,
+    "ast_hash": "e83bcb026f8f935b3de78be867c5f995",
+    "semantic_hash": ""
+  },
+  "cuantico/gauge_u1.c": {
+    "mtime": 1797718782.1131244,
+    "seen": 1797904172.1932445,
+    "ast_hash": "a776e6eaac3d46ab816c4d2aacedbafc",
+    "semantic_hash": ""
+  },
+  "cuantico/ho_0125.json": {
+    "mtime": 1797718782.1132872,
+    "seen": 1797904172.1932452,
+    "ast_hash": "802715768a8d062b1b6728eba279143a",
+    "semantic_hash": ""
+  },
+  "cuantico/ho_025.json": {
+    "mtime": 1797718782.1133003,
+    "seen": 1797904172.193246,
+    "ast_hash": "76a6997358d80a0ac8d669555daec92e",
+    "semantic_hash": ""
+  },
+  "cuantico/ho_05.json": {
+    "mtime": 1797718782.1133134,
+    "seen": 1797904172.1932466,
+    "ast_hash": "7e8b01fa4b82150138e73a0ab18d7d3d",
+    "semantic_hash": ""
+  },
+  "cuantico/integral_caminos.c": {
+    "mtime": 1797718782.113183,
+    "seen": 1797904172.1932478,
+    "ast_hash": "6925fe2914cd42935327ae6c50e63163",
+    "semantic_hash": ""
+  },
+  "cuantico/lanczos_ising.c": {
+    "mtime": 1797718782.11326,
+    "seen": 1797904172.1932485,
+    "ast_hash": "f141e3cc02530854e3cf9fefb36097c8",
+    "semantic_hash": ""
+  },
+  "cuantico/u1_1.json": {
+    "mtime": 1797718782.1133244,
+    "seen": 1797904172.1932492,
+    "ast_hash": "7e994acc98bf9edd0214f10634e03335",
+    "semantic_hash": ""
+  },
+  "cuantico/u1_2.json": {
+    "mtime": 1797718782.1133356,
+    "seen": 1797904172.19325,
+    "ast_hash": "19ad07ea956b90f6bef7971f8b27c64d",
+    "semantic_hash": ""
+  },
+  "cuantico/u1_4.json": {
+    "mtime": 1797718782.1133466,
+    "seen": 1797904172.1932511,
+    "ast_hash": "f7dace019a3cfc5c3ff0bc0cec53fa86",
+    "semantic_hash": ""
+  },
+  "cuantico/u1_8.json": {
+    "mtime": 1797718782.1133583,
+    "seen": 1797904172.1932518,
+    "ast_hash": "372f955cff36ec2a04b222cdbac434fb",
+    "semantic_hash": ""
+  },
+  "herramientas/cadena_predicciones.py": {
+    "mtime": 1797718797.989526,
+    "seen": 1797904172.1932526,
+    "ast_hash": "e54fef00ae637e03c7ebb5a738710a7b",
+    "semantic_hash": ""
+  },
+  "herramientas/comprobar_codificacion.py": {
+    "mtime": 1797719346.926607,
+    "seen": 1797904172.1932535,
+    "ast_hash": "1ba1b50a17843058ea67d1484468f6d6",
+    "semantic_hash": ""
+  },
+  "herramientas/generar_sbom.py": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1932545,
+    "ast_hash": "2627c9facbed9255ccb302ffc1226e63",
+    "semantic_hash": ""
+  },
+  "herramientas/paquete_revision.py": {
+    "mtime": 1797897949.4511213,
+    "seen": 1797904172.1932552,
+    "ast_hash": "6af5b0240f192a952a3f9a70dc277580",
+    "semantic_hash": ""
+  },
+  "herramientas/revisar_seguridad.py": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1932557,
+    "ast_hash": "6549fbac9f5c99809c763350e38c8787",
+    "semantic_hash": ""
+  },
+  "predicciones_registradas.json": {
+    "mtime": 1797898875.1541102,
+    "seen": 1797904172.1932564,
+    "ast_hash": "6d3cc4e25bcf006befd564b78746542e",
+    "semantic_hash": ""
+  },
+  "red/daniel9_parametros.json": {
+    "mtime": 1797895622.432277,
+    "seen": 1797904172.1932585,
+    "ast_hash": "2ef902a6260fa4b991dd343e3017a131",
+    "semantic_hash": ""
+  },
+  "red/parametros.json": {
+    "mtime": 1797895622.432277,
+    "seen": 1797904172.1932592,
+    "ast_hash": "4a7bc2d56533cb5e529f11d3089bf9d6",
+    "semantic_hash": ""
+  },
+  "red/red_resurreccion.py": {
+    "mtime": 1797895622.432277,
+    "seen": 1797904172.1932623,
+    "ast_hash": "6af004382d4b97b27f09e92accd3ea18",
+    "semantic_hash": ""
+  },
+  "sim/analisis_solar.json": {
+    "mtime": 1797718782.1103747,
+    "seen": 1797904172.193263,
+    "ast_hash": "10f71558813f9a94f9bb81a72c9c9d37",
+    "semantic_hash": ""
+  },
+  "sim/conv_dt025.json": {
+    "mtime": 1797718782.1104455,
+    "seen": 1797904172.1932638,
+    "ast_hash": "0006ac368d6daaf16a083dd703b3cb09",
+    "semantic_hash": ""
+  },
+  "sim/conv_dt05.json": {
+    "mtime": 1797718782.1105037,
+    "seen": 1797904172.1932647,
+    "ast_hash": "6155674748e10e79d1693bb18ab5839d",
+    "semantic_hash": ""
+  },
+  "sim/conv_dt10.json": {
+    "mtime": 1797718782.110571,
+    "seen": 1797904172.1932654,
+    "ast_hash": "99aa69b0b69d398c918cd8e530450c2a",
+    "semantic_hash": ""
+  },
+  "sim/conv_pert.json": {
+    "mtime": 1797718782.1106534,
+    "seen": 1797904172.1932662,
+    "ast_hash": "fb4ef3a8b3720bc71504210ef4321576",
+    "semantic_hash": ""
+  },
+  "sim/convergencia.json": {
+    "mtime": 1797718782.1106672,
+    "seen": 1797904172.1932669,
+    "ast_hash": "6cb75d104e129845c50b811984f317b8",
+    "semantic_hash": ""
+  },
+  "sim/convergencia_metodos.json": {
+    "mtime": 1797718782.1106796,
+    "seen": 1797904172.1932678,
+    "ast_hash": "33a5f0598adcc0c371f70185536ff2ad",
+    "semantic_hash": ""
+  },
+  "sim/gray_scott.c": {
+    "mtime": 1797718782.110117,
+    "seen": 1797904172.1932685,
+    "ast_hash": "9eaa330f60f6ff7e6cd1c26ded1464b3",
+    "semantic_hash": ""
+  },
+  "sim/gray_scott.json": {
+    "mtime": 1797718782.1106918,
+    "seen": 1797904172.1932693,
+    "ast_hash": "9645569fc954de9091e3cf80c2bf8206",
+    "semantic_hash": ""
+  },
+  "sim/lambda_crecimiento.json": {
+    "mtime": 1797718782.1107032,
+    "seen": 1797904172.1932702,
+    "ast_hash": "a40946b249f18909c0121051d3160582",
+    "semantic_hash": ""
+  },
+  "sim/lambda_q.json": {
+    "mtime": 1797718782.1107152,
+    "seen": 1797904172.193271,
+    "ast_hash": "c7d7dc97fc0295c0a914dc02bfe086aa",
+    "semantic_hash": ""
+  },
+  "sim/lambda_q.py": {
+    "mtime": 1797718782.1102796,
+    "seen": 1797904172.1932719,
+    "ast_hash": "c7e90da4afa5c63d1ed13facfd0328fb",
+    "semantic_hash": ""
+  },
+  "sim/sistema_solar.c": {
+    "mtime": 1797718782.1102188,
+    "seen": 1797904172.1932726,
+    "ast_hash": "9712c7081e6ab8c7986779320ad24c72",
+    "semantic_hash": ""
+  },
+  "sim/solar_100.json": {
+    "mtime": 1797718782.110771,
+    "seen": 1797904172.1932735,
+    "ast_hash": "a8f62e46d8fa9ab4ba810ffc70d6f2cf",
+    "semantic_hash": ""
+  },
+  "sim/solar_1Ma.json": {
+    "mtime": 1797718782.110849,
+    "seen": 1797904172.1932743,
+    "ast_hash": "d9f47d938d6a1912f87d0a30ba5a1a32",
+    "semantic_hash": ""
+  },
+  "sim/solar_2Ma.json": {
+    "mtime": 1797718782.1108634,
+    "seen": 1797904172.1932752,
+    "ast_hash": "0d7516ab1bfba3a1a79f07ea12439992",
+    "semantic_hash": ""
+  },
+  "sim/solar_2ka.json": {
+    "mtime": 1797718782.1109362,
+    "seen": 1797904172.1932762,
+    "ast_hash": "f54af75e8d3ca812d6e3eccaf05007b7",
+    "semantic_hash": ""
+  },
+  "sim/validar_solar.py": {
+    "mtime": 1797718782.1103604,
+    "seen": 1797904172.1932771,
+    "ast_hash": "1477a76c36b606076bf409c03f4859a8",
+    "semantic_hash": ""
+  },
+  "verificacion_ecuacion_logos.py": {
+    "mtime": 1797904122.1708176,
+    "seen": 1797904172.1932962,
+    "ast_hash": "ab0167297b08960bfc4195d11186062b",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/objecion.md": {
+    "mtime": 1797718851.5008707,
+    "seen": 1797904172.193297,
+    "ast_hash": "d98efd4c08f69178055bdf9edde60a80",
+    "semantic_hash": ""
+  },
+  ".github/pull_request_template.md": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1932979,
+    "ast_hash": "2f0753d593d5722518fac8f79ee7455f",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1797895678.8798573,
+    "seen": 1797904172.193299,
+    "ast_hash": "09eaf7a7c405e4a369097f47dfbd20bc",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1797904161.8942552,
+    "seen": 1797904172.1932998,
+    "ast_hash": "77a2eb4bc89dccc8ecf4c3944fc6fc46",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1797895678.8797457,
+    "seen": 1797904172.1933007,
+    "ast_hash": "09eaf7a7c405e4a369097f47dfbd20bc",
+    "semantic_hash": ""
+  },
+  "CONTRIBUIR.md": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1933014,
+    "ast_hash": "d544dc696a7e033221b02eacce88eebd",
+    "semantic_hash": ""
+  },
+  "FLUJO_DE_TRABAJO.md": {
+    "mtime": 1797723464.262083,
+    "seen": 1797904172.1933026,
+    "ast_hash": "260aa62181b30ff4228208409a5820ff",
+    "semantic_hash": ""
+  },
+  "LICENCIA_DOCUMENTOS.md": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1933036,
+    "ast_hash": "0eb1e7a7adb90a62747efd929010ce99",
+    "semantic_hash": ""
+  },
+  "P159/P159_especificacion.md": {
+    "mtime": 1797718782.1151826,
+    "seen": 1797904172.1933045,
+    "ast_hash": "78666e529fed5414948ae65317df3499",
+    "semantic_hash": ""
+  },
+  "PENDIENTES.md": {
+    "mtime": 1797718851.4899065,
+    "seen": 1797904172.1933055,
+    "ast_hash": "08365dd3e6658bd2462a2ff27dc04b4a",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797904161.8942552,
+    "seen": 1797904172.1933064,
+    "ast_hash": "6f0083a49659e598fee34f07230fb56e",
+    "semantic_hash": ""
+  },
+  "SECURITY.md": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1933074,
+    "ast_hash": "b4961e00664d9df4598071225878af9d",
+    "semantic_hash": ""
+  },
+  "docs/AGENTES.md": {
+    "mtime": 1797895678.8799634,
+    "seen": 1797904172.193308,
+    "ast_hash": "a49d2be3f6f33f220f181055487c52f9",
+    "semantic_hash": ""
+  },
+  "docs/CONECTORES.md": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.193309,
+    "ast_hash": "929425ab024d295b40bff4103a5ed8d1",
+    "semantic_hash": ""
+  },
+  "docs/NORMAS.md": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1933103,
+    "ast_hash": "28cb716b7172ec1b8ba117baaaf13c0c",
+    "semantic_hash": ""
+  },
+  "docs/SEGURIDAD.md": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.193311,
+    "ast_hash": "20531c7666246f0d6e1285be262d8605",
+    "semantic_hash": ""
+  },
+  "docs/articulos/01-marco/abstract_en.md": {
+    "mtime": 1797718851.4971802,
+    "seen": 1797904172.1933117,
+    "ast_hash": "85003cc1eee7a4b518be033ae12ca673",
+    "semantic_hash": ""
+  },
+  "docs/articulos/01-marco/bibliografia.md": {
+    "mtime": 1797718851.4983869,
+    "seen": 1797904172.1933124,
+    "ast_hash": "ab1cc5c024f79222fc00c65eeff95053",
+    "semantic_hash": ""
+  },
+  "docs/articulos/README.md": {
+    "mtime": 1797718851.4958584,
+    "seen": 1797904172.1933136,
+    "ast_hash": "797520d1ca99a56a0ec80c3b5117bfe1",
+    "semantic_hash": ""
+  },
+  "docs/revision/PAQUETE_REVISION.md": {
+    "mtime": 1797902656.377939,
+    "seen": 1797904172.1933146,
+    "ast_hash": "2ace3e436b30d5869658661609841846",
+    "semantic_hash": ""
+  },
+  "docs/rondas/ronda-4.md": {
+    "mtime": 1797718851.4996715,
+    "seen": 1797904172.1933153,
+    "ast_hash": "9c74b27c6a21d737f9951bef08d8b479",
+    "semantic_hash": ""
+  },
+  "docs/rondas/ronda-5.md": {
+    "mtime": 1797722506.6921115,
+    "seen": 1797904172.1933165,
+    "ast_hash": "7fa6c2e02b527e01c377408b526397d3",
+    "semantic_hash": ""
+  },
+  "docs/rondas/ronda-6-codex.md": {
+    "mtime": 1797895622.428106,
+    "seen": 1797904172.1933174,
+    "ast_hash": "f01c879110c1b595cfab55c10025dc23",
+    "semantic_hash": ""
+  },
+  "docs/tesis/E2b_expediente_fuentes.md": {
+    "mtime": 1797897949.4471214,
+    "seen": 1797904172.1933217,
+    "ast_hash": "8be98a9b530d747baefd3de33aebf484",
+    "semantic_hash": ""
+  },
+  "docs/tesis/EVIDENCIA.md": {
+    "mtime": 1797897949.4471214,
+    "seen": 1797904172.1933224,
+    "ast_hash": "7a951a8abf8f385dfc834bdb15258ce8",
+    "semantic_hash": ""
+  },
+  "docs/tesis/TESIS.md": {
+    "mtime": 1797898306.5608852,
+    "seen": 1797904172.193325,
+    "ast_hash": "8182c0996cb9af993a7a2620c666f9e6",
+    "semantic_hash": ""
+  },
+  "pagina/plantilla.html": {
+    "mtime": 1797718782.1189723,
+    "seen": 1797904172.193326,
+    "ast_hash": "5778ffac230eedbf88fffbcdf774d7ea",
+    "semantic_hash": ""
+  },
+  "red/LEEME.md": {
+    "mtime": 1797895622.428106,
+    "seen": 1797904172.193327,
+    "ast_hash": "6535c025c9e15ef3246be6848d24f904",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1797720498.2471013,
+    "seen": 1797904172.1933296,
+    "ast_hash": "2d3780733f963e9db9cd61ffceb795f4",
+    "semantic_hash": ""
+  },
+  "sim/LEEME.md": {
+    "mtime": 1797718851.4945483,
+    "seen": 1797904172.1933305,
+    "ast_hash": "1fba2cbb6ab0ea81bc38eb589273090c",
+    "semantic_hash": ""
+  },
+  "sim/ini.txt": {
+    "mtime": 1797718782.1109858,
+    "seen": 1797904172.1933315,
+    "ast_hash": "520d93b5795ebbdfa2ca4bc4d1d95424",
+    "semantic_hash": ""
+  },
+  "sim/orden_desde_el_caos.png": {
+    "mtime": 1797718782.111151,
+    "seen": 1797904172.1933348,
+    "ast_hash": "764da60ab7210bf91a809f7f333b8db8",
+    "semantic_hash": ""
+  },
+  "requirements-dev.txt": {
+    "mtime": 1797895649.8601072,
+    "seen": 1797904172.1933289,
+    "ast_hash": "b5d8db65444052f367658e92dfa34205",
+    "semantic_hash": ""
+  },
+  "red/parametros_estructurada.json": {
+    "mtime": 1797897949.4511213,
+    "seen": 1797904172.1932602,
+    "ast_hash": "8f2b3c1cda9eb2622aafe19d05a91991",
+    "semantic_hash": ""
+  },
+  "red/red_estructurada.py": {
+    "mtime": 1797897949.4511213,
+    "seen": 1797904172.1932616,
+    "ast_hash": "a1e0d134ee8dca0736c9c5f57a944336",
+    "semantic_hash": ""
+  },
+  "docs/rondas/ronda-6b-codex.md": {
+    "mtime": 1797897949.4471214,
+    "seen": 1797904172.193319,
+    "ast_hash": "2747bf86443bf2d53ffef67275a93d09",
+    "semantic_hash": ""
+  },
+  "red/LEEME_estructurada.md": {
+    "mtime": 1797897949.4511213,
+    "seen": 1797904172.1933277,
+    "ast_hash": "c6604cdeec8990972a5b7130fe88c739",
+    "semantic_hash": ""
+  },
+  "red/daniel9_continuo.py": {
+    "mtime": 1797897949.4511213,
+    "seen": 1797904172.1932576,
+    "ast_hash": "1780abc851c01d46681fe54d762efbd5",
+    "semantic_hash": ""
+  },
+  "docs/rondas/ronda-6-gemini.md": {
+    "mtime": 1797897949.4471214,
+    "seen": 1797904172.1933181,
+    "ast_hash": "29f12ca9c0f60fdac6b8b76437868089",
+    "semantic_hash": ""
+  },
+  "docs/tesis/FRONTERA.md": {
+    "mtime": 1797898306.525702,
+    "seen": 1797904172.1933236,
+    "ast_hash": "44adbb9db5dc409b7c19b2bd2509d89e",
+    "semantic_hash": ""
+  },
+  "teoria/decoherencia_gravitacional.py": {
+    "mtime": 1797898758.1132421,
+    "seen": 1797904172.193279,
+    "ast_hash": "40e8ec431f0abcadfe9226cfc9163bef",
+    "semantic_hash": ""
+  },
+  "teoria/energia_oscura.py": {
+    "mtime": 1797898640.4777231,
+    "seen": 1797904172.19328,
+    "ast_hash": "5a10d64ac09993cf4221569ebacc26e4",
+    "semantic_hash": ""
+  },
+  "teoria/galaxias.py": {
+    "mtime": 1797898705.786453,
+    "seen": 1797904172.1932821,
+    "ast_hash": "7c62326f76add53732e3d275d484a399",
+    "semantic_hash": ""
+  },
+  "teoria/obtener_datos.sh": {
+    "mtime": 1797898780.4963753,
+    "seen": 1797904172.1932857,
+    "ast_hash": "29c13fcc6a9b347aa36388202ab4795b",
+    "semantic_hash": ""
+  },
+  "teoria/orden_desde_el_caos.py": {
+    "mtime": 1797898758.1144953,
+    "seen": 1797904172.1932864,
+    "ast_hash": "821a3a438154007a90b705168219ca9a",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_decoherencia.json": {
+    "mtime": 1797898759.1547155,
+    "seen": 1797904172.1932888,
+    "ast_hash": "77d094426507a5e1c6984076df4b9bdb",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_energia_oscura.json": {
+    "mtime": 1797898647.4839246,
+    "seen": 1797904172.1932898,
+    "ast_hash": "adbda41f960d2452c64b13296bcb4c6f",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_galaxias.json": {
+    "mtime": 1797898708.6391704,
+    "seen": 1797904172.1932912,
+    "ast_hash": "5848977940de91ed1f8badd5bcf42733",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_orden.json": {
+    "mtime": 1797898766.675265,
+    "seen": 1797904172.1932945,
+    "ast_hash": "1616b21f0de7eabe5b832489ae78b4b3",
+    "semantic_hash": ""
+  },
+  "teoria/LEEME.md": {
+    "mtime": 1797904161.883861,
+    "seen": 1797904172.1933322,
+    "ast_hash": "9a32a7665fa02a2f039f2e73b71b485b",
+    "semantic_hash": ""
+  },
+  "teoria/datos/desi_gaussian_bao_ALL_GCcomb_cov.txt": {
+    "mtime": 1797898640.4736662,
+    "seen": 1797904172.193333,
+    "ast_hash": "c58dbe4b2d0cbd2b261e64c85cd211a7",
+    "semantic_hash": ""
+  },
+  "teoria/datos/desi_gaussian_bao_ALL_GCcomb_mean.txt": {
+    "mtime": 1797898640.473638,
+    "seen": 1797904172.193334,
+    "ast_hash": "9c2d2c029e7cd58562cb5b9bf2abf5ff",
+    "semantic_hash": ""
+  },
+  "teoria/energia_oscura_cmb.py": {
+    "mtime": 1797899492.7971382,
+    "seen": 1797904172.1932812,
+    "ast_hash": "63367c97525a5833ae8f36f9eeaf181f",
+    "semantic_hash": ""
+  },
+  "teoria/galaxias_molestia.py": {
+    "mtime": 1797899696.0701957,
+    "seen": 1797904172.1932828,
+    "ast_hash": "964645f1a7cb6199c981a4342ee46f3f",
+    "semantic_hash": ""
+  },
+  "teoria/galaxias_pruebas.py": {
+    "mtime": 1797899574.4161146,
+    "seen": 1797904172.1932838,
+    "ast_hash": "0d3e2f3c32beb0ab3b169705d5b54d47",
+    "semantic_hash": ""
+  },
+  "teoria/pruebas_extra.py": {
+    "mtime": 1797899618.4881163,
+    "seen": 1797904172.1932871,
+    "ast_hash": "b4a8f39d85aee7b26b334e1fd97023dd",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_energia_oscura_cmb.json": {
+    "mtime": 1797899554.3644536,
+    "seen": 1797904172.1932905,
+    "ast_hash": "7d5b292c6c611991a47a03d16ed9fcb1",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_galaxias_molestia.json": {
+    "mtime": 1797899754.691947,
+    "seen": 1797904172.1932921,
+    "ast_hash": "a1b8582b3358d1556334cfbc0320b29c",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_galaxias_pruebas.json": {
+    "mtime": 1797899600.7832053,
+    "seen": 1797904172.1932929,
+    "ast_hash": "c4903d567ccac6ba4e761c7591508b14",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_pruebas_extra.json": {
+    "mtime": 1797899631.799295,
+    "seen": 1797904172.1932955,
+    "ast_hash": "5fc78276889f0a857d54ff7275f0955e",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_galaxias_sin_enanas.json": {
+    "mtime": 1797904080.226921,
+    "seen": 1797904172.1932936,
+    "ast_hash": "7a3301c8aa3204a49b64b648a47efd93",
+    "semantic_hash": ""
+  },
+  "docs/tesis/T0_DIOS_FUENTE.md": {
+    "mtime": 1797904161.8762383,
+    "seen": 1797904172.1933243,
+    "ast_hash": "067f1c211f6026a5f5dedf3efb7d7e0b",
+    "semantic_hash": ""
+  },
+  "teoria/cortes_codex.py": {
+    "mtime": 1797903969.0916448,
+    "seen": 1797904172.1932783,
+    "ast_hash": "5148df3a245e56fa5104933dbdc196f4",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_cortes_codex.json": {
+    "mtime": 1797903969.0916448,
+    "seen": 1797904172.1932878,
+    "ast_hash": "86229e406ca598ad96a4dbf6e452293c",
+    "semantic_hash": ""
+  },
+  "docs/rondas/ronda-7-codex.md": {
+    "mtime": 1797903969.0856547,
+    "seen": 1797904172.19332,
+    "ast_hash": "fe32649f0ae5131d306a67e2ab1bd284",
+    "semantic_hash": ""
+  },
+  ".github/workflows/lean.yml": {
+    "mtime": 1797904082.6616588,
+    "seen": 1797904172.193236,
+    "ast_hash": "628e59fe70970c40f65b0018cbda257d",
+    "semantic_hash": ""
+  },
+  "teoria/galaxias_sin_enanas.py": {
+    "mtime": 1797903996.7736557,
+    "seen": 1797904172.1932847,
+    "ast_hash": "8845055a2eb548ce35ac8ad72142b248",
+    "semantic_hash": ""
+  },
+  "docs/rondas/ronda-7-gemini.md": {
+    "mtime": 1797904161.852465,
+    "seen": 1797904172.193321,
+    "ast_hash": "3ed14411f75add0892f0aa1a06ea5eef",
+    "semantic_hash": ""
+  }
+}

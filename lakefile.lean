@@ -5,4 +5,4 @@ open Lake DSL
 package logos
 lean_lib Logos where
   srcDir := "lean"
-  roots := #[`T0, `Daniel9, `Fuente]
+  roots := #[`T0, `Daniel9, `Fuente, `Pike]

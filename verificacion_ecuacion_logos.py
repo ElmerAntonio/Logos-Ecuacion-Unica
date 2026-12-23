@@ -641,7 +641,7 @@ S_h = 4 * math.pi * R_h**2 / (4 * l_P**2)
 prueba("La entropía del horizonte cósmico (Bekenstein-Hawking, S = A/4l_P²) es ~10¹²²: la base del cálculo de Penrose sobre lo improbable del estado inicial del universo",
        1e122 < S_h < 1e123, f"R = c/H₀ = {R_h:.3e} m; S/k = {S_h:.2e}")
 dato("Penrose (El camino a la realidad, 2004): la probabilidad del estado inicial de baja entropía es del orden de 1 en 10^(10^123)",
-     "es un argumento de ajuste fino (N4 su lectura teísta); el número se basa en la entropía calculada arriba")
+     "es un argumento de ajuste fino (N4 su lectura teísta); el número se basa en la entropía calculada arriba. Los ejemplos con Λ son N2 provisionales hasta Euclid (junio de 2027): ver AU")
 # X4 · Salud medida: Estudio de Salud Adventista 2 (Orlich y otros, JAMA Internal Medicine, 2013; 73 308 personas).
 def p_de_IC(hr, lo, hi):
     se = (math.log(hi) - math.log(lo)) / (2 * 1.959964)
@@ -1847,6 +1847,31 @@ dato("Ronda 7, lo que queda por pruebas circulares: en AP y AR, s1, s2, s3/s4, s
      "N1 la deducción; N4 su alcance. Revisión de Gemini y Codex, docs/rondas/ronda-7-codex.md")
 dato("Demostraciones Lean (núcleo de Lean 4.19, sin Mathlib, compiladas en CI): lean/T0.lean (modelo explícito y consecuencias, Codex); lean/Daniel9.lean (457 a. C. + 27 d. C. = 483 años sin año cero); lean/Fuente.lean: fuente_niveles_finitos (algún ente no depende de nada si hay finitos niveles, para TODO tamaño, no solo 1-6), regreso_infinito_posible (límite), kretzmann_tipo_A/B, piedra_esencial y piedra_autolimitacion (Mackie)",
      "N1 la deducción; Lean no verifica las premisas ni la existencia de Dios (N5)")
+
+print("\n=== AU. INFORMES SEMANALES (21 y 22 dic 2026): TENSIÓN DE HUBBLE Y ACTUALIZACIONES ===")
+_H0_local, _sH0_local = 73.50, 0.81          # H0DN: CASERTANO, S. y otros. A&A, 2026, 708, A166
+_H0_cmb, _sH0_cmb = 67.4, 0.5                # Planck 2018 (ΛCDM)
+_tension_H0 = (_H0_local - _H0_cmb) / math.hypot(_sH0_local, _sH0_cmb)
+prueba("Tensión de Hubble: el valor local de consenso (73,50 ± 0,81, H0DN 2026) y el del fondo de microondas con ΛCDM (Planck 2018: 67,4 ± 0,5) difieren en 6,4σ. El estudio nunca debe presentar un único H₀ como «el medido»; donde usa 67,4 (L2) lo dice y prueba también 73",
+       6.3 < _tension_H0 < 6.5, f"{_tension_H0:.2f}σ")
+# Comprobación de texto: los documentos que usan H₀ mencionan la tensión.
+_docs_H0 = {p: open(p, encoding="utf-8").read() for p in ("teoria/LEEME.md", "docs/tesis/FRONTERA.md")}
+prueba("Los documentos de las teorías candidatas mencionan los dos valores de H₀ (67,4 y 73) o la tensión, en vez de un único valor «medido»",
+       all(("73" in t and "67" in t) or "tensión" in t.lower() for t in _docs_H0.values()))
+dato("H0DN (2026) informa 7,1σ frente a ΛCDM con Planck + SPT + ACT y 5,0σ frente a BBN + BAO (DESI DR2); la cifra de 6,4σ de arriba usa solo Planck 2018",
+     "CASERTANO, S. y otros (H0DN Collaboration). The Local Distance Network. A&A, 2026, 708, A166. doi:10.1051/0004-6361/202557993. N2")
+dato("Gaia DR4 (preprints de diciembre de 2026): incertidumbres de paralaje entre 31 % y 43 % menores y desfase del punto cero de ≈ −55 a 2-4 µas; paralaje media de la Gran Nube de Magallanes 21,5 ± 1,0 µas, de acuerdo a 1σ con TRGB y RR Lyrae. Aún no hay un H₀ calibrado con DR4; la prueba de arriba se actualizará",
+     "arXiv 2612.30241 y 2612.14073 (preprints, sin revisión). N2 provisional")
+dato("Energía oscura variable: un reanálisis de supernovas de DES bajaría la evidencia de 4,2σ a 3,2σ (fuente secundaria, sin verificar en la publicación primaria) y un preprint del CERN muestra que la señal de DESI se explica sin comportamiento «fantasma». Ni Λ constante ni Λ variable están confirmadas; DESI final y Euclid (junio de 2027) decidirán. Coherente con L1, que perdió su señal al añadir el CMB",
+     "arXiv 2612.27368 (preprint); cifra de 3,2σ de un blog, no verificada. N2 los datos, N4 la lectura")
+dato("El ejemplo del ajuste fino de la constante cosmológica (X3, ajuste fino de Λ) queda etiquetado N2 PROVISIONAL hasta los análisis cosmológicos de Euclid (junio de 2027): si la energía oscura varía, el ejemplo se reformula",
+     "Euclid Collaboration, A&A 715, A258 (2026); arXiv 2611.16510. N2 provisional")
+dato("Gravedad cuántica: ningún experimento ha medido todavía entrelazamiento producido por la gravedad; la propuesta de Tobar, Aspelmeyer y Zych (relojes cuánticos y partícula levitada, v2 del 20-12-2026) es teórica. Por eso L3 sigue siendo N4 con prueba decisiva pendiente, y el estudio no afirma que la gravedad sea cuántica",
+     "arXiv 2611.08313 v2 (preprint). N4")
+dato("Salud: lo que respaldan los datos es una dieta vegetal DE CALIDAD (tres cohortes de Harvard, European Heart Journal, 13-12-2026, doi:10.1093/eurheartj/ehag957): la dieta vegetal poco saludable se asocia con MÁS riesgo. Y Buettner reconoce que Loma Linda y otras zonas azules originales cambiaron (National Geographic, 15-12-2026). AHS-2 sigue siendo una cohorte medida (N2), no prueba causal",
+     "N2 asociación observacional; el reportaje de Buettner, N3 (revista, con interés comercial)")
+dato("Pike con mundos posibles (lean/Pike.lean, compilado): con creencia infalible y FIJA no hay libertad, y la prueba no usa el tiempo, así que la atemporalidad sola no responde a Pike. Responde la tesis de Boecio: el saber eterno DEPENDE de lo que ocurre («lo ve, no lo prevé») y entonces no es fijo; hay modelo con saber infalible y libertad. T0 incorpora ese compromiso de forma explícita",
+     "N1 la deducción (Lean); N4 que el saber eterno dependa del acto (Boecio, Consolación V; Zagzebski 1991 en contra)")
 
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
