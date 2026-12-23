@@ -1729,12 +1729,15 @@ dato("Lectura de «energía inagotable que existió desde el inicio»: en físic
      "N4: interpretación; la física no decide entre teísmo clásico y naturalismo")
 
 print("\n=== AQ. L2 SIN LAS GALAXIAS ENANAS (soporte por presión) ===")
-_se = json.load(open(os.path.join(_T, "resultados_galaxias_sin_enanas.json")))
-prueba("Al excluir las 33 galaxias enanas más lentas (V_max < 60 km/s, donde la presión del gas también sostiene la galaxia), a₀ vuelve a salir igual en galaxias grandes y medianas (diferencia 0,9σ). La falta de universalidad venía de las enanas",
-       _se["tension_sigma"] < 2, f"grandes {_se['grandes']['a0']:.2e} · medianas {_se['medianas']['a0']:.2e} · {_se['tension_sigma']:.1f}σ")
-prueba("Pero entonces el valor común es a₀ ≈ 1,5 × 10⁻¹⁰ m/s², unas 1,4 veces cH₀/2π: fijarlo por la cosmología castiga el ajuste (Δχ² ≈ 124 con H₀ = 67,4 y ≈ 66 con H₀ = 73). Resultado: una aceleración universal sobrevive; el vínculo cósmico concreto de L2 no",
-       _se["todas_sin_enanas"]["a0"] > 1.3e-10 and _se["L2_chi2_extra_H0_67.4"] > 25,
-       f"a₀ = {_se['todas_sin_enanas']['a0']:.2e} · Δχ²(L2): {_se['L2_chi2_extra_H0_67.4']:.0f} y {_se['L2_chi2_extra_H0_73.0']:.0f}")
+_se = json.load(open(os.path.join(_T, "resultados_galaxias_sin_enanas.json"), encoding="utf-8"))   # generado por teoria/galaxias_sin_enanas.py
+_t = {c: v["tension_sigma"] for c, v in _se.items()}
+prueba("Error propio corregido (ronda 7, Codex y Gemini): con el programa reproducible y 300 remuestreos, el corte de 60 km/s da 2,5σ entre grandes y medianas, no 0,9σ (el 0,9σ salía de solo 10 remuestreos y de un guion no guardado). La universalidad NO se recupera con ese corte",
+       _t["60"] > 2, " · ".join(f"{c} km/s: {v:.1f}σ" for c, v in _t.items()))
+prueba("La tensión solo baja de 2σ al cortar en 70-80 km/s, dejando fuera un tercio de las galaxias: elegir el corte después de ver el resultado sería exclusión a posteriori. Veredicto N2: la universalidad de a₀ queda NO DEMOSTRADA",
+       _t["70"] < 2 and _t["80"] < 2 and all(_t[c] > 2 for c in ("0", "30", "40", "50", "60")))
+_l2 = {c: (v["L2_H0_67.4"]["sigmas_bootstrap"], v["L2_H0_73.0"]["sigmas_bootstrap"]) for c, v in _se.items()}
+prueba("El vínculo cósmico de L2 (a₀ = cH₀/2π) tampoco queda refutado: con todas las galaxias está a 0,7σ (H₀ = 67,4) y 0,1σ (H₀ = 73) del valor ajustado según el error bootstrap; el Δχ² formal es mayor porque pocas galaxias masivas con barras de error pequeñas dominan el ajuste (señalado por Gemini). Veredicto: L2 NO CONCLUYENTE, no «refutada»",
+       _l2["0"][0] < 1 and _l2["0"][1] < 1, " · ".join(f"{c}: {a:.1f}σ/{b:.1f}σ" for c, (a, b) in _l2.items()))
 
 print("\n=== AR. T0 REFORZADA: ETERNIDAD, PRESCIENCIA Y PRESENCIA EN TODO TIEMPO ===")
 from z3 import DeclareSort as _DS3, Function as _F3, Const as _C3, Consts as _Cs3, BoolSort as _B3, IntSort as _I3, ForAll as _FA3, Exists as _EX3
@@ -1770,7 +1773,7 @@ prueba("Si Dios envejeciera, la teoría se contradice (unsat): no envejecer es l
 Fis3 = _F3("Fisico_AR", Ser, _B3())
 envejece = _FA3([s_], Implies(Fis3(s_), Edad(s_, manana) > Edad(s_, hoy)))
 sE5 = Solver(); sE5.add(*ETERNO, envejece, _EX3([s_], And(D(s_), Fis3(s_))))
-prueba("Con la premisa física «todo lo material envejece» (segunda ley), ningún ser físico puede ser Dios (unsat). Refuerza la separación de T0 respecto de la física", sE5.check() == unsat)
+prueba("Lógica condicional: SI todo lo material envejeciera, ningún ser físico podría ser Dios (unsat). La premisa es FALSA en física y se retira en la sección AT (error propio señalado por Gemini y Codex)", sE5.check() == unsat)
 # Objeción clásica: presciencia contra libertad (Pike 1965). Premisa: «saber ANTES fija el hecho».
 Libre = _F3("Libre_AR", Hecho, _B3()); SabeAntes = _F3("SabeAntes_AR", Ser, Hecho, _B3()); Fijo = _F3("Fijo_AR", Hecho, _B3())
 pike = [_FA3([s_, h_], Implies(SabeAntes(s_, h_), Fijo(h_))), _FA3([h_], Implies(Fijo(h_), Not(Libre(h_)))), Libre(futuro)]
@@ -1787,12 +1790,63 @@ prueba("Respuesta a Kretzmann: si «son las t» se entiende como un hecho fechad
 # Física: el «ahora» no es universal (relatividad especial). Dos sucesos simultáneos para un observador no lo son para otro.
 _v = 0.5; _g = 1 / math.sqrt(1 - _v**2)
 _tB = _g * (0.0 - _v * 1.0)                       # suceso B: t = 0, x = 1 año-luz; observador a 0,5 c (unidades c = 1)
-prueba("Relatividad: dos sucesos simultáneos a 1 año-luz de distancia dejan de serlo para quien viaja a 0,5 c (diferencia −0,577 años). No hay un «presente» único del universo: un conocedor fuera del tiempo, que ve todos los sucesos a la vez, encaja mejor con la física que uno que vive en un «ahora»",
+prueba("Relatividad: dos sucesos simultáneos a 1 año-luz de distancia dejan de serlo para quien viaja a 0,5 c (diferencia −0,577 años). No hay un «presente» único en relatividad especial. Corrección (ronda 7): esto es COMPATIBLE con un conocedor fuera del tiempo, pero también con el naturalismo, y la cosmología sí define un tiempo cósmico; no prueba que T0 encaje mejor",
        abs(_tB + 0.57735) < 1e-4, f"t'_B = {_tB:.4f} años")
 dato("Textos de la eternidad: Sal 90:2 (desde el siglo y hasta el siglo); Sal 102:27 (tú eres el mismo, tus años no se acabarán); Mal 3:6 (yo no cambio); Heb 13:8; Is 46:10 (anuncio lo por venir desde el principio); Ap 1:8 (el que es, y que era, y que ha de venir); Éx 3:14 (Yo soy); Jn 8:58 (antes que Abraham fuese, yo soy); 2 Pe 3:8; Rom 11:33 (profundidad de la sabiduría)",
      "N5 la tesis; N1 su consistencia (arriba)")
 dato("Autores: Boecio, Consolación V, pr. 6 (eternidad = posesión total, simultánea y perfecta de una vida sin término); Agustín, Confesiones XI; Stump y Kretzmann, «Eternity», J. Philosophy 78(8), 1981, 429-458 (a favor). En contra: Pike, «Divine omniscience and voluntary action», Philosophical Review 74(1), 1965, 27-46; Wolterstorff, «God everlasting», 1975 (Dios en el tiempo, sin principio ni fin)",
      "N4")
+
+print("\n=== AS. REVISIÓN CRÍTICA DE PREMISAS (N1) ===")
+_sin_edad_fisica = Solver(); _sin_edad_fisica.add(*ETERNO, _EX3([s_], And(D(s_), Fis3(s_))))
+prueba("Sin el puente físico-edad, AR admite un Dios físico en su vocabulario local",
+       _sin_edad_fisica.check() == sat)
+_sin_libertad = Solver(); _sin_libertad.add(*ETERNO, *hechos, *pike[:2], temporal, Not(Libre(futuro)))
+prueba("Sin exigir libertad, la presciencia temporal y los puentes admiten un modelo",
+       _sin_libertad.check() == sat)
+_sin_antes = Solver(); _sin_antes.add(*ETERNO, *hechos, *pike, _FA3([s_, h_], Not(SabeAntes(s_, h_))))
+prueba("Sin el puente temporal, conocer y libertad son compatibles en el modelo estipulado",
+       _sin_antes.check() == sat)
+_sin_fuera = [v for k, v in T0.items() if not k.startswith("fuera del tiempo")]
+_temporal = Solver(); _temporal.add(*_sin_fuera, *mundo, _EX([g2], And(Dios_(g2), Tiempo(g2))))
+prueba("Al retirar el axioma de atemporalidad, un Dios temporal no contradice AP",
+       _temporal.check() == sat)
+_plural = Solver(); _plural.add(*(v for k, v in T0.items() if k != "unicidad"), *mundo,
+                                 _EX([x2, y2], And(Dios_(x2), Dios_(y2), x2 != y2)))
+prueba("Al retirar unicidad, dos dioses son compatibles con las otras premisas de AP",
+       _plural.check() == sat)
+_fisico_divino = Solver(); _fisico_divino.add(
+    *(v for k, v in T0.items() if not k.startswith(("fuera del tiempo", "no sujeto a las leyes"))),
+    *mundo, _FA([x2], Dios_(x2) == Fis(x2)))
+prueba("Al retirar los dos axiomas de separación, AP admite identificar lo físico con lo divino",
+       _fisico_divino.check() == sat)
+_cortes = json.load(open(os.path.join(_T, "resultados_cortes_codex.json"), encoding="utf-8"))
+prueba("AQ: cada corte conserva el número de galaxias de sus dos grupos",
+       all(sum(v["n_grupos"]) == v["n"] for v in _cortes.values()))
+prueba("AQ: las diferencias normalizadas coinciden con los ajustes y errores publicados",
+       all(math.isclose(v["sigma"], abs(v["a0"][0]-v["a0"][1]) / math.hypot(*v["error_bootstrap"]))
+           for v in _cortes.values()))
+
+print("\n=== AT. RONDA 7: CORRECCIONES Y PRUEBAS NO CIRCULARES (Gemini y Codex) ===")
+# Contraejemplo físico a «todo lo material envejece»: el fotón no acumula tiempo propio (dτ = dt·√(1 − v²/c²) = 0 si v = c).
+_tau_foton = 1.0 * math.sqrt(max(0.0, 1 - 1.0**2))
+prueba("Error propio corregido: la premisa «todo lo material envejece» es falsa. Un fotón recorre su camino con tiempo propio cero, y un electrón o un átomo en su estado fundamental no cambian; la segunda ley (ΔS ≥ 0) solo vale para sistemas aislados macroscópicos y admite ΔS = 0. Por eso la separación entre Dios y lo físico en T0 descansa en los AXIOMAS «fuera del tiempo» y «no sujeto a leyes», no en la física",
+       _tau_foton == 0.0, f"tiempo propio del fotón = {_tau_foton}")
+# Prueba no circular (propuesta de Gemini): saber factivo e inmutable frente a una verdad que cambia con el tiempo.
+_P7, _T7 = DeclareSort("Prop_AT"), DeclareSort("T_AT")
+_ver = Function("VerEn_AT", _P7, _T7, BoolSort()); _sabe = Function("SabeEn_AT", _P7, _T7, BoolSort())
+_p7 = Const("p_AT", _P7); _ta, _tb, _tc = Consts("ta_AT tb_AT tc_AT", _T7)
+_ahora, _fechada = Consts("es_ahora_t1 llueve_en_t1", _P7)
+_base7 = [ForAll([_p7, _ta], _sabe(_p7, _ta) == _ver(_p7, _ta)),                       # sabe exactamente lo verdadero
+          ForAll([_p7, _ta, _tb], _sabe(_p7, _ta) == _sabe(_p7, _tb))]                   # su saber no cambia
+_sA = Solver(); _sA.add(*_base7, _ta != _tb, _ver(_ahora, _ta), Not(_ver(_ahora, _tb)))
+_sB = Solver(); _sB.add(*_base7, _ta != _tb, ForAll([_tc], _ver(_fechada, _tc)))
+prueba("Kretzmann sin circularidad: ningún axioma habla del tiempo de Dios. Un saber exacto e inmutable choca con verdades que cambian («ahora es t₁»: unsat) y convive con verdades fechadas («llueve en t₁»: sat). Así T0 queda comprometida con la teoría B del tiempo (eternalismo), y eso se declara N4",
+       _sA.check() == unsat and _sB.check() == sat)
+dato("Ronda 7, lo que queda por pruebas circulares: en AP y AR, s1, s2, s3/s4, s5/s6, sE2, sE3, sE4 y sE8 salen de 2-4 pasos de las propias definiciones. Muestran CONSECUENCIAS de T0, no descubrimientos. Pike (sE6/sE7) está simplificado: el argumento real usa la fijeza del pasado y la necesidad accidental (Pike 1965; Zagzebski 1991), que la lógica sin modalidades no captura",
+     "N1 la deducción; N4 su alcance. Revisión de Gemini y Codex, docs/rondas/ronda-7-codex.md")
+dato("Demostraciones Lean (núcleo de Lean 4.19, sin Mathlib, compiladas en CI): lean/T0.lean (modelo explícito y consecuencias, Codex); lean/Daniel9.lean (457 a. C. + 27 d. C. = 483 años sin año cero); lean/Fuente.lean: fuente_niveles_finitos (algún ente no depende de nada si hay finitos niveles, para TODO tamaño, no solo 1-6), regreso_infinito_posible (límite), kretzmann_tipo_A/B, piedra_esencial y piedra_autolimitacion (Mackie)",
+     "N1 la deducción; Lean no verifica las premisas ni la existencia de Dios (N5)")
 
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
