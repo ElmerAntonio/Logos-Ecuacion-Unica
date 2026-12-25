@@ -2001,6 +2001,84 @@ prueba("Ecuación de Drake (civilizaciones con las que podríamos comunicarnos e
 dato("Lectura de fe (aparte, N5): «Los cielos cuentan la gloria de Dios» (Sal 19:1); «Él cuenta el número de las estrellas; a todas ellas llama por sus nombres» (Sal 147:4). La física calcula cómo funcionan; T0 dice de dónde vienen. La Biblia no afirma ni niega que haya vida en otros mundos",
      "N5; no cambia ningún cálculo (Λ_física = 1)")
 
+print("\n=== AX. EL MAPA COMPLETO: CADA ÁMBITO DE LA NATURALEZA CON SU LEY MATEMÁTICA DENTRO DE Ĥ ===")
+_me_eV, _alfa = 510998.95, 1 / 137.035999177
+_kB, _hP, _eC, _eps0, _mp = 1.380649e-23, 6.62607015e-34, 1.602176634e-19, 8.8541878128e-12, 1.67262192e-27
+# QUÍMICA — fuerza electromagnética + mecánica cuántica
+_E_H = _me_eV * _alfa**2 / 2
+prueba("Química 1 · El átomo: la energía para arrancar el electrón del hidrógeno sale solo de la masa del electrón y de α: 13,6 eV, igual a lo medido (13,598 eV)",
+       abs(_E_H - 13.598) < 0.01, f"{_E_H:.3f} eV")
+_orden = sorted(((n + l, n, l) for n in range(1, 9) for l in range(n)), key=lambda t: (t[0], t[1]))
+_periodos, _cuenta = [], 0
+for nl, n, l in _orden:
+    if l == 0 and _cuenta:                      # cada orbital s abre una fila nueva
+        _periodos.append(_cuenta); _cuenta = 0
+    _cuenta += 2 * (2 * l + 1)
+    if len(_periodos) == 7: break
+prueba("Química 2 · La tabla periódica: llenar los orbitales en el orden n + l (regla de Madelung), con 2(2l+1) electrones cada uno por el principio de Pauli, da las filas de la tabla: 2, 8, 8, 18, 18, 32, 32 elementos",
+       _periodos == [2, 8, 8, 18, 18, 32, 32], f"{_periodos}")
+# NÚCLEO — fuerza fuerte y débil
+def _BA(A, Z):
+    N = A - Z; d = (11.18 / math.sqrt(A)) * (1 if Z % 2 == 0 and N % 2 == 0 else -1 if Z % 2 and N % 2 else 0)
+    return (15.75*A - 17.8*A**(2/3) - 0.711*Z*(Z-1)/A**(1/3) - 23.7*(A-2*Z)**2/A + d) / A
+_mejor = {A: max(_BA(A, Z) for Z in range(1, A)) for A in range(10, 240)}
+_Amax = max(_mejor, key=_mejor.get)
+prueba("Núcleos · Por qué las estrellas fabrican hasta el hierro: la fórmula de la gota líquida (Weizsäcker) da la energía de unión por nucleón; su máximo cae cerca del hierro y el níquel (A ≈ 56-62). Más allá, fundir ya no da energía: por eso las estrellas mueren al llegar al hierro",
+       50 <= _Amax <= 66 and abs(_BA(56, 26) - 8.79) < 0.15, f"máximo en A = {_Amax}; hierro-56: {_BA(56, 26):.2f} MeV (medido 8,79)")
+_ratio_cg = _eC**2 / (4 * math.pi * _eps0 * _G * _mp**2)
+prueba("Las fuerzas comparadas: entre dos protones, la fuerza eléctrica es 1,2 × 10³⁶ veces la gravedad. Por eso la química la manda el electromagnetismo y los planetas los manda la gravedad",
+       1.1e36 < _ratio_cg < 1.3e36, f"{_ratio_cg:.2e}")
+# LUZ Y SONIDO
+_n = 1.333
+def _desv(i): r = math.asin(math.sin(i) / _n); return math.pi + 2*i - 4*r
+_Dmin = min(_desv(k * 1e-4) for k in range(1, 15700))
+prueba("La luz · El arcoíris: con el índice del agua (1,333) y la ley de Snell, la luz que se refleja una vez dentro de la gota sale concentrada a 42° de la sombra de tu cabeza. Por eso el arcoíris siempre tiene ese tamaño",
+       abs(180 - math.degrees(_Dmin) - 42.0) < 0.3, f"{180 - math.degrees(_Dmin):.1f}°")
+_v_son = math.sqrt(1.4 * 8.314462618 * 293.15 / 0.0289647)
+prueba("El sonido: en el aire a 20 °C viaja a 343 m/s (√(γRT/M)), solo con la temperatura y la masa del aire",
+       abs(_v_son - 343.2) < 0.5, f"{_v_son:.1f} m/s")
+# ENERGÍA E INFORMACIÓN
+prueba("Máquinas · Ningún motor puede superar el límite de Carnot: entre 800 K y 300 K, como mucho el 62,5 % del calor se vuelve trabajo; el resto se pierde siempre (segunda ley)",
+       abs(1 - 300/800 - 0.625) < 1e-12)
+_landauer = _kB * 300 * math.log(2)
+prueba("Información · Borrar un solo bit cuesta como mínimo kT·ln 2 = 2,9 × 10⁻²¹ J a temperatura ambiente (principio de Landauer, medido en 2012): la información también es física",
+       abs(_landauer - 2.87e-21) < 0.01e-21, f"{_landauer:.3e} J")
+# LA TIERRA Y EL CLIMA
+_frac_C14 = 0.5 ** (2000 / 5730)
+prueba("Fechar el pasado · Carbono 14: un objeto de 2000 años conserva el 78,5 % de su carbono 14 (vida media 5730 años). Así se fechan la represa de Siloé y los rollos del mar Muerto",
+       abs(_frac_C14 - 0.785) < 0.002, f"{_frac_C14:.3f}")
+_F2x = 5.35 * math.log(2)
+prueba("Clima · Duplicar el CO₂ atrapa 3,7 W/m² más (forzamiento radiativo); con una sensibilidad de 0,8 K por W/m², la Tierra se calentaría ≈ 3 °C, el valor central del IPCC (intervalo probable 2,5-4 °C)",
+       abs(_F2x - 3.71) < 0.01 and 2.5 <= _F2x * 0.8 <= 4, f"{_F2x:.2f} W/m² → {_F2x*0.8:.1f} K")
+# LA VIDA
+_kleiber = {m: 70 * m**0.75 for m in (0.02, 70, 4000)}
+prueba("Vida 1 · Ley de Kleiber: el gasto de energía de un animal crece como su masa elevada a 3/4. Un ratón (20 g) gasta ≈ 3,7 kcal/día, una persona (70 kg) ≈ 1700 y un elefante (4 t) ≈ 35 000. Es una ley medida (N2); por qué es 3/4 se discute",
+       1500 < _kleiber[70] < 1900 and _kleiber[0.02] < 5, " · ".join(f"{m} kg: {v:.0f} kcal/día" for m, v in _kleiber.items()))
+_bits_adn = 3.1e9 * 2 * 2
+prueba("Vida 2 · El ADN es información: cada letra (A, C, G, T) vale 2 bits; el genoma humano (dos copias de 3100 millones de letras) guarda ≈ 1,2 × 10¹⁰ bits, unos 1,5 gigabytes",
+       abs(_bits_adn / 8 / 1e9 - 1.55) < 0.05, f"{_bits_adn:.2e} bits = {_bits_adn/8/1e9:.2f} GB")
+_x, _ciclos = 0.5, {}
+for _r in (2.8, 3.2, 3.5, 3.9):
+    _x = 0.5
+    for _ in range(2000): _x = _r * _x * (1 - _x)
+    _vals = set()
+    for _ in range(64): _x = _r * _x * (1 - _x); _vals.add(round(_x, 6))
+    _ciclos[_r] = len(_vals)
+prueba("Vida 3 · Poblaciones (mapa logístico x → r·x(1−x)): con poco crecimiento se estabilizan (1 valor), luego oscilan cada 2 años, luego cada 4, y con r = 3,9 se vuelven caóticas. Una sola ecuación explica plagas, peces y epidemias",
+       _ciclos[2.8] == 1 and _ciclos[3.2] == 2 and _ciclos[3.5] == 4 and _ciclos[3.9] > 30, f"{_ciclos}")
+# EL UNIVERSO ENTERO
+_H0s = 67.4e3 / 3.0857e22; _Om, _OL = 0.315, 0.685
+_edad = 2 / (3 * _H0s * math.sqrt(_OL)) * math.asinh(math.sqrt(_OL / _Om)) / _anio
+prueba("El universo · Su edad: con la expansión medida (H₀ = 67,4) y su contenido (31,5 % materia, 68,5 % energía oscura), las ecuaciones de Friedmann dan 13 800 millones de años",
+       13.7e9 < _edad < 13.9e9, f"{_edad:.3e} años")
+_lam_cmb = 2.897771955e-3 / 2.7255
+prueba("La luz del principio: el fondo de microondas está a 2,7255 K y brilla más a 1,06 mm (ley de Wien), la luz que quedó 380 000 años después del inicio",
+       abs(_lam_cmb * 1e3 - 1.063) < 0.005, f"{_lam_cmb*1e3:.3f} mm")
+dato("Mapa de lo que la ecuación explica con matemática (ver docs/tesis/MAPA.md): física de partículas, átomos, química, núcleos, luz, sonido, calor, información, Tierra, clima, vida (energía, información genética, poblaciones), planetas, estrellas, galaxias y el universo. Todo sale de Ĥ con 4 fuerzas y unas 26 constantes medidas",
+     "N1 los cálculos; N2 los datos")
+dato("Lo que la matemática todavía NO explica, dicho sin rodeos: (1) el origen de la vida desde la química; (2) la conciencia (por qué sentimos); (3) qué son la materia oscura y la energía oscura; (4) la gravedad cuántica; (5) por qué las constantes tienen sus valores; (6) por qué existe algo en lugar de nada. La (6) la responde T0 desde la fe (N5); las demás siguen abiertas (N4)",
+     "límite honesto; cada una está en docs/tesis/FRONTERA.md o MAPA.md")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

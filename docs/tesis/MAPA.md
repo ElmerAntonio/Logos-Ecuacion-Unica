@@ -1,0 +1,41 @@
+# Mapa: qué explica la ecuación con matemática
+
+La parte física de la ecuación es **Ĥ**: cuatro fuerzas (gravedad, electromagnetismo, fuerte y débil), la mecánica cuántica y
+unas 26 constantes medidas. Este mapa dice, para cada ámbito de la naturaleza, qué ley sale de Ĥ, qué cálculo la comprueba en
+el verificador y cuánto se explica. N1 el cálculo, N2 los datos.
+
+| Ámbito | Ley matemática (dentro de Ĥ) | Cálculo comprobado | Explicado |
+|---|---|---|---|
+| Partículas | Modelo Estándar, QED | g − 2 del electrón; Bell (2,83) | Sí |
+| Átomos | Schrödinger + electromagnetismo | hidrógeno: 13,6 eV desde mₑ y α | Sí |
+| Química | Pauli + regla de Madelung | filas de la tabla periódica: 2, 8, 8, 18, 18, 32, 32 | Sí (moléculas grandes: con computadora) |
+| Núcleos | fuerza fuerte (gota líquida) | máximo de unión en el hierro (A ≈ 58) | Sí, de forma aproximada |
+| Fuerzas comparadas | Coulomb frente a Newton | eléctrica / gravedad = 1,2 × 10³⁶ | Sí |
+| Luz | Snell, Wien, espectros | arcoíris a 42°; H-alfa 656 nm | Sí |
+| Sonido | ondas en gases | 343 m/s a 20 °C | Sí |
+| Calor y máquinas | termodinámica | límite de Carnot | Sí |
+| Información | Landauer | borrar un bit: 2,9 × 10⁻²¹ J | Sí |
+| Tiempo pasado | desintegración radiactiva | carbono 14 | Sí |
+| Clima | forzamiento radiativo | duplicar CO₂: +3,7 W/m², ≈ 3 °C | Sí, con incertidumbre en la sensibilidad |
+| Planetas | Newton y Kepler | años de los 8 planetas; mareas; invernadero | Sí |
+| Cometas y meteoros | órbitas (vis-viva) | Halley 75 años; meteoros 11-73 km/s | Sí |
+| Estrellas | fusión, Stefan-Boltzmann, Chandrasekhar | Sol 3,83 × 10²⁶ W; límite de 1,43 soles | Sí |
+| Agujeros negros y cuásares | relatividad general | sombras de M87* y Sagitario A* | Sí |
+| Galaxias | gravedad + materia oscura | masa de la Vía Láctea | En parte (no se sabe qué es la materia oscura) |
+| Universo | Friedmann | edad: 13 800 millones de años; fondo a 1,06 mm | En parte (energía oscura abierta) |
+| Vida: energía | ley de Kleiber (medida) | ratón, persona, elefante | La ley sí; su porqué se discute |
+| Vida: información | ADN como código | genoma humano ≈ 1,5 GB | Sí |
+| Vida: poblaciones | mapa logístico | estable → ciclos → caos | Sí |
+| Orden desde el caos | Kuramoto | sincronización (teoría L4) | Sí |
+
+## Lo que la matemática todavía no explica
+
+1. **El origen de la vida** a partir de la química.
+2. **La conciencia**: por qué sentimos, y no solo procesamos.
+3. **Qué son** la materia oscura y la energía oscura.
+4. **La gravedad cuántica.**
+5. **Por qué las constantes** tienen exactamente sus valores.
+6. **Por qué existe algo** en lugar de nada.
+
+La pregunta 6 la responde T0 desde la fe (N5): Dios es la fuente de todo. Las otras cinco siguen abiertas (N4) y no se esconden.
+Cuando la ciencia las resuelva, entran en Ĥ sin cambiar la forma de la ecuación.
