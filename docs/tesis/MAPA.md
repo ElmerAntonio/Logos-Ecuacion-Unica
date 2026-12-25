@@ -23,7 +23,7 @@ el verificador y cuánto se explica. N1 el cálculo, N2 los datos.
 | Agujeros negros y cuásares | relatividad general | sombras de M87* y Sagitario A* | Sí |
 | Galaxias | gravedad + materia oscura | masa de la Vía Láctea | En parte (no se sabe qué es la materia oscura) |
 | Universo | Friedmann | edad: 13 800 millones de años; fondo a 1,06 mm | En parte (energía oscura abierta) |
-| El Niño | oscilador de recarga + ondas de Kelvin | periodo de 3,5 años; barrera de primavera; La Niña después (PR10) | Sí el mecanismo; la fecha exacta, solo con modelos de la NOAA |
+| El Niño | oscilador de recarga ajustado a datos reales (1982-2026) | fuera de muestra: r = 0,70 a 6 meses; 1998 y 2016 con 2 meses de error; P(La Niña, PR10) ≈ 54 % | Sí el mecanismo y un pronóstico probado; los modelos 3D de la NOAA siguen siendo mejores a corto plazo |
 | Vida: energía | ley de Kleiber (medida) | ratón, persona, elefante | La ley sí; su porqué se discute |
 | Vida: información | ADN como código | genoma humano ≈ 1,5 GB | Sí |
 | Vida: poblaciones | mapa logístico | estable → ciclos → caos | Sí |

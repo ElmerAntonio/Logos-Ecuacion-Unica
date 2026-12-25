@@ -2109,6 +2109,38 @@ dato("Efectos en Panamá: el IMHPA prevé de diciembre de 2026 a marzo de 2027 u
 dato("Lo que la ecuación NO puede: superar a los modelos de la NOAA para predecir la fecha exacta, ni decir cuánto influye el calentamiento global en este evento (debate abierto, N4). Sí explica por qué ocurre, por qué vuelve cada 2 a 7 años, por qué se forma hacia Navidad, por qué la primavera confunde los pronósticos y por qué tras un Niño fuerte suele venir La Niña (en 3 de 3 casos fuertes entre 1950 y 2015)",
      "Climate.gov, «Will La Niña follow El Niño?» (2016); Jin, J. Atmos. Sci. 54, 811-829 (1997); Burgers, Jin y van Oldenborgh, GRL 32, L13706 (2005). N4 la lectura del modelo")
 
+print("\n=== AZ. EL NIÑO CON DATOS REALES: OSCILADOR DE RECARGA AJUSTADO Y PROBADO FUERA DE MUESTRA ===")
+_ed = json.load(open(os.path.join(_T, "resultados_el_nino_datos.json"), encoding="utf-8"))   # teoria/el_nino_datos.py
+_cw = _ed["correlacion_WWV_adelanta_a_T"]
+prueba("Datos reales (1982-2026, 539 meses: Niño 3.4 de la NOAA y volumen de agua cálida de PMEL): el calor guardado bajo el Pacífico ADELANTA a El Niño. La correlación es máxima cuando el calor va 5 meses antes (r = 0,54) y casi nula al mismo tiempo (0,23). Es la recarga que el modelo supone, ahora medida",
+       3 <= _cw["desfase_max_meses"] <= 9 and _cw["r_max"] > 0.45 and _cw["r_simultanea"] < 0.35,
+       f"desfase {_cw['desfase_max_meses']} meses, r = {_cw['r_max']:.2f}; simultánea {_cw['r_simultanea']:.2f}")
+_nl, _li = _ed["no_lineal"], _ed["lineal"]
+_hn = {int(k): v for k, v in _nl["habilidad_fuera_de_muestra"].items()}
+_pe = {int(k): v for k, v in _nl["persistencia"].items()}
+prueba("Pronóstico honesto (fuera de muestra: cada año 1995-2025 se pronostica con un modelo ajustado SOLO con los años anteriores): la ecuación acierta con r = 0,88 a 3 meses, 0,70 a 6, 0,50 a 9 y 0,41 a 12, y le gana con claridad a «seguirá igual» (persistencia: 0,72, 0,27, −0,03, −0,11)",
+       all(_hn[L] > _pe[L] for L in (3, 6, 9, 12)) and _hn[6] > 0.6,
+       " · ".join(f"{L} m: {_hn[L]:.2f} vs {_pe[L]:.2f}" for L in (3, 6, 9, 12)))
+prueba("Mejora medida: el término no lineal de la termoclina (T·h) sube la habilidad en los cuatro plazos y adelanta un mes el paso a La Niña frente al modelo lineal. Se eligió entre cuatro candidatos por su resultado fuera de muestra, no por ajuste",
+       all(_nl["habilidad_fuera_de_muestra"][k] > _li["habilidad_fuera_de_muestra"][k] for k in _li["habilidad_fuera_de_muestra"])
+       and _nl["decaimiento_1997_98"]["modelo"] < _li["decaimiento_1997_98"]["modelo"])
+_bm = {int(k): v for k, v in _nl["habilidad_6m_por_mes_de_inicio"].items()}
+prueba("Barrera de primavera, medida en los datos: un pronóstico a 6 meses iniciado entre noviembre y marzo acierta mucho menos (r ≈ 0,34-0,60) que uno iniciado entre julio y septiembre (≈ 0,82-0,85)",
+       max(_bm[m] for m in (11, 12, 1, 2, 3)) < min(_bm[m] for m in (7, 8, 9)),
+       " · ".join(f"{m}: {_bm[m]:.2f}" for m in range(1, 13)))
+_d97, _d15 = _nl["decaimiento_1997_98"], _nl["decaimiento_2015_16"]
+prueba("Prueba contra los dos Niños más fuertes, sin dejar que el modelo los vea: desde diciembre de 1997 y desde diciembre de 2015, la ecuación pone La Niña 8 meses después; en la realidad llegó a los 6. El error bajó de 7 meses (modelo calibrado de AY) a 2, y se declara",
+       _d97["modelo"] - _d97["observado"] <= 2 and _d15["modelo"] - _d15["observado"] <= 2,
+       f"1997-98: modelo {_d97['modelo']}, real {_d97['observado']} · 2015-16: modelo {_d15['modelo']}, real {_d15['observado']}")
+_pf = _ed["pronostico_desde_2026_11"]
+_pv = _pf["prob_alguna_nina_JJA2027_DJF2028"]
+prueba("Pronóstico del evento actual con 2000 futuros posibles: desde noviembre de 2026 (índice relativo +2,7 °C, calor guardado ya cayendo de +3,5 a +1,5 × 10¹⁴ m³ desde agosto), El Niño se apaga hacia mediados de 2027 y la probabilidad de La Niña sube hasta ≈ 47 % a fin de 2027. Probabilidad de que haya La Niña en alguna estación entre junio-agosto de 2027 y diciembre-febrero de 2028 (la ventana de PR10): ≈ 54 %; como el modelo llegó 2 meses tarde en 1998 y 2016, es probablemente un mínimo",
+       0.3 < _pv < 0.8 and _pf["media"]["2027-07"] < 0.5, f"P(PR10) = {_pv:.2f}")
+dato("Datos del ajuste (dominio público): Niño 3.4 semanal y ONI/RONI de NOAA CPC (copia github.com/datasets/el-nino-oni, 13-12-2026); volumen de agua cálida de NOAA PMEL (Meinen y McPhaden, J. Climate 13, 3551-3559, 2000), copia comprobada de github.com/Ferrddd/polina_aist hasta 10-2026 más 11-2026 leído en pmel.noaa.gov. Reconocimiento pedido por la fuente: GTMBA Project Office, NOAA/PMEL",
+     "teoria/datos/enso/. N2")
+dato("Lo que sigue sin poder hacer con estos datos: los modelos dinámicos de la NOAA (que resuelven el océano y la atmósfera en 3D, con vientos y ráfagas del oeste) siguen siendo mejores a 1-6 meses. Para mejorar más harían falta los vientos del Pacífico (ráfagas del oeste) y la temperatura bajo la superficie por regiones",
+     "N4; siguiente paso posible si se consiguen esos datos")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
