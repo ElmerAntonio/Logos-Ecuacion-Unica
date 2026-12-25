@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798223401.7521155,
-    "seen": 1798223437.2779777,
-    "ast_hash": "c8413539910b1354e8229c88f898ef08",
+    "mtime": 1798223607.6435857,
+    "seen": 1798223638.403228,
+    "ast_hash": "dcaa9aa1b3a40941ebf11ca4a5f5213f",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798223430.5958924,
-    "seen": 1798223437.2779825,
-    "ast_hash": "78ab8aa8b4593c5ba4bcc55464feae32",
+    "mtime": 1798223632.7560477,
+    "seen": 1798223638.403232,
+    "ast_hash": "57b59789753a4f2267c3098b7beec995",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798223430.5958924,
-    "seen": 1798223437.2779891,
-    "ast_hash": "d4c043e319422cd0623d1dc20e235fef",
+    "mtime": 1798223632.7539363,
+    "seen": 1798223638.4032393,
+    "ast_hash": "ee8b2761260da9b883ae4782b888ba78",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -426,9 +426,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/EVIDENCIA.md": {
-    "mtime": 1798223430.5922854,
-    "seen": 1798223437.278006,
-    "ast_hash": "a8ba44e93518119eab7bca64760d0d15",
+    "mtime": 1798223607.6441798,
+    "seen": 1798223638.4032557,
+    "ast_hash": "de62b1d9b24b9a0756d2c79147283b90",
     "semantic_hash": ""
   },
   "docs/tesis/TESIS.md": {
