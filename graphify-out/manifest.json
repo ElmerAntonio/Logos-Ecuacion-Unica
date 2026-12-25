@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798001248.6570406,
-    "seen": 1798001329.5044844,
-    "ast_hash": "7b2a6c7f4b73dd5537f2f69e5b5f7876",
+    "mtime": 1798223607.6435857,
+    "seen": 1798223638.403228,
+    "ast_hash": "dcaa9aa1b3a40941ebf11ca4a5f5213f",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798001321.8599803,
-    "seen": 1798001329.5044894,
-    "ast_hash": "a6405b85bfd784294c765c9806de1495",
+    "mtime": 1798223632.7560477,
+    "seen": 1798223638.403232,
+    "ast_hash": "57b59789753a4f2267c3098b7beec995",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798001321.8599803,
-    "seen": 1798001329.5044982,
-    "ast_hash": "c83b39311d86a2c9ea0c7fe4d3c1a160",
+    "mtime": 1798223632.7539363,
+    "seen": 1798223638.4032393,
+    "ast_hash": "ee8b2761260da9b883ae4782b888ba78",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -426,9 +426,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/EVIDENCIA.md": {
-    "mtime": 1798001194.617726,
-    "seen": 1798001329.50452,
-    "ast_hash": "3c0a5b7bfda9457d3772603b17c5bc4c",
+    "mtime": 1798223607.6441798,
+    "seen": 1798223638.4032557,
+    "ast_hash": "de62b1d9b24b9a0756d2c79147283b90",
     "semantic_hash": ""
   },
   "docs/tesis/TESIS.md": {
@@ -516,8 +516,8 @@
     "semantic_hash": ""
   },
   "docs/tesis/FRONTERA.md": {
-    "mtime": 1798001288.4107826,
-    "seen": 1798001329.504521,
+    "mtime": 1798001499.4293945,
+    "seen": 1798223437.278007,
     "ast_hash": "69056f9efd44b79dfc40186ff870e3df",
     "semantic_hash": ""
   },
@@ -648,8 +648,8 @@
     "semantic_hash": ""
   },
   "docs/tesis/T0_DIOS_FUENTE.md": {
-    "mtime": 1798001321.8558817,
-    "seen": 1798001329.5045223,
+    "mtime": 1798001499.4293945,
+    "seen": 1798223437.278008,
     "ast_hash": "85aece20850c311b955565dfcf00548a",
     "semantic_hash": ""
   },
