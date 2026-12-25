@@ -2207,6 +2207,44 @@ dato("Lo que el sonido NO hace, según la evidencia: no existe una «frecuencia 
 dato("Lectura de fe (aparte, N5): «Mas tú todo lo ordenaste con medida, número y peso» (Sabiduría 11:20, texto deuterocanónico); «Te alabaré, porque formidables, maravillosas son tus obras» (Sal 139:14). La matemática muestra que las mismas formas salen de resolver el mismo problema con eficiencia; T0 lee ese orden como obra de la fuente de todo. Las dos lecturas son compatibles (Λ_física = 1)",
      "N5")
 
+print("\n=== BB. LO QUE LAS MATEMÁTICAS DE Ĥ PERMITEN PERO NADIE HA PODIDO DEMOSTRAR O SIMULAR TODAVÍA ===")
+_hb, _cl, _Gn, _kb = 1.054571817e-34, 2.99792458e8, 6.67430e-11, 1.380649e-23
+_ms, _yr = 1.98847e30, 3.15576e7
+_t_evap = 5120 * math.pi * _Gn**2 * _ms**3 / (_hb * _cl**4) / _yr
+prueba("Agujeros negros que se evaporan (Hawking 1974): la relatividad y la cuántica juntas dicen que todo agujero negro brilla y se encoge. Uno de 1 masa solar tardaría ≈ 2 × 10⁶⁷ años (10⁵⁷ veces la edad del universo): por eso nadie lo ha visto",
+       1e67 < _t_evap < 3e67, f"{_t_evap:.1e} años")
+_M_hoy = (13.8e9 * _yr * _hb * _cl**4 / (5120 * math.pi * _Gn**2))**(1 / 3)
+prueba("Pero un agujero negro primordial de ≈ 2 × 10¹¹ kg (la masa de una montaña) nacido en el Big Bang terminaría de evaporarse HOY, con un destello de rayos gamma. Si existen, se podrían ver; hasta ahora no se ha visto ninguno",
+       1e11 < _M_hoy < 4e11, f"M = {_M_hoy:.1e} kg (fórmula solo con fotones; con todas las partículas sale ≈ 5 × 10¹¹)")
+_a_unruh = 2 * math.pi * _cl * _kb * 1.0 / _hb
+prueba("Efecto Unruh: quien acelera ve el vacío caliente. Para notar apenas 1 kelvin hay que acelerar a 2,5 × 10²⁰ m/s² (10¹⁹ veces la gravedad de la Tierra). Es matemática sólida y no se ha medido directamente",
+       2.4e20 < _a_unruh < 2.5e20, f"a = {_a_unruh:.2e} m/s²")
+_P_cas = math.pi**2 * _hb * _cl / (240 * (1e-6)**4)
+prueba("Energía negativa: dos placas a 1 micra se atraen por el vacío cuántico (efecto Casimir, medido desde 1997) con 1,3 milipascales. Es energía negativa real, pero diminuta: los agujeros de gusano atravesables (Morris y Thorne 1988) y el motor de curvatura (Alcubierre 1994) la necesitan en cantidades astronómicas",
+       abs(_P_cas - 1.3e-3) < 0.05e-3, f"P = {_P_cas:.2e} Pa")
+_gam = 1 / math.sqrt(1 - 0.99**2)
+prueba("Viajar al futuro SÍ es posible y está medido (muones, relojes en aviones, GPS): a 0,99 c un año de viaje equivale a 7,1 años en la Tierra. Viajar al pasado lo permiten algunas soluciones de Einstein (Gödel 1949, curvas temporales cerradas), pero exigen condiciones que nadie sabe producir y Hawking conjeturó que la física lo impide",
+       abs(_gam - 7.089) < 0.001, f"γ = {_gam:.3f}")
+_E_pl, _E_lhc, _R_lhc = 1.22e19, 6800.0, 4.3e3
+_R_pl = _R_lhc * _E_pl / _E_lhc / 9.4607e15
+prueba("Cuerdas y gravedad cuántica: con los imanes del LHC, un acelerador que llegara a la energía de Planck necesitaría un anillo de ≈ 800 años luz de radio. Por eso las teorías de cuerdas y de bucles son matemáticamente posibles pero no se pueden probar de forma directa",
+       500 < _R_pl < 1200, f"radio ≈ {_R_pl:.0f} años luz")
+_N_prot = 22.5e9 / 18.015 * 10 * 6.02214076e23
+_dec = _N_prot / 1e34
+prueba("Desintegración del protón: las teorías de gran unificación la predicen con vidas de 10³⁴-10³⁶ años. En el agua de Super-Kamiokande (22,5 kt, 7,5 × 10³³ protones) eso daría menos de un evento por año; no se ha visto ninguno, y el límite ya pasa de 2,4 × 10³⁴ años. Hyper-Kamiokande (≈ 8 veces más agua) podrá confirmar o descartar buena parte de esas teorías",
+       0.5 < _dec < 1.0, f"{_N_prot:.2e} protones → {_dec:.2f} desintegraciones/año si τ = 10³⁴ años")
+_bytes = 2**50 * 16
+prueba("Simular lo cuántico: 50 cúbits exigen 2⁵⁰ amplitudes complejas, 18 petabytes de memoria; cada cúbit más la duplica. Por eso hacen falta computadoras cuánticas, que existen pero aún pequeñas",
+       abs(_bytes / 1e15 - 18.0) < 0.1, f"{_bytes/1e15:.1f} PB")
+dato("Computadora cuántica que rompa RSA-2048: según Gidney (Google, 2025) bastaría con menos de un millón de cúbits ruidosos durante menos de una semana (en 2019 se estimaban 20 millones). Ninguna máquina actual se acerca a ese tamaño: es posible en teoría, no demostrado",
+     "GIDNEY, C. How to factor 2048 bit RSA integers with less than a million noisy qubits. arXiv:2505.15917, 2025. N2 la estimación, N4 la fecha")
+dato("Límite del protón: τ/B(p → e⁺π⁰) > 2,4 × 10³⁴ años (90 % de confianza)",
+     "TAKENAKA, A. y otros (Super-Kamiokande). Phys. Rev. D, 2020, 102, 112011. N2")
+dato("Otras posibilidades matemáticas sin demostrar: el gravitón (detectar uno solo exigiría un detector del tamaño de Júpiter junto a una estrella de neutrones; Rothman y Boughn, Found. Phys. 36, 2006); los monopolos magnéticos; las cuerdas cósmicas; los axiones como materia oscura; que el vacío del Higgs sea metaestable (con las masas medidas del Higgs y del quark top lo es, pero duraría muchísimo más que la edad del universo); y el multiverso, que hoy no tiene prueba posible (entre N4 y N5)",
+     "N4: compatibles con Ĥ, pendientes de experimento")
+dato("Cómo entran en la ecuación: Ĥ admite todo lo que su matemática permite, pero el estudio solo da por cierto (N2) lo medido. Lo posible y no medido queda en N4 con la prueba que lo decidiría, igual que L1-L4. T0 no depende de ninguno de estos resultados",
+     "regla del estudio (FRONTERA.md)")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

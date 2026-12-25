@@ -42,3 +42,19 @@ el verificador y cuánto se explica. N1 el cálculo, N2 los datos.
 
 La pregunta 6 la responde T0 desde la fe (N5): Dios es la fuente de todo. Las otras cinco siguen abiertas (N4) y no se esconden.
 Cuando la ciencia las resuelva, entran en Ĥ sin cambiar la forma de la ecuación.
+
+## Posible según la matemática, pero sin demostrar (sección BB)
+
+| Idea | Lo que dice el cálculo | Por qué no se ha comprobado |
+|---|---|---|
+| Agujeros negros que se evaporan | uno solar tarda 2 × 10⁶⁷ años; uno de 10¹¹-10¹² kg terminaría hoy | demasiado lento o demasiado raro |
+| Efecto Unruh | sentir 1 K exige 2,5 × 10²⁰ m/s² | aceleración imposible hoy |
+| Agujeros de gusano y motor de curvatura | necesitan energía negativa; el efecto Casimir la da, pero diminuta (1,3 mPa a 1 micra) | haría falta en cantidades astronómicas |
+| Viaje al futuro | a 0,99 c, 1 año = 7,1 años en la Tierra | **sí está medido** (muones, GPS) |
+| Viaje al pasado | permitido por algunas soluciones de Einstein (Gödel) | condiciones imposibles; quizá prohibido |
+| Cuerdas y gravedad cuántica | acelerador de ≈ 800 años luz de radio | energía fuera de alcance |
+| Desintegración del protón | < 1 evento por año en Super-Kamiokande | Hyper-Kamiokande la pondrá a prueba |
+| Computadora cuántica grande | romper RSA-2048: < 1 millón de cúbits, < 1 semana (Gidney 2025) | aún no existe una máquina así |
+| Gravitón, monopolos, axiones, multiverso | compatibles con Ĥ | sin detección; el multiverso, sin prueba posible hoy |
+
+Regla: lo posible y no medido queda en N4 con la prueba que lo decidiría. T0 no depende de ninguno de estos resultados.

@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798228344.3090284,
-    "seen": 1798228383.1706088,
-    "ast_hash": "31bd970c22e5ccc4eb54efafa821dca4",
+    "mtime": 1798228759.3310022,
+    "seen": 1798228796.4392626,
+    "ast_hash": "b3c81e4bc46594f2d77c782c91375c74",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798228377.2235935,
-    "seen": 1798228383.1706119,
-    "ast_hash": "509575019ca0b760d221318ab47e1379",
+    "mtime": 1798228790.9016578,
+    "seen": 1798228796.4392672,
+    "ast_hash": "a314da176b43652412608b9b0020f4ab",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798228377.2235935,
-    "seen": 1798228383.1706183,
-    "ast_hash": "9ee8d5bf2a2cfa91e84a8e38d12923a2",
+    "mtime": 1798228790.9016578,
+    "seen": 1798228796.439274,
+    "ast_hash": "69b1265010373b9e5663e2984077e134",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -696,9 +696,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/MAPA.md": {
-    "mtime": 1798228362.5334125,
-    "seen": 1798228383.1706374,
-    "ast_hash": "c889d30e00074b0ee6ac7c962c232309",
+    "mtime": 1798228790.8950033,
+    "seen": 1798228796.4392936,
+    "ast_hash": "a902740f008000dd72d3b4fe4d130983",
     "semantic_hash": ""
   },
   "teoria/el_nino.py": {
@@ -726,8 +726,8 @@
     "semantic_hash": ""
   },
   "docs/figuras/geometria_vida_sonido.png": {
-    "mtime": 1798228345.7559388,
-    "seen": 1798228383.1706493,
+    "mtime": 1798228759.2830021,
+    "seen": 1798228796.4393067,
     "ast_hash": "623bfc963cfb64201559b24dfaf2f39e",
     "semantic_hash": ""
   }
