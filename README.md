@@ -5,7 +5,7 @@
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 292 de 292 pruebas calculadas correctas, 100 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 293 de 293 pruebas calculadas correctas, 103 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles

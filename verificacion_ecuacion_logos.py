@@ -1902,6 +1902,17 @@ dato("Advertencia registrada: un investigador sostiene que el texto neoasirio ha
 dato("Objeción seria al paso de N2 a N4 en el ajuste fino: los argumentos suelen suponer que la vida exige cierta complejidad estructural sin definir qué es la vida",
      "GOUGH, Noûs, 2026, doi:10.1111/nous.70052. N4")
 
+# Informe del 23-12-2026 (segundo informe de la semana).
+_w_lo, _w_hi = -1.12 - 0.20, -1.12 + 0.26          # DES, modelo wCDM (w constante)
+prueba("Prueba que no depende de que Λ sea constante: en el modelo de w constante, DES da w = −1,12 (+0,26/−0,20), es decir, entre −1,32 y −0,86 (el informe redondeó a −0,80), y ese intervalo contiene w = −1. Con w constante, el dato es «compatible con una constante cosmológica»; con w variable (w0-wa), 2,3σ. Ninguna de las dos lecturas decide",
+       _w_lo <= -1 <= _w_hi, f"[{_w_lo:.2f}, {_w_hi:.2f}]")
+dato("Reformulación del ajuste fino de la energía oscura: el estudio dice «la densidad de energía oscura actual es pequeña y compatible con la vida», afirmación que sigue siendo verdadera aunque w evolucione; «Λ es constante y está ajustada» queda como condicional. Se revisará con los cinco años de DESI (2027) y con Euclid",
+     "DES Y6 (Phys. Rev. D 2026); w = −1,12 (+0,26/−0,20) según el comunicado de DES citado por el informe (Astronomy.com), no comprobado en la publicación primaria. N2")
+dato("Simulación: sustituir carne, sobre todo roja y procesada, por alimentos vegetales saludables daría hasta ≈ 2,92 años más de esperanza de vida en la población (muestra francesa de 1588 adultos), con gran variación individual",
+     "Am J Clin Nutr, 17-12-2026, PubMed 43223741. N4: proyección de un modelo, no medición")
+dato("NO USAR: un artículo de historycollection.com (23-12-2026) afirma que en Qumrán se halló con georradar una cavidad intacta con fragmentos de Levítico envueltos en lino; no hay confirmación de la Autoridad de Antigüedades de Israel ni de medios serios",
+     "sin fuente primaria; se registra para no citarlo por error")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
