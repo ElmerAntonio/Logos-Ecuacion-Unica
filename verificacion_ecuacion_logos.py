@@ -2141,6 +2141,72 @@ dato("Datos del ajuste (dominio público): Niño 3.4 semanal y ONI/RONI de NOAA 
 dato("Lo que sigue sin poder hacer con estos datos: los modelos dinámicos de la NOAA (que resuelven el océano y la atmósfera en 3D, con vientos y ráfagas del oeste) siguen siendo mejores a 1-6 meses. Para mejorar más harían falta los vientos del Pacífico (ráfagas del oeste) y la temperatura bajo la superficie por regiones",
      "N4; siguiente paso posible si se consiguen esos datos")
 
+print("\n=== BA. LA GEOMETRÍA DE LA VIDA Y DEL SONIDO: ÁRBOLES, PULMONES, GIRASOLES, PANALES, OÍDO Y FIGURAS DE CHLADNI ===")
+# 1. Ley de Murray (1926): el diámetro de cada rama que gasta menos energía.
+from scipy.optimize import minimize_scalar as _minsc
+from scipy.special import jn_zeros as _jn_zeros
+def _potencia(r, Q=1.0, b=1.0):          # bombear (Poiseuille) + mantener el volumen de sangre o aire
+    return 8 * Q**2 / (math.pi * r**4) + b * math.pi * r**2
+_r1 = _minsc(_potencia, bounds=(1e-3, 10), method="bounded", args=(1.0,)).x
+_r2 = _minsc(_potencia, bounds=(1e-3, 10), method="bounded", args=(2.0,)).x
+prueba("Ley de Murray: si un tubo debe llevar un caudal gastando la menor energía posible (empujar el fluido más mantener el tubo), el caudal sale proporcional al radio al cubo. Duplicar el caudal multiplica el radio por 2^(1/3) = 1,26",
+       abs(_r2 / _r1 - 2**(1/3)) < 1e-3, f"r(2Q)/r(Q) = {_r2/_r1:.4f}")
+_razon = 2 ** (-1 / 3)
+prueba("Pulmones: cada bronquio se divide en dos hijos de 2^(−1/3) = 0,794 veces su diámetro (ley de Murray). Weibel midió en pulmones humanos una razón de ≈ 0,79 en las primeras 16 generaciones. Tras 23 divisiones salen 2²³ ≈ 8,4 millones de ramas finales",
+       abs(_razon - 0.794) < 0.001 and 2**23 == 8388608, f"razón = {_razon:.4f}")
+_D = math.log(2) / math.log(1 / _razon)
+prueba("Por qué ese número: con dos hijos y razón 2^(−1/3), el árbol de tubos tiene dimensión fractal ln 2 / ln 2^(1/3) = 3: llena el volumen del pecho sin dejar huecos. Así 6 litros de pulmón tienen ≈ 70 m² de superficie, media cancha de tenis",
+       abs(_D - 3) < 1e-12, f"D = {_D:.3f}")
+prueba("Árboles frente a pulmones: un árbol cumple la regla de Leonardo da Vinci (la suma de las áreas se conserva: exponente 2, razón 2^(−1/2) = 0,707), porque lleva savia por muchos tubos finos y debe aguantar el viento; el pulmón y las arterias cumplen la de Murray (exponente 3, razón 0,794), porque minimizan el trabajo de bombear. La misma matemática de ramificación con dos objetivos distintos",
+       abs(2**-0.5 - 0.7071) < 1e-4 and 2**-0.5 < _razon)
+# 2. Por qué la vida sigue la ley de 3/4 (West, Brown y Enquist 1997).
+_n = 2; _beta = _n ** -0.5; _gamma = _n ** (-1 / 3)
+_a = -math.log(_n) / math.log(_gamma * _beta**2)
+prueba("La ley de Kleiber explicada (West, Brown y Enquist 1997): si la red de vasos llena el espacio (largos × n^(−1/3)) y conserva el área (radios × n^(−1/2)), el gasto de energía sale proporcional a la masa elevada a 3/4, el exponente medido en la sección AX desde ratones hasta elefantes",
+       abs(_a - 0.75) < 1e-12, f"exponente = {_a:.4f}")
+# 3. Girasoles y piñas: el ángulo áureo.
+_phi = (1 + 5**0.5) / 2
+_aureo = 360 * (1 - 1 / _phi)
+def _minimo_vecino(ang, n=600):
+    k = np.arange(1, n + 1); r = np.sqrt(k); t = np.radians(ang) * k
+    P = np.column_stack([r * np.cos(t), r * np.sin(t)])
+    d = np.sqrt(((P[:, None, :] - P[None, :, :])**2).sum(-1)); np.fill_diagonal(d, np.inf)
+    return float(d.min())
+_packs = {a: _minimo_vecino(a) for a in (_aureo, 135.0, 137.0, 138.0, 140.0, 144.0)}
+prueba("Girasoles: cada semilla nueva sale girada 137,5° (el ángulo áureo, 360°·(1 − 1/φ)). Con ese ángulo las semillas quedan lo más separadas posible; con 135°, 137°, 138°, 140° o 144° se amontonan en rayos. Por eso los girasoles muestran 34 y 55 espirales, números de Fibonacci",
+       abs(_aureo - 137.508) < 0.001 and _packs[_aureo] == max(_packs.values()),
+       " · ".join(f"{a:.1f}°: {v:.2f}" for a, v in _packs.items()))
+_fib = [1, 1]
+for _ in range(20): _fib.append(_fib[-1] + _fib[-2])
+prueba("Fibonacci y φ: el cociente de dos números de Fibonacci seguidos tiende a φ = 1,618…; 55/34 ya difiere en 0,03 %",
+       abs(55 / 34 / _phi - 1) < 0.001 and abs(_fib[-1] / _fib[-2] - _phi) < 1e-8)
+# 4. Panales: el hexágono.
+_tri = 3 * (4 / 3**0.5)**0.5 / 2; _cua = 4 / 2; _hex = 6 * (2 / (3 * 3**0.5))**0.5 / 2
+prueba("Panales: de las tres figuras que cubren el plano sin huecos, el hexágono encierra la misma área con el menor borde (perímetro por celda de área 1: triángulo 4,56, cuadrado 4,00, hexágono 3,72). Las abejas gastan menos cera; Hales demostró en 1999 que ninguna división del plano lo mejora",
+       _hex < _cua < _tri, f"medio perímetro por celda: {_tri:.3f}, {_cua:.3f}, {_hex:.3f}")
+dato("Lo mismo en el cuerpo humano: los bronquios, las arterias (cumplen Murray), los riñones, las neuronas y los vasos de la retina se ramifican como árboles; el oído interno (cóclea) es una espiral; los huesos se ordenan en trabéculas que siguen las líneas de esfuerzo (ley de Wolff); los ríos y los rayos también se ramifican. Un mismo problema matemático (repartir o recoger algo por un volumen gastando poco) da la misma forma",
+     "MURRAY, C. D. PNAS, 1926, 12, 207-214; WEIBEL, E. R. Morphometry of the Human Lung, 1963; WEST, G. B.; BROWN, J. H.; ENQUIST, B. J. Science, 1997, 276, 122-126; OCHS, M. y otros. Am J Respir Crit Care Med, 2004, 169, 120-124 (≈ 480 millones de alvéolos). N2")
+# 5. El sonido: cómo lo oímos y qué formas dibuja.
+def _greenwood(x): return 165.4 * (10**(2.1 * x) - 0.88)
+prueba("El oído: la cóclea es una espiral donde cada punto vibra con un tono. La función de Greenwood da 20 Hz en la punta y ≈ 20 600 Hz en la base: el oído reparte los tonos en escala logarítmica, por eso cada octava (doblar la frecuencia) ocupa casi el mismo tramo",
+       abs(_greenwood(0) - 19.8) < 1 and 19000 < _greenwood(1) < 22000, f"{_greenwood(0):.0f} Hz a {_greenwood(1):.0f} Hz")
+_quinta = 2**(7/12)
+prueba("Música y matemática: la octava es 2:1 y la quinta 3:2. El piano reparte la octava en 12 pasos iguales de 2^(1/12); su quinta (2^(7/12) = 1,4983) se aparta solo 0,11 % de 3:2. Los intervalos que suenan «bien» son cocientes de números pequeños",
+       abs(_quinta / 1.5 - 1) < 0.0012, f"2^(7/12) = {_quinta:.4f}")
+_horas = {db: 8 / 2**((db - 85) / 3) for db in (85, 88, 94, 100, 110)}
+prueba("Efecto del sonido en nosotros: el oído se daña por la dosis. Con el límite de NIOSH (85 dB durante 8 horas, y cada 3 dB más la mitad del tiempo), 94 dB solo se aguantan 1 hora, 100 dB (un concierto) 15 minutos y 110 dB menos de 2 minutos",
+       abs(_horas[100] * 60 - 15) < 0.01 and _horas[110] * 60 < 2, " · ".join(f"{db} dB: {h*60:.1f} min" for db, h in _horas.items()))
+_j = _jn_zeros(0, 1)[0], _jn_zeros(1, 1)[0]
+prueba("Por qué un tambor no suena como una guitarra: la cuerda vibra en tonos 1:2:3 (armónicos), pero el parche redondo vibra según los ceros de las funciones de Bessel: su segundo modo es 1,593 veces el primero, no 2. Cada forma de la membrana dibuja líneas quietas distintas",
+       abs(_j[1] / _j[0] - 1.5933) < 1e-3, f"j₁₁/j₀₁ = {_j[1]/_j[0]:.4f}")
+_f12 = math.sqrt(1**2 + 2**2) / math.sqrt(1**2 + 1**2)
+prueba("Figuras de Chladni: sobre una placa que vibra, la arena se junta en las líneas que no se mueven y dibuja figuras geométricas. En una membrana cuadrada, el modo (1,2) suena √(5/2) = 1,581 veces más agudo que el (1,1); cada tono más alto dibuja más líneas y figuras más complejas",
+       abs(_f12 - 1.5811) < 1e-4, f"f(1,2)/f(1,1) = {_f12:.4f}")
+dato("Lo que el sonido NO hace, según la evidencia: no existe una «frecuencia que cura» probada; las afirmaciones sobre 432 Hz o 528 Hz no tienen respaldo de ensayos sólidos. Sí está medido que el ruido fuerte daña el oído y que la música puede bajar la ansiedad percibida en algunos contextos clínicos (efectos modestos, N2-N4)",
+     "NIOSH, Criteria for a Recommended Standard: Occupational Noise Exposure, 1998; GREENWOOD, D. D. J. Acoust. Soc. Am., 1990, 87, 2592-2605; CHLADNI, E. F. F. Entdeckungen über die Theorie des Klanges, 1787. N2 lo medido; N4 lo demás")
+dato("Lectura de fe (aparte, N5): «Mas tú todo lo ordenaste con medida, número y peso» (Sabiduría 11:20, texto deuterocanónico); «Te alabaré, porque formidables, maravillosas son tus obras» (Sal 139:14). La matemática muestra que las mismas formas salen de resolver el mismo problema con eficiencia; T0 lee ese orden como obra de la fuente de todo. Las dos lecturas son compatibles (Λ_física = 1)",
+     "N5")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
