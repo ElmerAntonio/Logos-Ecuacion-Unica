@@ -2079,6 +2079,36 @@ dato("Mapa de lo que la ecuación explica con matemática (ver docs/tesis/MAPA.m
 dato("Lo que la matemática todavía NO explica, dicho sin rodeos: (1) el origen de la vida desde la química; (2) la conciencia (por qué sentimos); (3) qué son la materia oscura y la energía oscura; (4) la gravedad cuántica; (5) por qué las constantes tienen sus valores; (6) por qué existe algo en lugar de nada. La (6) la responde T0 desde la fe (N5); las demás siguen abiertas (N4)",
      "límite honesto; cada una está en docs/tesis/FRONTERA.md o MAPA.md")
 
+print("\n=== AY. EL NIÑO: ORIGEN, CAUSA Y EVOLUCIÓN ACTUAL (2026-27) CON EL OSCILADOR DE RECARGA ===")
+_en = json.load(open(os.path.join(_T, "resultados_el_nino.json"), encoding="utf-8"))   # generado por teoria/el_nino.py
+# Origen físico: las ondas de Kelvin cruzan el Pacífico y llevan el calor de oeste a este.
+_g_red, _H_term = 0.03, 150.0                         # gravedad reducida (m/s²) y profundidad de la termoclina (m)
+_c_kelvin = math.sqrt(_g_red * _H_term)
+_cruce = 15e6 / _c_kelvin / 86400 / 30.44
+prueba("Origen · Cuando los alisios se debilitan, el agua caliente del Pacífico oeste viaja hacia América como una onda de Kelvin bajo la superficie, a √(g′H) ≈ 2,1 m/s: cruza los 15 000 km del Pacífico en unos 2,7 meses. Por eso El Niño llega a las costas de Perú y Panamá meses después de que cambia el viento en Asia",
+       2.0 < _c_kelvin < 2.2 and 2.4 < _cruce < 3.0, f"c = {_c_kelvin:.2f} m/s; cruce = {_cruce:.1f} meses")
+prueba("Causa · La retroalimentación de Bjerknes: mar más caliente en el este → vientos alisios más débiles → aún más caliente. En el modelo, el acoplamiento es positivo en otoño (crece) y negativo en primavera (se apaga): por eso los Niño crecen de junio a diciembre y alcanzan su máximo cerca de Navidad, de donde viene su nombre",
+       _en["parametros"]["R0"] + _en["parametros"]["R_amplitud"] > 0 > _en["parametros"]["R0"] - _en["parametros"]["R_amplitud"])
+prueba("El ciclo · El Niño gasta el calor guardado en el Pacífico oeste (descarga) y La Niña lo vuelve a juntar (recarga). Con eso solo, el modelo oscila con un periodo de 3,5 años, dentro del intervalo observado de 2 a 7 años",
+       2 <= _en["periodo_pico_anios"] <= 7, f"periodo = {_en['periodo_pico_anios']:.1f} años; desviación típica {_en['desviacion_T']:.2f} K")
+_pers = {int(k): v for k, v in _en["persistencia_6_meses_por_mes_de_inicio"].items()}
+_prim = min(_pers[m] for m in (2, 3, 4)); _oton = max(_pers[m] for m in (7, 8, 9))
+prueba("Barrera de primavera · Un pronóstico hecho en marzo-mayo acierta menos a 6 meses que uno hecho en agosto-octubre, porque en primavera el acoplamiento es débil y el ruido del clima borra la señal. Es el gran problema de los pronósticos reales, y el modelo lo reproduce",
+       _prim < _oton - 0.1, f"persistencia a 6 meses: primavera {_prim:.2f}, otoño {_oton:.2f}")
+_hab = {int(k): v for k, v in _en["habilidad_por_plazo_meses"].items()}
+prueba("Límite de lo predecible · Incluso conociendo el estado exacto del océano, la habilidad del pronóstico cae con el plazo (0,81 a 3 meses, 0,66 a 6, 0,56 a 12): el ruido del tiempo atmosférico pone un techo que ninguna ecuación quita. Los modelos reales caen aún antes (en torno a 0,5 a 9-12 meses)",
+       _hab[3] > _hab[6] > _hab[12] and _hab[12] < 0.65, " · ".join(f"{k} m: {v:.2f}" for k, v in _hab.items()))
+_py = _en["proyeccion_desde_dic_2026"]
+prueba("Lo que dice la ecuación del evento actual: desde el máximo de diciembre de 2026 (+2,8 °C), la descarga del calor lleva el índice a neutral hacia septiembre de 2027 y a La Niña (≤ −0,5 °C) hacia enero de 2028, con un mínimo cercano a −1 °C. Los análogos fuertes (1998 y 2016) fueron más rápidos (La Niña 6-7 meses después del máximo): el modelo lineal decae lento, como reconocen sus propios autores. Queda registrado como PR10",
+       _py["meses_hasta_la_nina"] <= 14 and _py["T_minimo"] < -0.5,
+       f"neutral en el mes {_py['meses_hasta_neutral']}, La Niña en el mes {_py['meses_hasta_la_nina']}, mínimo {_py['T_minimo']:.2f} °C")
+dato("Estado actual (N2): El Niño muy fuerte. NOAA mantiene el aviso de El Niño (10-12-2026), espera el máximo en uno o dos meses y que se debilite en la primavera de 2027; bajó al 25 % la probabilidad de un evento récord, con 96 % de uno muy fuerte en noviembre-enero. Niño 3 llegó a un récord de +4,9 °C y el índice relativo Niño 3.4 rondaba +2,8 °C a mediados de diciembre",
+     "NOAA CPC, discusión diagnóstica del 10-12-2026 (vía watchers.news); OMM, actualización de noviembre de 2026; boletín El Niño Briefing (18-12-2026). N2")
+dato("Efectos en Panamá: el IMHPA prevé de diciembre de 2026 a marzo de 2027 una vertiente del Pacífico con lluvias por debajo de lo normal y también menos lluvia en el Caribe; el Gobierno declaró emergencia nacional hasta junio de 2027. El Canal guardó agua desde 2025 y no preveía restricciones al tránsito hasta el 31-12-2026, pero redujo el calado de los neopanamax",
+     "IMHPA (La Estrella de Panamá, 2-12-2026); Autoridad del Canal de Panamá (pancanal.com); Telemetro, 26-8-2026; La Prensa. N2")
+dato("Lo que la ecuación NO puede: superar a los modelos de la NOAA para predecir la fecha exacta, ni decir cuánto influye el calentamiento global en este evento (debate abierto, N4). Sí explica por qué ocurre, por qué vuelve cada 2 a 7 años, por qué se forma hacia Navidad, por qué la primavera confunde los pronósticos y por qué tras un Niño fuerte suele venir La Niña (en 3 de 3 casos fuertes entre 1950 y 2015)",
+     "Climate.gov, «Will La Niña follow El Niño?» (2016); Jin, J. Atmos. Sci. 54, 811-829 (1997); Burgers, Jin y van Oldenborgh, GRL 32, L13706 (2005). N4 la lectura del modelo")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798224598.2335732,
-    "seen": 1798224635.878381,
-    "ast_hash": "3c085d189cbd917bee1d673b595449de",
+    "mtime": 1798224985.588464,
+    "seen": 1798225027.9211903,
+    "ast_hash": "b45178d8a880b6f922b02787f74b925d",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798224628.911335,
-    "seen": 1798224635.8783872,
-    "ast_hash": "c396f33123a6384e223f15dd04ecb07e",
+    "mtime": 1798225021.4272978,
+    "seen": 1798225027.921198,
+    "ast_hash": "f183596cd165c7942b9c7c65fdabc0a3",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798224628.9107015,
-    "seen": 1798224635.8783972,
-    "ast_hash": "7c05d2b0ba9874848a04089659996a65",
+    "mtime": 1798225021.4272978,
+    "seen": 1798225027.9212096,
+    "ast_hash": "c8fe0a9190b70c4aeba6737c5b61a44c",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -690,9 +690,15 @@
     "semantic_hash": ""
   },
   "docs/tesis/COSMOS.md": {
-    "mtime": 1798224598.2426853,
-    "seen": 1798224635.8784208,
+    "mtime": 1798224959.3130243,
+    "seen": 1798225027.9212368,
     "ast_hash": "8b771a00082265d7e6e1ab5db24251cf",
+    "semantic_hash": ""
+  },
+  "docs/tesis/MAPA.md": {
+    "mtime": 1798225021.4258082,
+    "seen": 1798225027.921243,
+    "ast_hash": "0b0dcc372c4a54c01a28ac24d0632162",
     "semantic_hash": ""
   }
 }

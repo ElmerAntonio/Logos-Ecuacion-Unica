@@ -1,10 +1,10 @@
 {
- "version": 5,
- "fecha_registro": "2026-12-21",
+ "version": 6,
+ "fecha_registro": "2026-12-25",
  "reemplaza": {
-  "version": 4,
-  "sha256": "c762c75e90861681d2802538bb0653290dde9d741ec1fd7a5de4a319cbacbe6a",
-  "motivo": "Se añaden las predicciones de las teorías candidatas L1 (energía oscura) y L3 (decoherencia gravitacional)."
+  "version": 5,
+  "sha256": "f0f34bd02c6763153e3c27146d1ae03d2b7b09be486fb78c5419655e90747e0f",
+  "motivo": "Se añade PR10: transición de El Niño 2026-27 a La Niña, pronosticada con el oscilador de recarga (teoria/el_nino.py) y con los análogos de 1997-98 y 2015-16."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -113,6 +113,16 @@
    "inconcluso_si": "el experimento no alcanza esas masas o separaciones, o no puede separar la decoherencia ambiental.",
    "naturalista_firmaria": true,
    "nota": "Aproximación de densidad uniforme, válida si el parámetro R₀ del modelo Diósi-Penrose es ≳ 4 Å."
+  },
+  {
+   "id": "PR10",
+   "clase": "predicción",
+   "area": "clima (N4 el modelo, N2 la medición)",
+   "prediccion": "Tras el El Niño muy fuerte de 2026-27 (índice relativo Niño 3.4 ≈ +2,8 °C en diciembre de 2026), el índice trimestral oficial de NOAA (ONI o RONI) llegará a −0,5 °C o menos en alguna estación entre junio-agosto de 2027 y diciembre 2027-febrero 2028 (La Niña). El oscilador de recarga lo da hacia diciembre de 2027 a enero de 2028; los análogos fuertes (1998 y 2016) lo dieron 6 a 7 meses después del máximo.",
+   "falla_si": "Ninguna estación trimestral entre JJA 2027 y DJF 2027-28 llega a −0,5 °C o menos.",
+   "inconcluso_si": "NOAA cambia de índice o de periodo base de forma que no permita comparar, o el valor queda entre −0,5 y −0,45 °C.",
+   "naturalista_firmaria": true,
+   "nota": "Es física del clima; no evalúa ninguna intervención divina. El modelo lineal es más lento que los eventos reales al decaer; por eso la ventana combina modelo y análogos."
   }
  ]
 }

@@ -37,3 +37,10 @@ SPARC (Lelli, McGaugh y Schombert, *AJ* 152, 157, 2016). Límite del modelo L3: 
 - L2: tratar distancia, inclinación y cociente masa-luz como parámetros con priors; probar con lentes débiles.
 - L3: modelar la granularidad atómica con R₀ y el ruido ambiental realista.
 - Las cuatro: revisión por especialistas humanos.
+
+## El Niño (sección AY, `el_nino.py`)
+
+Oscilador de recarga (Jin 1997) con acoplamiento que cambia según el mes. Explica el origen (ondas de Kelvin, 2,7 meses para
+cruzar el Pacífico), la causa (retroalimentación de Bjerknes), el ciclo de 2 a 7 años (3,5 en el modelo), la barrera de
+primavera y por qué tras un Niño fuerte suele venir La Niña. Proyección desde diciembre de 2026: La Niña hacia el final de 2027
+(registrada como PR10). Parámetros calibrados, no ajustados a datos: N4.
