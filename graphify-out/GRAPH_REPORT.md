@@ -1,18 +1,18 @@
 # Graph Report - repo  (2026-12-25)
 
 ## Corpus Check
-- 109 files · ~88,204 words
+- 110 files · ~90,030 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 187 file(s) not represented in the graph (top: .dat 175, (none) 6, .lean 5)
-- WARNING: 187 of 303 files seen (62%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- WARNING: 187 of 304 files seen (62%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 606 nodes · 804 edges · 61 communities (37 shown, 24 thin omitted)
+- 611 nodes · 808 edges · 63 communities (38 shown, 25 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 12 edges (avg confidence: 0.75)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `70cdec4f`
+- Built from commit: `a07d7a58`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -76,6 +76,8 @@
 - La Ecuación del Logos
 - Lista de hallazgos ordenada por gravedad
 - COSMOS.md
+- daniel9_continuo.py
+- Mapa: qué explica la ecuación con matemática
 
 ## God Nodes (most connected - your core abstractions)
 1. `latentes()` - 9 edges
@@ -96,19 +98,19 @@
   docs/revision/PAQUETE_REVISION.md → verificacion_ecuacion_logos.py
 - `Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones` --references--> `factor_daniel()`  [INFERRED]
   docs/rondas/ronda-6-gemini.md → verificacion_ecuacion_logos.py
-- `central()` --calls--> `chi2_rar_Y()`  [EXTRACTED]
-  teoria/cortes_codex.py → teoria/galaxias.py
 - `analizar()` --calls--> `cargar_crudo()`  [EXTRACTED]
+  teoria/cortes_codex.py → teoria/galaxias.py
+- `central()` --calls--> `chi2_rar_Y()`  [EXTRACTED]
   teoria/cortes_codex.py → teoria/galaxias.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (61 total, 24 thin omitted)
+## Communities (63 total, 25 thin omitted)
 
 ### Community 1 - "verificar.yml"
-Cohesion: 0.07
-Nodes (18): concurrency, cancel-in-progress, group, jobs, verificar, name, on, pull_request (+10 more)
+Cohesion: 0.09
+Nodes (13): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+5 more)
 
 ### Community 2 - "claude"
 Cohesion: 0.07
@@ -139,8 +141,8 @@ Cohesion: 0.13
 Nodes (14): jobs, revisar, name, on, permissions, contents, runs-on, steps (+6 more)
 
 ### Community 9 - "with"
-Cohesion: 0.18
-Nodes (11): name, run, uses, with, steps, fetch-depth, name, path (+3 more)
+Cohesion: 0.13
+Nodes (15): jobs, verificar, name, run, uses, with, runs-on, steps (+7 more)
 
 ### Community 10 - "Tesis: La Ecuación del Logos"
 Cohesion: 0.18
@@ -207,8 +209,8 @@ Cohesion: 0.50
 Nodes (3): Flujo de trabajo, Quién hace qué, Reglas sencillas
 
 ### Community 46 - "numpy"
-Cohesion: 0.05
-Nodes (45): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+37 more)
+Cohesion: 0.06
+Nodes (38): D_hoy(), D_inf(), P_obs(), st(), dE_exacta(), lindblad(), W_mc(), ajustar() (+30 more)
 
 ### Community 47 - "Red estructurada de la resurrección"
 Cohesion: 0.50
@@ -227,8 +229,8 @@ Cohesion: 0.22
 Nodes (7): Archivo: `docs/rondas/ronda-6b-codex.md`, Archivo: `README.md`, Paquete de revisión — La Ecuación del Logos, Resumen de la ejecución, Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones, Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones, factor_daniel()
 
 ### Community 52 - "Refutaciones, por gravedad"
-Cohesion: 0.17
-Nodes (11): 1. AR y Pike · se debilita, 2. AP y AR · se debilita, 3. AQ · se debilita, 4. L1 y L3 · se debilitan las conclusiones fuertes, 5. Daniel 9 y red estructurada · se sostiene la mecánica, se debilita la inferencia, Alcance y reproducción, Fuentes consultadas, Lean 4 (+3 more)
+Cohesion: 0.12
+Nodes (14): 1. AR y Pike · se debilita, 2. AP y AR · se debilita, 3. AQ · se debilita, 4. L1 y L3 · se debilitan las conclusiones fuertes, 5. Daniel 9 y red estructurada · se sostiene la mecánica, se debilita la inferencia, Alcance y reproducción, Fuentes consultadas, Lean 4 (+6 more)
 
 ### Community 53 - "Cuatro teorías candidatas con datos reales y simulaciones"
 Cohesion: 0.50
@@ -254,20 +256,24 @@ Nodes (5): Archivo: `docs/tesis/TESIS.md`, Ejecutar, La Ecuación del Logos, Los
 Cohesion: 0.12
 Nodes (15): 1. [CRÍTICA] Prueba de Pike (`sE6`/`sE7`) y representación de Pike (1965) y Boecio — **Veredicto: CAE**, 1e) La mejor objeción filosófica viva contra T0 y la mejor respuesta, 1f) Dos pruebas/axiomas nuevos no circulares para T0 (Z3 listo para pegar), 2. [CRÍTICA] Premisa «todo lo material envejece» (`sE5`, segunda ley) — **Veredicto: CAE**, 3. [CRÍTICA] Corte `V_max < 60 km/s` y conclusión de L2 sin enanas (sección AQ) — **Veredicto: CAE («universalidad recuperada») / SE DEBILITA («vínculo cósmico refutado» y corte `60 km/s`)**, 3. Esquema de formalización de T0 en Lean 4 (para que Codex lo complete), 4. [ALTA] Resto de pruebas circulares/triviales en `AP` (`s1`, `s2`, `s3`/`s4`, `s5`/`s6`, `s7`) y `AR` (`sE2`, `sE3`, `sE4`, `sE8`) — **Veredicto: CAE (como pruebas no triviales)**, 5. [ALTA] Inferencia sobre relatividad especial (final de `AR`) — **Veredicto: SE SOSTIENE el cálculo Lorentz (N1) / CAE el apoyo a T0 (N4)** (+7 more)
 
+### Community 61 - "daniel9_continuo.py"
+Cohesion: 0.57
+Nodes (5): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada()
+
 ## Knowledge Gaps
-- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **25 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `factor_daniel()` connect `PAQUETE_REVISION.md` to `verificacion_ecuacion_logos.py`?**
-  _High betweenness centrality (0.103) - this node is a cross-community bridge._
+  _High betweenness centrality (0.102) - this node is a cross-community bridge._
 - **Should `verificacion_ecuacion_logos.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.03508771929824561 - nodes in this community are weakly interconnected._
-- **Why does `chi2_rar_Y()` connect `numpy` to `Refutaciones, por gravedad`?**
+  _Cohesion score 0.03389830508474576 - nodes in this community are weakly interconnected._
+- **Why does `chi2_rar_Y()` connect `Refutaciones, por gravedad` to `numpy`?**
   _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **Should `verificar.yml` be split into smaller, more focused modules?**
-  _Cohesion score 0.06984126984126984 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0896551724137931 - nodes in this community are weakly interconnected._
 - **Should `claude` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `lanczos_ising.c` be split into smaller, more focused modules?**
