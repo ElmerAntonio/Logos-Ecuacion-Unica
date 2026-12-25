@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798227440.1183867,
-    "seen": 1798227472.6136105,
-    "ast_hash": "46232fe6d29989e8db695e57df1476a9",
+    "mtime": 1798227923.4502008,
+    "seen": 1798227947.1744337,
+    "ast_hash": "23717383654f551c011440d046649832",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798227467.1015368,
-    "seen": 1798227472.6136143,
-    "ast_hash": "fff65eba38014b0cf13b4ccc9a39e10c",
+    "mtime": 1798227940.3080544,
+    "seen": 1798227947.1744373,
+    "ast_hash": "f46d3eb9515151b603f993b481f64814",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798227467.1015368,
-    "seen": 1798227472.613621,
-    "ast_hash": "2f1afc0199111d84cf639dc70e6ee093",
+    "mtime": 1798227940.3080544,
+    "seen": 1798227947.1744435,
+    "ast_hash": "e3279e78f42e03f168f3e503ff7f4985",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -576,9 +576,9 @@
     "semantic_hash": ""
   },
   "teoria/LEEME.md": {
-    "mtime": 1798227467.0956051,
-    "seen": 1798227472.6136477,
-    "ast_hash": "1575418d584f2ef1b07b5b8e62e5e6d5",
+    "mtime": 1798227923.4502008,
+    "seen": 1798227947.1744702,
+    "ast_hash": "f60d7448e2fce766408fbe5d8b8a0a5b",
     "semantic_hash": ""
   },
   "teoria/datos/desi_gaussian_bao_ALL_GCcomb_cov.txt": {
@@ -696,9 +696,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/MAPA.md": {
-    "mtime": 1798227467.0956051,
-    "seen": 1798227472.6136389,
-    "ast_hash": "982118d2a1233ed3ff9330d1dde0c45b",
+    "mtime": 1798227923.4629846,
+    "seen": 1798227947.174461,
+    "ast_hash": "48c8a021c935a1e851d133956b2ccba3",
     "semantic_hash": ""
   },
   "teoria/el_nino.py": {
@@ -711,6 +711,18 @@
     "mtime": 1798227335.9129336,
     "seen": 1798227472.6136017,
     "ast_hash": "cb5ff93c81a3a0a8e5a40e47c2bef27a",
+    "semantic_hash": ""
+  },
+  "teoria/el_nino_datos.py": {
+    "mtime": 1798227871.8630967,
+    "seen": 1798227947.1744118,
+    "ast_hash": "89894915a07ee18ce5ccd64ac1b37c1a",
+    "semantic_hash": ""
+  },
+  "teoria/resultados_el_nino_datos.json": {
+    "mtime": 1798227872.023454,
+    "seen": 1798227947.174425,
+    "ast_hash": "3c5efa12374bb65e44cedb22b99234de",
     "semantic_hash": ""
   }
 }
