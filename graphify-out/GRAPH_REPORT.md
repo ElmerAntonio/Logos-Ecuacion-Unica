@@ -1,18 +1,18 @@
 # Graph Report - repo  (2026-12-25)
 
 ## Corpus Check
-- 114 files · ~94,191 words
+- 114 files · ~95,673 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 190 file(s) not represented in the graph (top: .dat 176, (none) 6, .lean 5)
-- WARNING: 190 of 311 files seen (61%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- WARNING: 190 of 312 files seen (61%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 636 nodes · 866 edges · 64 communities (39 shown, 25 thin omitted)
+- 639 nodes · 870 edges · 64 communities (39 shown, 25 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 12 edges (avg confidence: 0.75)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `cd198d01`
+- Built from commit: `b7edb72c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -85,9 +85,9 @@
 2. `main()` - 9 edges
 3. `chi2_bao()` - 8 edges
 4. `resumen()` - 8 edges
-5. `pronosticar()` - 7 edges
+5. `analizar()` - 7 edges
 6. `decaimiento()` - 7 edges
-7. `analizar()` - 7 edges
+7. `pronosticar()` - 7 edges
 8. `chi2_bao()` - 7 edges
 9. `claves()` - 7 edges
 10. `main()` - 7 edges
@@ -274,7 +274,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `factor_daniel()` connect `PAQUETE_REVISION.md` to `verificacion_ecuacion_logos.py`?**
   _High betweenness centrality (0.101) - this node is a cross-community bridge._
 - **Should `verificacion_ecuacion_logos.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.03389830508474576 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.03225806451612903 - nodes in this community are weakly interconnected._
 - **Should `verificar.yml` be split into smaller, more focused modules?**
   _Cohesion score 0.0784313725490196 - nodes in this community are weakly interconnected._
 - **Should `claude` be split into smaller, more focused modules?**

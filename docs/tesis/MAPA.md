@@ -27,6 +27,8 @@ el verificador y cuánto se explica. N1 el cálculo, N2 los datos.
 | Vida: energía | ley de Kleiber (medida) | ratón, persona, elefante | La ley sí; su porqué se discute |
 | Vida: información | ADN como código | genoma humano ≈ 1,5 GB | Sí |
 | Vida: poblaciones | mapa logístico | estable → ciclos → caos | Sí |
+| Formas de la vida | Murray, Leonardo, West-Brown-Enquist, ángulo áureo, hexágono | bronquios 0,794 y D = 3; árboles 0,707; exponente 3/4; girasol 137,5°; panal | Sí (figura: docs/figuras/geometria_vida_sonido.png) |
+| Sonido | cóclea (Greenwood), intervalos, decibeles, Bessel, Chladni | 20-20 600 Hz; quinta 0,11 %; 100 dB = 15 min; tambor 1,593 | Sí lo físico; las «frecuencias que curan» no tienen respaldo |
 | Orden desde el caos | Kuramoto | sincronización (teoría L4) | Sí |
 
 ## Lo que la matemática todavía no explica
