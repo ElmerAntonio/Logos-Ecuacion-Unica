@@ -1913,6 +1913,94 @@ dato("Simulación: sustituir carne, sobre todo roja y procesada, por alimentos v
 dato("NO USAR: un artículo de historycollection.com (23-12-2026) afirma que en Qumrán se halló con georradar una cavidad intacta con fragmentos de Levítico envueltos en lino; no hay confirmación de la Autoridad de Antigüedades de Israel ni de medios serios",
      "sin fuente primaria; se registra para no citarlo por error")
 
+print("\n=== AW. EL COSMOS CALCULADO: SOL, PLANETAS, COMETAS, METEOROS, ESTRELLAS, GALAXIAS Y VIDA FUERA DE LA TIERRA ===")
+_G, _c, _sig = 6.67430e-11, 2.99792458e8, 5.670374419e-8
+_Msol, _Rsol, _Tsol, _UA, _anio = 1.98847e30, 6.957e8, 5772.0, 1.495978707e11, 3.15576e7
+_GM = _G * _Msol
+# --- El Sol ---
+_Lsol = 4 * math.pi * _Rsol**2 * _sig * _Tsol**4
+prueba("El Sol: con su radio (696 000 km) y su temperatura (5772 K), la ley de Stefan-Boltzmann da su potencia: 3,83 × 10²⁶ W, igual al valor nominal de la UAI (3,828 × 10²⁶ W)",
+       abs(_Lsol / 3.828e26 - 1) < 0.005, f"L = {_Lsol:.4e} W")
+prueba("El Sol pierde 4,3 millones de toneladas por segundo, convertidas en luz por la fusión de hidrógeno en helio (E = mc²: masa = L/c²)",
+       abs(_Lsol / _c**2 / 4.26e9 - 1) < 0.01, f"{_Lsol/_c**2:.3e} kg/s")
+_vida_sol = 0.1 * 0.007 * _Msol * _c**2 / _Lsol / _anio
+prueba("Vida del Sol: si quema el 10 % de su hidrógeno y la fusión convierte el 0,7 % de la masa en energía, brilla unos 10 000 millones de años (lleva unos 4600)",
+       9e9 < _vida_sol < 1.1e10, f"{_vida_sol:.2e} años")
+# --- Planetas: órbitas (Kepler) y temperaturas ---
+_planetas = {"Mercurio": (0.3871, 0.2408), "Venus": (0.7233, 0.6152), "Tierra": (1.0, 1.0), "Marte": (1.5237, 1.8808),
+             "Júpiter": (5.2034, 11.862), "Saturno": (9.537, 29.457), "Urano": (19.19, 84.02), "Neptuno": (30.07, 164.8)}
+_err_kepler = max(abs(a**1.5 / P - 1) for a, P in _planetas.values())
+prueba("Los ocho planetas: la tercera ley de Kepler (P² = a³) da el año de cada uno a partir de su distancia al Sol, con error menor al 1 % (Mercurio 88 días … Neptuno 165 años)",
+       _err_kepler < 0.01, f"error máximo {_err_kepler*100:.2f} %")
+def _T_eq(a, A): return (_Lsol * (1 - A) / (16 * math.pi * _sig * (a * _UA)**2))**0.25
+_TT, _TV, _TM = _T_eq(1.0, 0.306), _T_eq(0.7233, 0.76), _T_eq(1.5237, 0.25)
+prueba("Lo que influye en cada planeta: sin atmósfera la Tierra estaría a −19 °C (254 K) y está a +15 °C (288 K): el efecto invernadero natural aporta 34 K y hace posible el agua líquida",
+       abs(_TT - 254) < 2 and 30 < 288 - _TT < 36, f"T sin atmósfera = {_TT:.0f} K")
+prueba("Venus, aunque refleja más luz que la Tierra, mide 737 K (464 °C): su atmósfera de CO₂ añade unos 510 K de invernadero. Marte, con aire muy fino, queda cerca de su temperatura sin atmósfera (≈ 210 K)",
+       737 - _TV > 480 and abs(_TM - 210) < 10, f"Venus sin atmósfera {_TV:.0f} K; Marte {_TM:.0f} K")
+_mar_luna = (7.342e22 / 3.844e8**3) / (_Msol / _UA**3)
+prueba("Las mareas: la Luna mueve el mar 2,2 veces más que el Sol, porque la marea depende de masa/distancia³ (y la Luna está 390 veces más cerca)",
+       abs(_mar_luna - 2.18) < 0.05, f"cociente {_mar_luna:.2f}")
+# --- Cometas y meteoros ---
+_a_h, _q_h = 17.83, 0.586
+_v_h = math.sqrt(_GM * (2 / (_q_h * _UA) - 1 / (_a_h * _UA))) / 1e3
+prueba("Cometa Halley: con su órbita (a = 17,8 UA) Kepler da un periodo de 75 años (volvió en 1986 y regresa en 2061), y en el perihelio pasa a 54,6 km/s",
+       abs(_a_h**1.5 - 75.3) < 0.5 and abs(_v_h - 54.5) < 0.5, f"P = {_a_h**1.5:.1f} años; v = {_v_h:.1f} km/s")
+_v_esc_T = math.sqrt(2 * 3.986004418e14 / 6.371e6) / 1e3
+_v_orb_T = math.sqrt(_GM / _UA) / 1e3; _v_esc_S = math.sqrt(2 * _GM / _UA) / 1e3
+_v_max = math.sqrt(_v_esc_T**2 + (_v_orb_T + _v_esc_S)**2)
+prueba("Meteoros: ningún meteoro del sistema solar puede entrar a la atmósfera a menos de 11,2 km/s (velocidad de escape de la Tierra) ni a más de ≈ 72,8 km/s (choque de frente con la velocidad orbital de la Tierra más la de escape del Sol). Las lluvias reales caen en ese intervalo: Leónidas ≈ 71, Gemínidas ≈ 35",
+       abs(_v_esc_T - 11.19) < 0.05 and 72 < _v_max < 73.5, f"{_v_esc_T:.1f} a {_v_max:.1f} km/s")
+# --- Estrellas: color, composición, vida y muerte ---
+_wien = 2.897771955e-3
+_col = {"Betelgeuse (3600 K)": 3600, "Sol (5772 K)": 5772, "Rigel (12 100 K)": 12100}
+_lam = {k: _wien / T * 1e9 for k, T in _col.items()}
+prueba("El color dice la temperatura (ley de Wien): Betelgeuse brilla más en el infrarrojo cercano (805 nm, roja), el Sol en el verde-amarillo (502 nm) y Rigel en el ultravioleta (239 nm, azul)",
+       _lam["Betelgeuse (3600 K)"] > 700 and 480 < _lam["Sol (5772 K)"] < 520 and _lam["Rigel (12 100 K)"] < 400,
+       " · ".join(f"{k}: {v:.0f} nm" for k, v in _lam.items()))
+_R_H = 1.0967758e7
+_Ha = 1e9 / (_R_H * (1/4 - 1/9))
+prueba("Así sabemos de qué están hechos otros soles: cada átomo absorbe colores exactos. El hidrógeno deja la línea H-alfa en 656 nm (fórmula de Rydberg), la misma que se ve en el Sol y en estrellas a miles de años luz",
+       655.5 < _Ha < 657.0, f"H-alfa = {_Ha:.1f} nm (en el vacío)")
+_vidas = {m: 1e10 * m**-2.5 for m in (0.5, 1, 10, 40)}
+prueba("Las estrellas grandes viven poco: con L ∝ M^3,5, la vida va como M^−2,5. Una estrella de 0,5 soles dura ~57 000 millones de años; una de 10 soles, ~30 millones; una de 40, ~1 millón",
+       _vidas[10] < 5e7 and _vidas[0.5] > 5e10, " · ".join(f"{m} M☉: {t:.1e} años" for m, t in _vidas.items()))
+_hbar, _mH = 1.054571817e-34, 1.6735575e-27
+_MCh = (math.sqrt(3 * math.pi) / 2) * 2.01824 * (_hbar * _c / _G)**1.5 / (2 * _mH)**2 / _Msol
+prueba("Límite de Chandrasekhar: con ħ, c y G, la mecánica cuántica dice que una enana blanca no puede pasar de 1,43 soles; más allá colapsa en estrella de neutrones o agujero negro. Así mueren las estrellas",
+       1.40 < _MCh < 1.46, f"M_Ch = {_MCh:.3f} M☉")
+dato("Composición del Sol medida por su espectro: 73,8 % hidrógeno, 24,9 % helio y 1,3 % elementos más pesados (oxígeno, carbono, neón, hierro…) en masa. Los elementos de nuestro cuerpo más pesados que el helio se formaron en estrellas anteriores",
+     "ASPLUND, M. y otros. The chemical composition of the Sun. Annu. Rev. Astron. Astrophys., 2009, 47, 481-522. N2")
+# --- Galaxias ---
+_kpc = 3.0857e19
+_M_dentro = (233e3)**2 * 8.2 * _kpc / _G / _Msol
+prueba("La Vía Láctea: el Sol gira a 233 km/s a 8,2 kpc del centro; eso exige unos 10¹¹ soles de masa dentro de su órbita, más que la que se ve en estrellas y gas (≈ 6 × 10¹⁰ en esa región): otra señal de la materia oscura, que nadie ha detectado directamente",
+       0.9e11 < _M_dentro < 1.15e11, f"{_M_dentro:.2e} M☉")
+dato("La Vía Láctea tiene entre 100 000 y 400 000 millones de estrellas, y el universo observable unos 2 billones de galaxias (estimación de Conselice y otros, 2016; revisiones posteriores con JWST la discuten)",
+     "N2 los órdenes de magnitud; las cifras exactas siguen en revisión")
+# --- Otros planetas y la vida ---
+def _zona(L): return math.sqrt(L / 1.107), math.sqrt(L / 0.356)       # Kopparapu y otros (2013), coeficientes para una estrella como el Sol
+_zi, _ze = _zona(1.0)
+prueba("Zona habitable del Sol (donde puede haber agua líquida en la superficie): 0,95 a 1,68 UA. La Tierra está dentro, Venus queda fuera por el lado caliente y Marte en el borde frío",
+       _zi < 1.0 < _ze and 0.7233 < _zi and _zi < 1.5237 < _ze, f"{_zi:.2f}-{_ze:.2f} UA")
+_pi, _pe = _zona(0.00155)
+prueba("Próxima b, el planeta más cercano fuera del sistema solar (4,2 años luz): su estrella brilla 0,155 % del Sol y el planeta está a 0,0485 UA, dentro de su zona habitable (0,037-0,066 UA). Que esté en la zona no significa que tenga vida",
+       _pi < 0.0485 < _pe, f"{_pi:.3f}-{_pe:.3f} UA")
+_ti, _te = _zona(0.000553)
+_trap = {"e": 0.02925, "f": 0.03849, "g": 0.04683}
+_en_zona = [k for k, a in _trap.items() if _ti <= a <= _te]
+prueba("TRAPPIST-1 (40 años luz, siete planetas del tamaño de la Tierra): con esta fórmula simple, e y f caen en la zona habitable y g justo fuera (los modelos para estrellas rojas la amplían e incluyen a g)",
+       _en_zona == ["e", "f"], f"zona {_ti:.4f}-{_te:.4f} UA; dentro: {', '.join(_en_zona)}")
+dato("Planetas fuera del sistema solar: el Archivo de Exoplanetas de la NASA registraba 6445 confirmados en octubre de 2026 y más de 4800 candidatos de TESS por confirmar",
+     "NASA Exoplanet Archive, noticias del 8-10-2026. N2")
+dato("Vida fuera de la Tierra: NO hay ninguna detección confirmada. El caso más discutido, el sulfuro de dimetilo en K2-18 b (Madhusudhan y otros, ApJL 983, L40, 2025, ≈ 3σ), no se sostuvo en reanálisis independientes que unieron los tres instrumentos del JWST",
+     "Madhusudhan 2025; reanálisis de la NASA (arXiv, julio de 2025) y Taylor/Radica y otros (arXiv:2505.13407). N2 la ausencia de detección; N4 cualquier interpretación")
+_drake = {"pesimista": 1.5 * 1.0 * 0.2 * 0.01 * 0.001 * 0.01 * 100, "optimista": 3 * 1.0 * 1.0 * 1.0 * 0.5 * 0.2 * 1e6}
+prueba("Ecuación de Drake (civilizaciones con las que podríamos comunicarnos en la galaxia): con valores pesimistas pero defendibles sale ~3 × 10⁻⁶ (estaríamos solos); con optimistas, ~3 × 10⁵. Once órdenes de magnitud de diferencia: hoy la ciencia NO sabe si hay vida inteligente en otro lugar (N4)",
+       _drake["pesimista"] < 1 < _drake["optimista"], f"pesimista {_drake['pesimista']:.1e} · optimista {_drake['optimista']:.1e}")
+dato("Lectura de fe (aparte, N5): «Los cielos cuentan la gloria de Dios» (Sal 19:1); «Él cuenta el número de las estrellas; a todas ellas llama por sus nombres» (Sal 147:4). La física calcula cómo funcionan; T0 dice de dónde vienen. La Biblia no afirma ni niega que haya vida en otros mundos",
+     "N5; no cambia ningún cálculo (Λ_física = 1)")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
