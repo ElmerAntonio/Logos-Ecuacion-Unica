@@ -1873,6 +1873,35 @@ dato("Salud: lo que respaldan los datos es una dieta vegetal DE CALIDAD (tres co
 dato("Pike con mundos posibles (lean/Pike.lean, compilado): con creencia infalible y FIJA no hay libertad, y la prueba no usa el tiempo, así que la atemporalidad sola no responde a Pike. Responde la tesis de Boecio: el saber eterno DEPENDE de lo que ocurre («lo ve, no lo prevé») y entonces no es fijo; hay modelo con saber infalible y libertad. T0 incorpora ese compromiso de forma explícita",
      "N1 la deducción (Lean); N4 que el saber eterno dependa del acto (Boecio, Consolación V; Zagzebski 1991 en contra)")
 
+print("\n=== AV. INFORME SEMANAL (24 dic 2026): ENERGÍA OSCURA DE DES Y CRONOLOGÍA DE JUDÁ ===")
+# DES Y6 (fuente primaria: darkenergysurvey.org y arXiv:2601.14559). El informe citaba notas de prensa con «unos 3σ»;
+# la colaboración da 2,2σ (solo DES) y 2,3σ (DES + DESI DR2) en el plano w0-wa.
+_w0_des, _s_w0_des = -0.84, 0.10
+_dev_w0 = (_w0_des - (-1)) / _s_w0_des
+prueba("Energía oscura: con solo DES Y6, w0 = −0,84 ± 0,10 se aparta 1,6σ de una constante cosmológica (w0 = −1) mirando w0 sola; la colaboración, con w0 y wa juntas, da 2,2σ (solo DES) y 2,3σ (con DESI DR2). La cifra de «unos 3σ» de la prensa no coincide con la fuente primaria y se corrige",
+       abs(_dev_w0 - 1.6) < 1e-9, f"(−0,84 + 1)/0,10 = {_dev_w0:.2f}σ")
+_umbral_descubrimiento = 5.0
+_desv_actual = max(2.2, 2.3)
+prueba("Regla registrada: si la desviación de Λ llega a 5σ con datos combinados, el argumento del ajuste fino de Λ se reformula. Hoy está en 2,3σ, así que el texto sigue condicional («si Λ es constante…»)",
+       _desv_actual < _umbral_descubrimiento, f"{_desv_actual}σ < {_umbral_descubrimiento}σ")
+dato("DES Y6: w0 = −0,84 ± 0,10 y wa = −0,44 (+0,60/−0,55), 2,2σ de Λ; con DESI DR2: w0 = −0,84 (+0,06/−0,07), wa = −0,53 (+0,33/−0,28), 2,3σ",
+     "DES Collaboration (ABBOTT, T. M. C. y otros). Dark Energy Survey Year 6 Results. Phys. Rev. D, aceptado 2-11-2026, doi:10.1103/nnlj-gyr2; arXiv:2601.14559. N2")
+dato("Propuesta teórica: la energía oscura sería un efecto del vacío de la fuerza nuclear fuerte (QCD) al expandirse el universo, sin partículas nuevas; los autores dicen que la escala sale cerca de la observada. Si se confirmara, el «ajuste fino de 120 órdenes» de Λ dejaría de ser un parámetro libre y tendría explicación física",
+     "Sheffield y Columbia Británica, The Astrophysical Journal (2026), según prensa (Rolling Out 8-12-2026); sin evaluación independiente. N4")
+# Cronología: represa de Siloé fechada por carbono 14 (805-795 a. C.) frente a los reinados de Joás y Amasías.
+_cronos = {"Thiele": ((835, 796), (796, 767)), "Albright": ((837, 800), (800, 783))}
+_represa = (805, 795)
+_dentro = {n: (j[0] >= _represa[0] and a[1] <= _represa[1]) for n, (j, a) in _cronos.items()}
+_cruce_thiele = _represa[0] > _cronos["Thiele"][0][1] > _represa[1]
+prueba("Cronología: la represa de Siloé (carbono 14, 805-795 a. C.) cae dentro de los reinados de Joás y Amasías con la cronología de Thiele (Joás 835-796, Amasías 796-767) y con la de Albright (837-800 y 800-783). Con Thiele, el cambio de rey (796) cae dentro del intervalo, así que la datación no decide cuál de los dos la construyó",
+       all(_dentro.values()) and _cruce_thiele)
+dato("Canal real de agua del Monte del Templo al estanque de Siloé, construido a más tardar a inicios del siglo VIII a. C. (Joás y Amasías), junto con la represa de Siloé; y un muro de la Ciudad de David hacia 750 a. C., poco después del terremoto de Uzías (Amós 1:1)",
+     "Atiqot (Autoridad de Antigüedades de Israel), 2026, según Israel National News y BiblePlaces (19 y 12-12-2026). N2 el carbono 14; N3 la atribución a los reyes")
+dato("Advertencia registrada: un investigador sostiene que el texto neoasirio hallado en Jerusalén no es un aviso de impuestos de la época de Ezequías, sino un préstamo privado de fecha incierta. El estudio no cita ese texto (comprobado en el repositorio)",
+     "BiblePlaces, 12-12-2026. N3")
+dato("Objeción seria al paso de N2 a N4 en el ajuste fino: los argumentos suelen suponer que la vida exige cierta complejidad estructural sin definir qué es la vida",
+     "GOUGH, Noûs, 2026, doi:10.1111/nous.70052. N4")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
