@@ -2259,6 +2259,53 @@ dato("Otras posibilidades matemáticas sin demostrar: el gravitón (detectar uno
 dato("Cómo entran en la ecuación: Ĥ admite todo lo que su matemática permite, pero el estudio solo da por cierto (N2) lo medido. Lo posible y no medido queda en N4 con la prueba que lo decidiría, igual que L1-L4. T0 no depende de ninguno de estos resultados",
      "regla del estudio (FRONTERA.md)")
 
+print("\n=== BC. AUDITORÍA DE PALEY (PR7), PRIMERA CODIFICACIÓN ===")
+from paley.auditoria_paley import (auditar as _aud_bc, beth as _beth_bc, sustitucion as _sust_bc, varios_autores as _va_bc,
+                                   kappa as _kappa_bc, clopper_pearson as _cp_bc, se_sigue as _sigue_bc)
+dato("PR7 se auditó sobre el texto de Paley (capítulos I a VI). La codificación es de una sola IA y no es el resultado oficial: el protocolo de la ronda 5 pide dos codificadores humanos con kappa ≥ 0,70",
+     "PALEY, W. Natural Theology. London: J. Faulder, 1809 (1.ª ed. 1802), https://name.umdl.umich.edu/PaleyNatur. Pasajes, páginas y criterios en paley/codificacion_ia.json; explicación en docs/tesis/PALEY.md. N4 la codificación")
+_r_bc = _aud_bc(); _l_bc = _r_bc["lecturas"]
+prueba("Las 22 inferencias de Paley formalizadas necesitan un puente: sin él, Z3 halla un contraejemplo en todas; con todos los puentes, todas se siguen (N1 sobre la formalización, N4 que esta recoja bien el texto)",
+       _r_bc["n"] == 22 and _r_bc["sin_puentes"] == 22 and _r_bc["con_todos"] == 22, f"{_r_bc['sin_puentes']} contraejemplos de {_r_bc['n']}")
+_e_bc, _a_bc = _l_bc["literal, dudosos a favor de Paley"], _l_bc["literal, dudosos en contra de Paley"]
+prueba("PR7 en su lectura literal queda por debajo del umbral del 50 %: el puente principal («los medios adaptados a un fin implican una mente») no está escondido, Paley lo declara en la p. 11. Primera codificación, desfavorable a la predicción",
+       (_e_bc["k"], _a_bc["k"], _e_bc["n"]) == (4, 9, 22) and _e_bc["veredicto"] == _a_bc["veredicto"] == "fallo",
+       f"{_e_bc['k']} a {_a_bc['k']} de 22 ({_e_bc['fraccion']:.0%} a {_a_bc['fraccion']:.0%}); Clopper-Pearson 95 %: {_e_bc['ic95'][0]:.0%}-{_e_bc['ic95'][1]:.0%} y {_a_bc['ic95'][0]:.0%}-{_a_bc['ic95'][1]:.0%}")
+_o_bc, _d_bc = _l_bc["puente ausente del mismo pasaje"], _l_bc["solo conclusiones sobre Dios"]
+prueba("El veredicto de PR7 depende de qué cuenta como «declarado», fijado en la versión 7 del registro (en cualquier parte de los capítulos 1-6). Con las lecturas descartadas cambiaría: si el puente debe estar escrito en el mismo pasaje, supera el 50 %; si solo cuentan las conclusiones sobre Dios, hay menos de 10 inferencias y queda inconcluso",
+       _o_bc["veredicto"] == "apoyo" and _d_bc["veredicto"] == "inconcluso", f"{_o_bc['k']} de {_o_bc['n']} ({_o_bc['fraccion']:.0%}); {_d_bc['k']} de {_d_bc['n']}")
+prueba("Con el prior escéptico Beta(1, 20) sobre la fracción de puentes no declarados, ninguna lectura da más de un 5 % de probabilidad a superar el umbral",
+       all(x["p_supera_umbral"] < 0.05 for x in _l_bc.values()), f"la más alta: {max(x['p_supera_umbral'] for x in _l_bc.values()):.1%}")
+prueba("Beth en Paley: sin el puente, dos copias con las mismas observaciones pueden diferir sobre si el ojo tiene autor (sat); con él, no (unsat). Es el mismo papel que tiene R en este estudio",
+       _beth_bc(False) == sat and _beth_bc(True) == unsat)
+prueba("Sustitución en Paley: «lo natural y adaptado procede de un proceso sin mente» es igual de consistente con las observaciones (sat). La anatomía sola no elige entre los dos puentes",
+       _sust_bc() == sat)
+prueba("Del puente declarado no se sigue un solo Dios: el ojo y el oído pueden tener autores distintos (sat). Paley menciona esa posibilidad en la p. 41 («there may be many such agents»), sin defenderla, y deja la unidad para el capítulo XXV",
+       _va_bc() == sat and not _sigue_bc(["MENTE"], ["MENTE", "DIOS"]))
+_pi_bc = 0.5
+_comun_bc = lambda n: _pi_bc                               # un puente común: o vale para todos los ejemplos o para ninguno
+_indep_bc = lambda n: 1 - (1 - _pi_bc) ** n                # puentes independientes
+prueba("Argumento acumulativo (cap. VI): los hechos son independientes, el puente no. Las 22 inferencias caen si se retira MENTE; con un puente común de probabilidad 50 %, 22 ejemplos dan lo mismo que 1, y solo con puentes independientes darían casi certeza",
+       _r_bc["sin_MENTE"] == 22 and _comun_bc(22) == _comun_bc(1) == 0.5 and _indep_bc(22) > 0.999999,
+       f"puente común: 50 %; independientes: {_indep_bc(22):.5%} (modelo ilustrativo: si el puente falla, el ejemplo no aporta nada)")
+_post_bc = lambda q, s, m=1/21: (q / s) * m / ((q / s) * m + 1 - m)      # q = P(ojo | diseño), s = P(ojo | rival), m = media de Beta(1, 20)
+prueba("Bayes frente al azar puro, a favor de Paley: si P(ojo | azar) = 10⁻¹², basta P(ojo | diseño) = 10⁻⁹ para que un escéptico Beta(1, 20) pase del 97 %. Contra el azar, el argumento es fuerte",
+       _post_bc(1e-9, 1e-12) > 0.97, f"{_post_bc(1e-9, 1e-12):.1%} (probabilidades ilustrativas)")
+prueba("Bayes frente a la selección natural, en contra de Paley: si P(ojo | selección) > 1/20, ni un diseñador que hiciera el ojo con certeza lleva a ese escéptico al 50 %. La conclusión depende del rival, que Paley no pudo conocer",
+       _post_bc(1, 0.051) < 0.5 < _post_bc(1, 0.049), "umbral exacto: P(ojo | rival) = 1/20 con P(ojo | diseño) = 1")
+_n_bc = math.log(1.01**1829) / math.log(1 + 0.5 * 0.01 * 0.01)
+prueba("Hay un proceso que no es azar ni diseño: el modelo de Nilsson y Pelger lleva de una mancha sensible a la luz a un ojo con lente en 1829 pasos del 1 %, unas 364 000 generaciones (cálculo reproducido)",
+       abs(_n_bc - 363992) < 1, f"{_n_bc:.0f} generaciones con h² = 0,5, i = 0,01 y V = 0,01")
+dato("Alcance del modelo del ojo: supone que ya existen células sensibles a la luz y calcula la forma óptica, no el origen de los fotorreceptores ni del cerebro",
+     "NILSSON, D.-E.; PELGER, S. A pessimistic estimate of the time required for an eye to evolve. Proceedings of the Royal Society B, 1994, 256(1345), 53-58. N2 el cálculo, N4 que la historia real siguiera esa ruta")
+dato("Crítica a Paley: Oppy sostiene que reconocemos el reloj como obra humana por lo que sabemos de sus materiales y su fabricación, no por su función; Sober, que sin conocer los fines del diseñador no se puede calcular P(ojo | diseño)",
+     "OPPY, G. Paley's argument for design. Philo, 2002, 5, 161-173; OPPY, G. Paley's argument revisited (manuscrito en PhilArchive); SOBER, E. The design argument, en MANSON, N. A. (ed.) God and Design. London: Routledge, 2003. N4")
+dato("Defensa de Paley: Schupbach lo lee como inferencia a la mejor explicación, y Oppy reconoce que puede tener razón en eso; McGrew responde a Sober que la frecuencia con que los agentes conocidos producen algo permite estimar P(dato | diseño) sin conocer sus fines",
+     "SCHUPBACH, J. Paley's inductive inference to design: a response to Graham Oppy. Philosophia Christi, 2005, 7(2), 491-502 † (citado a través de Oppy); McGREW, L. Testability, likelihoods, and design. Philo, 2004 (volumen y páginas sin comprobar). N4")
+prueba("Herramientas del protocolo listas para los dos codificadores humanos: kappa y Clopper-Pearson dan los valores conocidos",
+       abs(_kappa_bc(["si"] * 25 + ["no"] * 25, ["si"] * 20 + ["no"] * 5 + ["si"] * 10 + ["no"] * 15) - 0.4) < 1e-12
+       and abs(_cp_bc(0, 10)[1] - (1 - 0.025 ** 0.1)) < 1e-9, "kappa 0,40 en el ejemplo clásico 20-5-10-15")
+
 print("\n=== BE. CUERDAS Y DIMENSIONES EXTRA: LO DEMOSTRADO, LO MEDIDO Y LO QUE SIGUE SIENDO HIPÓTESIS ===")
 _hbar, _c0, _G0 = C.hbar, C.c, C.G
 _lP = math.sqrt(_hbar * _G0 / _c0**3)
