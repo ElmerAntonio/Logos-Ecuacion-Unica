@@ -2302,6 +2302,19 @@ dato("Defensa de Paley: Schupbach lo lee como inferencia a la mejor explicación
 prueba("Herramientas del protocolo listas para los dos codificadores humanos: kappa y Clopper-Pearson dan los valores conocidos",
        abs(_kappa_bc(["si"] * 25 + ["no"] * 25, ["si"] * 20 + ["no"] * 5 + ["si"] * 10 + ["no"] * 15) - 0.4) < 1e-12
        and abs(_cp_bc(0, 10)[1] - (1 - 0.025 ** 0.1)) < 1e-9, "kappa 0,40 en el ejemplo clásico 20-5-10-15")
+from paley.simulacion.analizar import analizar as _sim_bc, fleiss as _fl_bc
+dato("Ensayo de codificación de Paley con siete codificadores y dos buscadores de IA, con protocolo publicado antes de ejecutarlo. No sustituye a los dos codificadores humanos ni cierra PR7: comparten entrenamiento y el ciego no fue completo",
+     "Protocolo, instrucciones, respuestas y límites en paley/simulacion/. N4")
+_s_bc = _sim_bc(); _p_bc = _s_bc["principal"]
+# Tabla de Fleiss (1971): 10 casos, 14 evaluadores, 5 categorías; kappa publicado, 0,210.
+_tabla_bc = [(0,0,0,0,14), (0,2,6,4,2), (0,0,3,5,6), (0,3,9,2,0), (2,2,8,1,1), (7,7,0,0,0), (3,2,6,3,0), (2,5,3,2,2), (6,5,2,1,0), (0,2,2,3,7)]
+_k71_bc = _fl_bc([[c for c, n_ in enumerate(f) for _ in range(n_)] for f in _tabla_bc])
+prueba("El ensayo con IA también queda por debajo del 50 % de PR7, pero su acuerdo no llega al 0,70 exigido: por la regla fijada de antemano se declara no fiable. El cálculo del kappa de Fleiss reproduce el ejemplo publicado por su autor",
+       (_p_bc["k"], _p_bc["n"], _s_bc["citas_malas"]) == (6, 22, 0) and 0.60 < _s_bc["fleiss"] < 0.70 and abs(_k71_bc - 0.210) < 5e-4,
+       f"{_p_bc['k']} de {_p_bc['n']}; kappa de Fleiss {_s_bc['fleiss']:.2f}; ejemplo de 1971: {_k71_bc:.3f}")
+prueba("El recuento depende de quién lee: los siete codificadores van de 2 a 10 de 22 y los dos buscadores, con sus propias listas, de 0 de 15 a 12 de 25. Es evidencia en contra de fiarse de una sola codificación",
+       sorted(k_ for k_, _ in _s_bc["por_codificador"].values()) == [2, 6, 6, 8, 8, 8, 10] and _s_bc["buscadores"] == {"buscador_1": (12, 25), "buscador_2": (0, 15)},
+       "ninguno llega a la mitad")
 
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)

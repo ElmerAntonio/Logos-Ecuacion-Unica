@@ -1,0 +1,496 @@
+[
+ {
+  "id": "P01",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Lo que vale para el reloj vale también para los órganos y los seres vivos.",
+    "declarado": "si",
+    "cita": "may be repeated with strict propriety, concerning the eye; concerning animals; concerning plants; concerning, indeed, all the organized parts of the works of nature",
+    "pagina": "55"
+   },
+   {
+    "premisa": "El artífice de los órganos es Dios, y no otro agente inteligente o varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Paley declara que el artificio exige artífice, pero no enuncia por qué ese artífice es Dios; en la p. 41 incluso admite como suposición muchos agentes."
+ },
+ {
+  "id": "P02",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Lo que vale para el reloj vale también para los órganos y los seres vivos.",
+    "declarado": "si",
+    "cita": "may be repeated with strict propriety, concerning the eye; concerning animals; concerning plants; concerning, indeed, all the organized parts of the works of nature",
+    "pagina": "55"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Se observa el ajuste a las leyes ópticas; «fue hecho para» se añade, pero la premisa que lo añade está escrita, sea o no verdadera."
+ },
+ {
+  "id": "P03",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Lo que vale para el reloj vale también para los órganos y los seres vivos.",
+    "declarado": "si",
+    "cita": "may be repeated with strict propriety, concerning the eye; concerning animals; concerning plants; concerning, indeed, all the organized parts of the works of nature",
+    "pagina": "55"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La correlación entre forma del cristalino y medio es lo observado; el paso a la elección lo cubre la regla general de la p. 11."
+ },
+ {
+  "id": "P04",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Lo que sirve a un propósito exige alguien capaz de proponérselo.",
+    "declarado": "si",
+    "cita": "subserviency and relation to a purpose, without that which could intend a purpose",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Lo que vale para el reloj vale también para los órganos y los seres vivos.",
+    "declarado": "si",
+    "cita": "may be repeated with strict propriety, concerning the eye; concerning animals; concerning plants; concerning, indeed, all the organized parts of the works of nature",
+    "pagina": "55"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El pasaje es una pregunta retórica, pero la premisa que la sostiene está afirmada en la p. 11."
+ },
+ {
+  "id": "P05",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Quien forma un mecanismo para un fin comprende su construcción.",
+    "declarado": "si",
+    "cita": "an artificer or artificers who formed it for the purpose which we find it actually to answer; who comprehended its construction, and designed its use",
+    "pagina": "3"
+   },
+   {
+    "premisa": "Lo que vale para el reloj vale también para los órganos y los seres vivos.",
+    "declarado": "si",
+    "cita": "may be repeated with strict propriety, concerning the eye; concerning animals; concerning plants; concerning, indeed, all the organized parts of the works of nature",
+    "pagina": "55"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El puente del conocimiento se afirma del reloj y no como regla general; lo doy por declarado porque la p. 55 lo extiende al ojo."
+ },
+ {
+  "id": "P06",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "No hay artificio sin artífice ni designio sin diseñador.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Los mecanismos naturales son artificios al menos tan claros como los del arte.",
+    "declarado": "si",
+    "cita": "the contrivances of nature surpass the contrivances of art, in the complexity, subtility, and curiosity of the mechanism",
+    "pagina": "18"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "P07",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "El parecido entre los ojos de distintas especies, con variaciones según el medio, procede de un plan y no de otra causa común.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Lo observado son semejanzas y diferencias; en las pp. 65-66 opone la clasificación a una hipótesis rival, pero no afirma que el parecido implique un plan único."
+ },
+ {
+  "id": "P08",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El propio pasaje repite el puente que ya está enunciado como regla general en la p. 11."
+ },
+ {
+  "id": "P09",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Que un órgano esté protegido indica que su autor siente cuidado o interés por él.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Lo observado es protección; el cuidado es una actitud añadida, y el texto la nombra («shows the same care») sin enunciar la premisa que la autoriza."
+ },
+ {
+  "id": "P10",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "La necesidad de un órgano no puede dar lugar, por ningún proceso, al órgano que la satisface.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "La premisa sobre la necesidad solo aparece como pregunta retórica en el mismo pasaje; no la cuento como frase que la afirme."
+ },
+ {
+  "id": "P11",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Quien forma un mecanismo para un fin comprende su construcción.",
+    "declarado": "si",
+    "cita": "an artificer or artificers who formed it for the purpose which we find it actually to answer; who comprehended its construction, and designed its use",
+    "pagina": "3"
+   },
+   {
+    "premisa": "Lo que vale para el reloj vale también para los órganos y los seres vivos.",
+    "declarado": "si",
+    "cita": "may be repeated with strict propriety, concerning the eye; concerning animals; concerning plants; concerning, indeed, all the organized parts of the works of nature",
+    "pagina": "55"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Conocer los materiales se toma como parte de comprender la construcción, afirmado del reloj y extendido en la p. 55."
+ },
+ {
+  "id": "P12",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "En la elección y adaptación de medios se ve una inteligencia creadora.",
+    "declarado": "si",
+    "cita": "it is in the construction of instruments, in the choice and adaptation of means, that a creative intelligence is seen",
+    "pagina": "40"
+   },
+   {
+    "premisa": "El artífice de los órganos es Dios, y no otro agente inteligente o varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El pasaje dice que el artificio da testimonio de la Deidad, pero presupone que el artífice es ella."
+ },
+ {
+  "id": "P13",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Lo que vale para el reloj vale también para los órganos y los seres vivos.",
+    "declarado": "si",
+    "cita": "may be repeated with strict propriety, concerning the eye; concerning animals; concerning plants; concerning, indeed, all the organized parts of the works of nature",
+    "pagina": "55"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La transmisión de la vibración se observa; el diseño se añade mediante la regla general declarada."
+ },
+ {
+  "id": "P14",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "No hay artificio sin artífice ni designio sin diseñador.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Lo dicho del reloj que produce otro reloj vale para la reproducción de plantas y animales.",
+    "declarado": "si",
+    "cita": "whatever was true of the watch, under the hypothesis above-mentioned, is true of plants and animals",
+    "pagina": "50"
+   },
+   {
+    "premisa": "La causa del artificio tiene que guardar con su efecto la relación del carpintero con la silla, y el progenitor no la guarda.",
+    "declarado": "si",
+    "cita": "Neither the one nor the other bears that sort of relation to what proceeds from them, which a joiner does to the chair which he makes",
+    "pagina": "52"
+   },
+   {
+    "premisa": "Retroceder en la serie de progenitores no elimina la necesidad de un artífice.",
+    "declarado": "si",
+    "cita": "Nor is any thing gained by running the difficulty farther back",
+    "pagina": "12"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La conclusión solo pide otro artífice, sin identificarlo, y para eso las premisas están escritas."
+ },
+ {
+  "id": "P15",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "No hay artificio sin artífice ni designio sin diseñador.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "La causa del artificio tiene que guardar con su efecto la relación del carpintero con la silla, y el progenitor no la guarda.",
+    "declarado": "si",
+    "cita": "Neither the one nor the other bears that sort of relation to what proceeds from them, which a joiner does to the chair which he makes",
+    "pagina": "52"
+   },
+   {
+    "premisa": "Retroceder en la serie de progenitores no elimina la necesidad de un artífice.",
+    "declarado": "si",
+    "cita": "Nor is any thing gained by running the difficulty farther back",
+    "pagina": "12"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La conclusión se limita a que la causa es otra; no dice cuál."
+ },
+ {
+  "id": "P16",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "No hay artificio sin artífice ni designio sin diseñador.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Una inteligencia que no interviene en la formación cuenta como inexistente para explicar el artificio.",
+    "declarado": "si",
+    "cita": "there being no difference, as far as argument is concerned, between an intelligence which is not exerted, and an intelligence which does not exist",
+    "pagina": "55"
+   },
+   {
+    "premisa": "Retroceder en la serie de progenitores no elimina la necesidad de un artífice.",
+    "declarado": "si",
+    "cita": "Nor is any thing gained by running the difficulty farther back",
+    "pagina": "12"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Que el artífice no sea un progenitor anterior depende del argumento contra el regreso, que está declarado en el capítulo II."
+ },
+ {
+  "id": "P17",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Las cualidades e intención del autor se juzgan por la mayoría de los casos logrados, no por los fallos.",
+    "declarado": "si",
+    "cita": "not from an instance in which they fail, but from the great plurality of instances in which they succeed",
+    "pagina": "57"
+   },
+   {
+    "premisa": "Que los órganos funcionen bien para el organismo muestra que su autor es bueno, y no solo hábil.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "La benevolencia se menciona como ya evidenciada, sin la premisa que lleva del buen funcionamiento a la bondad."
+ },
+ {
+  "id": "P18",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Nada que cumpla un fin valioso mediante un mecanismo complejo ha existido sin intención.",
+    "declarado": "si",
+    "cita": "In no assignable instance hath such a thing existed without intention somewhere.",
+    "pagina": "63"
+   },
+   {
+    "premisa": "La hipótesis de muchas variantes de las que quedan las viables carece de apoyo observable.",
+    "declarado": "si",
+    "cita": "no foundation whatever for this conjecture in any thing which we observe in the works of nature",
+    "pagina": "64"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La premisa general ya incluye los cuerpos organizados, que es lo que se discute, pero está declarada."
+ },
+ {
+  "id": "P19",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Si las facultades guardan referencia a los objetos del medio, hay intención.",
+    "declarado": "si",
+    "cita": "if there be that reference, then there is intention",
+    "pagina": "71"
+   },
+   {
+    "premisa": "Facultades repartidas al azar y sin referencia al medio no darían los beneficios que se ven.",
+    "declarado": "si",
+    "cita": "Faculties thrown down upon animals at random, and without reference to the objects amidst which they are placed, would not produce",
+    "pagina": "70"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El puente es la frase misma del pasaje; se observa correspondencia y la intención se añade con ese condicional."
+ },
+ {
+  "id": "P20",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "El orden consiste en la adaptación de medios a un fin.",
+    "declarado": "si",
+    "cita": "Order itself is only the adaptation of means to an end",
+    "pagina": "71"
+   },
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Un principio ciego produciría orden en todas partes.",
+    "declarado": "si",
+    "cita": "order is not universal; which it would be, if it issued from a constant and necessary principle",
+    "pagina": "71"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "P21",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Un solo ejemplo de artificio basta como prueba.",
+    "declarado": "si",
+    "cita": "The proof in each example is complete",
+    "pagina": "77"
+   },
+   {
+    "premisa": "El artífice inteligente del ojo es el Creador de la naturaleza.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Dudoso: si «Creator» significara solo artífice del ojo no faltaría nada, pero Paley usa el término para Dios."
+ },
+ {
+  "id": "P22",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la adaptación de medios a un fin implican una inteligencia.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Un solo ejemplo de artificio basta como prueba.",
+    "declarado": "si",
+    "cita": "The proof in each example is complete",
+    "pagina": "77"
+   },
+   {
+    "premisa": "El artífice de los órganos es Dios, y no otro agente inteligente o varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Que cada ejemplo pruebe un artífice está declarado; que la acción sea divina no tiene premisa escrita."
+ }
+]

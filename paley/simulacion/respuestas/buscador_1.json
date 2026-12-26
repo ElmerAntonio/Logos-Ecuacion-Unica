@@ -1,0 +1,625 @@
+[
+ {
+  "id": "B01",
+  "pagina": 17,
+  "cita": "every manifestation of design, which existed in the watch, exists in the works of nature",
+  "observacion": "Las obras de la naturaleza presentan los mismos indicios de artificio que el reloj, en mayor grado y número.",
+  "conclusion": "La naturaleza tiene un autor inteligente; negarlo es ateísmo.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "Las obras de la naturaleza muestran artificio del mismo tipo que las del arte, de modo que vale para ellas el mismo razonamiento.",
+    "declarado": "si",
+    "cita": "the contrivances of nature surpass the contrivances of art, in the complexity, subtility, and curiosity of the mechanism",
+    "pagina": 18
+   },
+   {
+    "premisa": "El autor del artificio natural es Dios, el Creador, y no otro agente inteligente u otros varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El paso de «un artífice» a la negación del ateísmo exige identificarlo con Dios, y esa identidad se usa sin afirmarse como premisa."
+ },
+ {
+  "id": "B02",
+  "pagina": 19,
+  "cita": "What plainer manifestation of design can there be than this difference?",
+  "observacion": "El cristalino del pez es más redondo que el de los animales terrestres, como exige la refracción en el agua.",
+  "conclusion": "El autor del ojo obró con designio, elección, consideración y propósito.",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia y mente.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": 11
+   },
+   {
+    "premisa": "Las obras de la naturaleza muestran artificio del mismo tipo que las del arte, de modo que vale para ellas el mismo razonamiento.",
+    "declarado": "si",
+    "cita": "the contrivances of nature surpass the contrivances of art, in the complexity, subtility, and curiosity of the mechanism",
+    "pagina": 18
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La conclusión se limita a un autor con propósito; no hace falta identificarlo con Dios."
+ },
+ {
+  "id": "B03",
+  "pagina": 21,
+  "cita": "How is it possible, under circumstances of such close affinity, and under the operation of equal evidence, to exclude contrivance from the one",
+  "observacion": "Las lentes del telescopio y los humores del ojo se parecen en figura, posición y poder sobre la luz.",
+  "conclusion": "El ojo es obra de artificio, igual que el telescopio.",
+  "puentes": [
+   {
+    "premisa": "El ojo y el telescopio son instrumentos de la misma clase, y lo que prueba artificio en uno lo prueba en el otro.",
+    "declarado": "si",
+    "cita": "for the production of the image, these are instruments of the same kind",
+    "pagina": 21
+   },
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "B04",
+  "pagina": 22,
+  "cita": "Could this be in the eye without purpose, which suggested to the optician the only effectual means of attaining that purpose?",
+  "observacion": "El ojo evita la dispersión de colores combinando humores de distinto poder refractivo, y el óptico lo imitó.",
+  "conclusion": "Esa combinación fue puesta en el ojo con un propósito.",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia y mente.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": 11
+   },
+   {
+    "premisa": "El ojo y el telescopio son instrumentos de la misma clase, y lo que prueba artificio en uno lo prueba en el otro.",
+    "declarado": "si",
+    "cita": "for the production of the image, these are instruments of the same kind",
+    "pagina": 21
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Se toma el propósito como intención de un autor, no como mera función."
+ },
+ {
+  "id": "B05",
+  "pagina": 24,
+  "cita": "This is a structure extremely artificial.",
+  "observacion": "La pupila cambia de diámetro según la luz y conserva siempre su forma circular, mediante fibras dispuestas como las pondría un artista.",
+  "conclusion": "La estructura es obra de consideración y artificio.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "Las obras de la naturaleza muestran artificio del mismo tipo que las del arte, de modo que vale para ellas el mismo razonamiento.",
+    "declarado": "si",
+    "cita": "the contrivances of nature surpass the contrivances of art, in the complexity, subtility, and curiosity of the mechanism",
+    "pagina": 18
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El pasaje no nombra al autor; la conclusión se deduce de la comparación con el artista."
+ },
+ {
+  "id": "B06",
+  "pagina": 27,
+  "cita": "The most secret laws of optics must have been known to the author of a structure endowed with such a capacity of change.",
+  "observacion": "El ojo cambia la córnea, el cristalino y el eje para enfocar objetos cercanos y lejanos.",
+  "conclusion": "El autor del ojo existe y conocía las leyes más secretas de la óptica.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "Quien hace una estructura ajustada a unas leyes tiene que conocer esas leyes.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Del reloj se dice que su artífice entendía el mecanismo, pero no se enuncia la regla general de que el ajuste a una ley pruebe conocimiento de ella."
+ },
+ {
+  "id": "B07",
+  "pagina": 29,
+  "cita": "or, if it be a contrivance, that it is without a contriver!",
+  "observacion": "El ojo se ajusta por sí mismo a distintas luces y distancias, y supera al reloj que se autorregula de Harrison.",
+  "conclusion": "El ojo es un artificio y tiene un artífice.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "Las obras de la naturaleza muestran artificio del mismo tipo que las del arte, de modo que vale para ellas el mismo razonamiento.",
+    "declarado": "si",
+    "cita": "the contrivances of nature surpass the contrivances of art, in the complexity, subtility, and curiosity of the mechanism",
+    "pagina": 18
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "B08",
+  "pagina": 31,
+  "cita": "one general plan laid down, and that plan varied with the varying exigences to which it is to be applied",
+  "observacion": "Los ojos de aves, peces, anguila y otros animales se parecen en lo general y difieren según su modo de vida y su medio.",
+  "conclusion": "Hay un plan general único, variado a propósito según las necesidades.",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia y mente.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": 11
+   },
+   {
+    "premisa": "Las semejanzas entre especies distintas proceden de un plan único y no de otra causa común.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Los rasgos adaptados están cubiertos por la premisa general, pero la unidad del plan a partir de las semejanzas se da por vista."
+ },
+ {
+  "id": "B09",
+  "pagina": 33,
+  "cita": "in the hands of the Creator, great and little are nothing",
+  "observacion": "En el fondo del ojo cabe, pequeña y exacta, la imagen de un paisaje de varias leguas.",
+  "conclusion": "Para el Creador no hay diferencia entre lo grande y lo pequeño.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "El autor del artificio natural es Dios, el Creador, y no otro agente inteligente u otros varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   },
+   {
+    "premisa": "Lo que se logra en una escala ínfima muestra que el poder del autor no está limitado por el tamaño.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Podría leerse como reflexión piadosa; se incluye porque pasa de un hecho a un atributo del Creador."
+ },
+ {
+  "id": "B10",
+  "pagina": 33,
+  "cita": "there is to be seen, in every thing belonging to it and about it, an extraordinary degree of care, an anxiety for its preservation",
+  "observacion": "El ojo está alojado en una cuenca ósea, envuelto en grasa y resguardado por las cejas.",
+  "conclusion": "El autor del ojo cuidó de su conservación.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "Que una parte esté protegida muestra cuidado de su autor por ella, y no solo una disposición útil.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El texto ve el cuidado directamente en la estructura, sin enunciar el paso de protección a cuidado."
+ },
+ {
+  "id": "B11",
+  "pagina": 34,
+  "cita": "Are there, in any work of art whatever, purposes more evident than those which this organ fulfils?",
+  "observacion": "El párpado defiende, limpia y cierra el ojo.",
+  "conclusion": "El párpado se hizo con propósitos evidentes.",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia y mente.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": 11
+   },
+   {
+    "premisa": "Las obras de la naturaleza muestran artificio del mismo tipo que las del arte, de modo que vale para ellas el mismo razonamiento.",
+    "declarado": "si",
+    "cita": "the contrivances of nature surpass the contrivances of art, in the complexity, subtility, and curiosity of the mechanism",
+    "pagina": 18
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Se separa de la cuenca y las cejas porque aporta un hecho nuevo y concluye propósito, no cuidado."
+ },
+ {
+  "id": "B12",
+  "pagina": 35,
+  "cita": "could the want of the eye generate the gland which produces the tear, or bore the hole by which it is discharged",
+  "observacion": "Una glándula humedece el ojo y un conducto a través del hueso evacua el líquido sobrante.",
+  "conclusion": "La provisión no nace de la necesidad misma, sino de una causa que la dispuso para ese fin.",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia y mente.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": 11
+   },
+   {
+    "premisa": "Una necesidad no puede producir por sí misma el órgano que la satisface.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "La premisa aparece solo como pregunta retórica referida al ojo; no se cuenta como afirmada."
+ },
+ {
+  "id": "B13",
+  "pagina": 37,
+  "cita": "Does not this, if any thing can do it, bespeak an artist, master of his work, acquainted with his materials?",
+  "observacion": "La membrana nictitante combina una sustancia elástica con un músculo situado detrás del ojo que tira de ella mediante un tendón fino.",
+  "conclusion": "Hay un artista, maestro de su obra y conocedor de sus materiales.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "Las obras de la naturaleza muestran artificio del mismo tipo que las del arte, de modo que vale para ellas el mismo razonamiento.",
+    "declarado": "si",
+    "cita": "the contrivances of nature surpass the contrivances of art, in the complexity, subtility, and curiosity of the mechanism",
+    "pagina": 18
+   },
+   {
+    "premisa": "El uso acertado de las propiedades de un material prueba que el autor las conocía.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "La existencia del artista está cubierta; el conocimiento de los materiales necesita otra premisa no enunciada."
+ },
+ {
+  "id": "B14",
+  "pagina": 41,
+  "cita": "God prescribes limits to his power, that he may let in the exercise, and thereby exhibit demonstrations of his wisdom",
+  "observacion": "En la naturaleza los fines se logran con aparatos ajustados a leyes generales, no cambiando ni suspendiendo las leyes.",
+  "conclusion": "Dios limitó su propio poder para mostrar su sabiduría.",
+  "puentes": [
+   {
+    "premisa": "La inteligencia creadora se manifiesta en la construcción de instrumentos y en la adaptación de medios.",
+    "declarado": "si",
+    "cita": "it is in the construction of instruments, in the choice and adaptation of means, that a creative intelligence is seen",
+    "pagina": 40
+   },
+   {
+    "premisa": "Dios es omnipotente y podría haber logrado los mismos fines sin medios.",
+    "declarado": "si",
+    "cita": "Whatever is done, God could have done without the intervention of instruments or means",
+    "pagina": 40
+   },
+   {
+    "premisa": "Las criaturas racionales solo podían conocer la sabiduría de Dios por la exhibición del artificio.",
+    "declarado": "si",
+    "cita": "It is only by the display of contrivance, that the existence, the agency, the wisdom of the Deity, could be testified to his rational creatures.",
+    "pagina": 40
+   },
+   {
+    "premisa": "Dios quiso que sus criaturas racionales conocieran su sabiduría.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Se responde a una objeción, pero se saca una conclusión nueva; el deseo de darse a conocer queda supuesto en la finalidad que se atribuye a Dios."
+ },
+ {
+  "id": "B15",
+  "pagina": 44,
+  "cita": "It seems evidently designed to continue towards the sensorium the tremulous motions which are excited in the membrane of the tympanum",
+  "observacion": "El oído reúne pabellón, conducto, tímpano y cadena de huesecillos conectados que transmiten el sonido hacia el cerebro.",
+  "conclusion": "El oído fue proyectado para recibir y transmitir el sonido.",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia y mente.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": 11
+   },
+   {
+    "premisa": "Las obras de la naturaleza muestran artificio del mismo tipo que las del arte, de modo que vale para ellas el mismo razonamiento.",
+    "declarado": "si",
+    "cita": "the contrivances of nature surpass the contrivances of art, in the complexity, subtility, and curiosity of the mechanism",
+    "pagina": 18
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Se agrupan las partes del oído en un solo argumento porque la conclusión es la misma."
+ },
+ {
+  "id": "B16",
+  "pagina": 51,
+  "cita": "So it is with the plant, and the seed produced by it.",
+  "observacion": "La semilla contiene una organización apta para germinar, y la planta que la produce es pasiva e inconsciente.",
+  "conclusion": "El artificio de la semilla se debe al autor de la planta, no a la planta.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "El progenitor no es el autor del artificio que hay en lo que produce.",
+    "declarado": "si",
+    "cita": "this cause the parent plant or animal does not supply",
+    "pagina": 53
+   },
+   {
+    "premisa": "Quien hace un mecanismo que produce otro es el autor del segundo.",
+    "declarado": "si",
+    "cita": "the maker of the watch before him, was, in truth and reality, the maker of every watch produced from it",
+    "pagina": 16
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La tercera premisa se afirma del reloj y el texto la extiende expresamente a la planta."
+ },
+ {
+  "id": "B17",
+  "pagina": 52,
+  "cita": "if there be contrivance, it is none of hers",
+  "observacion": "El huevo contiene provisión para formar y nutrir un animal, y el ave no la conoce ni puede alterarla.",
+  "conclusion": "El artificio del huevo exige otra causa que lo haya proyectado.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "El progenitor no es el autor del artificio que hay en lo que produce.",
+    "declarado": "si",
+    "cita": "this cause the parent plant or animal does not supply",
+    "pagina": 53
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La conclusión positiva se completa en la página 53, donde se pide una causa que dé razón del ajuste."
+ },
+ {
+  "id": "B18",
+  "pagina": 54,
+  "cita": "For the contrivance discovered in the structure of the thing produced, we want a contriver.",
+  "observacion": "Los animales vivíparos, incluido el ser humano, producen crías cuya estructura ni idean ni comprenden.",
+  "conclusion": "El artificio de la cría tiene un artífice distinto del progenitor.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "El progenitor no es el artífice, pues ignora por qué lo producido tiene su forma.",
+    "declarado": "si",
+    "cita": "He is in total ignorance why that which is produced took its present form rather than any other.",
+    "pagina": 55
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Se cuenta aparte de la semilla y el huevo porque añade el caso de un progenitor racional."
+ },
+ {
+  "id": "B19",
+  "pagina": 57,
+  "cita": "these last ought to be referred to some cause, though we be ignorant of it, other than defect",
+  "observacion": "En la gran mayoría de los casos la naturaleza muestra habilidad, poder y beneficio, junto a algunas imperfecciones.",
+  "conclusion": "El autor no carece de conocimiento ni de benevolencia.",
+  "puentes": [
+   {
+    "premisa": "La inteligencia creadora se manifiesta en la construcción de instrumentos y en la adaptación de medios.",
+    "declarado": "si",
+    "cita": "it is in the construction of instruments, in the choice and adaptation of means, that a creative intelligence is seen",
+    "pagina": 40
+   },
+   {
+    "premisa": "La intención del autor se juzga por la mayoría de casos en que acierta y no por los fallos.",
+    "declarado": "si",
+    "cita": "not from an instance in which they fail, but from the great plurality of instances in which they succeed",
+    "pagina": 57
+   },
+   {
+    "premisa": "Que algo resulte beneficioso para las criaturas prueba que su autor quiso su bien.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Responde a una objeción, pero concluye sobre atributos; la benevolencia se da por evidente sin decir por qué el beneficio la prueba."
+ },
+ {
+  "id": "B20",
+  "pagina": 63,
+  "cita": "than that by which chance is excluded from the present disposition of the natural world",
+  "observacion": "Lentes, retina negra a la distancia exacta y nervio óptico se reúnen no en un individuo, sino en casi todas las especies.",
+  "conclusion": "El ojo no se debe al azar, sino a una intención.",
+  "puentes": [
+   {
+    "premisa": "El azar no produce un cuerpo organizado que cumpla un fin útil mediante un mecanismo complicado.",
+    "declarado": "si",
+    "cita": "In no assignable instance hath such a thing existed without intention somewhere.",
+    "pagina": 63
+   },
+   {
+    "premisa": "La única alternativa al azar es la intención de un autor.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El texto define el azar como causas sin designio, lo que acerca la alternativa a una definición, pero no afirma que no haya una tercera opción."
+ },
+ {
+  "id": "B21",
+  "pagina": 65,
+  "cita": "appear to me to contradict the supposition of the present world being the remains of an indefinite variety of existences",
+  "observacion": "Los seres organizados se distribuyen en clases, géneros y especies regulares.",
+  "conclusion": "El mundo presente responde a un plan y no es el resto de combinaciones al azar.",
+  "puentes": [
+   {
+    "premisa": "Un orden regular de clases no puede salir de combinaciones sin plan.",
+    "declarado": "si",
+    "cita": "the hypothesis is inconsistent with this phænomenon",
+    "pagina": 66
+   },
+   {
+    "premisa": "Si el orden de las clases no viene de combinaciones al azar, viene del plan de un autor.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Es sobre todo una refutación; la conclusión positiva de un plan está solo insinuada."
+ },
+ {
+  "id": "B22",
+  "pagina": 69,
+  "cita": "whether the teeth were made expressly for the mastication of food, the feet for walking, the hands for holding",
+  "observacion": "Los dientes sirven para masticar, los pies para andar y las manos para asir.",
+  "conclusion": "Esas partes se hicieron expresamente para sus usos.",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia y mente.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": 11
+   },
+   {
+    "premisa": "El uso no surgió después de que el animal descubriera para qué le servían las partes.",
+    "declarado": "si",
+    "cita": "I think that there is very little place for it in the works of nature",
+    "pagina": 67
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Responde a una objeción, pero aplica la conclusión de intención a hechos nuevos."
+ },
+ {
+  "id": "B23",
+  "pagina": 71,
+  "cita": "if there be that reference, then there is intention",
+  "observacion": "Los órganos de cada animal (pata palmeada, picos, trompa de la abeja) corresponden a los objetos de su medio.",
+  "conclusion": "Las facultades de los animales fueron concertadas con su medio por una intención.",
+  "puentes": [
+   {
+    "premisa": "Facultades dadas al azar, sin referencia al medio, no darían los beneficios que se observan.",
+    "declarado": "si",
+    "cita": "Faculties thrown down upon animals at random, and without reference to the objects amidst which they are placed, would not produce to",
+    "pagina": 70
+   },
+   {
+    "premisa": "Si hay referencia de las facultades a sus objetos, hay intención.",
+    "declarado": "si",
+    "cita": "if there be that reference, then there is intention",
+    "pagina": 71
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Los dos puentes están escritos en el propio pasaje."
+ },
+ {
+  "id": "B24",
+  "pagina": 72,
+  "cita": "Where order is wanted, there we find it; where order is not wanted, i. e. where, if it prevailed, it would be useless, there we do not find it.",
+  "observacion": "Hay orden exacto en el ojo y ninguno en rocas, montañas y costas, donde sería inútil.",
+  "conclusion": "El orden procede de una mente que elige y no de un principio ciego.",
+  "puentes": [
+   {
+    "premisa": "Un principio ciego y necesario daría un orden universal e indiscriminado.",
+    "declarado": "si",
+    "cita": "order is not universal; which it would be, if it issued from a constant and necessary principle",
+    "pagina": 71
+   },
+   {
+    "premisa": "El orden es adaptación de medios a un fin y supone una mente que adapta.",
+    "declarado": "si",
+    "cita": "a principle of order therefore can only signify the mind and intention which so adapts them",
+    "pagina": 71
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La conclusión negativa está explícita; la positiva se toma de la definición de orden de la página 71."
+ },
+ {
+  "id": "B25",
+  "pagina": 75,
+  "cita": "it would be alone sufficient to support the conclusion which we draw from it, as to the necessity of an intelligent Creator",
+  "observacion": "El ojo reúne lentes, tendones que lo dirigen, defensa, lubricación y desagüe en un solo sistema útil.",
+  "conclusion": "Es necesario un Creador inteligente.",
+  "puentes": [
+   {
+    "premisa": "No hay designio ni disposición de medios a un fin sin una inteligencia que los haya proyectado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": 11
+   },
+   {
+    "premisa": "El azar no produce un cuerpo organizado que cumpla un fin útil mediante un mecanismo complicado.",
+    "declarado": "si",
+    "cita": "In no assignable instance hath such a thing existed without intention somewhere.",
+    "pagina": 63
+   },
+   {
+    "premisa": "El autor del artificio natural es Dios, el Creador, y no otro agente inteligente u otros varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": null
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Repite en parte hechos anteriores, pero los reúne, añade los músculos que dirigen el ojo y concluye por primera vez un Creador necesario; la identidad del artífice con el Creador no se enuncia aparte."
+ }
+]

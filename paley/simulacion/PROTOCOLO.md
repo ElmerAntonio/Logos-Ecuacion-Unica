@@ -18,4 +18,4 @@ Escrito y publicado **antes** de ejecutar a los codificadores. Lo pidió el due�
 4. **Sensibilidad:** el recuento de cada codificador por separado y el de los dos buscadores con sus propias listas.
 5. Se publican todas las respuestas, también las que contradigan la primera codificación.
 
-Texto usado: capítulos I a VI de la [edición de 1809](https://name.umdl.umich.edu/PaleyNatur). No se copia aquí por las condiciones de la Universidad de Míchigan; los capítulos I, II, IV y VI se transcribieron a mano de esa página. Huella SHA-256 del archivo que leyeron: `538d031f95eaad31b4139bdb786a90097f68294e5df5127b55b2921a97fc3e24`.
+Texto usado: capítulos I a VI de la [edición de 1809](https://name.umdl.umich.edu/PaleyNatur). No se copia aquí por las condiciones de la Universidad de Míchigan; los capítulos I, II, IV y VI los transcribió una IA desde esa página. Huella SHA-256 del archivo que leyeron: `538d031f95eaad31b4139bdb786a90097f68294e5df5127b55b2921a97fc3e24`.
