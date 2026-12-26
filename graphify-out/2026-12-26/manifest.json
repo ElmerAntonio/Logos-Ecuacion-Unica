@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798310812.502834,
-    "seen": 1798310952.8605044,
-    "ast_hash": "8a896ffb2a47fd544f70ebd4c271e985",
+    "mtime": 1798311434.930885,
+    "seen": 1798311749.8166192,
+    "ast_hash": "43ca0a35928c6e9e07e16ebb867916b0",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798310233.0073416,
-    "seen": 1798310952.860508,
-    "ast_hash": "2a567398b9a018bc19caa33a16539dbf",
+    "mtime": 1798311741.722955,
+    "seen": 1798311749.8166242,
+    "ast_hash": "8ceedc1379758b5f15823d1a91aff269",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798310812.510386,
-    "seen": 1798310952.8605137,
-    "ast_hash": "01529695460062620852fac8e1a97b92",
+    "mtime": 1798311741.721722,
+    "seen": 1798311749.8166597,
+    "ast_hash": "c0f10e5f4b54b014d4455d447d42bf05",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -744,9 +744,9 @@
     "semantic_hash": ""
   },
   "robustez/mutantes.py": {
-    "mtime": 1798310608.8314605,
-    "seen": 1798310952.8604548,
-    "ast_hash": "fb149ca7993acf57174766f0900669a7",
+    "mtime": 1798311391.4605653,
+    "seen": 1798311749.8165615,
+    "ast_hash": "a6fd03e99c7b576cef88abb77cbbb6c3",
     "semantic_hash": ""
   },
   "robustez/red_extremos.py": {
@@ -756,9 +756,21 @@
     "semantic_hash": ""
   },
   "docs/rondas/ronda-8-resistencia.md": {
-    "mtime": 1798310889.555879,
-    "seen": 1798310952.8605292,
-    "ast_hash": "5f117464902beaf5d8df9f25a6933f9c",
+    "mtime": 1798311741.7222176,
+    "seen": 1798311749.816681,
+    "ast_hash": "630352bba4cbe57a7d5bde1fe30494bd",
+    "semantic_hash": ""
+  },
+  "robustez/resultados_mutantes.json": {
+    "mtime": 1798311425.6537023,
+    "seen": 1798311749.8165648,
+    "ast_hash": "9bab1d8a0f7f2074a8cb2d278ccdb6cc",
+    "semantic_hash": ""
+  },
+  "robustez/resultados_mutantes_tras_reforzar.json": {
+    "mtime": 1798311698.9045713,
+    "seen": 1798311749.816566,
+    "ast_hash": "e542392dd0edee0a4358a632ecf266f5",
     "semantic_hash": ""
   }
 }

@@ -73,6 +73,23 @@ def posterior_entre(prior_h, vero_h, rivales, prior_resto):
     return a / (a + b + prior_resto), a / (a + b)
 
 
+def comprobar_intervalo(semilla=8, casos=300):
+    """Con fracciones exactas: (contiene siempre a la probabilidad real, alcanza sus extremos, se reduce a O = O₀·Λ)."""
+    rng = random.Random(semilla)
+    dentro = extremos = reduce = True
+    for _ in range(casos):
+        w = [F(rng.randint(1, 50)) for _ in range(5)]
+        ph, *pr, resto = [x / sum(w) for x in w]
+        lh, *lr = [F(rng.randint(1, 99), 100) for _ in range(4)]
+        lo, hi = posterior_entre(ph, lh, list(zip(pr, lr)), resto)
+        real = lambda l0: ph * lh / (ph * lh + sum(p * v for p, v in zip(pr, lr)) + resto * l0)
+        dentro &= lo <= real(F(rng.randint(0, 100), 100)) <= hi
+        extremos &= lo == real(F(1)) and hi == real(F(0))
+        a, b = posterior_entre(ph, lh, [(1 - ph, lr[0])], F(0))
+        reduce &= a == b and a / (1 - a) == ph / (1 - ph) * lh / lr[0]
+    return dentro, extremos, reduce
+
+
 # 5. Física casi compartida -------------------------------------------------------------------------------------------
 def factor_fisica(delta, semilla=5, n=400):
     """Λ_física al deformar previa y verosimilitud de N dentro de un margen total e^±δ. Devuelve mínimo y máximo hallados."""

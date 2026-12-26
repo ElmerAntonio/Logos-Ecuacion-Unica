@@ -1581,6 +1581,8 @@ dato("Consecuencia para T₁: bajo esa premisa, reunir más testimonios que pase
 _pe = _ec.posterior_entre(1/21, 1.0, [(18/21, 1e-6)], 2/21)
 prueba("Vencer a los rivales conocidos no basta: con prior 1/21, factor 10⁶ frente a todos los rivales nombrados y un resto no considerado de 2/21, la probabilidad final queda en cualquier punto entre 33 % y 99,998 %, porque nadie sabe qué predice lo no considerado. La ecuación por parejas (T:N) no muestra ese límite",
        abs(_pe[0] - 1/3) < 1e-4 and _pe[1] > 0.9999, f"P(T₁|E) entre {_pe[0]:.1%} y {_pe[1]:.3%}")
+prueba("Adición a la ecuación (TESIS.md, parte B): el intervalo de P(H|E) contiene siempre la probabilidad real, sus extremos se alcanzan y, con un solo rival y π_∅ = 0, se recupera exactamente O = O₀ · Λ",
+       _ec.comprobar_intervalo() == (True, True, True), "300 casos al azar con fracciones exactas")
 dato("Hipótesis no consideradas (catch-all): su previa y su verosimilitud son indefinidas; se declara el intervalo en vez de un número",
      "WENMACKERS, S.; ROMEIJN, J.-W. New theory about old evidence: a framework for open-minded Bayesianism. Synthese, 2016, 193(4), doi:10.1007/s11229-014-0632-x")
 # BD5 · Cuánto aguanta la estipulación Λ_física = 1.

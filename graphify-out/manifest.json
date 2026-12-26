@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798311434.930885,
-    "seen": 1798311749.8166192,
-    "ast_hash": "43ca0a35928c6e9e07e16ebb867916b0",
+    "mtime": 1798311836.8478904,
+    "seen": 1798311869.450842,
+    "ast_hash": "e392b9d78e4bbb589306f3ce8157fe97",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798311741.722955,
-    "seen": 1798311749.8166242,
-    "ast_hash": "8ceedc1379758b5f15823d1a91aff269",
+    "mtime": 1798311860.5948367,
+    "seen": 1798311869.450851,
+    "ast_hash": "18c17d84d8b92dddcb89648320f83ee1",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798311741.721722,
-    "seen": 1798311749.8166597,
-    "ast_hash": "c0f10e5f4b54b014d4455d447d42bf05",
+    "mtime": 1798311860.59203,
+    "seen": 1798311869.4508643,
+    "ast_hash": "91cd04878a49c6550fb781d0060c264c",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -432,9 +432,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/TESIS.md": {
-    "mtime": 1798310812.506384,
-    "seen": 1798310952.8605344,
-    "ast_hash": "fc1a5522178f2c8fa77ffb5d494b3a77",
+    "mtime": 1798311836.8418267,
+    "seen": 1798311869.4509115,
+    "ast_hash": "24d3a1c5ecb9e6af00cefc7c2a8746e6",
     "semantic_hash": ""
   },
   "pagina/plantilla.html": {
@@ -738,9 +738,9 @@
     "semantic_hash": ""
   },
   "robustez/ecuacion.py": {
-    "mtime": 1798310452.7778735,
-    "seen": 1798310952.8604543,
-    "ast_hash": "e42ba142e43ffa46474b43030c9738b4",
+    "mtime": 1798311836.8442414,
+    "seen": 1798311869.4507427,
+    "ast_hash": "2afa0db525a8101a63369c3e0dad50f7",
     "semantic_hash": ""
   },
   "robustez/mutantes.py": {
@@ -756,9 +756,9 @@
     "semantic_hash": ""
   },
   "docs/rondas/ronda-8-resistencia.md": {
-    "mtime": 1798311741.7222176,
-    "seen": 1798311749.816681,
-    "ast_hash": "630352bba4cbe57a7d5bde1fe30494bd",
+    "mtime": 1798311836.8434417,
+    "seen": 1798311869.4508996,
+    "ast_hash": "9e2590e80ea32e2c342d6b8544680ee2",
     "semantic_hash": ""
   },
   "robustez/resultados_mutantes.json": {

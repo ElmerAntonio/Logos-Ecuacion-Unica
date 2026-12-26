@@ -14,7 +14,7 @@
   "55": "obtener_datos.sh",
   "56": "Red estructurada de la resurrección",
   "57": "Expediente de fuentes primarias para E2b (tumba vacía y apariciones)",
-  "58": "galaxias.py",
+  "58": "galaxias_molestia.py",
   "59": "Lista de hallazgos ordenada por gravedad",
   "60": "COSMOS.md",
   "61": "ecuacion.py",
@@ -28,6 +28,5 @@
   "69": "decoherencia_gravitacional.py",
   "70": "galaxias_pruebas.py",
   "71": "energia_oscura_cmb.py",
-  "72": "energia_oscura.py",
-  "73": "validar_solar.py"
+  "72": "galaxias.py"
 }

@@ -36,6 +36,12 @@ Notación simbólica de fe: «todo lo que la física describe (Ĥ) ocurre dentro
 
 Aquí H es una hipótesis concreta (T₁, T₂ o T₃) y N una rival concreta (N₁…N₅); si N es la unión de rivales, cada término es una mezcla con pesos previos que se actualizan en cada paso. Caso base: i = 1 sin condicionamiento; se exige P(E_i | N, …) > 0.
 
+**Probabilidad final, con lo no considerado a la vista** (añadida el 26-12-2026 por decisión de Antonio; acompaña a la forma anterior, no la sustituye):
+
+  π_H·ℓ_H / (π_H·ℓ_H + Σ_j π_j·ℓ_j + π_∅)  ≤  P(H | E₁…E_k)  ≤  π_H·ℓ_H / (π_H·ℓ_H + Σ_j π_j·ℓ_j)
+
+π son las probabilidades previas de hipótesis excluyentes (π_H + Σ_j π_j + π_∅ = 1); ℓ = P(E₁…E_k | hipótesis), calculada con la regla de la cadena; j recorre los rivales nombrados y π_∅ es la previa de los «modelos no considerados», cuya verosimilitud se desconoce y puede estar entre 0 y 1. Con un solo rival y π_∅ = 0 los dos extremos coinciden y se recupera O = O₀ · Λ. Como O₀, π_∅ **no se fija**: se declara y se publica cómo cambia el resultado. Exige probabilidades, no densidades. Prueba: BD.
+
 La forma por niveles O₀ · Λ_física · Λ_historia · Λ_hermenéutica es solo una abreviatura, válida si los bloques son condicionalmente independientes **dado H y dado N**. La hermenéutica no es un bloque de datos: es un parámetro interpretativo φ que se **marginaliza** sobre el mismo texto: Λ_texto = ∫ P(E_texto | H, …, φ) dπ_H(φ) / ∫ P(E_texto | N, …, φ) dπ_N(φ). La Parte A, además de no hacer predicciones, hereda la estructura de la mecánica cuántica estándar (tiempo externo T, evolución unitaria) solo como metáfora.
 
 | Término | Estado tras la ronda 5 | Prueba |

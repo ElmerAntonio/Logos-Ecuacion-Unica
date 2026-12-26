@@ -22,9 +22,9 @@ Entre los 37 errores que aún se escapan hay algunos inofensivos (número de pas
 tanto: la distancia a Sagitario A*, el término de apareamiento de los núcleos, la profundidad de la termoclina o la entropía del universo
 pueden cambiar un 5 % sin que ninguna prueba lo note. La lista completa está en `robustez/resultados_mutantes_tras_reforzar.json`.
 
-## Propuesta para la ecuación (pendiente de la decisión de Antonio; TESIS.md no cambia la fórmula)
+## Adición a la ecuación (aprobada por Antonio el 26-12-2026; ya está en TESIS.md)
 
-La forma actual compara H con un rival a la vez. Se propone añadir, junto a ella, la probabilidad final como intervalo:
+La forma actual compara H con un rival a la vez. Se añade, junto a ella, la probabilidad final como intervalo:
 
   π_H·ℓ_H / (π_H·ℓ_H + Σ_j π_j·ℓ_j + π_∅)  ≤  P(H | E)  ≤  π_H·ℓ_H / (π_H·ℓ_H + Σ_j π_j·ℓ_j)
 
