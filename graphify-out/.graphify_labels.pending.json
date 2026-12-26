@@ -14,14 +14,17 @@
   "55": "obtener_datos.sh",
   "56": "Red estructurada de la resurrección",
   "57": "Expediente de fuentes primarias para E2b (tumba vacía y apariciones)",
-  "58": "auditoria_paley.py",
+  "58": "Cuerdas y dimensiones extra (sección BE del verificador)",
   "59": "Lista de hallazgos ordenada por gravedad",
   "60": "COSMOS.md",
   "61": "el_nino_datos.py",
   "62": "Mapa: qué explica la ecuación con matemática",
-  "63": "Auditoría de Paley (PR7): primera codificación",
-  "64": "axiomas",
+  "63": "auditoria_paley.py",
+  "64": "_orbita",
   "65": "factor_daniel",
-  "66": "PR7: auditar a Paley",
-  "67": "sustitucion"
+  "66": "_finita",
+  "67": "_log_estados",
+  "68": "_prod",
+  "69": "Auditoría de Paley (PR7): primera codificación",
+  "70": "PR7: auditar a Paley"
 }
