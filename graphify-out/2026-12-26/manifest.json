@@ -144,9 +144,9 @@
     "semantic_hash": ""
   },
   "predicciones_registradas.json": {
-    "mtime": 1798310233.0238435,
-    "seen": 1798314992.4492457,
-    "ast_hash": "e8df6ea49fd264af65dc0622dc53fd13",
+    "mtime": 1798315044.9461353,
+    "seen": 1798315060.9941182,
+    "ast_hash": "cac8e1b490cc59832ab2b9a405281fd9",
     "semantic_hash": ""
   },
   "red/daniel9_parametros.json": {
@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798314973.850131,
-    "seen": 1798314992.4493105,
-    "ast_hash": "e1559023765e4362f5569a244fb54ff9",
+    "mtime": 1798315052.2901356,
+    "seen": 1798315060.9941738,
+    "ast_hash": "21471b9c8ad99a3886173395936f9e34",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798314980.6844172,
-    "seen": 1798314992.449315,
-    "ast_hash": "aa28b9e6c1f769fcc757cf4169fe9316",
+    "mtime": 1798315052.2876313,
+    "seen": 1798315060.994178,
+    "ast_hash": "492776d7397740d31955a13daff7be59",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -336,15 +336,15 @@
     "semantic_hash": ""
   },
   "PENDIENTES.md": {
-    "mtime": 1798310233.008094,
-    "seen": 1798314992.4493287,
-    "ast_hash": "08365dd3e6658bd2462a2ff27dc04b4a",
+    "mtime": 1798315044.9301353,
+    "seen": 1798315060.9941845,
+    "ast_hash": "58bc09e12a2493b642c7bb7bb8ce06b4",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798315028.5449889,
-    "seen": 1798315029.2735813,
-    "ast_hash": "a2f734fd85606e32d118f7f773516287",
+    "mtime": 1798315052.287865,
+    "seen": 1798315060.9941854,
+    "ast_hash": "7ff5ae27c2d3f70b8134337be5627ca2",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -426,15 +426,15 @@
     "semantic_hash": ""
   },
   "docs/tesis/EVIDENCIA.md": {
-    "mtime": 1798314973.846131,
-    "seen": 1798314992.4493546,
-    "ast_hash": "b6cc736445df7018ab4479b5b7673363",
+    "mtime": 1798315045.0701354,
+    "seen": 1798315060.9942062,
+    "ast_hash": "9ad85a827eefda14b212f863ce73dc21",
     "semantic_hash": ""
   },
   "docs/tesis/TESIS.md": {
-    "mtime": 1798314973.762131,
-    "seen": 1798314992.4493597,
-    "ast_hash": "8182c0996cb9af993a7a2620c666f9e6",
+    "mtime": 1798315044.9301353,
+    "seen": 1798315060.9942126,
+    "ast_hash": "f7469746388f7dfd1f449ecc2e115d69",
     "semantic_hash": ""
   },
   "pagina/plantilla.html": {
@@ -516,8 +516,8 @@
     "semantic_hash": ""
   },
   "docs/tesis/FRONTERA.md": {
-    "mtime": 1798314980.6849113,
-    "seen": 1798314992.449356,
+    "mtime": 1798315045.0701354,
+    "seen": 1798315060.9942074,
     "ast_hash": "28b390354c7ab3a6e0e08ab49fa9b453",
     "semantic_hash": ""
   },
@@ -696,8 +696,8 @@
     "semantic_hash": ""
   },
   "docs/tesis/MAPA.md": {
-    "mtime": 1798314973.758131,
-    "seen": 1798314992.449357,
+    "mtime": 1798315045.0701354,
+    "seen": 1798315060.9942086,
     "ast_hash": "88232fcbfdd3d0d8e112c68e73425cbf",
     "semantic_hash": ""
   },
@@ -732,15 +732,39 @@
     "semantic_hash": ""
   },
   "docs/tesis/DIMENSIONES.md": {
-    "mtime": 1798314973.758131,
-    "seen": 1798314992.449352,
+    "mtime": 1798315045.0701354,
+    "seen": 1798315060.994204,
     "ast_hash": "00802dc9c7b5e595e54d0a00fee6981f",
     "semantic_hash": ""
   },
   "docs/figuras/dimensiones_extra.png": {
-    "mtime": 1798314973.758131,
-    "seen": 1798314992.4494169,
+    "mtime": 1798315045.0701354,
+    "seen": 1798315060.9942262,
     "ast_hash": "4bdf39e58b46a2e7d6694b5b79c5902b",
+    "semantic_hash": ""
+  },
+  "paley/auditoria_paley.py": {
+    "mtime": 1798315044.9457617,
+    "seen": 1798315060.994115,
+    "ast_hash": "ef248deabadd78df7fd085473905dbef",
+    "semantic_hash": ""
+  },
+  "paley/codificacion_ia.json": {
+    "mtime": 1798315044.9457617,
+    "seen": 1798315060.9941168,
+    "ast_hash": "fe8babae2e55ea13c277bace604f7cb8",
+    "semantic_hash": ""
+  },
+  "docs/tesis/PALEY.md": {
+    "mtime": 1798315044.9301353,
+    "seen": 1798315060.9942098,
+    "ast_hash": "1f2f27d7b5eaae679780cb37ea7ceb6c",
+    "semantic_hash": ""
+  },
+  "paley/LEEME.md": {
+    "mtime": 1798315044.9421353,
+    "seen": 1798315060.9942148,
+    "ast_hash": "942c4f99cd9a4998dfee1cb20d8756d4",
     "semantic_hash": ""
   }
 }

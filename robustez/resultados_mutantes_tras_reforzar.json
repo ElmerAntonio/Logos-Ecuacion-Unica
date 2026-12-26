@@ -1,0 +1,455 @@
+{
+ "semilla": 20261226,
+ "candidatos": 1554,
+ "muestra": 44,
+ "detectados": 7,
+ "de_ellos_detenidos": 0,
+ "sobrevivientes": 37,
+ "tasa_deteccion": 0.1590909090909091,
+ "ic95_wilson": [
+  0.07926676969079993,
+  0.29366205184794414
+ ],
+ "mutantes": [
+  {
+   "linea": 81,
+   "columna": 40,
+   "seccion": "B",
+   "valor": 1.7e-15,
+   "mutado": 1.785e-15,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "reales = {\"Protón (diámetro 1,7 fm)\": 1.7e-15, \"Átomo (~1 Å)\": 1e-10, \"Célula (~10 μm)\": 1e-5,"
+  },
+  {
+   "linea": 157,
+   "columna": 84,
+   "seccion": "F",
+   "valor": 10,
+   "mutado": 11,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "prueba(\"λₙ → 1 solo en el límite n → ∞\", sp.limit(1 - (1 - sp.Rational(3, 10))**n, n, sp.oo) == 1)"
+  },
+  {
+   "linea": 162,
+   "columna": 15,
+   "seccion": "F",
+   "valor": 400,
+   "mutado": 420,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "for _ in range(400):"
+  },
+  {
+   "linea": 166,
+   "columna": 29,
+   "seccion": "F",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "L = nuevo; ok_lt1 &= L < 1"
+  },
+  {
+   "linea": 240,
+   "columna": 15,
+   "seccion": "K",
+   "valor": 48,
+   "mutado": 50,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "m_isa = margen(48, 31)    # 1QIsaᵃ: rango de carbono 14 más tardío = 230-48 a. C.; cruz c. 31 d. C."
+  },
+  {
+   "linea": 287,
+   "columna": 62,
+   "seccion": "N",
+   "valor": 5,
+   "mutado": 6,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "p3 = 2 * norm.sf(3); p42 = 2 * norm.sf(4.2); p5 = 2 * norm.sf(5)"
+  },
+  {
+   "linea": 332,
+   "columna": 69,
+   "seccion": "R",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "\"la física dentro de S es correcta\": 2, \"dimensiones y signos\": 1, \"constantes y datos (Planck, PDG, CODATA)\": 2,"
+  },
+  {
+   "linea": 335,
+   "columna": 108,
+   "seccion": "R",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "\"Isaías 53 anterior a Cristo\": 2, \"copias de Daniel del siglo II a. C.\": 2, \"aritmética de Daniel 9\": 1,"
+  },
+  {
+   "linea": 408,
+   "columna": 16,
+   "seccion": "S",
+   "valor": 13797000000.0,
+   "mutado": 14486850000.0,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "edad_universo = 13.797e9                           # años (Planck 2018)"
+  },
+  {
+   "linea": 426,
+   "columna": 20,
+   "seccion": "T",
+   "valor": 0.024,
+   "mutado": 0.0252,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(p_azar - 0.024) < 0.002, f\"p = {p_azar:.3f}; con 4 intentos: {1 - (1 - p_azar)**4:.3f}. Es evidencia, no prueba\")"
+  },
+  {
+   "linea": 496,
+   "columna": 21,
+   "seccion": "U",
+   "valor": 9.8,
+   "mutado": 10.290000000000001,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "adv_h, lds_h = 7.28, 9.8"
+  },
+  {
+   "linea": 582,
+   "columna": 12,
+   "seccion": "X",
+   "valor": 0.002516,
+   "mutado": 0.0026418,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "E = 1 - 0.002516 * T - 0.0000074 * T**2"
+  },
+  {
+   "linea": 585,
+   "columna": 76,
+   "seccion": "X",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "detectado",
+   "quien": "La tolerancia de 1 hora era demasiado amplia para vigilar la fórmula lunar: con 2 minutos también pasa, y así un error pequeño en un coeficiente se nota — 22.",
+   "codigo": "Mp = r(201.5643 + 385.81693528 * k + 0.0107582 * T**2 + 0.00001238 * T**3 - 0.000000058 * T**4)"
+  },
+  {
+   "linea": 586,
+   "columna": 21,
+   "seccion": "X",
+   "valor": 390.67050284,
+   "mutado": 410.204027982,
+   "estado": "detectado",
+   "quien": "La tolerancia de 1 hora era demasiado amplia para vigilar la fórmula lunar: con 2 minutos también pasa, y así un error pequeño en un coeficiente se nota — 28.",
+   "codigo": "F = r(160.7108 + 390.67050284 * k - 0.0016118 * T**2 - 0.00000227 * T**3 + 0.000000011 * T**4)"
+  },
+  {
+   "linea": 587,
+   "columna": 74,
+   "seccion": "X",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "Om = r(124.7746 - 1.56375588 * k + 0.0020672 * T**2 + 0.00000215 * T**3)"
+  },
+  {
+   "linea": 591,
+   "columna": 55,
+   "seccion": "X",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "- 0.00111 * s(Mp - 2*F) - 0.00057 * s(Mp + 2*F) + 0.00056 * E * s(2*Mp + M)"
+  },
+  {
+   "linea": 597,
+   "columna": 22,
+   "seccion": "X",
+   "valor": 1014.41,
+   "mutado": 1065.1305,
+   "estado": "detectado",
+   "quien": "ΔT (rotación de la Tierra) coincide con la tabla histórica de Stephenson (1997) publicada por la NASA, de −500 a 500, con menos de 3 % de diferencia — máxima",
+   "codigo": "return (10583.6 - 1014.41*u + 33.78311*u**2 - 5.952053*u**3 - 0.1798452*u**4 + 0.022174192*u**5 + 0.0090316521*u**6)"
+  },
+  {
+   "linea": 597,
+   "columna": 66,
+   "seccion": "X",
+   "valor": 0.1798452,
+   "mutado": 0.18883746,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "return (10583.6 - 1014.41*u + 33.78311*u**2 - 5.952053*u**3 - 0.1798452*u**4 + 0.022174192*u**5 + 0.0090316521*u**6)"
+  },
+  {
+   "linea": 600,
+   "columna": 65,
+   "seccion": "X",
+   "valor": 153,
+   "mutado": 161,
+   "estado": "detectado",
+   "quien": "Calendario gregoriano: la conversión propia coincide con la biblioteca estándar de Python en todos los días de 1800 a 2050",
+   "codigo": "d = (4*c + 3) // 1461; e = c - 1461*d // 4; m = (5*e + 2) // 153"
+  },
+  {
+   "linea": 622,
+   "columna": 34,
+   "seccion": "X",
+   "valor": 3.4,
+   "mutado": 3.57,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "for anio, mes in ((30, 3.7), (31, 3.4), (31, 4.4), (33, 3.6)):"
+  },
+  {
+   "linea": 661,
+   "columna": 68,
+   "seccion": "X",
+   "valor": 0.82,
+   "mutado": 0.861,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "(\"mujeres vegetarianas\", 0.93, 0.82, 1.05, False)):"
+  },
+  {
+   "linea": 811,
+   "columna": 11,
+   "seccion": "AA",
+   "valor": 3.1e+104,
+   "mutado": 3.255e+104,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "S_actual = 3.1e104                       # entropía del universo observable hoy, en unidades de k (Egan y Lineweaver, ApJ 2010)"
+  },
+  {
+   "linea": 845,
+   "columna": 48,
+   "seccion": "AA",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "all(1 - (1 - Fr(a, 100))**n > 0 and 1 - (1 - Fr(a, 100))**n < 1 for a in (1, 50, 99) for n in (1, 100, 1000)))"
+  },
+  {
+   "linea": 894,
+   "columna": 17,
+   "seccion": "AB",
+   "valor": 0,
+   "mutado": 1,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "if (fa < 0) == (fm < 0): a, fa = m, fm"
+  },
+  {
+   "linea": 1024,
+   "columna": 81,
+   "seccion": "AC",
+   "valor": 28,
+   "mutado": 29,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "return \"compatible\" if a >= 30 else (\"solo con cómputo minoritario\" if a >= 28 else \"problemático\")"
+  },
+  {
+   "linea": 1183,
+   "columna": 23,
+   "seccion": "AE",
+   "valor": 405,
+   "mutado": 425,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(P_inf / 405 - 1) < 0.06, f\"g₂(dt → 0) = {g2_inf:.3f}″/año (Laskar: 7,453″/año); período = {P_inf:.0f} mil años\")"
+  },
+  {
+   "linea": 1397,
+   "columna": 85,
+   "seccion": "AH",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "barrido = {f\"1/{int(1 / p_)}\" if p_ < 1 else \"1\": 1 / (p_ / (1 - p_)) if p_ < 1 else 1 for p_ in (0.001, 0.01, 0.05, 0.2, 0.5)}"
+  },
+  {
+   "linea": 1631,
+   "columna": 28,
+   "seccion": "AM",
+   "valor": 8277,
+   "mutado": 8691,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "s_sga = sombra_uas(4.297e6, 8277)"
+  },
+  {
+   "linea": 1633,
+   "columna": 19,
+   "seccion": "AM",
+   "valor": 51.8,
+   "mutado": 54.39,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(s_sga - 51.8) < 2 * 2.3 + 1, f\"predicho {s_sga:.1f} µas · medido 51,8 ± 2,3 µas\")"
+  },
+  {
+   "linea": 1681,
+   "columna": 67,
+   "seccion": "AN",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "detectado",
+   "quien": "Referencia externa: el ajuste propio de ΛCDM a los 13 datos de DESI DR2 reproduce el publicado por la colaboración (Ω_m = 0,2975 ± 0,0086; h·r_d = 101,54 ± 0,",
+   "codigo": "dm, dh = hrd * I, hrd / Eg(_zb); dv = (_zb * dm**2 * dh)**(1 / 3)"
+  },
+  {
+   "linea": 1707,
+   "columna": 40,
+   "seccion": "AN",
+   "valor": 4000,
+   "mutado": 4200,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(_dg.lindblad(1.0, 1.0, pasos=4000) - np.exp(-1)) < 1e-6)"
+  },
+  {
+   "linea": 1969,
+   "columna": 25,
+   "seccion": "AV",
+   "valor": 5.0,
+   "mutado": 5.25,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_umbral_descubrimiento = 5.0"
+  },
+  {
+   "linea": 1997,
+   "columna": 16,
+   "seccion": "AV",
+   "valor": 1.12,
+   "mutado": 1.1760000000000002,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_w_lo, _w_hi = -1.12 - 0.20, -1.12 + 0.26          # DES, modelo wCDM (w constante)"
+  },
+  {
+   "linea": 2095,
+   "columna": 91,
+   "seccion": "AW",
+   "valor": 1.0,
+   "mutado": 1.05,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_drake = {\"pesimista\": 1.5 * 1.0 * 0.2 * 0.01 * 0.001 * 0.01 * 100, \"optimista\": 3 * 1.0 * 1.0 * 1.0 * 0.5 * 0.2 * 1e6}"
+  },
+  {
+   "linea": 2103,
+   "columna": 42,
+   "seccion": "AX",
+   "valor": 6.62607015e-34,
+   "mutado": 6.9573736575e-34,
+   "estado": "detectado",
+   "quien": "Las constantes físicas escritas a mano en las secciones del cosmos y del mapa coinciden con CODATA (scipy) en al menos 5 cifras — ħ, h, k_B, k_B (AX), e, ε₀,",
+   "codigo": "_kB, _hP, _eC, _eps0, _mp = 1.380649e-23, 6.62607015e-34, 1.602176634e-19, 8.8541878128e-12, 1.67262192e-27"
+  },
+  {
+   "linea": 2119,
+   "columna": 69,
+   "seccion": "AX",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "N = A - Z; d = (11.18 / math.sqrt(A)) * (1 if Z % 2 == 0 and N % 2 == 0 else -1 if Z % 2 and N % 2 else 0)"
+  },
+  {
+   "linea": 2119,
+   "columna": 20,
+   "seccion": "AX",
+   "valor": 11.18,
+   "mutado": 11.739,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "N = A - Z; d = (11.18 / math.sqrt(A)) * (1 if Z % 2 == 0 and N % 2 == 0 else -1 if Z % 2 and N % 2 else 0)"
+  },
+  {
+   "linea": 2121,
+   "columna": 42,
+   "seccion": "AX",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_mejor = {A: max(_BA(A, Z) for Z in range(1, A)) for A in range(10, 240)}"
+  },
+  {
+   "linea": 2182,
+   "columna": 24,
+   "seccion": "AY",
+   "valor": 150.0,
+   "mutado": 157.5,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_g_red, _H_term = 0.03, 150.0                         # gravedad reducida (m/s²) y profundidad de la termoclina (m)"
+  },
+  {
+   "linea": 2192,
+   "columna": 34,
+   "seccion": "AY",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_prim = min(_pers[m] for m in (2, 3, 4)); _oton = max(_pers[m] for m in (7, 8, 9))"
+  },
+  {
+   "linea": 2289,
+   "columna": 27,
+   "seccion": "BA",
+   "valor": 19.8,
+   "mutado": 20.790000000000003,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(_greenwood(0) - 19.8) < 1 and 19000 < _greenwood(1) < 22000, f\"{_greenwood(0):.0f} Hz a {_greenwood(1):.0f} Hz\")"
+  },
+  {
+   "linea": 2295,
+   "columna": 59,
+   "seccion": "BA",
+   "valor": 60,
+   "mutado": 63,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(_horas[100] * 60 - 15) < 0.01 and _horas[110] * 60 < 2, \" · \".join(f\"{db} dB: {h*60:.1f} min\" for db, h in _horas.items()))"
+  },
+  {
+   "linea": 2296,
+   "columna": 18,
+   "seccion": "BA",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_j = _jn_zeros(0, 1)[0], _jn_zeros(1, 1)[0]"
+  },
+  {
+   "linea": 2310,
+   "columna": 10,
+   "seccion": "BB",
+   "valor": 5120,
+   "mutado": 5376,
+   "estado": "detectado",
+   "quien": "La fórmula de evaporación de Hawking (5120·π) se obtiene por otro camino: radiación de cuerpo negro del horizonte, t = M·c²/(3P)",
+   "codigo": "_t_evap = 5120 * math.pi * _Gn**2 * _ms**3 / (_hb * _cl**4) / _yr"
+  }
+ ]
+}
