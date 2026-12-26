@@ -1,0 +1,502 @@
+[
+ {
+  "id": "P01",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Lo que vale como prueba para el reloj vale igualmente para los seres organizados.",
+    "declarado": "si",
+    "cita": "EVERY observation which was made in our first chapter, concerning the watch, may be repeated with strict propriety, concerning the eye",
+    "pagina": "55"
+   },
+   {
+    "premisa": "El artífice de los artificios naturales es Dios, y no otro agente inteligente o varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El texto llega a un artífice inteligente; que ese artífice sea Dios se afirma como resultado o se da por supuesto, pero no hay una frase que dé la garantía."
+ },
+ {
+  "id": "P02",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "A igual evidencia de artificio en el ojo y en el telescopio corresponde igual conclusión.",
+    "declarado": "si",
+    "cita": "How is it possible, under circumstances of such close affinity, and under the operation of equal evidence, to exclude contrivance from the one",
+    "pagina": "21"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Concluir que fue hecho para ver es atribuir una intención, por eso cuenta como inferencia teológica."
+ },
+ {
+  "id": "P03",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "El orden o ajuste no se da sin elección.",
+    "declarado": "si",
+    "cita": "order without choice; arrangement, without any thing capable of arranging",
+    "pagina": "11"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La segunda cita forma parte de la enumeración regida por «There cannot be», de modo que afirma la imposibilidad."
+ },
+ {
+  "id": "P04",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La copia por el óptico refuerza la analogía, pero la garantía que sostiene el paso es la de medios y fines."
+ },
+ {
+  "id": "P05",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Quien produce una estructura conforme a ciertas leyes o propiedades tiene que conocerlas.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El pasaje afirma el conocimiento para este caso como conclusión; la regla general de que hacer conforme a leyes exige conocerlas no aparece escrita."
+ },
+ {
+  "id": "P06",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La comparación con Harrison apoya que hay artificio; la garantía de artificio a artífice está escrita."
+ },
+ {
+  "id": "P07",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Las semejanzas entre especies, con variaciones ajustadas al medio, solo se explican por un plan común.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   },
+   {
+    "premisa": "Un plan común a todas las especies procede de una única mente o de un único designio.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "Es dudoso que hablar de un plan sea ya hablar del autor; lo cuento porque un plan es una intención. En las páginas 65 y 66 se dice que las clases regulares contradicen la variedad sin plan, no que la semejanza pruebe un plan único."
+ },
+ {
+  "id": "P08",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "P09",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Las estructuras que protegen un órgano revelan cuidado o aprecio en su autor, y no solo eficacia técnica.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El texto dice que tal estructura «muestra» cuidado en el caso concreto, pero no enuncia por qué la protección permite atribuir esa actitud."
+ },
+ {
+  "id": "P10",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La necesidad de un órgano no basta para producirlo.",
+    "declarado": "si",
+    "cita": "could the want of the eye generate the gland which produces the tear, or bore the hole by which it is discharged",
+    "pagina": "35"
+   },
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La primera premisa está en forma de pregunta retórica; la tomo como afirmación porque su respuesta negativa es inequívoca."
+ },
+ {
+  "id": "P11",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Quien produce una estructura conforme a ciertas leyes o propiedades tiene que conocerlas.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "La existencia del artista está garantizada por el texto; su conocimiento de los materiales requiere una regla que no se enuncia."
+ },
+ {
+  "id": "P12",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "La elección y adaptación de medios deja ver una inteligencia creadora.",
+    "declarado": "si",
+    "cita": "it is in the construction of instruments, in the choice and adaptation of means, that a creative intelligence is seen",
+    "pagina": "40"
+   },
+   {
+    "premisa": "El artífice de los artificios naturales es Dios, y no otro agente inteligente o varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El pasaje dice que el artificio atestigua a la Deidad, pero esa es la conclusión; la identificación del artífice con Dios no se justifica con una premisa escrita."
+ },
+ {
+  "id": "P13",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "P14",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Una causa que no concibe la relación de medios a fines no explica el artificio, y la planta madre es de ese tipo.",
+    "declarado": "si",
+    "cita": "this cause the parent plant or animal does not supply",
+    "pagina": "53"
+   },
+   {
+    "premisa": "Quien dispone el mecanismo que produce otro es el verdadero autor de lo producido.",
+    "declarado": "si",
+    "cita": "the maker of the watch before him, was, in truth and reality, the maker of every watch produced from it",
+    "pagina": "16"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "P15",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Una inteligencia que no interviene en el efecto no cuenta como su causa.",
+    "declarado": "si",
+    "cita": "there being no difference, as far as argument is concerned, between an intelligence which is not exerted, and an intelligence which does not exist",
+    "pagina": "55"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El pasaje es condicional («if there be contrivance»), pero en su contexto concluye que la causa buscada es otra."
+ },
+ {
+  "id": "P16",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "La ignorancia del padre sobre lo producido basta para descartarlo como artífice.",
+    "declarado": "si",
+    "cita": "His consciousness decides that question. He is in total ignorance why that which is produced took its present form rather than any other.",
+    "pagina": "55"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "P17",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "La intención del autor se juzga por la mayoría de los casos logrados y no por los fallidos.",
+    "declarado": "si",
+    "cita": "not from an instance in which they fail, but from the great plurality of instances in which they succeed",
+    "pagina": "57"
+   },
+   {
+    "premisa": "El beneficio que un órgano da al animal prueba la bondad de su autor.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   },
+   {
+    "premisa": "Los distintos órganos y seres proceden de un mismo autor, de modo que unos casos informan sobre los otros.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "El texto llama a esos casos pruebas de bondad, pero no enuncia por qué lo útil para el animal indica benevolencia."
+ },
+ {
+  "id": "P18",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Azar es la acción de causas sin designio, así que excluirlo deja solo el designio.",
+    "declarado": "si",
+    "cita": "chance, i. e. the operation of causes without design",
+    "pagina": "63"
+   },
+   {
+    "premisa": "La experiencia nunca muestra un mecanismo útil y complejo sin intención.",
+    "declarado": "si",
+    "cita": "In no assignable instance hath such a thing existed without intention somewhere.",
+    "pagina": "63"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La disyunción entre azar e intención se declara mediante la definición de azar, no como regla aparte."
+ },
+ {
+  "id": "P19",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "Si los órganos guardan referencia a los objetos del medio, hay intención.",
+    "declarado": "si",
+    "cita": "if there be that reference, then there is intention",
+    "pagina": "71"
+   },
+   {
+    "premisa": "Facultades repartidas al azar no darían los beneficios observados.",
+    "declarado": "si",
+    "cita": "Faculties thrown down upon animals at random, and without reference to the objects amidst which they are placed, would not produce to them the services and benefits which we see",
+    "pagina": "70"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La garantía es la propia frase del pasaje, enunciada como condicional."
+ },
+ {
+  "id": "P20",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "El orden consiste en la adaptación de medios a un fin.",
+    "declarado": "si",
+    "cita": "Order itself is only the adaptation of means to an end",
+    "pagina": "71"
+   },
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Un principio sin inteligencia produciría orden de forma indiscriminada.",
+    "declarado": "si",
+    "cita": "which it would be, if it issued from an unintelligent principle",
+    "pagina": "72"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "P21",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Ninguna otra explicación da cuenta del ojo sin contradecir los principios del conocimiento.",
+    "declarado": "si",
+    "cita": "it could not be accounted for by any other supposition, which did not contradict all the principles we possess of knowledge",
+    "pagina": "75"
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Leo «Creador inteligente» como autor inteligente del ojo; si se leyera como Dios, faltaría la premisa que los identifica."
+ },
+ {
+  "id": "P22",
+  "es_inferencia": "si",
+  "puentes": [
+   {
+    "premisa": "La adaptación de medios a un fin implica inteligencia e intención, no solo utilidad.",
+    "declarado": "si",
+    "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Todo artificio o designio exige un artífice que lo haya ideado.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver",
+    "pagina": "11"
+   },
+   {
+    "premisa": "Cada ejemplo de artificio prueba por sí solo, sin depender de los demás.",
+    "declarado": "si",
+    "cita": "it is an argument separately supplied by every separate example",
+    "pagina": "77"
+   },
+   {
+    "premisa": "El artífice de los artificios naturales es Dios, y no otro agente inteligente o varios.",
+    "declarado": "no",
+    "cita": "",
+    "pagina": ""
+   }
+  ],
+  "falta_puente": "si",
+  "comentario": "La independencia de cada prueba está escrita; lo que no lo está es el paso de artífice a agente divino."
+ }
+]

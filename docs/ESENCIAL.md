@@ -28,7 +28,7 @@ explicaciones que nadie ha considerado. Detalle: [TESIS.md](tesis/TESIS.md).
 | Explicaciones no consideradas | Dejarles una previa de 2/21 lleva un resultado casi seguro a un intervalo de 33 % a 99,998 % | Se debilita | N1 |
 | Daniel 9, coincidencia con el azar | Se suponía un 27 %; tres controles dieron 31, 23 y 26 % | Se confirma | N1 |
 | Daniel 9, factor a favor | De 8,7 a unos 5,0 al calibrarlo con los controles; según las previas, de 1,04 a 181 | Se debilita | N1 el cálculo, N4 las previas |
-| Paley (predicción PR7) | De 4 a 9 de 22 inferencias dependen de un puente no declarado; se esperaba al menos la mitad | Apunta a que la predicción falla. Resultado provisional, de una sola IA | N4 |
+| Paley (predicción PR7) | De 4 a 9 de 22 inferencias dependen de un puente no declarado; se esperaba al menos la mitad | Apunta a que la predicción falla. Resultado provisional, de una sola IA. Un ensayo simulado con siete agentes de IA dio 6 de 22, pero con un acuerdo insuficiente ([detalle](../paley/simulacion/RESULTADO.md)) | N4 |
 | Cuerdas y dimensiones extra | Su matemática es sólida, pero nadie ha visto una cuerda ni una dimensión extra. Si hay una, su radio es menor de 30 micras | Candidata; la ecuación no cambia | N1, N2 y N4 |
 | Gravedad cuántica | Sigue en debate si la gravedad clásica también puede entrelazar partículas | Abierto | N4 |
 | Ajuste fino del universo | El artículo de Donahue (*Synthese*, 2026) estaba mal clasificado: responde a los críticos, sin demostrar que el argumento tenga éxito | Corregido | N4 |
@@ -39,7 +39,7 @@ Detalle: [ronda 8](rondas/ronda-8-resistencia.md), [PALEY.md](tesis/PALEY.md), [
 
 ## Cuánto fiarse del verificador
 
-Las 405 pruebas calculadas salen correctas, y hay 147 datos citados. Eso no quiere decir que todo esté comprobado. Se alteraron
+Las 408 pruebas calculadas salen correctas, y hay 148 datos citados. Eso no quiere decir que todo esté comprobado. Se alteraron
 a propósito 120 números de entrada en un 5 %: el verificador notó 76. Con seis pruebas nuevas nota 7 más; **37 de 120 todavía se
 le escapan**. La lista está en `robustez/resultados_mutantes_tras_reforzar.json`.
 

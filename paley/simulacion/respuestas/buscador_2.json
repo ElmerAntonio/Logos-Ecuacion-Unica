@@ -1,0 +1,335 @@
+[
+ {
+  "id": "B01",
+  "pagina": 21,
+  "cita": "the apparatus by which it is formed is constructed and put together, not only with infinitely more art, but upon the self-same principles of art",
+  "observacion": "El ojo forma una imagen en su fondo con lentes (humores) semejantes en figura, posición y efecto a las de un telescopio.",
+  "conclusion": "El ojo fue hecho para ver: hubo artificio y propósito, igual que en el telescopio.",
+  "puentes": [
+   {
+    "premisa": "El razonamiento válido para el reloj vale igual para los cuerpos organizados de la naturaleza.",
+    "declarado": "si",
+    "cita": "EVERY observation which was made in our first chapter, concerning the watch, may be repeated with strict propriety, concerning the eye",
+    "pagina": 55
+   },
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Reúno en una sola inferencia la comparación general de la p. 18 y su desarrollo de las pp. 20-21."
+ },
+ {
+  "id": "B02",
+  "pagina": 19,
+  "cita": "Accordingly we find that the eye of a fish, in that part of it called the crystalline lens, is much rounder than the eye of terrestrial animals.",
+  "observacion": "El cristalino del pez es más redondo, como exige la refracción al pasar la luz desde el agua.",
+  "conclusion": "Su autor obró con consejo, elección, consideración y propósito, conociendo el principio óptico.",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   },
+   {
+    "premisa": "Adaptar los medios a un principio o propiedad muestra que se conoce ese principio o propiedad.",
+    "declarado": "si",
+    "cita": "What could a mathematical-instrument-maker have done more, to show his knowledge of his principle, his application of that knowledge",
+    "pagina": 19
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "B03",
+  "pagina": 22,
+  "cita": "the evil was cured by combining lenses composed of different substances, i. e. of substances which possessed different refracting powers",
+  "observacion": "El ojo corrige la dispersión de colores combinando medios de distinto poder refractivo.",
+  "conclusion": "Esa disposición está en el ojo con un propósito.",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   },
+   {
+    "premisa": "Si una disposición natural es el único medio eficaz que un artífice puede copiar para lograr un fin, está dirigida a ese fin.",
+    "declarado": "si",
+    "cita": "If we perceive a useful end, and means adapted to that end, we perceive enough for our conclusion",
+    "pagina": 73
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El segundo puente lo doy por declarado en la forma general de la p. 73, no en los términos del óptico."
+ },
+ {
+  "id": "B04",
+  "pagina": 24,
+  "cita": "this hole in the eye, which we call the pupil, under all its different dimensions, retains its exact circular shape. This is a structure extremely artificial.",
+  "observacion": "La pupila se dilata y contrae según la luz, mediante fibras, sin perder su forma circular.",
+  "conclusion": "Es un mecanismo dispuesto con gran consideración y artificio.",
+  "puentes": [
+   {
+    "premisa": "El razonamiento válido para el reloj vale igual para los cuerpos organizados de la naturaleza.",
+    "declarado": "si",
+    "cita": "EVERY observation which was made in our first chapter, concerning the watch, may be repeated with strict propriety, concerning the eye",
+    "pagina": 55
+   },
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "B05",
+  "pagina": 27,
+  "cita": "The most secret laws of optics must have been known to the author of a structure endowed with such a capacity of change.",
+  "observacion": "El ojo cambia córnea, cristalino y longitud del eje para enfocar a distintas distancias.",
+  "conclusion": "Su autor conocía las leyes más secretas de la óptica.",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   },
+   {
+    "premisa": "Adaptar los medios a un principio o propiedad muestra que se conoce ese principio o propiedad.",
+    "declarado": "si",
+    "cita": "What could a mathematical-instrument-maker have done more, to show his knowledge of his principle, his application of that knowledge",
+    "pagina": 19
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "La frase de la p. 19 es una pregunta retórica; la tomo como afirmación de que la adaptación muestra conocimiento."
+ },
+ {
+  "id": "B06",
+  "pagina": 31,
+  "cita": "we see, in their resemblances and distinctions, one general plan laid down, and that plan varied with the varying exigences to which it is to be applied",
+  "observacion": "Los ojos de aves, peces y anguilas comparten estructura pero varían según su medio y modo de vida.",
+  "conclusion": "Hay un plan general trazado y adaptado a cada necesidad.",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   },
+   {
+    "premisa": "No puede haber orden ni adaptación sin elección.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver; order without choice",
+    "pagina": 11
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "B07",
+  "pagina": 33,
+  "cita": "there is to be seen, in every thing belonging to it and about it, an extraordinary degree of care, an anxiety for its preservation",
+  "observacion": "El ojo está protegido por órbita ósea, grasa, cejas, párpado, lágrimas y un conducto de desagüe.",
+  "conclusion": "Se manifiesta un cuidado extraordinario por conservar un órgano valioso, con fines evidentes.",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El cuidado lo leo como otra forma de nombrar el fin de protección, sin puente adicional."
+ },
+ {
+  "id": "B08",
+  "pagina": 37,
+  "cita": "Does not this, if any thing can do it, bespeak an artist, master of his work, acquainted with his materials?",
+  "observacion": "La membrana nictitante combina elasticidad y músculo, con un tendón fino y, en el casuario, una polea muscular.",
+  "conclusion": "La hizo un artista dueño de su obra y conocedor de sus materiales.",
+  "puentes": [
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   },
+   {
+    "premisa": "Adaptar los medios a un principio o propiedad muestra que se conoce ese principio o propiedad.",
+    "declarado": "si",
+    "cita": "What could a mathematical-instrument-maker have done more, to show his knowledge of his principle, his application of that knowledge",
+    "pagina": 19
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "El puente sobre el conocimiento está dicho para un principio óptico; lo extiendo a las propiedades de los materiales."
+ },
+ {
+  "id": "B09",
+  "pagina": 44,
+  "cita": "It seems evidently designed to continue towards the sensorium the tremulous motions which are excited in the membrane of the tympanum",
+  "observacion": "El oído reúne pabellón, conducto, membrana, cadena de huesecillos, cavidades y trompa de Eustaquio aptos para transmitir el sonido.",
+  "conclusion": "El oído es un instrumento diseñado para recibir y transmitir el sonido.",
+  "puentes": [
+   {
+    "premisa": "El razonamiento válido para el reloj vale igual para los cuerpos organizados de la naturaleza.",
+    "declarado": "si",
+    "cita": "EVERY observation which was made in our first chapter, concerning the watch, may be repeated with strict propriety, concerning the eye",
+    "pagina": 55
+   },
+   {
+    "premisa": "La disposición de partes y la subordinación de medios a un fin implican una inteligencia que los dispuso.",
+    "declarado": "si",
+    "cita": "subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind",
+    "pagina": 11
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Cuento todo el oído, incluida la frase sobre el Autor de la naturaleza de la p. 49, como un solo argumento."
+ },
+ {
+  "id": "B10",
+  "pagina": 40,
+  "cita": "God, therefore, has been pleased to prescribe limits to his own power, and to work his end within those limits.",
+  "observacion": "La naturaleza logra sus fines mediante aparatos ajustados a leyes generales constantes, no por acto directo.",
+  "conclusion": "Dios limitó voluntariamente su poder para mostrar su sabiduría a las criaturas racionales.",
+  "puentes": [
+   {
+    "premisa": "Dios podría haber logrado lo mismo sin instrumentos ni medios.",
+    "declarado": "si",
+    "cita": "Whatever is done, God could have done without the intervention of instruments or means",
+    "pagina": 40
+   },
+   {
+    "premisa": "Solo mediante el artificio puede atestiguarse a las criaturas racionales la existencia y sabiduría de Dios.",
+    "declarado": "si",
+    "cita": "It is only by the display of contrivance, that the existence, the agency, the wisdom of the Deity, could be testified to his rational creatures.",
+    "pagina": 40
+   },
+   {
+    "premisa": "Dios quiere que su sabiduría sea conocida.",
+    "declarado": "si",
+    "cita": "that he may let in the exercise, and thereby exhibit demonstrations of his wisdom",
+    "pagina": 41
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Responde a una objeción pero saca una conclusión nueva; el tercer puente solo aparece como parte de la propia explicación."
+ },
+ {
+  "id": "B11",
+  "pagina": 54,
+  "cita": "For the contrivance discovered in the structure of the thing produced, we want a contriver. The parent is not that contriver.",
+  "observacion": "Plantas y animales producen descendientes organizados sin conocer ni determinar su estructura.",
+  "conclusion": "Hace falta un artífice inteligente distinto de los progenitores.",
+  "puentes": [
+   {
+    "premisa": "No puede haber diseño sin diseñador ni artificio sin artífice.",
+    "declarado": "si",
+    "cita": "Contrivance must have had a contriver; design, a designer",
+    "pagina": 13
+   },
+   {
+    "premisa": "Una inteligencia que no se ejerce cuenta, para el argumento, como inexistente.",
+    "declarado": "si",
+    "cita": "there being no difference, as far as argument is concerned, between an intelligence which is not exerted, and an intelligence which does not exist",
+    "pagina": 55
+   },
+   {
+    "premisa": "Prolongar la serie de productores, aun hasta el infinito, no suple al diseñador.",
+    "declarado": "si",
+    "cita": "A chain, composed of an infinite number of links, can no more support itself, than a chain composed of a finite number of links.",
+    "pagina": 13
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "B12",
+  "pagina": 63,
+  "cita": "chance, i. e. the operation of causes without design, may produce a wen, a wart, a mole, a pimple, but never an eye",
+  "observacion": "La conformación compleja del ojo se repite en especies enteras y en la mayoría de las especies, adaptada a cada una.",
+  "conclusion": "No se debe al azar: hubo intención.",
+  "puentes": [
+   {
+    "premisa": "El azar nunca produce un cuerpo organizado que sirva a un fin mediante un mecanismo complejo.",
+    "declarado": "si",
+    "cita": "never was a watch, a telescope, an organized body of any kind, answering a valuable purpose by a complicated mechanism, the effect of chance",
+    "pagina": 63
+   },
+   {
+    "premisa": "No queda otra explicación admisible que no sea la inteligencia.",
+    "declarado": "si",
+    "cita": "it could not be accounted for by any other supposition, which did not contradict all the principles we possess of knowledge",
+    "pagina": 75
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "B13",
+  "pagina": 65,
+  "cita": "the distribution and sub-distribution of each into genera and species, which distribution is not an arbitrary act of the mind",
+  "observacion": "Plantas y animales se agrupan realmente en clases, géneros y especies regulares, y faltan muchas formas viables imaginables.",
+  "conclusion": "El mundo no es el resto de una variedad indefinida que excluya todo plan; responde a un plan.",
+  "puentes": [
+   {
+    "premisa": "El orden regular no se da sin elección, es decir, supone un plan.",
+    "declarado": "si",
+    "cita": "There cannot be design without a designer; contrivance without a contriver; order without choice",
+    "pagina": 11
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": "Es respuesta a una hipótesis contraria, pero usa un hecho nuevo y afirma algo sobre el plan."
+ },
+ {
+  "id": "B14",
+  "pagina": 71,
+  "cita": "them the services and benefits which we see: and if there be that reference, then there is intention.",
+  "observacion": "Las facultades de los animales (pata palmeada, picos, trompa de la abeja) corresponden a objetos presentes en su entorno.",
+  "conclusion": "Hubo intención al formar esas facultades en relación con el entorno.",
+  "puentes": [
+   {
+    "premisa": "Una correspondencia regular y beneficiosa entre órganos y objetos externos no surge al azar y exige intención.",
+    "declarado": "si",
+    "cita": "Faculties thrown down upon animals at random, and without reference to the objects amidst which they are placed, would not produce to them the services and benefits which we see",
+    "pagina": 70
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ },
+ {
+  "id": "B15",
+  "pagina": 72,
+  "cita": "Where order is wanted, there we find it; where order is not wanted, i. e. where, if it prevailed, it would be useless, there we do not find it.",
+  "observacion": "Hay orden exacto donde es útil (el ojo) y no lo hay donde sería superfluo (rocas, costas).",
+  "conclusion": "El orden no procede de un principio ciego, sino de una inteligencia que elige.",
+  "puentes": [
+   {
+    "premisa": "Un principio ciego y necesario produciría orden universal e indiscriminado.",
+    "declarado": "si",
+    "cita": "which it would be, if it issued from a constant and necessary principle: nor indiscriminate, which it would be, if it issued from an unintelligent principle",
+    "pagina": 71
+   }
+  ],
+  "falta_puente": "no",
+  "comentario": ""
+ }
+]

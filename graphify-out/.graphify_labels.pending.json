@@ -1,11 +1,12 @@
 {
+  "1": "verificar.yml",
   "5": "Matriz de evidencia a favor y en contra",
   "6": "red_estructurada.py",
   "7": "Ronda 6b · Red estructurada",
   "10": "Tesis: La Ecuación del Logos",
-  "12": "La frontera: lo que la física todavía no explica y sus teorías candidatas",
+  "12": "json",
   "37": "Lo esencial: qué se ha encontrado hasta ahora",
-  "46": "numpy",
+  "46": "pathlib",
   "49": "Teoría T0 (aparte): Dios como fuente de todo",
   "50": "lean",
   "51": "PAQUETE_REVISION.md",
@@ -31,5 +32,14 @@
   "71": "el_nino.py",
   "72": "Ronda 8 · La ecuación puesta a prueba (26 de diciembre de 2026)",
   "73": "Paquete de revisión — La Ecuación del Logos",
-  "74": "on"
+  "74": "numpy",
+  "75": "Codificación simulada con IA: resultado",
+  "76": "Instrucciones para codificar",
+  "77": "Codificación simulada con IA: protocolo",
+  "78": "instrucciones_busqueda.md",
+  "79": "el_nino_datos.py",
+  "80": "energia_oscura_cmb.py",
+  "81": "galaxias_molestia.py",
+  "82": "energia_oscura.py",
+  "83": "lambda_q.py"
 }
