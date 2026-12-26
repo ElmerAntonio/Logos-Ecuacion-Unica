@@ -777,7 +777,7 @@ dato("Oxford (septiembre de 2026): primera observación de la fase cuántica de 
 dato("FQxI (New Journal of Physics, junio de 2026): 62 días de datos sin señal descartan un modelo destacado de colapso cuántico causado por la gravedad",
      "un resultado nulo también avanza: reduce las teorías posibles")
 dato("Prueba decisiva pendiente: entrelazamiento inducido por la gravedad (Bose y otros; Marletto y Vedral, 2017)",
-     "si dos masas se entrelazan solo por gravedad, la gravedad es cuántica; en 2026 hay propuestas y técnicas nuevas, aún sin resultado")
+     "si dos masas se entrelazan solo por gravedad, la gravedad sería cuántica (inferencia discutida: ver el debate de Aziz y Howl en la sección IN1); en 2026 hay propuestas y técnicas nuevas, aún sin resultado")
 # Z4 · El «espacio» de la ecuación: cualquier teoría que entre en S debe pasar los filtros medidos.
 filtros = {
     "reproduce la Relatividad General a baja energía (GW170817)": lambda T: T["v_g"] <= 7e-16,
@@ -1417,7 +1417,8 @@ dato("Advertencia sobre Gaia DR4 (informe diario): el desfase global de paralaje
      "valores tomados del informe diario (arXiv 2612.14073 y 2612.03167), pendientes de verificar en la fuente")
 dato("Energía oscura (revisión en Science China Physics, dic 2026; DESI aún no demuestra que cambie): el ajuste fino de Λ se escribe como condicional, «si Λ es constante…»",
      "no cambia la tesis: el ajuste fino ya era N4 y dependiente de la medida")
-dato("Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados; además, gravedad clásica también podría producir entrelazamiento", "la frontera experimental sigue abierta; nada cambia en la Línea I")
+dato("Gravedad cuántica: propuestas de experimentos de entrelazamiento inducido por gravedad, sin resultados. Se discute si la gravedad clásica también puede producir entrelazamiento: Aziz y Howl dicen que sí; Marletto, Oppenheim, Vedral y Wilson, y Diósi, responden que no",
+     "AZIZ, J.; HOWL, R. Classical theories of gravity produce entanglement. Nature, 2025, 646, 813, doi:10.1038/s41586-025-09595-7. En contra: arXiv:2511.07348 y arXiv:2511.00852 (preprints). N4; la frontera experimental sigue abierta y nada cambia en la Línea I")
 
 print("\n=== AI. RED BAYESIANA Y HALLAZGOS DE CODEX ===")
 from red.red_resurreccion import conjunta, marginales, comparar, conjunta_limites, marginal_limites
@@ -1919,8 +1920,10 @@ dato("Simulación: sustituir carne, sobre todo roja y procesada, por alimentos v
 # Informe del 25-12-2026: fuentes de salud separadas.
 dato("Nicoya: la ventaja de longevidad se pierde entre generaciones. Los hombres nacidos en 1905 tenían 33 % menos mortalidad adulta que otros costarricenses; los nacidos en 1945, 10 % más",
      "ROSERO-BIXBY, L. The vanishing advantage of longevity in Nicoya, Costa Rica: a cohort shift. Demographic Research, 2023, 49(27), 723-736. N2")
-dato("Fuentes de salud separadas: el AHS-2 es una cohorte revisada por pares (N2, asociación y no causa); «zonas azules» es un concepto divulgativo discutido y no se usa como prueba (N4 que su estilo de vida cause la longevidad). Conflictos de interés declarados: Adventist Health compró Blue Zones LLC en 2020 †; el AHS-2 lo dirige Loma Linda University Health, institución adventista que también apoyó el análisis de 2024, y la cohorte inicial la financiaron el National Cancer Institute y el World Cancer Research Fund",
-     "POULAIN, M.; HERM, A. American Journal of Lifestyle Medicine, 2025 † (citado a través de Wikipedia, «Blue zone»); comunicado de Loma Linda University Health, EurekAlert 1055467. N3 los vínculos institucionales")
+dato("Fuentes de salud separadas: el AHS-2 es una cohorte revisada por pares (N2, asociación y no causa); «zonas azules» es un concepto demográfico discutido, popularizado por la prensa, y no se usa como prueba (N4 que su estilo de vida cause la longevidad). Conflictos de interés declarados: Adventist Health compró Blue Zones LLC en 2020; el AHS-2 lo dirige Loma Linda University Health, institución adventista que también apoyó el análisis de 2024, y la cohorte inicial la financiaron el National Cancer Institute y el World Cancer Research Fund",
+     "POULAIN, M.; HERM, A. Blue Zone, a demographic concept and beyond. American Journal of Lifestyle Medicine, 2025, doi:10.1177/15598276251342502; comunicado de Loma Linda University Health, EurekAlert 1055467. N3 los vínculos institucionales")
+dato("Error propio corregido tras leer las fuentes: Donahue (2026) figuraba en E1 entre los autores en contra del ajuste fino, y en realidad responde a tres argumentos contrarios, sin afirmar que el argumento del ajuste fino tenga éxito; «zonas azules» se llamaba «concepto divulgativo», y nació como concepto demográfico",
+     "DONAHUE, M. K. Is cosmic fine-tuning evidence against design? A Bayesian reply. Synthese, 2026, 208, 76, doi:10.1007/s11229-026-05724-5; Poulain y Herm, 2025. N4 el ajuste fino como argumento")
 dato("NO USAR: un artículo de historycollection.com (23-12-2026) afirma que en Qumrán se halló con georradar una cavidad intacta con fragmentos de Levítico envueltos en lino; no hay confirmación de la Autoridad de Antigüedades de Israel ni de medios serios",
      "sin fuente primaria; se registra para no citarlo por error")
 

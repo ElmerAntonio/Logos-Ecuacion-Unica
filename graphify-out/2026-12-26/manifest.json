@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798250386.7276604,
-    "seen": 1798250417.3020756,
-    "ast_hash": "c6f81651ee741b2a09acd29ff5bfd7be",
+    "mtime": 1798310087.5010614,
+    "seen": 1798310097.92665,
+    "ast_hash": "a4eac30f8d611e5f7f7deb09f8af2056",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798250386.7288358,
-    "seen": 1798250417.3020809,
-    "ast_hash": "2a567398b9a018bc19caa33a16539dbf",
+    "mtime": 1798310087.5025146,
+    "seen": 1798310097.9266546,
+    "ast_hash": "dd2f882f1d8bad6eb1aa5586c316a879",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798250386.7289915,
-    "seen": 1798250417.3020916,
-    "ast_hash": "7e6839ce40344bb5f8a31d22b2e2214b",
+    "mtime": 1798310087.5020833,
+    "seen": 1798310097.9266627,
+    "ast_hash": "41ef23391d4342a471bb82beb91a7cb3",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -426,9 +426,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/EVIDENCIA.md": {
-    "mtime": 1798250386.728495,
-    "seen": 1798250417.3021278,
-    "ast_hash": "8bd28210df81f19aa26701c330d9b94f",
+    "mtime": 1798310087.4973247,
+    "seen": 1798310097.9266832,
+    "ast_hash": "b6cc736445df7018ab4479b5b7673363",
     "semantic_hash": ""
   },
   "docs/tesis/TESIS.md": {
@@ -516,9 +516,9 @@
     "semantic_hash": ""
   },
   "docs/tesis/FRONTERA.md": {
-    "mtime": 1798250324.7549047,
-    "seen": 1798250417.302113,
-    "ast_hash": "69056f9efd44b79dfc40186ff870e3df",
+    "mtime": 1798310087.4977312,
+    "seen": 1798310097.9266841,
+    "ast_hash": "77e584e6c029ee7423ba845d57763a77",
     "semantic_hash": ""
   },
   "teoria/decoherencia_gravitacional.py": {
