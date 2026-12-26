@@ -88,6 +88,14 @@ Las referencias van en formato ISO 690 resumido; las que aún deben revisarse en
 | **Crítica** | Tradición barthiana (BARTH, K. *Nein! Antwort an Emil Brunner*. München: Kaiser, 1934; *Church Dogmatics* II/1. Edinburgh: T&T Clark, 1957: la revelación no es una hipótesis intramundana) y epistemología reformada (PLANTINGA, A. *Warranted Christian Belief*, Oxford University Press, 2000: la creencia en Dios puede ser propiamente básica). |
 | **Respuesta del marco** | El marco no deriva la fe del cálculo: la declara (N5) y usa el cálculo solo para no atribuirle a la ciencia lo que no dice. |
 
+## E9. Argumento de Paley: la adaptación de los seres vivos indica un autor inteligente (N4)
+
+| | Autores y estudios |
+|---|---|
+| **A favor** | PALEY, W. *Natural Theology*. London: J. Faulder, 1809 (1.ª ed. 1802). · SCHUPBACH, J. Paley's inductive inference to design. *Philosophia Christi*, 2005, 7(2), 491-502 † (inferencia a la mejor explicación). · McGREW, L. Testability, likelihoods, and design. *Philo*, 2004 (responde a Sober: no hace falta conocer los fines del diseñador). |
+| **En contra** | OPPY, G. Paley's argument for design. *Philo*, 2002, 5, 161-173 (el puente da por probado lo que se discute). · SOBER, E. The design argument, en MANSON, N. A. (ed.) *God and Design*. London: Routledge, 2003 (P(ojo \| diseño) no se puede calcular). · NILSSON, D.-E.; PELGER, S. *Proceedings of the Royal Society B*, 1994, 256(1345), 53-58 (modelo gradual del ojo). |
+| **Respuesta del marco** | El argumento es fuerte frente al azar y no alcanza frente a la selección natural. Depende de un puente que Paley declara («los medios adaptados a un fin implican una mente») y de otro que estos capítulos no declaran (esa mente es Dios). Auditoría completa en `PALEY.md` (sección BC). |
+
 ## Cómo se amplía esta matriz
 
 Cada ronda de árbitros y la tarea diaria agregan filas. Una fila nueva necesita: afirmación, nivel, al menos un autor a favor,

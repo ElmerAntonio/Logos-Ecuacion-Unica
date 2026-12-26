@@ -90,4 +90,4 @@ Su aporte es metodológico: un estándar auditable para hablar de ciencia y fe.
 
 - Que Z3 encuentre un puente de fe escondido en los datos (falla de Beth no declarada).
 - Que un axioma de fe produzca una predicción observable distinta (falla de conservatividad).
-- Que PR7 falle: si el método no detecta puentes ocultos en Paley, el detector no mide lo que dice.
+- Que PR7 falle: si el método no detecta puentes ocultos en Paley, el detector no mide lo que dice. **Aviso (26-12-2026):** la primera codificación, hecha por una IA, da 4 a 9 de 22 en la lectura literal, por debajo del 50 %. El detector halla el puente en las 22 inferencias, pero Paley declara el principal. Ver `PALEY.md`; falta la codificación de dos personas.

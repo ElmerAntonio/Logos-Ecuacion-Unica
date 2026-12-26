@@ -26,7 +26,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 
 | Carpeta o archivo | Para qué sirve |
 |---|---|
-| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a BB |
+| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a BC |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
@@ -34,6 +34,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | `pagina/` + `construir_pagina.py` | La página «La ecuación en marcha» |
 | `teoria/` | Cuatro teorías candidatas (energía oscura, galaxias, gravedad cuántica, orden desde el caos) con datos reales y simulaciones |
 | `docs/tesis/FRONTERA.md` · `docs/tesis/T0_DIOS_FUENTE.md` · `docs/tesis/COSMOS.md` · `docs/tesis/MAPA.md` | Lo que la física aún no explica (materia oscura, energía oscura, gravedad cuántica…) y qué experimento decidiría cada candidata |
+| `paley/` | Auditoría de Paley (PR7): hoja para codificadores humanos, primera codificación por IA y pruebas con Z3 |
 | `docs/tesis/` | Tesis según el método científico, la ecuación unificada y la matriz de evidencia a favor y en contra |
 | `docs/articulos/` | Plan de cinco artículos; el primero, con resumen en inglés y bibliografía |
 | `docs/rondas/` | Qué pidió cada ronda de árbitros y qué se cambió |
