@@ -93,6 +93,10 @@ Los puentes son: **MENTE**, lo adaptado a un fin procede de una inteligencia (de
 
 P21 es dudosa porque Paley afirma que ninguna otra suposición explica el ojo, pero no separa «una inteligencia» de «el Creador».
 
+## Ensayo con siete codificadores de IA
+
+Como aún no hay personas que codifiquen, el 26-12-2026 se hizo un ensayo con siete codificadores de IA y un protocolo publicado de antemano (N4). La mayoría halla un puente no declarado en 6 de 22 pasajes (27 %), también por debajo del umbral. El acuerdo fue insuficiente (kappa de Fleiss 0,66; se pedía 0,70), así que el protocolo lo declara no fiable. No cierra PR7. Detalle, límites y respuestas en `paley/simulacion/RESULTADO.md`.
+
 ## Qué falta para cerrar PR7
 
 1. Dos personas rellenan, por separado, una copia de `paley/plantilla_codificador.csv`.

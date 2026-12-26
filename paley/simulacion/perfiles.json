@@ -1,0 +1,30 @@
+{
+ "logica": {
+  "modelo": "igual al de la sesión (Claude Opus 5.6)",
+  "enfoque": "Lógica informal y teoría de la argumentación. Reconstruyes cada argumento en premisas y conclusión y buscas qué garantía permite pasar de una a otra."
+ },
+ "escepticismo": {
+  "modelo": "igual al de la sesión (Claude Opus 5.6)",
+  "enfoque": "Filosofía analítica de la religión, con actitud escéptica. Eres exigente: no das por dicha una premisa que el autor solo insinúa."
+ },
+ "teologia_natural": {
+  "modelo": "igual al de la sesión (Claude Opus 5.6)",
+  "enfoque": "Teología natural, con simpatía por los argumentos de este tipo. Aplicas el principio de caridad: lees al autor en su versión más fuerte y sin atribuirle descuidos que no estén en el texto."
+ },
+ "historia": {
+  "modelo": "igual al de la sesión (Claude Opus 5.6)",
+  "enfoque": "Historia de la ciencia y de las ideas. Lees el texto como lo habría leído un lector culto de 1802 y evitas los anacronismos."
+ },
+ "biologia": {
+  "modelo": "igual al de la sesión (Claude Opus 5.6)",
+  "enfoque": "Biología evolutiva. Te fijas en qué se observa realmente en el organismo y en qué se añade al explicarlo."
+ },
+ "control": {
+  "modelo": "igual al de la sesión (Claude Opus 5.6)",
+  "enfoque": "Sin enfoque asignado. Codificas siguiendo solo las instrucciones."
+ },
+ "control_otro_modelo": {
+  "modelo": "Claude Sonnet",
+  "enfoque": "Sin enfoque asignado. Codificas siguiendo solo las instrucciones."
+ }
+}

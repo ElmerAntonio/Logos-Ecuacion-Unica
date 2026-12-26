@@ -144,9 +144,9 @@
     "semantic_hash": ""
   },
   "predicciones_registradas.json": {
-    "mtime": 1798315576.5351365,
-    "seen": 1798315728.342022,
-    "ast_hash": "dc6325e661b57eb036f4a747f8a14269",
+    "mtime": 1798323591.13894,
+    "seen": 1798326189.0023422,
+    "ast_hash": "40384583887a9ad7f6deb00941d58a02",
     "semantic_hash": ""
   },
   "red/daniel9_parametros.json": {
@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798315641.6719756,
-    "seen": 1798315728.342161,
-    "ast_hash": "0eec6df803794cd3b610752f5c764773",
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.0024185,
+    "ast_hash": "a422480fbf250279d86bf468931f5360",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798315726.7167373,
-    "seen": 1798315728.3421683,
-    "ast_hash": "f2a467c0e32bb87c4679d2f074d2c4a2",
+    "mtime": 1798326135.0813706,
+    "seen": 1798326189.0024233,
+    "ast_hash": "cc0b10b1fec91c5b4d5cd1a199779a34",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -336,15 +336,15 @@
     "semantic_hash": ""
   },
   "PENDIENTES.md": {
-    "mtime": 1798315465.6627154,
-    "seen": 1798315728.3421776,
-    "ast_hash": "58bc09e12a2493b642c7bb7bb8ce06b4",
+    "mtime": 1798326135.0813706,
+    "seen": 1798326189.002431,
+    "ast_hash": "b3660c3a29ff309061cb899344c3c7e2",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798315726.7173536,
-    "seen": 1798315728.342179,
-    "ast_hash": "20fbf79e40038998fcfd5595f7f39767",
+    "mtime": 1798326140.9398706,
+    "seen": 1798326189.002432,
+    "ast_hash": "6126e184efa6ce6fdcf65bd239213e6f",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -756,15 +756,15 @@
     "semantic_hash": ""
   },
   "docs/tesis/PALEY.md": {
-    "mtime": 1798315465.6627154,
-    "seen": 1798315728.3422203,
-    "ast_hash": "1f2f27d7b5eaae679780cb37ea7ceb6c",
+    "mtime": 1798326135.0813706,
+    "seen": 1798326189.0024683,
+    "ast_hash": "6edfb58d2e0b3c07316ba5f0854e6c6f",
     "semantic_hash": ""
   },
   "paley/LEEME.md": {
-    "mtime": 1798315465.6707153,
-    "seen": 1798315728.3422265,
-    "ast_hash": "942c4f99cd9a4998dfee1cb20d8756d4",
+    "mtime": 1798326135.0933704,
+    "seen": 1798326189.002473,
+    "ast_hash": "3f314aae489d04002aaef18950bc051f",
     "semantic_hash": ""
   },
   "robustez/daniel9_control.py": {
@@ -810,9 +810,9 @@
     "semantic_hash": ""
   },
   "docs/ESENCIAL.md": {
-    "mtime": 1798315726.7174876,
-    "seen": 1798315728.342185,
-    "ast_hash": "1fb12ead141fa57e3128b2c085f4a704",
+    "mtime": 1798326140.9401138,
+    "seen": 1798326189.0024369,
+    "ast_hash": "85a0dca283fefd98a7c7b1311a6066ac",
     "semantic_hash": ""
   },
   "teoria/lambda_fluctuante.py": {
@@ -852,15 +852,111 @@
     "semantic_hash": ""
   },
   "docs/rondas/ronda-9-orden-y-numero.md": {
-    "mtime": 1798315576.5090783,
-    "seen": 1798315728.342208,
-    "ast_hash": "9781b3bc92af95b1c9f302e427edbe9b",
+    "mtime": 1798323591.1379204,
+    "seen": 1798326189.0024583,
+    "ast_hash": "6f5a53f82d68d0122e63f7a504ecf613",
     "semantic_hash": ""
   },
   "docs/tesis/ORDEN_Y_NUMERO.md": {
-    "mtime": 1798315576.5070055,
-    "seen": 1798315728.3422184,
-    "ast_hash": "8bd21f3023b598d5f8977fc3a70cc440",
+    "mtime": 1798323591.132761,
+    "seen": 1798326189.0024672,
+    "ast_hash": "241ec12c0575cdc92fca0ede547befa0",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/analizar.py": {
+    "mtime": 1798326135.0962105,
+    "seen": 1798326189.0023263,
+    "ast_hash": "f4644008fbe40d18ca7461572234a7bf",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/citas_no_halladas.json": {
+    "mtime": 1798326135.0962105,
+    "seen": 1798326189.0023286,
+    "ast_hash": "58e0494c51d30eb3494f7c9198986bb9",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/perfiles.json": {
+    "mtime": 1798326135.0962105,
+    "seen": 1798326189.0023298,
+    "ast_hash": "460ef16741544b1b8cf5e1ad4ca0de7d",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/biologia.json": {
+    "mtime": 1798326135.0962105,
+    "seen": 1798326189.0023315,
+    "ast_hash": "915658d4536c1ef4c951fdbb63a191b3",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/buscador_1.json": {
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.0023327,
+    "ast_hash": "be3e0b6e3e7af0a77a67d2dd0b8a8dab",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/buscador_2.json": {
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.0023336,
+    "ast_hash": "3ddfbf818811a5e3db6eb703d4e414f4",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/control.json": {
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.002335,
+    "ast_hash": "86e4ce458ad3148c46abd41b18ebd1c4",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/control_otro_modelo.json": {
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.002336,
+    "ast_hash": "a2442fe8f589fbde5797dc7b41644039",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/escepticismo.json": {
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.0023372,
+    "ast_hash": "037ced6f63866717ace7a86de8e6fb91",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/historia.json": {
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.0023386,
+    "ast_hash": "8a776dee1f3e1fa23a17d941074717ce",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/logica.json": {
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.0023396,
+    "ast_hash": "438636fef70f5a7c43ccecebc091e60b",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/respuestas/teologia_natural.json": {
+    "mtime": 1798326135.0976596,
+    "seen": 1798326189.0023406,
+    "ast_hash": "a8847f7b7179578a65ac4ec0cbce2953",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/PROTOCOLO.md": {
+    "mtime": 1798326135.0933704,
+    "seen": 1798326189.0024745,
+    "ast_hash": "fd09a557918147aa8b0e0f918bf8634d",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/RESULTADO.md": {
+    "mtime": 1798326135.0962105,
+    "seen": 1798326189.0024757,
+    "ast_hash": "77c29b47ab7be0402965e0026f506ee2",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/instrucciones.md": {
+    "mtime": 1798326135.0962105,
+    "seen": 1798326189.0024767,
+    "ast_hash": "c950ee749aaff08233160cb6239df700",
+    "semantic_hash": ""
+  },
+  "paley/simulacion/instrucciones_busqueda.md": {
+    "mtime": 1798326135.0962105,
+    "seen": 1798326189.002478,
+    "ast_hash": "38692c44a0013605d01494fc1e2b776e",
     "semantic_hash": ""
   }
 }
