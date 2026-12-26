@@ -1,10 +1,10 @@
 {
- "version": 6,
- "fecha_registro": "2026-12-25",
+ "version": 7,
+ "fecha_registro": "2026-12-26",
  "reemplaza": {
-  "version": 5,
-  "sha256": "f0f34bd02c6763153e3c27146d1ae03d2b7b09be486fb78c5419655e90747e0f",
-  "motivo": "Se añade PR10: transición de El Niño 2026-27 a La Niña, pronosticada con el oscilador de recarga (teoria/el_nino.py) y con los análogos de 1997-98 y 2015-16."
+  "version": 6,
+  "sha256": "eba8d1eec09f79996c1c6aa1203050f261131be441a933614fea37393ce3a4ec",
+  "motivo": "PR7: se añade una aclaración sobre qué cuenta como puente «declarado», antes de que codifiquen dos personas. La predicción, el umbral y las condiciones de fallo no cambian."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -92,7 +92,8 @@
    "falla_si": "menos de la mitad dependen de un puente no declarado.",
    "inconcluso_si": "no se pueden formalizar al menos 10 inferencias.",
    "naturalista_firmaria": true,
-   "nota": "Pone a prueba el método, no la fe: si falla, el detector de contrabando de este marco no está midiendo lo que dice."
+   "nota": "Pone a prueba el método, no la fe: si falla, el detector de contrabando de este marco no está midiendo lo que dice.",
+   "aclaracion": "Un puente cuenta como declarado si está escrito en cualquier parte del corpus auditado (capítulos 1-6). Lo decidió el dueño del estudio el 2026-12-26, después de una primera codificación hecha por una IA y antes de la codificación humana. Esa codificación ya mostraba que esta lectura apunta al fallo de PR7 (4 a 9 de 22) y que la alternativa, exigir el puente en el mismo pasaje, apuntaba al apoyo (14 de 22)."
   },
   {
    "id": "PR8",

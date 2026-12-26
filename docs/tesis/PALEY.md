@@ -19,7 +19,7 @@ La razón es sencilla: el puente principal está a la vista. En la p. 11 Paley e
 
 Tres cautelas (N4):
 
-- **La definición no se registró.** PR7 no dice dónde debe estar escrito un puente para contar como declarado, y el veredicto cambia con esa decisión. Elegir ahora la definición que da «apoyo» sería ajustar la prueba al resultado.
+- **La definición se fijó tarde.** PR7 no decía dónde debe estar escrito un puente para contar como declarado, y el veredicto cambia con esa decisión. El 26-12-2026, con esta primera codificación a la vista, el dueño del estudio eligió la lectura literal: vale cualquier parte de los capítulos I a VI. Es la que apunta al fallo; la otra habría ajustado la prueba al resultado.
 - **El segundo recuento es frágil.** Con 9 de 22, bastaría recodificar dos pasajes para llegar al 50 %.
 - **Los intervalos orientan, no más.** Las 22 inferencias son todas las que halló un codificador, no una muestra al azar.
 
@@ -97,7 +97,7 @@ P21 es dudosa porque Paley afirma que ninguna otra suposición explica el ojo, p
 
 1. Dos personas rellenan, por separado, una copia de `paley/plantilla_codificador.csv`.
 2. `python paley/auditoria_paley.py copia_a.csv copia_b.csv` calcula el kappa y el resultado de cada una.
-3. La duda sobre «no declarado» se resuelve por escrito **antes** de que codifiquen. PR7 no se edita; una aclaración iría en una versión nueva del registro, con la huella de la anterior.
+3. La definición de «declarado» ya está escrita en la versión 7 de `predicciones_registradas.json`, que cita la huella de la 6. La predicción y su umbral no cambian.
 
 ## Referencias
 

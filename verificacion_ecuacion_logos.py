@@ -2269,7 +2269,7 @@ prueba("PR7 en su lectura literal queda por debajo del umbral del 50 %: el puent
        (_e_bc["k"], _a_bc["k"], _e_bc["n"]) == (4, 9, 22) and _e_bc["veredicto"] == _a_bc["veredicto"] == "fallo",
        f"{_e_bc['k']} a {_a_bc['k']} de 22 ({_e_bc['fraccion']:.0%} a {_a_bc['fraccion']:.0%}); Clopper-Pearson 95 %: {_e_bc['ic95'][0]:.0%}-{_e_bc['ic95'][1]:.0%} y {_a_bc['ic95'][0]:.0%}-{_a_bc['ic95'][1]:.0%}")
 _o_bc, _d_bc = _l_bc["puente ausente del mismo pasaje"], _l_bc["solo conclusiones sobre Dios"]
-prueba("El veredicto de PR7 depende de una definición que no se registró: si el puente debe estar escrito en el mismo pasaje, supera el 50 %; si solo cuentan las conclusiones sobre Dios, hay menos de 10 inferencias y queda inconcluso",
+prueba("El veredicto de PR7 depende de qué cuenta como «declarado», fijado en la versión 7 del registro (en cualquier parte de los capítulos 1-6). Con las lecturas descartadas cambiaría: si el puente debe estar escrito en el mismo pasaje, supera el 50 %; si solo cuentan las conclusiones sobre Dios, hay menos de 10 inferencias y queda inconcluso",
        _o_bc["veredicto"] == "apoyo" and _d_bc["veredicto"] == "inconcluso", f"{_o_bc['k']} de {_o_bc['n']} ({_o_bc['fraccion']:.0%}); {_d_bc['k']} de {_d_bc['n']}")
 prueba("Con el prior escéptico Beta(1, 20) sobre la fracción de puentes no declarados, ninguna lectura da más de un 5 % de probabilidad a superar el umbral",
        all(x["p_supera_umbral"] < 0.05 for x in _l_bc.values()), f"la más alta: {max(x['p_supera_umbral'] for x in _l_bc.values()):.1%}")

@@ -144,9 +144,9 @@
     "semantic_hash": ""
   },
   "predicciones_registradas.json": {
-    "mtime": 1798310232.6785178,
-    "seen": 1798310734.2842379,
-    "ast_hash": "e8df6ea49fd264af65dc0622dc53fd13",
+    "mtime": 1798310970.6745021,
+    "seen": 1798310988.9547782,
+    "ast_hash": "cac8e1b490cc59832ab2b9a405281fd9",
     "semantic_hash": ""
   },
   "red/daniel9_parametros.json": {
@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798310725.4331086,
-    "seen": 1798310734.284302,
-    "ast_hash": "67886bbb3d69590c7e83533867b1fd6e",
+    "mtime": 1798310981.685393,
+    "seen": 1798310988.9548404,
+    "ast_hash": "cbec78d82ed02d4b5bbb60dcd82a99c9",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798310725.4353158,
-    "seen": 1798310734.2843068,
-    "ast_hash": "baa7a721b2366c0ea6eef7082101e329",
+    "mtime": 1798310970.6768286,
+    "seen": 1798310988.9548454,
+    "ast_hash": "4ec3cb6628568a37313ee55bea8620d7",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -336,9 +336,9 @@
     "semantic_hash": ""
   },
   "PENDIENTES.md": {
-    "mtime": 1798310725.4343157,
-    "seen": 1798310734.2843132,
-    "ast_hash": "3127c991c04c748bd696a56eb8c0629e",
+    "mtime": 1798310970.676633,
+    "seen": 1798310988.9548523,
+    "ast_hash": "58bc09e12a2493b642c7bb7bb8ce06b4",
     "semantic_hash": ""
   },
   "README.md": {
@@ -744,15 +744,15 @@
     "semantic_hash": ""
   },
   "docs/tesis/PALEY.md": {
-    "mtime": 1798310827.1979668,
-    "seen": 1798310828.3515308,
-    "ast_hash": "13e02658bbc19672f48ab1a9105d8f0c",
+    "mtime": 1798310981.6833825,
+    "seen": 1798310988.9548788,
+    "ast_hash": "1f2f27d7b5eaae679780cb37ea7ceb6c",
     "semantic_hash": ""
   },
   "paley/LEEME.md": {
-    "mtime": 1798310725.434055,
-    "seen": 1798310734.284344,
-    "ast_hash": "c01c194a5dddb77567ca304389fd8374",
+    "mtime": 1798310970.6764047,
+    "seen": 1798310988.9548836,
+    "ast_hash": "942c4f99cd9a4998dfee1cb20d8756d4",
     "semantic_hash": ""
   }
 }
