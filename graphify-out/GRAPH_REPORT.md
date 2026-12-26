@@ -1,7 +1,7 @@
-# Graph Report - repo  (2026-12-25)
+# Graph Report - logos-ecuacion-unica  (2026-12-26)
 
 ## Corpus Check
-- 114 files · ~96,792 words
+- 114 files · ~97,488 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 190 file(s) not represented in the graph (top: .dat 176, (none) 6, .lean 5)
 - WARNING: 190 of 312 files seen (61%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
@@ -12,7 +12,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f08f3daf`
+- Built from commit: `a9528619`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -85,12 +85,12 @@
 2. `main()` - 9 edges
 3. `chi2_bao()` - 8 edges
 4. `resumen()` - 8 edges
-5. `analizar()` - 7 edges
-6. `decaimiento()` - 7 edges
-7. `pronosticar()` - 7 edges
-8. `chi2_bao()` - 7 edges
-9. `claves()` - 7 edges
-10. `main()` - 7 edges
+5. `chi2_bao()` - 7 edges
+6. `chi2_rar_Y()` - 7 edges
+7. `claves()` - 7 edges
+8. `main()` - 7 edges
+9. `analizar()` - 7 edges
+10. `decaimiento()` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `3. AQ · se debilita` --references--> `chi2_rar_Y()`  [INFERRED]
@@ -101,8 +101,8 @@
   docs/rondas/ronda-6-gemini.md → verificacion_ecuacion_logos.py
 - `analizar()` --calls--> `cargar_crudo()`  [EXTRACTED]
   teoria/cortes_codex.py → teoria/galaxias.py
-- `central()` --calls--> `chi2_rar_Y()`  [EXTRACTED]
-  teoria/cortes_codex.py → teoria/galaxias.py
+- `a0_de()` --calls--> `chi2_rar_Y()`  [EXTRACTED]
+  teoria/galaxias_pruebas.py → teoria/galaxias.py
 
 ## Import Cycles
 - None detected.
