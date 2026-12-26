@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798315150.4930336,
-    "seen": 1798315162.807384,
-    "ast_hash": "1d73b712848962c2f089d91be793000e",
+    "mtime": 1798315385.796024,
+    "seen": 1798315387.063397,
+    "ast_hash": "a6a36cc53116119af71252801a8561e7",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798315150.4932225,
-    "seen": 1798315162.8073926,
-    "ast_hash": "fa49152531e979f8104670025cc17496",
+    "mtime": 1798315385.795471,
+    "seen": 1798315387.0634046,
+    "ast_hash": "19831ff9854c8cffe727c832cf536320",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -807,6 +807,12 @@
     "mtime": 1798315143.374141,
     "seen": 1798315162.8074133,
     "ast_hash": "9e2590e80ea32e2c342d6b8544680ee2",
+    "semantic_hash": ""
+  },
+  "docs/ESENCIAL.md": {
+    "mtime": 1798315385.7661555,
+    "seen": 1798315387.0634093,
+    "ast_hash": "66d57ed8ca441ae7b7f76be0e26fb33c",
     "semantic_hash": ""
   }
 }
