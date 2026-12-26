@@ -1874,18 +1874,23 @@ dato("Pike con mundos posibles (lean/Pike.lean, compilado): con creencia infalib
      "N1 la deducción (Lean); N4 que el saber eterno dependa del acto (Boecio, Consolación V; Zagzebski 1991 en contra)")
 
 print("\n=== AV. INFORME SEMANAL (24 dic 2026): ENERGÍA OSCURA DE DES Y CRONOLOGÍA DE JUDÁ ===")
-# DES Y6 (fuente primaria: darkenergysurvey.org y arXiv:2601.14559). El informe citaba notas de prensa con «unos 3σ»;
-# la colaboración da 2,2σ (solo DES) y 2,3σ (DES + DESI DR2) en el plano w0-wa.
+# DES Y6, energía oscura variable (fuente primaria: arXiv:2605.27221). En el plano w0-wa la colaboración da 2,2σ (solo DES),
+# 2,3σ (DES + DESI DR2) y 3,0σ (DES + DESI DR2 + fondo cósmico). Los «unos 3σ» de la prensa son la tercera combinación.
 _w0_des, _s_w0_des = -0.84, 0.10
 _dev_w0 = (_w0_des - (-1)) / _s_w0_des
-prueba("Energía oscura: con solo DES Y6, w0 = −0,84 ± 0,10 se aparta 1,6σ de una constante cosmológica (w0 = −1) mirando w0 sola; la colaboración, con w0 y wa juntas, da 2,2σ (solo DES) y 2,3σ (con DESI DR2). La cifra de «unos 3σ» de la prensa no coincide con la fuente primaria y se corrige",
+prueba("Energía oscura: con solo DES Y6, w0 = −0,84 ± 0,10 se aparta 1,6σ de una constante cosmológica (w0 = −1) mirando w0 sola; la colaboración, con w0 y wa juntas, da 2,2σ (solo DES), 2,3σ (con DESI DR2) y 3,0σ (con DESI DR2 y el fondo cósmico)",
        abs(_dev_w0 - 1.6) < 1e-9, f"(−0,84 + 1)/0,10 = {_dev_w0:.2f}σ")
 _umbral_descubrimiento = 5.0
-_desv_actual = max(2.2, 2.3)
-prueba("Regla registrada: si la desviación de Λ llega a 5σ con datos combinados, el argumento del ajuste fino de Λ se reformula. Hoy está en 2,3σ, así que el texto sigue condicional («si Λ es constante…»)",
-       _desv_actual < _umbral_descubrimiento, f"{_desv_actual}σ < {_umbral_descubrimiento}σ")
-dato("DES Y6: w0 = −0,84 ± 0,10 y wa = −0,44 (+0,60/−0,55), 2,2σ de Λ; con DESI DR2: w0 = −0,84 (+0,06/−0,07), wa = −0,53 (+0,33/−0,28), 2,3σ",
-     "DES Collaboration (ABBOTT, T. M. C. y otros). Dark Energy Survey Year 6 Results. Phys. Rev. D, aceptado 2-11-2026, doi:10.1103/nnlj-gyr2; arXiv:2601.14559. N2")
+_desv_des = {"DES solo": 2.2, "DES + DESI DR2": 2.3, "DES + DESI DR2 + fondo cósmico": 3.0}
+_desv_actual = max(_desv_des.values())
+prueba("Regla registrada: si la desviación de Λ llega a 5σ con datos combinados, el argumento del ajuste fino de Λ se reformula. La mayor cifra de DES es 3,0σ, así que el texto sigue condicional («si Λ es constante…»)",
+       _desv_actual < _umbral_descubrimiento, " · ".join(f"{k}: {v}σ" for k, v in _desv_des.items()) + f"; umbral {_umbral_descubrimiento}σ")
+dato("Error propio corregido: esta sección decía que los «unos 3σ» de la prensa no coincidían con la fuente primaria. Sí coinciden: son DES + DESI DR2 + fondo cósmico; 2,3σ es la misma comparación sin el fondo cósmico. Además, los valores de w0 y wa se citaban con el artículo equivocado (arXiv:2601.14559, que trata Λ y w constante)",
+     "DES Collaboration. Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey. arXiv:2605.27221, 2026. N2")
+dato("Regla de decisión sobre Λ constante, precisada: cuenta la significancia que publique la propia colaboración (DESI, DES o Euclid) frente a w = −1, en el modelo w0-wa y con el fondo cósmico incluido; si hay varios catálogos de supernovas, se anotan todos y decide el valor más bajo. Con 5σ o más se revisa toda afirmación que dependa de Λ constante (X3 y E1); entre 3σ y 5σ el texto sigue condicional y se actualiza la cifra; con menos de 3σ sigue condicional y no se presenta como confirmación de Λ",
+     "regla del estudio; se aplica a los resultados de DESI posteriores a DR2 y a los de Euclid. N2 la medición, N4 lo que se concluya; no cuenta a favor ni en contra de la fe (N5)")
+dato("DES Y6: w0 = −0,84 ± 0,10 y wa = −0,44 (+0,60/−0,55), 2,2σ de Λ; con DESI DR2: w0 = −0,84 (+0,06/−0,07), wa = −0,53 (+0,33/−0,28), 2,3σ; con DESI DR2 y el fondo cósmico: w0 = −0,82 ± 0,05, wa = −0,63 (+0,21/−0,18), 3,0σ",
+     "DES Collaboration, arXiv:2605.27221, 2026. N2")
 dato("Propuesta teórica: la energía oscura sería un efecto del vacío de la fuerza nuclear fuerte (QCD) al expandirse el universo, sin partículas nuevas; los autores dicen que la escala sale cerca de la observada. Si se confirmara, el «ajuste fino de 120 órdenes» de Λ dejaría de ser un parámetro libre y tendría explicación física",
      "Sheffield y Columbia Británica, The Astrophysical Journal (2026), según prensa (Rolling Out 8-12-2026); sin evaluación independiente. N4")
 # Cronología: represa de Siloé fechada por carbono 14 (805-795 a. C.) frente a los reinados de Joás y Amasías.
@@ -1904,12 +1909,18 @@ dato("Objeción seria al paso de N2 a N4 en el ajuste fino: los argumentos suele
 
 # Informe del 23-12-2026 (segundo informe de la semana).
 _w_lo, _w_hi = -1.12 - 0.20, -1.12 + 0.26          # DES, modelo wCDM (w constante)
-prueba("Prueba que no depende de que Λ sea constante: en el modelo de w constante, DES da w = −1,12 (+0,26/−0,20), es decir, entre −1,32 y −0,86 (el informe redondeó a −0,80), y ese intervalo contiene w = −1. Con w constante, el dato es «compatible con una constante cosmológica»; con w variable (w0-wa), 2,3σ. Ninguna de las dos lecturas decide",
+prueba("Prueba que no depende de que Λ sea constante: en el modelo de w constante, DES da w = −1,12 (+0,26/−0,20), es decir, entre −1,32 y −0,86 (el informe redondeó a −0,80), y ese intervalo contiene w = −1. Con w constante, el dato es «compatible con una constante cosmológica»; con w variable (w0-wa), de 2,2σ a 3,0σ según los datos combinados. Ninguna de las dos lecturas decide",
        _w_lo <= -1 <= _w_hi, f"[{_w_lo:.2f}, {_w_hi:.2f}]")
 dato("Reformulación del ajuste fino de la energía oscura: el estudio dice «la densidad de energía oscura actual es pequeña y compatible con la vida», afirmación que sigue siendo verdadera aunque w evolucione; «Λ es constante y está ajustada» queda como condicional. Se revisará con los cinco años de DESI (2027) y con Euclid",
-     "DES Y6 (Phys. Rev. D 2026); w = −1,12 (+0,26/−0,20) según el comunicado de DES citado por el informe (Astronomy.com), no comprobado en la publicación primaria. N2")
+     "w = −1,12 (+0,26/−0,20): DES Collaboration (ABBOTT, T. M. C. y otros). Dark Energy Survey Year 6 Results. Phys. Rev. D, aceptado 2-11-2026, doi:10.1103/nnlj-gyr2; arXiv:2601.14559 (comprobado en el resumen). N2")
 dato("Simulación: sustituir carne, sobre todo roja y procesada, por alimentos vegetales saludables daría hasta ≈ 2,92 años más de esperanza de vida en la población (muestra francesa de 1588 adultos), con gran variación individual",
      "Am J Clin Nutr, 17-12-2026, PubMed 43223741. N4: proyección de un modelo, no medición")
+
+# Informe del 25-12-2026: fuentes de salud separadas.
+dato("Nicoya: la ventaja de longevidad se pierde entre generaciones. Los hombres nacidos en 1905 tenían 33 % menos mortalidad adulta que otros costarricenses; los nacidos en 1945, 10 % más",
+     "ROSERO-BIXBY, L. The vanishing advantage of longevity in Nicoya, Costa Rica: a cohort shift. Demographic Research, 2023, 49(27), 723-736. N2")
+dato("Fuentes de salud separadas: el AHS-2 es una cohorte revisada por pares (N2, asociación y no causa); «zonas azules» es un concepto divulgativo discutido y no se usa como prueba (N4 que su estilo de vida cause la longevidad). Conflictos de interés declarados: Adventist Health compró Blue Zones LLC en 2020 †; el AHS-2 lo dirige Loma Linda University Health, institución adventista que también apoyó el análisis de 2024, y la cohorte inicial la financiaron el National Cancer Institute y el World Cancer Research Fund",
+     "POULAIN, M.; HERM, A. American Journal of Lifestyle Medicine, 2025 † (citado a través de Wikipedia, «Blue zone»); comunicado de Loma Linda University Health, EurekAlert 1055467. N3 los vínculos institucionales")
 dato("NO USAR: un artículo de historycollection.com (23-12-2026) afirma que en Qumrán se halló con georradar una cavidad intacta con fragmentos de Levítico envueltos en lino; no hay confirmación de la Autoridad de Antigüedades de Israel ni de medios serios",
      "sin fuente primaria; se registra para no citarlo por error")
 
