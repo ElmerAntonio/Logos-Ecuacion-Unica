@@ -1,0 +1,168 @@
+{
+ "dimension": {
+  "2": [
+   1.986822196809865,
+   0.025565707048163844
+  ],
+  "3": [
+   3.001497488236537,
+   0.02817169347518213
+  ],
+  "4": [
+   3.977425960884227,
+   0.06167283085199971
+  ]
+ },
+ "control_orden_al_azar": 1.0919748636966584,
+ "cadena_2d": {
+  "250": 1.7076299364909249,
+  "1000": 1.8024982662959763,
+  "4000": 1.9263541413192378
+ },
+ "huecos": {
+  "0": {
+   "red": 0.0,
+   "azar": 0.02
+  },
+  "0.6": {
+   "red": 0.0,
+   "azar": 0.021111111111111112
+  },
+  "0.9": {
+   "red": 0.14222222222222222,
+   "azar": 0.017777777777777778
+  },
+  "0.99": {
+   "red": 0.7533333333333333,
+   "azar": 0.014444444444444444
+  },
+  "esperado_azar": 0.01831563888873418
+ },
+ "dimension_espectral": {
+  "1000000.0": {
+   "seguridad_asintotica p²+p⁴": 3.999988000167996,
+   "Horava z=3": 3.9999999999475
+  },
+  "1": {
+   "seguridad_asintotica p²+p⁴": 2.700904557870398,
+   "Horava z=3": 2.7038475462012084
+  },
+  "1e-06": {
+   "seguridad_asintotica p²+p⁴": 2.0008860123549845,
+   "Horava z=3": 2.0000849117468293
+  },
+  "1e-12": {
+   "seguridad_asintotica p²+p⁴": 2.0000008862267116,
+   "Horava z=3": 2.000000008491331
+  }
+ },
+ "gamma_lazos": {
+  "2j+1": 0.2740668582328892,
+  "2": 0.23753295796592064
+ },
+ "area_minima_m2": 1.5582846355687338e-69,
+ "Lambda": {
+  "V_en_Planck": 6.403937724621837e+242,
+  "1/raizV": 3.9516316029971846e-122,
+  "Lambda_medida_lP2": 2.8451359235704586e-122,
+  "alfa_para_igualar": 0.028647498773741717
+ },
+ "retraso_s": {
+  "E_QG=E_P": 5.865472407777704,
+  "E_QG=10E_P": 0.5865472407777703
+ },
+ "correccion_newton": {
+  "5.2e-05 m": 1.260802533127751e-61,
+  "1e-15 m": 3.4092100495774382e-40
+ },
+ "jacobson": 1.0,
+ "page_wootters": {
+  "norma_H_Psi": 9.31376923866722e-15,
+  "fidelidad_minima": 0.9999999999999998,
+  "solape_inicial_en_t4": 0.5555555555555556
+ },
+ "decoherencia": {
+  "0.001 kg, 300 K": 7.448729632423218e+40,
+  "70 kg, 300 K": 5.214110742696253e+45
+ },
+ "maximos_estricta": [
+  [
+   "Holografía / Verlinde",
+   "Page-Wootters",
+   "Seguridad asintótica",
+   "Termodinámica (Jacobson)",
+   "Triangulaciones causales"
+  ],
+  [
+   "Cuerdas",
+   "Holografía / Verlinde",
+   "Page-Wootters",
+   "Termodinámica (Jacobson)"
+  ],
+  [
+   "Holografía / Verlinde",
+   "Lazos",
+   "Page-Wootters",
+   "Termodinámica (Jacobson)"
+  ],
+  [
+   "Colapso gravitatorio (L3)",
+   "Gravedad clásica (Oppenheim)",
+   "Holografía / Verlinde",
+   "Termodinámica (Jacobson)"
+  ],
+  [
+   "Colapso gravitatorio (L3)",
+   "Holografía / Verlinde",
+   "Page-Wootters",
+   "Termodinámica (Jacobson)"
+  ],
+  [
+   "Holografía / Verlinde",
+   "Hořava-Lifshitz",
+   "Triangulaciones causales"
+  ],
+  [
+   "Conjuntos causales",
+   "Termodinámica (Jacobson)"
+  ]
+ ],
+ "maximos_amplia": [
+  [
+   "Conjuntos causales",
+   "Holografía / Verlinde",
+   "Lazos",
+   "Page-Wootters",
+   "Seguridad asintótica",
+   "Termodinámica (Jacobson)",
+   "Triangulaciones causales"
+  ],
+  [
+   "Conjuntos causales",
+   "Cuerdas",
+   "Holografía / Verlinde",
+   "Page-Wootters",
+   "Termodinámica (Jacobson)"
+  ],
+  [
+   "Holografía / Verlinde",
+   "Hořava-Lifshitz",
+   "Lazos",
+   "Triangulaciones causales"
+  ],
+  [
+   "Colapso gravitatorio (L3)",
+   "Gravedad clásica (Oppenheim)",
+   "Holografía / Verlinde",
+   "Termodinámica (Jacobson)"
+  ],
+  [
+   "Colapso gravitatorio (L3)",
+   "Holografía / Verlinde",
+   "Page-Wootters",
+   "Termodinámica (Jacobson)"
+  ]
+ ],
+ "n_parejas_incompatibles": 30,
+ "n_parejas": 55
+}

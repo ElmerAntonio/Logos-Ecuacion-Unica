@@ -91,6 +91,20 @@ Philosophy*, 1981, 78(8), 429-458. **En contra:** PIKE, N. Divine omniscience an
   Knowledge* (Cornell, 1989); Schellenberg, *Divine Hiddenness and Human Reason* (Cornell, 1993). Respuestas: Stump y
   Kretzmann (1981); Leftow, *Time and Eternity* (Cornell, 1991). Páginas no verificadas.
 
+## Nota de fe: el tiempo y la muerte (N5)
+
+Dios está fuera del tiempo; quien muere, no. Según la postura de este estudio, su vida consciente cesa hasta la resurrección, y no hay un alma
+separada que siga viviendo aparte (Eclesiastés 9:5 y 9:10; Juan 11:11-14). Para esa persona no habría espera entre cerrar los ojos y resucitar,
+aunque para los demás pasen siglos. La resurrección sería un acto de Dios, no una propiedad de la mente.
+
+- **En contra.** La mayoría de las tradiciones cristianas sostiene un estado intermedio consciente y cita Lucas 23:43, Filipenses 1:23,
+  2 Corintios 5:8, Apocalipsis 6:9-10 y Mateo 10:28. También queda una pregunta filosófica: sin alma separada, qué hace que quien resucita sea la
+  misma persona y no una copia.
+- **El gato de Schrödinger no sirve de comparación.** Estar muerto no es una mezcla de vivo y muerto, y en un cuerpo esas superposiciones se
+  perderían casi al instante.
+
+Esta nota acompaña a `ORDEN_Y_NUMERO.md` (sección 8), que explica cómo se conecta T0 con la hipótesis de física. Ninguna de las dos prueba a la otra.
+
 ## Límite honesto
 
 La lógica muestra que la tesis es **coherente**, no que sea **verdadera**. La existencia de Dios sigue siendo un compromiso de

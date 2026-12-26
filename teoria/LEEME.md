@@ -53,3 +53,8 @@ habilidad **fuera de muestra**. Cada año de 1995 a 2025 se pronostica con un mo
 Resultado: r = 0,88 a 3 meses, 0,70 a 6, 0,50 a 9 y 0,41 a 12, muy por encima de la persistencia; barrera de primavera medida;
 en 1997-98 y 2015-16 pone La Niña 2 meses tarde (antes, 7). Pronóstico desde noviembre de 2026: ≈ 54 % de La Niña en la ventana
 de PR10. Datos en `datos/enso/` (dominio público; GTMBA Project Office, NOAA/PMEL).
+
+## Aparte: la hipótesis «Orden y número»
+
+No es una quinta teoría de esta tabla: une propuestas de otros autores para el término Ĥ_gravedad cuántica[?] y es rival de L3. Se explica en
+`docs/tesis/ORDEN_Y_NUMERO.md`; programas: `orden_y_numero.py`, `union_gravedad.py` y `lambda_fluctuante.py` (sección BF del verificador).

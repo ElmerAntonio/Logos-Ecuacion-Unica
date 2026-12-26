@@ -30,16 +30,17 @@ explicaciones que nadie ha considerado. Detalle: [TESIS.md](tesis/TESIS.md).
 | Daniel 9, factor a favor | De 8,7 a unos 5,0 al calibrarlo con los controles; según las previas, de 1,04 a 181 | Se debilita | N1 el cálculo, N4 las previas |
 | Paley (predicción PR7) | De 4 a 9 de 22 inferencias dependen de un puente no declarado; se esperaba al menos la mitad | Apunta a que la predicción falla. Resultado provisional, de una sola IA. Un ensayo simulado con siete agentes de IA dio 6 de 22, pero con un acuerdo insuficiente ([detalle](../paley/simulacion/RESULTADO.md)) | N4 |
 | Cuerdas y dimensiones extra | Su matemática es sólida, pero nadie ha visto una cuerda ni una dimensión extra. Si hay una, su radio es menor de 30 micras | Candidata; la ecuación no cambia | N1, N2 y N4 |
+| Orden y número (gravedad cuántica) | Une propuestas de otros autores. Su versión simple no cuadra: una pieza pide un grano de 0,60 longitudes de Planck y otra, al menos 5,7 | Hipótesis abierta y rival de L3; la ecuación no cambia | N1 los cálculos, N4 la hipótesis |
 | Gravedad cuántica | Sigue en debate si la gravedad clásica también puede entrelazar partículas | Abierto | N4 |
 | Ajuste fino del universo | El artículo de Donahue (*Synthese*, 2026) estaba mal clasificado: responde a los críticos, sin demostrar que el argumento tenga éxito | Corregido | N4 |
 | Zonas azules | Sus defensores sostienen que las validadas existen, aunque la ventaja puede ser pasajera. Loma Linda no se validó con ese método | No se usa como prueba | N3 y N4 |
 
-Detalle: [ronda 8](rondas/ronda-8-resistencia.md), [PALEY.md](tesis/PALEY.md), [DIMENSIONES.md](tesis/DIMENSIONES.md),
+Detalle: [ronda 8](rondas/ronda-8-resistencia.md), [PALEY.md](tesis/PALEY.md), [DIMENSIONES.md](tesis/DIMENSIONES.md), [ORDEN_Y_NUMERO.md](tesis/ORDEN_Y_NUMERO.md),
 [FRONTERA.md](tesis/FRONTERA.md) y [EVIDENCIA.md](tesis/EVIDENCIA.md).
 
 ## Cuánto fiarse del verificador
 
-Las 408 pruebas calculadas salen correctas, y hay 148 datos citados. Eso no quiere decir que todo esté comprobado. Se alteraron
+Las 416 pruebas calculadas salen correctas, y hay 155 datos citados. Eso no quiere decir que todo esté comprobado. Se alteraron
 a propósito 120 números de entrada en un 5 %: el verificador notó 76. Con seis pruebas nuevas nota 7 más; **37 de 120 todavía se
 le escapan**. La lista está en `robustez/resultados_mutantes_tras_reforzar.json`.
 

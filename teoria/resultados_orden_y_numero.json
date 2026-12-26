@@ -1,0 +1,50 @@
+{
+ "enlaces_por_area": 0.17320508075688792,
+ "enlaces_montecarlo": [
+  0.17322209869612742,
+  0.0006174480315927123
+ ],
+ "entropia_molecular": 0.09049760557557493,
+ "l_por_entropia": 0.6016563988709002,
+ "l_por_entropia_1_nat_por_enlace": 0.8323582900575639,
+ "l_por_dinamica": [
+  5.677498832619412,
+  8.029195849447786
+ ],
+ "l_por_dinamica_publicada": 5.695522978219834,
+ "coeficiente_1/(4/raiz6)": 0.612140519491842,
+ "raiz6/4": 0.6123724356957945,
+ "alfa_si_l_entropia": 1.381252014403983,
+ "alfa_si_l_dinamica": [
+  0.007755787501829912,
+  0.015511575003659824
+ ],
+ "l_minimo_para_alfa_0,015": 5.773502691896258,
+ "l_minimo_para_CMB_alfa_1e-6": 707.1067811865476,
+ "nats_por_enlace_que_harian_falta": 46.525761330925796,
+ "G_debe_bajar_por": 89.04653551158333,
+ "l_min_con_suavizado": {
+  "1.0": 5.677498832619412,
+  "0.5": 9.548376831913624,
+  "0.1": 31.926922173018596
+ },
+ "puente": {
+  "omega": 1.1859730821354464,
+  "xi_publicado": 1.4530582405778432,
+  "xi_necesario": [
+   5.184027060626944,
+   7.352108516507825
+  ],
+  "G_entre_G(l)_necesario": [
+   89.04653551158333,
+   178.09307102316666
+  ],
+  "G_entre_G(l)_con_xi_publicado": 7.9174144315380675,
+  "con_xi_2pi_vale_todo_l_menor_que": 4.2009100662498735
+ },
+ "bmv": {
+  "fase_0,1_s_100um": 0.005274099472031283,
+  "fase_2,5_s_250um": 0.3139344923828145,
+  "R0_maximo_que_refuta_0,1_s": 3.3581742417158986e-06
+ }
+}
