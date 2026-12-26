@@ -5,7 +5,7 @@
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 384 de 384 pruebas calculadas correctas, 144 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 407 de 407 pruebas calculadas correctas, 148 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -18,7 +18,7 @@ Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *A
 | N4 | Interpretación | se declara; se mide cuánto depende de la elección (Bayes, priors) |
 | N5 | Fe | se declara abiertamente; Z3 comprueba que no está escondida en los datos |
 
-**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(H:N | E₁…E_k) = O₀ · Π P(E_i | H, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1}) (cuánto lo apoya la evidencia; la forma por niveles es solo una abreviatura), con Λ_física = 1 solo bajo «física compartida» (estipulación con condiciones, no descubrimiento). Ver `docs/tesis/TESIS.md`.
+**La ecuación tiene dos partes:** la línea del Logos (qué se cree, N5) y la ecuación unificada O(H:N | E₁…E_k) = O₀ · Π P(E_i | H, E₁…E_{i−1}) / P(E_i | N, E₁…E_{i−1}) (cuánto lo apoya la evidencia; la forma por niveles es solo una abreviatura), con Λ_física = 1 solo bajo «física compartida» (estipulación con condiciones, no descubrimiento). La acompaña un intervalo para la probabilidad final, que deja a la vista cuánto pesan las explicaciones no consideradas (π_∅). Ver `docs/tesis/TESIS.md`.
 
 Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y naturalismo; lo que distingue está en la historia (N3) y en compromisos declarados (N4-N5).
 
@@ -30,6 +30,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
+| `robustez/` | Pruebas de resistencia de la ecuación: dependencia, extremos exactos de la red, controles de Daniel 9 y auditoría del verificador con errores introducidos a propósito |
 | `P159/` | Paquete de reproducibilidad con casos ocultos sellados |
 | `pagina/` + `construir_pagina.py` | La página «La ecuación en marcha» |
 | `teoria/` | Cuatro teorías candidatas (energía oscura, galaxias, gravedad cuántica, orden desde el caos) con datos reales y simulaciones |

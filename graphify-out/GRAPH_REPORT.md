@@ -1,18 +1,18 @@
 # Graph Report - logos-ecuacion-unica  (2026-12-26)
 
 ## Corpus Check
-- 135 files · ~135,255 words
+- 142 files · ~149,462 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 191 file(s) not represented in the graph (top: .dat 176, (none) 6, .lean 5)
-- WARNING: 191 of 335 files seen (57%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- WARNING: 191 of 342 files seen (56%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 737 nodes · 1014 edges · 75 communities (45 shown, 30 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 15 edges (avg confidence: 0.77)
+- 809 nodes · 1166 edges · 79 communities (49 shown, 30 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 16 edges (avg confidence: 0.78)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3ce701d1`
+- Built from commit: `6fe04227`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -76,32 +76,36 @@
 - Cuerdas y dimensiones extra (sección BE del verificador)
 - Lista de hallazgos ordenada por gravedad
 - COSMOS.md
-- el_nino_datos.py
+- ecuacion.py
 - Mapa: qué explica la ecuación con matemática
 - auditoria_paley.py
 - _orbita
-- Codificación simulada con IA: resultado
+- daniel9_control.py
 - _finita
 - _log_estados
 - _prod
 - Auditoría de Paley (PR7): primera codificación
 - PR7: auditar a Paley
+- galaxias.py
+- Ronda 8 · La ecuación puesta a prueba (26 de diciembre de 2026)
+- Paquete de revisión — La Ecuación del Logos
+- el_nino_datos.py
+- Codificación simulada con IA: resultado
 - Instrucciones para codificar
 - Codificación simulada con IA: protocolo
-- Paquete de revisión — La Ecuación del Logos
 - instrucciones_busqueda.md
 
 ## God Nodes (most connected - your core abstractions)
-1. `analizar()` - 9 edges
-2. `latentes()` - 9 edges
-3. `main()` - 9 edges
-4. `chi2_bao()` - 8 edges
-5. `resumen()` - 8 edges
-6. `chi2_bao()` - 7 edges
-7. `chi2_rar_Y()` - 7 edges
-8. `claves()` - 7 edges
-9. `main()` - 7 edges
-10. `analizar()` - 7 edges
+1. `main()` - 13 edges
+2. `claves()` - 10 edges
+3. `latentes()` - 10 edges
+4. `analizar()` - 9 edges
+5. `resumen()` - 9 edges
+6. `main()` - 9 edges
+7. `chi2_bao()` - 8 edges
+8. `testigo()` - 8 edges
+9. `chi2_bao()` - 7 edges
+10. `chi2_rar_Y()` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `3. AQ · se debilita` --references--> `chi2_rar_Y()`  [INFERRED]
@@ -110,19 +114,19 @@
   docs/revision/PAQUETE_REVISION.md → verificacion_ecuacion_logos.py
 - `Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones` --references--> `factor_daniel()`  [INFERRED]
   docs/rondas/ronda-6-gemini.md → verificacion_ecuacion_logos.py
-- `central()` --calls--> `chi2_rar_Y()`  [EXTRACTED]
-  teoria/cortes_codex.py → teoria/galaxias.py
-- `analizar()` --calls--> `kappa()`  [EXTRACTED]
-  paley/simulacion/analizar.py → paley/auditoria_paley.py
+- `escalada()` --calls--> `claves()`  [EXTRACTED]
+  robustez/red_extremos.py → red/red_estructurada.py
+- `muestreo()` --calls--> `claves()`  [EXTRACTED]
+  robustez/red_extremos.py → red/red_estructurada.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (75 total, 30 thin omitted)
+## Communities (79 total, 30 thin omitted)
 
 ### Community 1 - "verificar.yml"
-Cohesion: 0.08
-Nodes (15): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+7 more)
+Cohesion: 0.07
+Nodes (23): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+15 more)
 
 ### Community 2 - "claude"
 Cohesion: 0.07
@@ -142,7 +146,7 @@ Nodes (13): Archivo: `docs/tesis/E2b_expediente_fuentes.md`, Cómo se amplía es
 
 ### Community 6 - "red_estructurada.py"
 Cohesion: 0.07
-Nodes (32): analizar(), clave(), claves(), evaluar(), exponenciar(), latentes(), lhs(), limites() (+24 more)
+Nodes (36): analizar(), clave(), claves(), evaluar(), exponenciar(), latentes(), lhs(), limites() (+28 more)
 
 ### Community 7 - "Ronda 6b · Red estructurada"
 Cohesion: 0.22
@@ -221,8 +225,8 @@ Cohesion: 0.50
 Nodes (3): Flujo de trabajo, Quién hace qué, Reglas sencillas
 
 ### Community 46 - "numpy"
-Cohesion: 0.05
-Nodes (47): 3. AQ · se debilita, bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf() (+39 more)
+Cohesion: 0.07
+Nodes (33): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+25 more)
 
 ### Community 47 - "Red estructurada de la resurrección"
 Cohesion: 0.50
@@ -241,8 +245,8 @@ Cohesion: 0.18
 Nodes (9): Archivo: `docs/rondas/ronda-6b-codex.md`, Archivo: `docs/tesis/TESIS.md`, Ejecutar, La Ecuación del Logos, Los cinco niveles, Mapa, Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones, Ronda 6 — Gemini (sobre el texto real del paquete) — secciones AL y correcciones (+1 more)
 
 ### Community 52 - "Refutaciones, por gravedad"
-Cohesion: 0.18
-Nodes (10): 1. AR y Pike · se debilita, 2. AP y AR · se debilita, 4. L1 y L3 · se debilitan las conclusiones fuertes, 5. Daniel 9 y red estructurada · se sostiene la mecánica, se debilita la inferencia, Alcance y reproducción, Fuentes consultadas, Lean 4, Mejoras (+2 more)
+Cohesion: 0.17
+Nodes (11): 1. AR y Pike · se debilita, 2. AP y AR · se debilita, 3. AQ · se debilita, 4. L1 y L3 · se debilitan las conclusiones fuertes, 5. Daniel 9 y red estructurada · se sostiene la mecánica, se debilita la inferencia, Alcance y reproducción, Fuentes consultadas, Lean 4 (+3 more)
 
 ### Community 53 - "Cuatro teorías candidatas con datos reales y simulaciones"
 Cohesion: 0.33
@@ -268,37 +272,53 @@ Nodes (11): 1. Lo sencillo: qué es una dimensión, 2. Por qué no pueden ser gr
 Cohesion: 0.12
 Nodes (15): 1. [CRÍTICA] Prueba de Pike (`sE6`/`sE7`) y representación de Pike (1965) y Boecio — **Veredicto: CAE**, 1e) La mejor objeción filosófica viva contra T0 y la mejor respuesta, 1f) Dos pruebas/axiomas nuevos no circulares para T0 (Z3 listo para pegar), 2. [CRÍTICA] Premisa «todo lo material envejece» (`sE5`, segunda ley) — **Veredicto: CAE**, 3. [CRÍTICA] Corte `V_max < 60 km/s` y conclusión de L2 sin enanas (sección AQ) — **Veredicto: CAE («universalidad recuperada») / SE DEBILITA («vínculo cósmico refutado» y corte `60 km/s`)**, 3. Esquema de formalización de T0 en Lean 4 (para que Codex lo complete), 4. [ALTA] Resto de pruebas circulares/triviales en `AP` (`s1`, `s2`, `s3`/`s4`, `s5`/`s6`, `s7`) y `AR` (`sE2`, `sE3`, `sE4`, `sE8`) — **Veredicto: CAE (como pruebas no triviales)**, 5. [ALTA] Inferencia sobre relatividad especial (final de `AR`) — **Veredicto: SE SOSTIENE el cálculo Lorentz (N1) / CAE el apoyo a T0 (N4)** (+7 more)
 
-### Community 61 - "el_nino_datos.py"
-Cohesion: 0.25
-Nodes (7): ajustar(), analizar(), cargar(), decaimiento(), disenio(), evaluar(), pronosticar()
+### Community 61 - "ecuacion.py"
+Cohesion: 0.11
+Nodes (11): cadena_con_mezcla(), comprobar_intervalo(), distribucion_azar(), factor_causa_comun(), factor_entre(), factor_fisica(), frechet(), frechet_lp() (+3 more)
 
 ### Community 62 - "Mapa: qué explica la ecuación con matemática"
 Cohesion: 0.50
 Nodes (3): Lo que la matemática todavía no explica, Mapa: qué explica la ecuación con matemática, Posible según la matemática, pero sin demostrar (sección BB)
 
 ### Community 63 - "auditoria_paley.py"
-Cohesion: 0.09
-Nodes (21): auditar(), axiomas(), beth(), cargar(), clopper_pearson(), comparar_codificadores(), conclusion(), estado() (+13 more)
+Cohesion: 0.08
+Nodes (23): auditar(), axiomas(), beth(), cargar(), clopper_pearson(), comparar_codificadores(), conclusion(), estado() (+15 more)
 
-### Community 65 - "Codificación simulada con IA: resultado"
+### Community 65 - "daniel9_control.py"
 Cohesion: 0.29
-Nodes (6): Codificación simulada con IA: resultado, Dónde coinciden y dónde no, Los dos buscadores, Límites, Qué dio, Qué se concluye
+Nodes (7): acierta(), astro(), bf_calibrado(), control_blancos(), control_inicios(), control_numeros(), finales()
 
 ### Community 69 - "Auditoría de Paley (PR7): primera codificación"
 Cohesion: 0.18
 Nodes (10): A favor de Paley, Auditoría de Paley (PR7): primera codificación, Bayes, con el prior escéptico Beta(1, 20), En contra de Paley, Ensayo con siete codificadores de IA, Las 22 inferencias, Qué falta para cerrar PR7, Qué muestra la lógica (Z3) (+2 more)
 
-### Community 71 - "Instrucciones para codificar"
-Cohesion: 0.50
-Nodes (3): Definiciones, Instrucciones para codificar, Qué responder en cada pasaje
+### Community 71 - "galaxias.py"
+Cohesion: 0.09
+Nodes (16): analizar(), central(), cargar(), cargar_crudo(), chi2_nfw(), chi2_rar(), chi2_rar_Y(), a0_de() (+8 more)
 
-### Community 72 - "Codificación simulada con IA: protocolo"
-Cohesion: 0.50
-Nodes (3): Análisis, fijado de antemano, Codificación simulada con IA: protocolo, Diseño
+### Community 72 - "Ronda 8 · La ecuación puesta a prueba (26 de diciembre de 2026)"
+Cohesion: 0.33
+Nodes (5): Adición a la ecuación (aprobada por Antonio el 26-12-2026; ya está en TESIS.md), Límites, Qué queda abierto, Qué se debilita, qué se confirma y qué se refuerza, Ronda 8 · La ecuación puesta a prueba (26 de diciembre de 2026)
 
 ### Community 73 - "Paquete de revisión — La Ecuación del Logos"
 Cohesion: 0.67
 Nodes (3): Archivo: `README.md`, Paquete de revisión — La Ecuación del Logos, Resumen de la ejecución
+
+### Community 74 - "el_nino_datos.py"
+Cohesion: 0.25
+Nodes (7): ajustar(), analizar(), cargar(), decaimiento(), disenio(), evaluar(), pronosticar()
+
+### Community 75 - "Codificación simulada con IA: resultado"
+Cohesion: 0.29
+Nodes (6): Codificación simulada con IA: resultado, Dónde coinciden y dónde no, Los dos buscadores, Límites, Qué dio, Qué se concluye
+
+### Community 76 - "Instrucciones para codificar"
+Cohesion: 0.50
+Nodes (3): Definiciones, Instrucciones para codificar, Qué responder en cada pasaje
+
+### Community 77 - "Codificación simulada con IA: protocolo"
+Cohesion: 0.50
+Nodes (3): Análisis, fijado de antemano, Codificación simulada con IA: protocolo, Diseño
 
 ## Knowledge Gaps
 - **30 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
@@ -307,16 +327,16 @@ Nodes (3): Archivo: `README.md`, Paquete de revisión — La Ecuación del Logos
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `factor_daniel()` connect `PAQUETE_REVISION.md` to `verificacion_ecuacion_logos.py`?**
-  _High betweenness centrality (0.089) - this node is a cross-community bridge._
+  _High betweenness centrality (0.087) - this node is a cross-community bridge._
 - **Should `verificacion_ecuacion_logos.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.031746031746031744 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.03225806451612903 - nodes in this community are weakly interconnected._
+- **Why does `chi2_rar_Y()` connect `galaxias.py` to `Refutaciones, por gravedad`?**
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Should `verificar.yml` be split into smaller, more focused modules?**
-  _Cohesion score 0.08143939393939394 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06531204644412192 - nodes in this community are weakly interconnected._
 - **Should `claude` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `lanczos_ising.c` be split into smaller, more focused modules?**
   _Cohesion score 0.13230769230769232 - nodes in this community are weakly interconnected._
 - **Should `analizar` be split into smaller, more focused modules?**
   _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
-- **Should `red_estructurada.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.07337662337662337 - nodes in this community are weakly interconnected._
