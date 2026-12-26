@@ -39,7 +39,7 @@ Detalle: [ronda 8](rondas/ronda-8-resistencia.md), [PALEY.md](tesis/PALEY.md), [
 
 ## Cuánto fiarse del verificador
 
-Las 407 pruebas calculadas salen correctas, y hay 148 datos citados. Eso no quiere decir que todo esté comprobado. Se alteraron
+Las 408 pruebas calculadas salen correctas, y hay 148 datos citados. Eso no quiere decir que todo esté comprobado. Se alteraron
 a propósito 120 números de entrada en un 5 %: el verificador notó 76. Con seis pruebas nuevas nota 7 más; **37 de 120 todavía se
 le escapan**. La lista está en `robustez/resultados_mutantes_tras_reforzar.json`.
 

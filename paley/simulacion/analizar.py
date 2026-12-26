@@ -49,6 +49,15 @@ def mayoria(cod, malas=frozenset()):
     return filas, validos, [i for i in validos if filas[i].count("si") >= MAYORIA]
 
 
+def robustez(cod):
+    """¿Cambia el veredicto con otra regla de votación o sin alguno de los codificadores?"""
+    filas = mayoria(cod)[0]
+    votos = [f.count("si") for f in filas.values()]
+    por_umbral = {u: sum(v >= u for v in votos) for u in range(1, len(cod) + 1)}
+    sin_uno = {n: sum((f[:j] + f[j + 1:]).count("si") >= MAYORIA for f in filas.values()) for j, n in enumerate(cod)}
+    return por_umbral, sin_uno
+
+
 def normal(s):
     return " ".join(re.sub(r"\W+", " ", s).lower().split())
 
@@ -80,7 +89,7 @@ def analizar():
              for (i, a), (j, b) in combinations(enumerate(cod), 2)}
     return {"filas": filas, "validos": validos, "faltan": faltan, "principal": resumen(len(faltan), len(validos)),
             "corregido": resumen(len(falt2), len(val2)), "fleiss": fleiss(list(filas.values())), "pares": pares,
-            "por_codificador": por, "buscadores": listas, "citas_malas": len(malas)}
+            "por_codificador": por, "buscadores": listas, "citas_malas": len(malas), "robustez": robustez(cod)}
 
 
 if __name__ == "__main__":
@@ -97,6 +106,7 @@ if __name__ == "__main__":
     print(f"Kappa de Fleiss = {r['fleiss']:.2f}; por parejas, de {min(r['pares'].values()):.2f} a {max(r['pares'].values()):.2f}")
     print("Por codificador (faltan, aceptadas):", r["por_codificador"])
     print("Buscadores (faltan, total):", r["buscadores"])
+    print("Según cuántos votos se exijan:", r["robustez"][0], "· quitando a uno:", r["robustez"][1])
     print("Pasajes con puente no declarado:", r["faltan"])
     for i, f in r["filas"].items():
         print(i, " ".join(f"{x[:2]:>2}" for x in f))

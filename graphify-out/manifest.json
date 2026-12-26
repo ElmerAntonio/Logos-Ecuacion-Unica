@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798315453.8714318,
-    "seen": 1798315625.8320792,
-    "ast_hash": "b683927e3bb56125664d319c3f465fcd",
+    "mtime": 1798323516.121703,
+    "seen": 1798323527.0880945,
+    "ast_hash": "26f27d4fb946e217b5f7cebbd8a06e49",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
@@ -816,9 +816,9 @@
     "semantic_hash": ""
   },
   "paley/simulacion/analizar.py": {
-    "mtime": 1798315170.8320131,
-    "seen": 1798315625.831993,
-    "ast_hash": "2086fcb43c5dfc3598b9f4c6c3661196",
+    "mtime": 1798323516.1184416,
+    "seen": 1798323527.0880346,
+    "ast_hash": "f4644008fbe40d18ca7461572234a7bf",
     "semantic_hash": ""
   },
   "paley/simulacion/citas_no_halladas.json": {
@@ -894,9 +894,9 @@
     "semantic_hash": ""
   },
   "paley/simulacion/RESULTADO.md": {
-    "mtime": 1798315222.2118287,
-    "seen": 1798315625.8321273,
-    "ast_hash": "af12f80fface4de82939ff7fdc1445a6",
+    "mtime": 1798323516.1234677,
+    "seen": 1798323527.08813,
+    "ast_hash": "77c29b47ab7be0402965e0026f506ee2",
     "semantic_hash": ""
   },
   "paley/simulacion/instrucciones.md": {

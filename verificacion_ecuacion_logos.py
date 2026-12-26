@@ -2421,6 +2421,10 @@ prueba("El ensayo con IA también queda por debajo del 50 % de PR7, pero su acue
 prueba("El recuento depende de quién lee: los siete codificadores van de 2 a 10 de 22 y los dos buscadores, con sus propias listas, de 0 de 15 a 12 de 25. Es evidencia en contra de fiarse de una sola codificación",
        sorted(k_ for k_, _ in _s_bc["por_codificador"].values()) == [2, 6, 6, 8, 8, 8, 10] and _s_bc["buscadores"] == {"buscador_1": (12, 25), "buscador_2": (0, 15)},
        "ninguno llega a la mitad")
+_u_bc, _q_bc = _s_bc["robustez"]
+prueba("Intento de tumbar el ensayo con IA: ni exigiendo un solo voto, ni quitando a cualquiera de los siete codificadores, se llega a 11 de los 22 pasajes. El margen es estrecho: con un solo voto faltaría un pasaje",
+       _u_bc == {1: 10, 2: 10, 3: 8, 4: 6, 5: 6, 6: 6, 7: 2} and set(_q_bc.values()) == {6},
+       f"de {_u_bc[7]} (unanimidad) a {_u_bc[1]} (un voto) de 22; quitando a uno, siempre 6")
 
 print("\n=== BE. CUERDAS Y DIMENSIONES EXTRA: LO DEMOSTRADO, LO MEDIDO Y LO QUE SIGUE SIENDO HIPÓTESIS ===")
 _hbar, _c0, _G0 = C.hbar, C.c, C.G

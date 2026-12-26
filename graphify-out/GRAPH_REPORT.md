@@ -1,18 +1,18 @@
 # Graph Report - logos-ecuacion-unica  (2026-12-26)
 
 ## Corpus Check
-- 143 files · ~150,283 words
+- 143 files · ~150,726 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 191 file(s) not represented in the graph (top: .dat 176, (none) 6, .lean 5)
 - WARNING: 191 of 343 files seen (56%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 816 nodes · 1181 edges · 79 communities (51 shown, 28 thin omitted)
+- 819 nodes · 1186 edges · 84 communities (56 shown, 28 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 16 edges (avg confidence: 0.78)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e9ca8909`
+- Built from commit: `5fec08a5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -28,7 +28,7 @@
 - with
 - Tesis: La Ecuación del Logos
 - Matriz de evidencia a favor y en contra
-- La frontera: lo que la física todavía no explica y sus teorías candidatas
+- json
 - Tesis: La Ecuación del Logos
 - updates
 - P159 · Paquete de reproducibilidad independiente de «La Ecuación del Logos»
@@ -61,7 +61,7 @@
 - conjuncion_local
 - dato
 - equinoccio
-- numpy
+- pathlib
 - Red estructurada de la resurrección
 - ronda-6b-codex.md
 - Teoría T0 (aparte): Dios como fuente de todo
@@ -89,17 +89,22 @@
 - el_nino.py
 - Ronda 8 · La ecuación puesta a prueba (26 de diciembre de 2026)
 - Paquete de revisión — La Ecuación del Logos
-- on
+- numpy
 - Codificación simulada con IA: resultado
 - Instrucciones para codificar
 - Codificación simulada con IA: protocolo
 - instrucciones_busqueda.md
+- el_nino_datos.py
+- energia_oscura_cmb.py
+- galaxias_molestia.py
+- energia_oscura.py
+- lambda_q.py
 
 ## God Nodes (most connected - your core abstractions)
 1. `main()` - 13 edges
-2. `claves()` - 10 edges
-3. `latentes()` - 10 edges
-4. `analizar()` - 9 edges
+2. `analizar()` - 10 edges
+3. `claves()` - 10 edges
+4. `latentes()` - 10 edges
 5. `resumen()` - 9 edges
 6. `main()` - 9 edges
 7. `chi2_bao()` - 8 edges
@@ -122,11 +127,11 @@
 ## Import Cycles
 - None detected.
 
-## Communities (79 total, 28 thin omitted)
+## Communities (84 total, 28 thin omitted)
 
 ### Community 1 - "verificar.yml"
-Cohesion: 0.05
-Nodes (23): concurrency, cancel-in-progress, group, name, permissions, contents, bloque_codigo(), bloque_salida() (+15 more)
+Cohesion: 0.08
+Nodes (14): concurrency, cancel-in-progress, group, name, on, pull_request, push, workflow_dispatch (+6 more)
 
 ### Community 2 - "claude"
 Cohesion: 0.07
@@ -145,8 +150,8 @@ Cohesion: 0.15
 Nodes (13): Archivo: `docs/tesis/E2b_expediente_fuentes.md`, Cómo se amplía esta matriz, E1. El universo tiene leyes ordenadas y está «ajustado» para la vida (N2 → N4), E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3), E2b. Tumba vacía y apariciones (T₁, N3 → N4), E2c. Jesús es el Logos (T₂, N5), E3. Daniel 9:24-27 se escribió antes de los hechos que describe (N3), E4. (Adventista, se evalúa aparte) Las 2300 tardes y mañanas terminan en 1844 (N4) (+5 more)
 
 ### Community 6 - "red_estructurada.py"
-Cohesion: 0.06
-Nodes (36): analizar(), clave(), claves(), evaluar(), exponenciar(), latentes(), lhs(), limites() (+28 more)
+Cohesion: 0.10
+Nodes (25): analizar(), clave(), claves(), evaluar(), exponenciar(), latentes(), lhs(), limites() (+17 more)
 
 ### Community 7 - "Ronda 6b · Red estructurada"
 Cohesion: 0.22
@@ -168,9 +173,9 @@ Nodes (11): 1. Pregunta de investigación, 2. Hipótesis (separadas tras la rond
 Cohesion: 0.15
 Nodes (13): Cómo se amplía esta matriz, E1. El universo tiene leyes ordenadas y está «ajustado» para la vida (N2 → N4), E2a. Jesús de Nazaret existió y fue crucificado bajo Poncio Pilato (N3), E2b. Tumba vacía y apariciones (T₁, N3 → N4), E2c. Jesús es el Logos (T₂, N5), E3. Daniel 9:24-27 se escribió antes de los hechos que describe (N3), E4. (Adventista, se evalúa aparte) Las 2300 tardes y mañanas terminan en 1844 (N4), E5. (Adventista, se evalúa aparte) Elena G. de White y la ciencia (N3-N4) (+5 more)
 
-### Community 12 - "La frontera: lo que la física todavía no explica y sus teorías candidatas"
-Cohesion: 0.50
-Nodes (3): La frontera: lo que la física todavía no explica y sus teorías candidatas, Qué puede y qué no puede hacer la ecuación aquí, Siguiente paso posible
+### Community 12 - "json"
+Cohesion: 0.09
+Nodes (20): cociente_limites(), comparar(), conjunta(), conjunta_limites(), main(), marginal_limites(), recorrer(), marginales() (+12 more)
 
 ### Community 13 - "Tesis: La Ecuación del Logos"
 Cohesion: 0.20
@@ -228,9 +233,9 @@ Nodes (3): Flujo de trabajo, Quién hace qué, Reglas sencillas
 Cohesion: 0.33
 Nodes (6): Cuánto fiarse del verificador, En pocas palabras, La ecuación, Lo esencial: qué se ha encontrado hasta ahora, Qué encontramos, Qué falta
 
-### Community 46 - "numpy"
-Cohesion: 0.07
-Nodes (40): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), D_hoy(), D_inf(), P_obs() (+32 more)
+### Community 46 - "pathlib"
+Cohesion: 0.13
+Nodes (11): analizar(), central(), cargar(), cargar_crudo(), chi2_nfw(), chi2_rar(), chi2_rar_Y(), a0_de() (+3 more)
 
 ### Community 47 - "Red estructurada de la resurrección"
 Cohesion: 0.50
@@ -285,8 +290,8 @@ Cohesion: 0.50
 Nodes (3): Lo que la matemática todavía no explica, Mapa: qué explica la ecuación con matemática, Posible según la matemática, pero sin demostrar (sección BB)
 
 ### Community 63 - "auditoria_paley.py"
-Cohesion: 0.06
-Nodes (30): auditar(), axiomas(), beth(), cargar(), clopper_pearson(), comparar_codificadores(), conclusion(), estado() (+22 more)
+Cohesion: 0.08
+Nodes (24): auditar(), axiomas(), beth(), cargar(), clopper_pearson(), comparar_codificadores(), conclusion(), estado() (+16 more)
 
 ### Community 65 - "daniel9_control.py"
 Cohesion: 0.25
@@ -297,8 +302,8 @@ Cohesion: 0.20
 Nodes (10): A favor de Paley, Auditoría de Paley (PR7): primera codificación, Bayes, con el prior escéptico Beta(1, 20), En contra de Paley, Ensayo con siete codificadores de IA, Las 22 inferencias, Qué falta para cerrar PR7, Qué muestra la lógica (Z3) (+2 more)
 
 ### Community 70 - "ESENCIAL.md"
-Cohesion: 0.20
-Nodes (3): Para codificar, PR7: auditar a Paley, Pendientes (por prioridad)
+Cohesion: 0.14
+Nodes (6): La frontera: lo que la física todavía no explica y sus teorías candidatas, Qué puede y qué no puede hacer la ecuación aquí, Siguiente paso posible, Para codificar, PR7: auditar a Paley, Pendientes (por prioridad)
 
 ### Community 71 - "el_nino.py"
 Cohesion: 0.43
@@ -312,13 +317,13 @@ Nodes (5): Adición a la ecuación (aprobada por Antonio el 26-12-2026; ya está
 Cohesion: 0.67
 Nodes (3): Archivo: `README.md`, Paquete de revisión — La Ecuación del Logos, Resumen de la ejecución
 
-### Community 74 - "on"
-Cohesion: 0.40
-Nodes (5): on, pull_request, push, workflow_dispatch, branches
+### Community 74 - "numpy"
+Cohesion: 0.17
+Nodes (10): bf_continuo(), log_min_N(), log_min_Tlit(), log_pdf_plegada(), log_sup_plegada(), dE_exacta(), lindblad(), W_mc() (+2 more)
 
 ### Community 75 - "Codificación simulada con IA: resultado"
-Cohesion: 0.29
-Nodes (6): Codificación simulada con IA: resultado, Dónde coinciden y dónde no, Los dos buscadores, Límites, Qué dio, Qué se concluye
+Cohesion: 0.25
+Nodes (7): Codificación simulada con IA: resultado, Dónde coinciden y dónde no, Intento de tumbarlo, Los dos buscadores, Límites, Qué dio, Qué se concluye
 
 ### Community 76 - "Instrucciones para codificar"
 Cohesion: 0.50
@@ -327,6 +332,26 @@ Nodes (3): Definiciones, Instrucciones para codificar, Qué responder en cada pa
 ### Community 77 - "Codificación simulada con IA: protocolo"
 Cohesion: 0.50
 Nodes (3): Análisis, fijado de antemano, Codificación simulada con IA: protocolo, Diseño
+
+### Community 79 - "el_nino_datos.py"
+Cohesion: 0.26
+Nodes (7): ajustar(), analizar(), cargar(), decaimiento(), disenio(), evaluar(), pronosticar()
+
+### Community 80 - "energia_oscura_cmb.py"
+Cohesion: 0.35
+Nodes (9): ajuste(), f(), chi2_bao(), chi2_cmb(), DM(), Ez(), r_sonido(), z_drag() (+1 more)
+
+### Community 81 - "galaxias_molestia.py"
+Cohesion: 0.29
+Nodes (5): a0_de(), chi2_gal(), chi2_tot(), analizar(), minimo()
+
+### Community 82 - "energia_oscura.py"
+Cohesion: 0.47
+Nodes (7): ajustar(), chi2_bao(), chi2_sn(), comovil(), E(), perfil_alfa(), rho_de()
+
+### Community 83 - "lambda_q.py"
+Cohesion: 0.29
+Nodes (3): D_hoy(), D_inf(), P_obs()
 
 ## Knowledge Gaps
 - **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
@@ -338,10 +363,10 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.085) - this node is a cross-community bridge._
 - **Should `verificacion_ecuacion_logos.py` be split into smaller, more focused modules?**
   _Cohesion score 0.03225806451612903 - nodes in this community are weakly interconnected._
-- **Why does `chi2_rar_Y()` connect `numpy` to `Refutaciones, por gravedad`?**
+- **Why does `chi2_rar_Y()` connect `pathlib` to `Refutaciones, por gravedad`?**
   _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Should `verificar.yml` be split into smaller, more focused modules?**
-  _Cohesion score 0.05499735589635114 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08143939393939394 - nodes in this community are weakly interconnected._
 - **Should `claude` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `lanczos_ising.c` be split into smaller, more focused modules?**
