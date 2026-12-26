@@ -53,6 +53,7 @@ Cuando la ciencia las resuelva, entran en Ĥ sin cambiar la forma de la ecuació
 | Viaje al futuro | a 0,99 c, 1 año = 7,1 años en la Tierra | **sí está medido** (muones, GPS) |
 | Viaje al pasado | permitido por algunas soluciones de Einstein (Gödel) | condiciones imposibles; quizá prohibido |
 | Cuerdas y gravedad cuántica | acelerador de ≈ 800 años luz de radio | energía fuera de alcance |
+| Dimensiones extra (sección BE, `DIMENSIONES.md`) | la supercuerda exige 10; con más de 3 grandes no hay órbitas estables | ninguna detectada; si hay una, su radio es < 30 micras |
 | Desintegración del protón | < 1 evento por año en Super-Kamiokande | Hyper-Kamiokande la pondrá a prueba |
 | Computadora cuántica grande | romper RSA-2048: < 1 millón de cúbits, < 1 semana (Gidney 2025) | aún no existe una máquina así |
 | Gravitón, monopolos, axiones, multiverso | compatibles con Ĥ | sin detección; el multiverso, sin prueba posible hoy |

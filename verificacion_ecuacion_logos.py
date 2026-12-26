@@ -2259,6 +2259,166 @@ dato("Otras posibilidades matemáticas sin demostrar: el gravitón (detectar uno
 dato("Cómo entran en la ecuación: Ĥ admite todo lo que su matemática permite, pero el estudio solo da por cierto (N2) lo medido. Lo posible y no medido queda en N4 con la prueba que lo decidiría, igual que L1-L4. T0 no depende de ninguno de estos resultados",
      "regla del estudio (FRONTERA.md)")
 
+print("\n=== BE. CUERDAS Y DIMENSIONES EXTRA: LO DEMOSTRADO, LO MEDIDO Y LO QUE SIGUE SIENDO HIPÓTESIS ===")
+_hbar, _c0, _G0 = C.hbar, C.c, C.G
+_lP = math.sqrt(_hbar * _G0 / _c0**3)
+# 1. Por qué vemos tres dimensiones grandes: órbitas con gravedad de n dimensiones (fuerza ∝ 1/rⁿ⁻¹, ley de Gauss).
+from scipy.integrate import solve_ivp as _ivp
+def _orbita(n, factor, t_fin):
+    """Distancias (radio inicial = 1, un año = 2π) de un planeta que sale con «factor» veces la velocidad circular."""
+    def _f(t, y): return [y[1], factor**2 / y[0]**3 - 1 / y[0]**(n - 1)]
+    def _doble(t, y): return y[0] - 2
+    def _cae(t, y): return y[0] - 0.02
+    _doble.terminal = _cae.terminal = True
+    return _ivp(_f, (0, t_fin), [1.0, 0.0], events=[_doble, _cae], rtol=1e-9, atol=1e-11, max_step=0.5)
+_o3 = _orbita(3, 1.01, 200 * math.pi); _o4r = _orbita(4, 1.01, 200 * math.pi); _o4l = _orbita(4, 0.99, 200 * math.pi)
+_sube, _cae4 = _o4r.t_events[0][0] / (2 * math.pi), _o4l.t_events[1][0] / (2 * math.pi)
+prueba("Con cuatro dimensiones espaciales grandes no habría planetas estables: la gravedad caería como 1/r³. Un planeta un 1 % más rápido que la velocidad circular duplicaría su distancia en ≈ 2 años, y uno un 1 % más lento caería a su estrella en ≈ 1 año. Con tres dimensiones, el mismo empujón solo mueve la órbita ≈ 4 % durante 100 años",
+       0.99 < _o3.y[0].min() and _o3.y[0].max() < 1.05 and abs(_sube - math.sqrt(3 / 0.0201) / (2 * math.pi)) < 0.01 and 1.0 < _cae4 < 1.3,
+       f"n = 3: r entre {_o3.y[0].min():.3f} y {_o3.y[0].max():.3f}; n = 4: se duplica a los {_sube:.2f} años, cae a los {_cae4:.2f} años")
+_n = sp.symbols("n", positive=True)
+_rr = sp.symbols("r", positive=True)
+_curv = sp.simplify(sp.diff(1 / _rr**3 - 1 / _rr**(_n - 1), _rr).subs(_rr, 1))
+prueba("La regla general (Ehrenfest 1917): una órbita circular es estable solo si n < 4. La derivada de la fuerza radial en el círculo vale n − 4: negativa (vuelve al círculo) para n = 3, cero o positiva (se escapa o cae) desde n = 4",
+       sp.simplify(_curv - (_n - 4)) == 0, f"derivada = {_curv}")
+dato("Por eso, si hay más dimensiones de espacio, tienen que estar escondidas: enrolladas en un tamaño muy pequeño, o accesibles solo a la gravedad. Con n > 3 tampoco hay átomos de hidrógeno estables; con n < 3 la relatividad general no produce atracción a distancia",
+     "TEGMARK, M. On the dimensionality of spacetime. Classical and Quantum Gravity, 1997, 14, L69-L75, arXiv:gr-qc/9702052; EHRENFEST, P. KNAW Proceedings, 1917, 20, 200-209 † (citado en Tegmark). N1 la matemática")
+
+# 2. Kaluza-Klein: gravedad en cinco dimensiones = gravedad en cuatro + electromagnetismo.
+_X = sp.symbols("t x y z w", real=True)
+_At, _Ax = sp.Function("A_t")(_X[0], _X[1], _X[2]), sp.Function("A_x")(_X[0], _X[1], _X[2])
+_AA = sp.Matrix([_At, _Ax, 0, 0])
+_eta = sp.diag(-1, 1, 1, 1)
+_g5 = sp.zeros(5, 5)
+for _i in range(4):
+    _g5[_i, 4] = _g5[4, _i] = _AA[_i]
+    for _k in range(4): _g5[_i, _k] = _eta[_i, _k] + _AA[_i] * _AA[_k]
+_g5[4, 4] = 1
+_gi = _g5.inv().applyfunc(sp.expand)
+_Gam = [[[sp.expand(sum(_gi[a, d] * (sp.diff(_g5[d, b], _X[e]) + sp.diff(_g5[d, e], _X[b]) - sp.diff(_g5[b, e], _X[d])) for d in range(5)) / 2)
+          for e in range(5)] for b in range(5)] for a in range(5)]
+def _ricci(b, e):
+    return sp.expand(sum(sp.diff(_Gam[a][b][e], _X[a]) - sp.diff(_Gam[a][b][a], _X[e])
+                         + sum(_Gam[a][a][d] * _Gam[d][b][e] - _Gam[a][e][d] * _Gam[d][b][a] for d in range(5)) for a in range(5)))
+_R5 = sp.expand(sum(_gi[b, e] * _ricci(b, e) for b in range(5) for e in range(5)))
+_F = sp.Matrix(4, 4, lambda i, k: sp.diff(_AA[k], _X[i]) - sp.diff(_AA[i], _X[k]))
+_F2 = sum(_F[i, k]**2 * _eta[i, i] * _eta[k, k] for i in range(4) for k in range(4))
+prueba("Kaluza (1921): si se escribe la gravedad de Einstein con una quinta dimensión, el electromagnetismo aparece solo. La curvatura de cinco dimensiones sale igual a −¼·F², que es la expresión de Maxwell para los campos eléctrico y magnético",
+       sp.simplify(_R5 + sp.Rational(1, 4) * _F2) == 0, "R₅ = −¼ F_{μν}F^{μν} (SymPy, potenciales A_t y A_x arbitrarios, espacio-tiempo plano y tamaño fijo de la quinta dimensión)")
+_R_kk = 2 * _lP / math.sqrt(C.alpha)
+_m_kk = _hbar * _c0 / _R_kk / C.e / 1e9
+prueba("Klein (1926): si la quinta dimensión es un círculo, la carga eléctrica sale en paquetes iguales, como en la naturaleza. Pero el tamaño que pide la carga del electrón es ≈ 4 × 10⁻³⁴ m, y la partícula cargada más ligera pesaría ≈ 5 × 10¹⁷ GeV: 10²¹ veces más que el electrón real. La idea es bella y, en su forma simple, falla",
+       3.5e-34 < _R_kk < 4.1e-34 and 1e21 < _m_kk / 0.000511 < 1.1e21, f"R = 2ℓ_P/√α = {_R_kk:.2e} m; m = ħ/(Rc) = {_m_kk:.1e} GeV")
+dato("Fuentes de Kaluza-Klein: Klein publicó un contorno de 0,8 × 10⁻³⁰ cm, del mismo orden que este cálculo (2,4 × 10⁻³¹ cm)",
+     "VAN DONGEN, J. Einstein and the Kaluza-Klein particle, arXiv:gr-qc/0009087, 2000; A century along the fifth dimension. CERN Courier; KALUZA, T. Sitzungsber. Preuss. Akad. Wiss., 1921, 966-972 †; KLEIN, O. Z. Phys., 1926, 37, 895-906 †. N3 la historia, N1 el cálculo")
+
+# 3. De dónde salen 26 y 10: la consistencia de la cuerda cuántica.
+import mpmath as _mp
+_mp.mp.dps = 40
+def _finita(desfase):
+    """Parte finita de Σ (k + desfase) cuando se quita el infinito 1/ε² (regulador exponencial)."""
+    e = _mp.mpf("1e-6")
+    q = _mp.exp(-e)
+    s = q / (1 - q)**2 if desfase == 0 else _mp.exp(e / 2) * (q / (1 - q)**2 - q / (1 - q) / 2)
+    return s - 1 / e**2
+_ent, _semi = _finita(0), _finita(0.5)       # Σ k con k = 1, 2, 3…  y  Σ k con k = 1/2, 3/2, 5/2…
+_D_bos = 2 + 1 / (-_ent / 2)                 # energía del vacío por dirección = −1/24; hace falta −1 en total
+_D_sup = 2 + _mp.mpf(1) / 2 / (-_ent / 2 + _semi / 2)   # bosón −1/24 y fermión −1/48: −1/16 por dirección; hace falta −1/2
+prueba("De dónde sale el número de dimensiones: una cuerda vibra también en su estado de reposo, y esa energía depende de cuántas direcciones tiene para vibrar. Para que la teoría contenga partículas sin masa (la luz, el gravitón) y respete la relatividad, la cuenta solo cierra con 26 dimensiones en la cuerda simple y con 10 en la supercuerda (9 de espacio y 1 de tiempo)",
+       abs(_ent + _mp.mpf(1) / 12) < 1e-9 and abs(_semi - _mp.mpf(1) / 24) < 1e-9 and abs(_D_bos - 26) < 1e-6 and abs(_D_sup - 10) < 1e-6,
+       f"Σk → {_mp.nstr(_ent, 6)} = −1/12; Σ(k − ½) → {_mp.nstr(_semi, 6)} = 1/24; D = {_mp.nstr(_D_bos, 6)} y {_mp.nstr(_D_sup, 6)}")
+_K = 12
+def _prod(signo, medio, pot, niveles=2 * _K):
+    """Coeficientes de Π(1 + signo·q^m)^pot en pasos de medio nivel."""
+    c_ = [0] * (niveles + 1); c_[0] = 1
+    for m in range(1 if medio else 2, niveles + 1, 2):
+        for _ in range(abs(pot)):
+            if pot > 0:
+                for j in range(niveles, m - 1, -1): c_[j] += signo * c_[j - m]
+            else:
+                for j in range(m, niveles + 1): c_[j] -= signo * c_[j - m]
+    return c_
+def _mult(a, b): return [sum(a[i] * b[k - i] for i in range(k + 1)) for k in range(len(a))]
+_osc = _prod(-1, False, -8)
+_ns = [(p - m) // 2 for p, m in zip(_mult(_osc, _prod(1, True, 8)), _mult(_osc, _prod(-1, True, 8)))][1::2]
+_ram = [8 * v for v in _mult(_osc, _prod(1, False, 8))][0::2]
+prueba("Comprobación independiente del 10: con 10 dimensiones quedan 8 direcciones para vibrar, y entonces la supercuerda tiene exactamente el mismo número de estados de materia (fermiones) que de fuerza (bosones) en cada nivel de vibración: 8, 128, 1152, 7680… Es la identidad de Jacobi, comprobada aquí en 12 niveles",
+       _ns[:_K] == _ram[:_K] and _ns[:4] == [8, 128, 1152, 7680], f"bosones {_ns[:4]} = fermiones {_ram[:4]}")
+dato("Precisión: 26 y 10 son condiciones de coherencia de una teoría, no medidas de la naturaleza. Que la matemática exija 10 dimensiones significa «si el mundo está hecho de supercuerdas, entonces…», y ese «si» no está comprobado. La teoría M, su extensión, usa 11",
+     "HEBECKER, A. Introduction to String Theory, Universidad de Heidelberg, 2026/27, § 5.2 (derivación de 26) y § 1 (10 para la supercuerda). N1 la deducción, N4 la premisa")
+
+# 4. Qué está medido: el tamaño máximo de una dimensión escondida.
+_hc = _hbar * _c0 / C.e / 1e9                                   # GeV·m
+_MP = math.sqrt(_hbar * _c0 / (8 * math.pi * _G0)) * _c0**2 / C.e / 1e9  # masa de Planck reducida, GeV
+def _radio(M, d): return (_MP**2 / M**(2 + d))**(1 / d) * _hc     # M_P² = R^d·M^(2+d), convención del PDG
+def _escala(R, d): return (_MP**2 / (R / _hc)**d)**(1 / (2 + d))
+_z = np.array([0.5, 1.0, 2.0, 5.0])                          # distancia r en unidades del radio R del círculo
+_k = np.arange(-200000, 200001)
+_imag = np.array([(1 / (z**2 + (2 * math.pi * _k)**2)).sum() for z in _z]) + 2 / ((2 * math.pi)**2 * 200000.5)
+_exac = np.sinh(_z) / (2 * _z * (np.cosh(_z) - 1))
+_razon, _yuk = 2 * _z * _imag, 1 + 2 * np.exp(-_z)         # energía relativa a la de Newton: exacta y aproximada
+prueba("Cómo se nota una dimensión enrollada: de cerca la gravedad se vuelve mucho más fuerte y de lejos es la de Newton. Sumar todas las vueltas al círculo da una fórmula exacta; a 5 radios de distancia el exceso ya es de solo 1,3 %, y a la distancia de los planetas es cero. Por eso hay que buscarla a micras",
+       np.allclose(_imag, _exac, rtol=1e-9) and abs(_razon[3] - _yuk[3]) < 1e-3 and _razon[0] > 4 and 0.013 < _razon[3] - 1 < 0.014,
+       f"V/V_Newton: {_razon[0]:.2f} a medio radio, {_razon[3]:.4f} a 5 radios (aproximación 1 + 2e^(−r/R) = {_yuk[3]:.4f})")
+prueba("Dimensiones grandes (Arkani-Hamed, Dimopoulos y Dvali 1998): la gravedad parecería débil porque se reparte en dimensiones que no vemos. Una sola, con gravedad fuerte a 1 TeV, mediría ≈ 10⁹ km, más que la órbita de Júpiter: descartada por los planetas. Con dos medirían ≈ 0,5 mm: el laboratorio ya las descartó",
+       0.9e12 < _radio(1e3, 1) < 1.3e12 and 0.4e-3 < _radio(1e3, 2) < 0.6e-3, f"δ = 1: {_radio(1e3, 1) / 1e3:.1e} km; δ = 2: {_radio(1e3, 2) * 1e3:.2f} mm")
+prueba("Límites medidos y coherentes entre sí: la balanza de torsión de Washington (radio < 30 micras) equivale a una escala > 4,0 TeV con dos dimensiones; el límite del LHC (> 11,2 TeV) equivale a un radio < 3,8 micras, veinte veces menos que un cabello. Nuestra conversión reproduce las cifras publicadas",
+       abs(_escala(30e-6, 2) / 4000 - 1) < 0.01 and abs(_radio(11200, 2) / 3.8e-6 - 1) < 0.02, f"{_escala(30e-6, 2) / 1e3:.2f} TeV; {_radio(11200, 2) * 1e6:.2f} micras")
+_kR = math.log(_MP / 1e3) / math.pi
+prueba("Dimensión curvada (Randall y Sundrum 1999): una dimensión pequeña pero muy curvada encoge las energías de forma exponencial. Basta un tamaño de ≈ 11 veces su radio de curvatura para pasar de la escala de Planck a 1 TeV (15 órdenes de magnitud)",
+       10.8 < _kR < 11.8, f"kR = ln(M_P / 1 TeV)/π = {_kR:.1f}")
+dato("Gravedad a corta distancia: la ley de Newton se cumple hasta 52 micras de separación; una fuerza nueva tan intensa como la gravedad tendría alcance < 38,6 micras y la mayor dimensión extra, un radio < 30 micras (95 % de confianza). Una revisión de 2026 no encuentra ninguna desviación en los experimentos que reúne",
+     "LEE, J. G. y otros. Phys. Rev. Lett., 2020, 124, 101101, arXiv:2002.11761; MURATA, J.; FUJIIE, T.; SUZUKI, S. Short-Range Tests of the Gravitational Inverse-Square Law, arXiv:2605.18212, 2026 (preprint). N2")
+dato("Colisionadores: con dos dimensiones extra, radio < 3,8 micras y escala > 11,2 TeV (ATLAS); la primera réplica del gravitón en una dimensión curvada pesaría más de ≈ 4,8 TeV si k/M_P = 0,1 (CMS). Ninguna señal. Tampoco hay supersimetría: los gluinos quedan excluidos hasta ≈ 2,3-2,4 TeV en los modelos habituales, aunque no en todos",
+     "PARTICLE DATA GROUP. Review of Particle Physics, 2026, listado «Extra Dimensions» y revisión 88 «Supersymmetry, Part II»; AAD, G. y otros (ATLAS). Phys. Rev. D, 2021, 103, 112006; HAYRAPETYAN, A. y otros (CMS). JHEP, 2024, 08, 215. N2")
+dato("Ondas gravitacionales: GW170817 y su luz llegaron con la intensidad de un espacio-tiempo de D = 4,02 (+0,07/−0,10) dimensiones. Esto descarta que la gravedad se fugue a dimensiones grandes en distancias cósmicas, pero, según sus autores, NO se aplica a dimensiones compactas como las de las cuerdas",
+     "PARDO, K. y otros. Limits on the number of spacetime dimensions from GW170817. JCAP, 2018, 07, 048, arXiv:1801.08160. N2")
+
+dato("Estrellas: con dos dimensiones extra, las estrellas de neutrones darían un límite mucho más duro (radio < 0,00016 micras), y con una sola, < 44 micras. Son cálculos que dependen del modelo de la estrella; el PDG no los usa en sus promedios",
+     "HANNESTAD, S.; RAFFELT, G. Phys. Rev. D, 2003, 67, 125008 (citado en PDG 2026 y en arXiv:2205.12293). N2 con supuestos")
+
+# 5. La candidata más comprobable hoy: la «dimensión oscura».
+_rho = 0.6847 * 3 * (67.36e3 / 3.0856775814913673e22)**2 * _c0**2 / (8 * math.pi * _G0)       # J/m³
+_L4 = (_rho * (_hbar * _c0)**3)**0.25 / C.e                                                   # eV
+_ell = _hbar * _c0 / C.e / _L4
+_M5 = _escala(1e-6, 1)
+prueba("La dimensión oscura (Montero, Vafa y Valenzuela 2023): si se convierte la energía oscura medida en una longitud, salen ≈ 88 micras. La propuesta dice que hay UNA dimensión extra de entre una diezmilésima y una décima de esa longitud: de ≈ 0,01 a ≈ 9 micras. Está justo por debajo de lo que ya se midió (30 micras): los próximos experimentos de laboratorio pueden encontrarla o ir descartando su parte más grande",
+       2.2e-3 < _L4 < 2.3e-3 and 85e-6 < _ell < 91e-6 and 0.1 * _ell < 30e-6 and 0.9e9 < _M5 < 1.2e9,
+       f"Λ^(1/4) = {_L4 * 1e3:.2f} meV → {_ell * 1e6:.0f} micras; con 1 micra, la gravedad cuántica empezaría a {_M5:.1e} GeV y no a 10¹⁹")
+dato("A favor y en contra de la dimensión oscura. A favor: relaciona la energía oscura con un tamaño medible. En contra: se apoya en conjeturas (el «pantano» o swampland) sin demostrar, y Reig y Ruiz (CERN) calculan que no puede ser el intervalo de la teoría M, porque la estabilidad del protón lo limita a < 2,7 × 10⁻²⁸ m. Estado: abierta",
+     "MONTERO, M.; VAFA, C.; VALENZUELA, I. The dark dimension and the Swampland. JHEP, 2023, 02, 022, arXiv:2205.12293; VAFA, C. arXiv:2610.04909, 2026; REIG, M.; RUIZ, I. arXiv:2510.25832, 2025. N4")
+
+# 6. Lo mejor y lo peor de las cuerdas.
+def _log_estados(n):
+    """ln del número de estados en el nivel n con 4 bosones y 4 fermiones (carga central 6)."""
+    c_ = [0] * (n + 1); c_[0] = 1
+    for m in range(1, n + 1):
+        for _ in range(4):
+            for j in range(n, m - 1, -1): c_[j] += c_[j - m]
+            for j in range(m, n + 1): c_[j] += c_[j - m]
+    return math.log(c_[n])
+_coc = [_log_estados(n) / (2 * math.pi * math.sqrt(n)) for n in (50, 200, 800)]
+_pend = (_log_estados(800) - _log_estados(200)) / (2 * math.pi * (math.sqrt(800) - math.sqrt(200)))
+prueba("El mejor logro matemático: contar las vibraciones posibles de una cuerda da la misma entropía que Bekenstein y Hawking calcularon por el área del agujero negro. Aquí se cuentan una por una para el caso más simple: el conteo se acerca a la fórmula 2π√n al crecer n",
+       _coc[0] < _coc[1] < _coc[2] < 1 and _coc[2] > 0.85 and 0.9 < _pend < 1, "conteo/fórmula: " + ", ".join(f"n = {n}: {v:.3f}" for n, v in zip((50, 200, 800), _coc)))
+dato("Alcance de ese logro: Strominger y Vafa lo demostraron para agujeros negros ideales de cinco dimensiones y con carga extrema, no para los del cielo. Es coherencia interna de la teoría, no una medida",
+     "STROMINGER, A.; VAFA, C. Microscopic origin of the Bekenstein-Hawking entropy. Phys. Lett. B, 1996, 379, 99-104, arXiv:hep-th/9601029. N1 el cálculo, N4 su aplicación al mundo real")
+_h = sp.symbols("h")
+_c3 = sp.series((1 + _h)**5 / (1 + 5 * _h), _h, 0, 4).removeO().coeff(_h, 3)
+_chi = 5 * _c3
+prueba("La forma de las dimensiones escondidas decidiría qué partículas hay. En los modelos más simples (Candelas y otros 1985), el número de familias de partículas es la mitad de un número geométrico, el de Euler. La forma más conocida, la quíntica, da −200, es decir, 100 familias; la naturaleza tiene 3. Hay otras formas con ±6 que sí darían 3, pero nada en la teoría dice por qué sería esa",
+       _chi == -200, f"χ = 5 · ({_c3}) = {_chi} → {abs(_chi) // 2} familias")
+dato("El peor problema: hay demasiadas soluciones. Con 500 ciclos y 10 valores de flujo en cada uno (del 0 al 9) salen 10⁵⁰⁰ universos posibles; repartidos al azar, unos 10³⁸⁰ tendrían una energía oscura como la nuestra. La teoría permite nuestro universo, pero también casi cualquier otro, y por eso predice poco. Es una estimación, no un conteo demostrado",
+     "BOUSSO, R. Precision cosmology and the landscape, arXiv:hep-th/0610211, 2006. N4")
+dato("La crítica con la misma fuerza: Ellis y Silk sostienen que una teoría debe ser falsable para ser científica y que las cuerdas son por ahora «un pagaré»; Bousso responde que la escasez de predicciones no prueba que sean imposibles. El estudio no toma partido: registra las cuerdas como candidata (N4)",
+     "ELLIS, G.; SILK, J. Defend the integrity of physics. Nature, 2014, 516, 321-323; BOUSSO, R. Precision cosmology and the landscape, arXiv:hep-th/0610211, 2006; HE, Y.-H. Calabi-Yau Spaces in the String Landscape, arXiv:2006.16623, 2020 (χ = −200, χ = ±6); CANDELAS, P. y otros. Nucl. Phys. B, 1985, 258, 46-74 †. N4")
+
+# 7. Cómo entra en la ecuación del Logos.
+dato("Lugar en la ecuación: Ĥ = Ĥ_TeoríaCentral + Ĥ_gravedad cuántica[?]. Las cuerdas son UNA candidata para el término con interrogación, junto a los lazos, la seguridad asintótica y la gravedad emergente. La ecuación no cambia: si un experimento la confirma, el [?] se llena; si la descarta, queda vacío. Λ_física sigue en 1, porque un teísta y un naturalista usarían la misma teoría de cuerdas",
+     "regla del estudio (TESIS.md § 3, FRONTERA.md). N4")
+dato("Lectura de fe (aparte, N5): las dimensiones extra de la física NO son el cielo ni el mundo espiritual. Serían espacio creado, tan material como el largo y el ancho, y T0 afirma que nada material puede ser Dios. «La anchura, la longitud, la profundidad y la altura» de Efesios 3:18 habla del amor de Cristo, no de una cuarta dimensión. Usar las cuerdas como prueba de lo espiritual sería concordismo, justo lo que el estudio evita",
+     "N5")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")
