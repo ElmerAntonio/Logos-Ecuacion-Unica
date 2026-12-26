@@ -2607,7 +2607,7 @@ prueba("EN CONTRA de la versión simple: las dos piezas piden granos distintos. 
        f"{_l1:.2f} y {_bf['l_por_entropia_1_nat_por_enlace']:.2f} frente a {_l2:.2f}-{_l3:.2f}; publicados: 0,603 y {_bf['l_por_dinamica_publicada']:.2f}")
 _pu = _bf["puente"]
 prueba("El arreglo más natural no alcanza: si G se debilita a distancias mínimas como en la seguridad asintótica, con el ajuste publicado por Bonanno y Reuter baja ≈ 8 veces, y harían falta entre 89 y 178. Error propio corregido: el borrador usaba 2π, que cumple para cualquier ℓ < 4,2 y por eso no comprueba nada",
-       7.5 < _pu["G_entre_G(l)_con_xi_publicado"] < 8.5 and 88 < _pu["G_entre_G(l)_necesario"][0] < 90 and 177 < _pu["G_entre_G(l)_necesario"][1] < 179 and 4.1 < _pu["con_xi_2pi_vale_todo_l_menor_que"] < 4.3,
+       7.85 < _pu["G_entre_G(l)_con_xi_publicado"] < 7.98 and 88 < _pu["G_entre_G(l)_necesario"][0] < 90 and 177 < _pu["G_entre_G(l)_necesario"][1] < 179 and 4.1 < _pu["con_xi_2pi_vale_todo_l_menor_que"] < 4.3,
        f"G/G(ℓ) = {_pu['G_entre_G(l)_con_xi_publicado']:.1f}; necesario {_pu['G_entre_G(l)_necesario'][0]:.0f}-{_pu['G_entre_G(l)_necesario'][1]:.0f}")
 _lf = _jsbf.load(open(_Pbf(__file__).resolve().parent / "teoria" / "resultados_lambda_fluctuante.json", encoding="utf-8"))
 prueba("La rama con Λ que fluctúa queda desfavorecida (resultado guardado de teoria/lambda_fluctuante.py): de 612 000 intentos llegaron hasta hoy 336 042; uno supera a Λ constante con las distancias de DESI DR2 y ninguno al añadir la escala acústica del fondo cósmico",
@@ -2619,11 +2619,11 @@ prueba("Qué puede ver el experimento: a 0,1 s dos masas de 10⁻¹⁴ kg casi n
        f"R₀ máximo = {_bm['R0_maximo_que_refuta_0,1_s'] * 1e6:.1f} µm")
 dato("De quién son las piezas: la red de sucesos, el peso de cada red, la entropía como cuenta de «moléculas» y la gravedad como ley térmica ya estaban publicadas. Aquí solo se encadenan (N4)",
      "BOMBELLI, L. y otros. Phys. Rev. Lett., 1987, 59, 521 †; BENINCASA, D.; DOWKER, F. arXiv:1001.2725, 2010 †; DOU, D.; SORKIN, R. arXiv:gr-qc/0302009, 2003; BARTON, C. y otros. arXiv:1909.08620, 2019; ALONSO-SERRANO, A.; LIŠKA, M. arXiv:2008.04805, 2020")
-dato("Los dos valores de ℓ ya estaban publicados por separado: 0,603 ± 0,003 longitudes de Planck por la entropía y una cota mínima de 1,136 longitudes de Planck reducidas (5,7 ordinarias) por la suma sobre redes. Carlip advierte que suprimir las redes malas no demuestra que salga un espacio como el nuestro",
+dato("Los dos valores de ℓ ya estaban publicados por separado: 0,603 ± 0,003 longitudes de Planck por la entropía y 1,136 longitudes de Planck reducidas (5,7 ordinarias) como condición suficiente para la suma sobre redes, sin saberse si es el límite exacto. Carlip advierte que suprimir las redes malas no demuestra que salga un espacio como el nuestro",
      "HOMŠAK, V.; VERONI, S. Phys. Rev. D, 2024, 110, 026015, arXiv:2404.11670; CARLIP, S. arXiv:2405.14059, 2024; BONANNO, A.; REUTER, M. arXiv:hep-th/0002196, 2000. N1 los cálculos, N4 su aplicación")
 dato("En contra: la entropía de entrelazamiento en estas redes crece con el volumen y no con el área, salvo que se recorte el espectro a mano",
      "SORKIN, R.; YAZDI, Y. arXiv:1611.10281 †; SURYA, S.; X, N.; YAZDI, Y. arXiv:2008.07697 †")
-dato("Λ que fluctúa, a favor y en contra: Das, Nasiri y Yazdi no igualan al modelo estándar con el espectro de Planck en 100 000 historias (χ² 157 unidades peor); Zwane, Afshordi y Sorkin sí hallaron un ajuste comparable con otra versión",
+dato("Λ que fluctúa, a favor y en contra: Das, Nasiri y Yazdi no igualan al modelo estándar con el espectro de Planck, partiendo de 100 000 historias (χ² 157 unidades peor); Zwane, Afshordi y Sorkin sí hallaron un ajuste comparable con otra versión",
      "DAS, S.; NASIRI, A.; YAZDI, Y. arXiv:2307.13743, 2023; ZWANE, N.; AFSHORDI, N.; SORKIN, R. arXiv:1703.06265 †")
 dato("La luz de GRB 221009A no muestra un cambio de velocidad proporcional a la energía: la escala de ese efecto, si existe, supera ≈ 10 veces la energía de Planck en su mejor límite (95 %). Mejora el 1,2 de GRB 090510 usado en Z. La relatividad predice lo mismo, así que no apoya en particular a esta hipótesis",
      "LHAASO COLLABORATION. arXiv:2402.06009, 2024. N2")

@@ -28,6 +28,18 @@ pueden compartir sus errores. Leyeron las fuentes por pasajes. Sirve para encont
 Los 0,1732 por unidad de área, la entropía 0,0905, la ventana de 5,7 a 8,0, la conversión entre las dos definiciones de la longitud de Planck, los
 12 ms de L3 y la regla de Das, Nasiri y Yazdi usada en la simulación.
 
+## Segundo intento de tumbarla, antes de unir
+
+El autor pidió otro ataque. Se repitieron los cálculos por otros caminos (sorteo de sucesos con Poisson, barrido de las ventanas y las cuatro ramas
+del experimento de entrelazamiento) y se leyeron de nuevo las fuentes de los valores centrales. Los números aguantaron. Aparecieron estos fallos del texto, ya corregidos:
+
+- Decía que una energía oscura variable haría fallar la afirmación 4. Es demasiado: podría haber además un campo nuevo.
+- Presentaba el 5,7 como límite exacto. Carlip lo da como condición suficiente.
+- El intervalo de 89 a 178 solo vale si se parte de 0,60; con 0,83 es de 47 a 93. La conclusión no cambia.
+- La conclusión hablaba de dos predicciones y son tres.
+- PR12a no decía qué pasa si la coherencia se pierde por una causa que no es la gravedad: ahora es «inconcluso» (registro, versión 9).
+- La prueba del arreglo con G variable no notaba un error del 5 % en uno de sus datos. Ahora sí. De diez errores introducidos a propósito, la sección BF nota los diez.
+
 ## Qué queda pendiente
 
 1. **Una revisión humana**, de alguien que trabaje en conjuntos causales.

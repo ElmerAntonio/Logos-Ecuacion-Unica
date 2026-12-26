@@ -35,8 +35,8 @@ fluctúa** pasa a ser una rama aparte, y conviene decir por qué: es un cambio h
 justo las que la motivan, así que quien defienda el núcleo debe explicar por qué Λ no fluctuaría. Eso es un hueco abierto.
 
 - En contra de la rama: de 612 000 intentos simulados llegaron hasta hoy 336 042 historias del universo; una sola superó a Λ constante con
-  las distancias de DESI, y ninguna al añadir un dato del fondo cósmico, la escala acústica. Con el espectro completo de Planck y 100 000
-  historias, Das, Nasiri y Yazdi (2023) tampoco igualan al modelo estándar.
+  las distancias de DESI, y ninguna al añadir un dato del fondo cósmico, la escala acústica. Con el espectro completo de Planck y partiendo de
+  100 000 historias, Das, Nasiri y Yazdi (2023) tampoco igualan al modelo estándar.
 - A favor: Zwane, Afshordi y Sorkin (2018) sí encontraron un ajuste tan bueno como el estándar, con otra versión del modelo.
 
 ## 3. La prueba más dura: ¿todas las piezas piden el mismo ℓ?
@@ -46,21 +46,22 @@ Si la hipótesis es una sola, ℓ tiene que ser el mismo en todas partes. La uni
 | Pieza | Condición | ℓ que pide |
 |---|---|---|
 | Entropía del horizonte | que dé A/4 (Bekenstein y Hawking) | **0,60**, valor publicado por Homšak y Veroni (2024); 0,83 si cada molécula cuenta como una unidad de entropía |
-| Suma sobre redes | que se anulen entre sí las redes en capas, que son las más numerosas y no se parecen a ningún espacio | **al menos 5,7**, cota publicada por Carlip (2024). El cálculo de aquí para dos capas da una ventana de 5,7 a 8,0 |
+| Suma sobre redes | que se anulen entre sí las redes en capas, que son las más numerosas y no se parecen a ningún espacio | **al menos 5,7**. Carlip (2024) publica ese valor como condición suficiente y no sabe si es el límite exacto. El cálculo de aquí, para dos capas iguales, da casi el mismo límite y una ventana de 5,7 a 8,0 |
 
 **No coinciden.** Para igualarlas, cada molécula tendría que aportar entre 47 y 93 unidades de entropía, y no se conoce ninguna razón para eso.
 Dos avisos:
 
-- El efecto de la segunda fila es periódico, como las vueltas de un reloj. Un ℓ cualquiera tiene una probabilidad de 1 en 3 de cumplirla.
-- El 5,7 usa la fórmula original. Existe una versión «suavizada», con un parámetro más, y con ella ℓ tendría que ser mayor todavía: 9,5 o
-  32 en los dos casos calculados.
+- El efecto de la segunda fila es periódico, como las vueltas de un reloj. Si todas las posiciones de la vuelta fueran igual de probables, se cumpliría 1 de cada 3 veces.
+- El 5,7 usa la fórmula original. Existe una versión «suavizada», con un parámetro más, y con ella ℓ tendría que ser mayor todavía: 9,5
+  si ese parámetro (ε) vale 0,5, y 32 si vale 0,1.
 
 En una búsqueda limitada no apareció publicada esta comparación entre las dos condiciones. Eso no prueba que sea nueva.
 
 ## 4. La salida que se intentó y no bastó
 
 La comparación supone que la constante G de Newton vale lo mismo en un horizonte grande que a la distancia ℓ. En otra propuesta, la
-**seguridad asintótica**, G disminuye al acercarse. Para arreglar el desacuerdo, G tendría que ser **entre 89 y 178 veces menor** a la distancia ℓ.
+**seguridad asintótica**, G disminuye al acercarse. Para arreglar el desacuerdo, G tendría que ser **entre 89 y 178 veces menor** a la distancia ℓ, si se parte
+de ℓ = 0,60. Con la otra cuenta, ℓ = 0,83, harían falta entre 47 y 93 veces, y la fórmula de la tabla daría menos de 5.
 
 | Cálculo | Cuánto baja G | ¿Alcanza? |
 |---|---|---|
@@ -71,7 +72,7 @@ El segundo ajuste era la propuesta inicial de este documento, y la revisión sim
 y, además, cumpliría para cualquier ℓ menor que 4,2, así que no comprueba nada sobre ℓ. También hay una objeción de fondo: esa fórmula viene de un
 espacio continuo, y nadie ha demostrado que se pueda llevar a una red.
 
-**Lo que esto deja en claro.** La versión simple falla y su arreglo más natural se queda corto unas 11 veces. La cadena solo se
+**Lo que esto deja en claro.** La versión simple falla y el arreglo que se probó se queda corto unas 10 veces o más. La cadena solo se
 salva si un cálculo hecho **dentro de la red** da una G entre 89 y 178 veces menor a la distancia ℓ, o si se halla otra forma de contar la
 entropía. Para que no haya escapatoria, se fija desde ahora: vale la primera ventana (ℓ de 5,7 a 8,0) y la fórmula sin suavizar. Recurrir a otra
 ventana contará como fallo.
@@ -97,8 +98,8 @@ ciertas a la vez en el rango en que PR9 se puede comprobar. Mantener la coherenc
 Con un R₀ mayor haría falta esperar más tiempo.
 
 **Choque con la energía oscura.** DESI combinado con el fondo cósmico da un indicio de 3,1σ de que la energía oscura cambia, y entre 2,8 y 4,2σ
-al añadir supernovas. Es un indicio, no un descubrimiento (haría falta 5σ). Si se confirma, la afirmación 4 falla en su forma simple, porque ahí Λ es
-constante, y la rama fluctuante no la rescata hoy.
+al añadir supernovas. Es un indicio, no un descubrimiento (haría falta 5σ). Si se confirma, la Λ constante de la afirmación 4 no bastaría para explicarla. Eso no
+refutaría la red, porque podría existir además un campo nuevo, pero la hipótesis no lo predice y la rama fluctuante no la rescata hoy.
 
 ## 6. Evidencia en contra y huecos
 
@@ -148,7 +149,7 @@ Lo concreto que queda:
 2. **Un fallo medido** en su versión simple: 0,60 frente a 5,7 o más.
 3. **Una pregunta exacta** para un especialista: ¿cuánto vale G a la distancia ℓ, calculada dentro de una red causal? Tiene que ser entre 89 y 178
    veces menor que la medida.
-4. **Dos predicciones registradas**, una de ellas contraria a L3.
+4. **Tres predicciones registradas** (PR11, PR12a y PR12b). La PR12a es contraria a L3.
 
 Es más fuerte que antes porque ahora se sabe por dónde se puede romper, no porque esté más cerca de demostrarse.
 

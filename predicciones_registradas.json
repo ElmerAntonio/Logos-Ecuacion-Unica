@@ -1,10 +1,10 @@
 {
- "version": 8,
+ "version": 9,
  "fecha_registro": "2026-12-26",
  "reemplaza": {
-  "version": 7,
-  "sha256": "d327f476927e3ceb32899a640991d948aa5fdf30249d6719db5f130484bf3247",
-  "motivo": "Se añaden PR11, PR12a y PR12b, de la hipótesis «Orden y número». Las anteriores no cambian. PR12a es la contraria de PR9: las dos hipótesis son rivales y el estudio registra ambas."
+  "version": 8,
+  "sha256": "5e33c897ccce72c43b29b84139af92d6bae62e3f1648449a71334dce10d83e26",
+  "motivo": "PR12a: se añade como inconcluso el caso de una pérdida de coherencia que no sigue a ΔE_G, que la versión 8 dejaba sin salida. La predicción y su condición de fallo no cambian."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -141,7 +141,7 @@
    "area": "gravedad cuántica (N4), hipótesis «Orden y número», contraria a L3",
    "prediccion": "Una masa de unos 10⁻¹⁴ kg en superposición de dos posiciones separadas al menos 100 µm conserva a 0,1 s una visibilidad de 0,5 o más, una vez corregida la decoherencia ambiental medida.",
    "falla_si": "Con al menos 5σ, la visibilidad corregida es menor de 0,5 y la pérdida crece con la masa y la separación como ΔE_G (colapso gravitatorio).",
-   "inconcluso_si": "No se alcanzan la masa, la separación o el tiempo, o no se puede separar la decoherencia ambiental.",
+   "inconcluso_si": "No se alcanzan la masa, la separación o el tiempo; no se puede separar la decoherencia ambiental; o la visibilidad baja de 0,5 sin que la pérdida siga a ΔE_G.",
    "naturalista_firmaria": true,
    "nota": "Es la contraria de PR9 si el parámetro R₀ de L3 es menor de ≈ 3 µm. Se toma de la mecánica cuántica ordinaria: la red causal la supone, no la deduce."
   },
