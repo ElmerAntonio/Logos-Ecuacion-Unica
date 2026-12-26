@@ -1,0 +1,347 @@
+{
+ "descripcion": "PR7, primera codificación. Hecha por una sola IA (Claude, 2026-12-26): no cumple el protocolo de la ronda 5, que pide dos codificadores humanos.",
+ "fuente": "PALEY, W. Natural Theology; or, Evidences of the Existence and Attributes of the Deity. London: J. Faulder, 1809. University of Michigan Library Digital Collections, https://name.umdl.umich.edu/PaleyNatur. La primera edición es de 1802; las páginas son las de 1809.",
+ "regla_de_inclusion": "Pasajes de los capítulos I a VI que parten de un hecho observado en la naturaleza y concluyen algo sobre su autor (mente, atributos o Dios). Se excluyen las inferencias sobre el reloj, las respuestas a objeciones sin conclusión positiva y los comentarios de método.",
+ "puentes": {
+  "MENTE": {
+   "texto": "Lo que tiene partes adaptadas a un fin procede de una inteligencia",
+   "declarado": "si",
+   "pagina": 11,
+   "cita": "Arrangement, disposition of parts, subserviency of means to an end, relation of instruments to a use, imply the presence of intelligence and mind.",
+   "nota": "Se repite en las pp. 13 y 73, y las pp. 18 y 55 lo extienden a la naturaleza"
+  },
+  "SABER": {
+   "texto": "Quien hizo algo adaptado conocía las leyes y los materiales que usó",
+   "declarado": "dudoso",
+   "pagina": 3,
+   "cita": "who comprehended its construction, and designed its use",
+   "nota": "Lo dice del relojero, no como regla general"
+  },
+  "CUIDADO": {
+   "texto": "Si algo protege una parte valiosa, su autor la cuida",
+   "declarado": "dudoso",
+   "pagina": 33,
+   "cita": "an extraordinary degree of care, an anxiety for its preservation, due, if we may so speak, to its value and its tenderness",
+   "nota": "Paley suaviza la frase con «if we may so speak»"
+  },
+  "PLAN": {
+   "texto": "Las obras semejantes proceden de un mismo autor",
+   "declarado": "dudoso",
+   "pagina": 31,
+   "cita": "one general plan laid down, and that plan varied with the varying exigences to which it is to be applied",
+   "nota": "Habla de un plan; la unidad de Dios la argumenta en el capítulo XXV"
+  },
+  "DIOS": {
+   "texto": "La inteligencia que hizo lo natural es Dios, el Creador",
+   "declarado": "no",
+   "pagina": 41,
+   "cita": "Nay, there may be many such agents, and many ranks of these.",
+   "nota": "La cita muestra que Paley vio la alternativa; los atributos y la unidad los argumenta en los capítulos XXIII a XXV"
+  },
+  "BONDAD": {
+   "texto": "Si la obra es útil para la criatura, su autor es bueno",
+   "declarado": "no",
+   "pagina": 57,
+   "cita": "the unexceptionable evidences which we possess, of skill, power, and benevolence, displayed in other instances",
+   "nota": "La bondad la argumenta en el capítulo XXVI"
+  }
+ },
+ "inferencias": [
+  {
+   "id": "P01",
+   "capitulo": "III",
+   "pagina": 17,
+   "cita": "every manifestation of design, which existed in the watch, exists in the works of nature",
+   "observacion": "Las obras de la naturaleza muestran las mismas señales que el reloj, en mayor grado",
+   "conclusion": "Negar a su autor es ateísmo absurdo: hay un Dios autor de la naturaleza",
+   "puentes": [
+    "MENTE",
+    "DIOS"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": "La frase empieza en la p. 17, «THIS is atheism», y termina en la 18"
+  },
+  {
+   "id": "P02",
+   "capitulo": "III",
+   "pagina": 18,
+   "cita": "there is precisely the same proof that the eye was made for vision, as there is that the telescope was made for assisting it",
+   "observacion": "El ojo y el telescopio siguen las mismas leyes ópticas",
+   "conclusion": "El ojo fue hecho para ver",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P03",
+   "capitulo": "III",
+   "pagina": 19,
+   "cita": "What plainer manifestation of design can there be than this difference?",
+   "observacion": "El cristalino del pez es más redondo, como exige ver dentro del agua",
+   "conclusion": "Hubo designio, consejo y elección",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P04",
+   "capitulo": "III",
+   "pagina": 22,
+   "cita": "Could this be in the eye without purpose, which suggested to the optician the only effectual means of attaining that purpose?",
+   "observacion": "El ojo corrige la dispersión del color y el óptico copió la solución",
+   "conclusion": "La corrección tiene un propósito",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P05",
+   "capitulo": "III",
+   "pagina": 27,
+   "cita": "The most secret laws of optics must have been known to the author of a structure endowed with such a capacity of change.",
+   "observacion": "El ojo se acomoda a objetos cercanos y lejanos",
+   "conclusion": "Su autor conocía las leyes de la óptica",
+   "puentes": [
+    "MENTE",
+    "SABER"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P06",
+   "capitulo": "III",
+   "pagina": 29,
+   "cita": "or, if it be a contrivance, that it is without a contriver!",
+   "observacion": "El ojo se regula solo, como el reloj compensado de Harrison",
+   "conclusion": "Tiene un artífice",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": true,
+   "nota": ""
+  },
+  {
+   "id": "P07",
+   "capitulo": "III",
+   "pagina": 31,
+   "cita": "one general plan laid down, and that plan varied with the varying exigences to which it is to be applied",
+   "observacion": "Los ojos de aves, peces y otros animales se parecen y varían según su medio",
+   "conclusion": "Hay un plan general único",
+   "puentes": [
+    "MENTE",
+    "PLAN"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P08",
+   "capitulo": "III",
+   "pagina": 33,
+   "cita": "which alone amounts to a manifestation of intelligence having been exerted in the structure",
+   "observacion": "La estructura interna del ojo se ajusta a los principios ópticos",
+   "conclusion": "Actuó una inteligencia",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": true,
+   "nota": ""
+  },
+  {
+   "id": "P09",
+   "capitulo": "III",
+   "pagina": 33,
+   "cita": "an extraordinary degree of care, an anxiety for its preservation",
+   "observacion": "El ojo está protegido por una cavidad ósea, grasa, cejas y párpados",
+   "conclusion": "Su autor lo cuida",
+   "puentes": [
+    "MENTE",
+    "CUIDADO"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P10",
+   "capitulo": "III",
+   "pagina": 35,
+   "cita": "could the want of the eye generate the gland which produces the tear, or bore the hole by which it is discharged",
+   "observacion": "Hay una glándula que humedece el ojo y un conducto que perfora el hueso",
+   "conclusion": "La necesidad no los produjo: fueron dispuestos",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": "La conclusión positiva queda implícita en la pregunta"
+  },
+  {
+   "id": "P11",
+   "capitulo": "III",
+   "pagina": 37,
+   "cita": "bespeak an artist, master of his work, acquainted with his materials",
+   "observacion": "La membrana nictitante combina un tendón, un músculo y un tejido elástico",
+   "conclusion": "La hizo un artista que conocía sus materiales",
+   "puentes": [
+    "MENTE",
+    "SABER"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P12",
+   "capitulo": "III",
+   "pagina": 40,
+   "cita": "It is only by the display of contrivance, that the existence, the agency, the wisdom of the Deity, could be testified to his rational creatures.",
+   "observacion": "La naturaleza muestra artificio (medios adaptados a fines)",
+   "conclusion": "Quedan atestiguadas la existencia, la acción y la sabiduría de Dios",
+   "puentes": [
+    "MENTE",
+    "DIOS"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P13",
+   "capitulo": "III",
+   "pagina": 44,
+   "cita": "It seems evidently designed to continue towards the sensorium the tremulous motions",
+   "observacion": "Los huesecillos del oído transmiten la vibración del tímpano",
+   "conclusion": "Fueron diseñados para eso",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P14",
+   "capitulo": "IV",
+   "pagina": 51,
+   "cita": "producing their like, without understanding or design; both, that is, instruments?",
+   "observacion": "La semilla contiene una organización que la planta madre no ideó",
+   "conclusion": "La ideó otro: la planta es solo un instrumento",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P15",
+   "capitulo": "IV",
+   "pagina": 52,
+   "cita": "if there be contrivance, it is none of hers",
+   "observacion": "El huevo lleva provisiones que la gallina desconoce",
+   "conclusion": "La causa que adapta medios a fines es otra",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": true,
+   "nota": "El puente se repite en la p. 53"
+  },
+  {
+   "id": "P16",
+   "capitulo": "IV",
+   "pagina": 54,
+   "cita": "For the contrivance discovered in the structure of the thing produced, we want a contriver.",
+   "observacion": "Los padres no saben cómo se forma su cría",
+   "conclusion": "Hace falta un artífice distinto de los padres",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": true,
+   "nota": ""
+  },
+  {
+   "id": "P17",
+   "capitulo": "V",
+   "pagina": 57,
+   "cita": "of skill, power, and benevolence, displayed in other instances",
+   "observacion": "La gran mayoría de los órganos cumple bien su función",
+   "conclusion": "El autor es hábil, poderoso y bueno",
+   "puentes": [
+    "MENTE",
+    "BONDAD"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  },
+  {
+   "id": "P18",
+   "capitulo": "V",
+   "pagina": 63,
+   "cita": "In no assignable instance hath such a thing existed without intention somewhere.",
+   "observacion": "Todo ojo reúne lentes, retina y nervio a la distancia exacta",
+   "conclusion": "No es azar: hubo intención",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": true,
+   "nota": ""
+  },
+  {
+   "id": "P19",
+   "capitulo": "V",
+   "pagina": 71,
+   "cita": "if there be that reference, then there is intention",
+   "observacion": "Los órganos corresponden al medio: patas palmeadas y agua, trompa de la abeja y flores",
+   "conclusion": "Hubo intención",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": true,
+   "nota": ""
+  },
+  {
+   "id": "P20",
+   "capitulo": "V",
+   "pagina": 71,
+   "cita": "a principle of order therefore can only signify the mind and intention which so adapts them",
+   "observacion": "Hay orden donde es útil y falta donde sería superfluo",
+   "conclusion": "El principio de orden es una mente",
+   "puentes": [
+    "MENTE"
+   ],
+   "puente_en_el_pasaje": true,
+   "nota": ""
+  },
+  {
+   "id": "P21",
+   "capitulo": "VI",
+   "pagina": 75,
+   "cita": "it would be alone sufficient to support the conclusion which we draw from it, as to the necessity of an intelligent Creator",
+   "observacion": "El ojo, aunque fuera el único ejemplo",
+   "conclusion": "Es necesario un Creador inteligente",
+   "puentes": [
+    "MENTE",
+    "DIOS"
+   ],
+   "puente_en_el_pasaje": true,
+   "declarado_forzado": "dudoso",
+   "nota": "Dudoso: Paley afirma que ninguna otra suposición lo explica, pero no separa «una inteligencia» de «el Creador»"
+  },
+  {
+   "id": "P22",
+   "capitulo": "VI",
+   "pagina": 77,
+   "cita": "So it is with the evidences of a Divine agency.",
+   "observacion": "Cada órgano adaptado, por separado",
+   "conclusion": "Cada uno prueba una acción divina",
+   "puentes": [
+    "MENTE",
+    "DIOS"
+   ],
+   "puente_en_el_pasaje": false,
+   "nota": ""
+  }
+ ]
+}
