@@ -1,10 +1,10 @@
 {
- "version": 7,
+ "version": 8,
  "fecha_registro": "2026-12-26",
  "reemplaza": {
-  "version": 6,
-  "sha256": "eba8d1eec09f79996c1c6aa1203050f261131be441a933614fea37393ce3a4ec",
-  "motivo": "PR7: se añade una aclaración sobre qué cuenta como puente «declarado», antes de que codifiquen dos personas. La predicción, el umbral y las condiciones de fallo no cambian."
+  "version": 7,
+  "sha256": "d327f476927e3ceb32899a640991d948aa5fdf30249d6719db5f130484bf3247",
+  "motivo": "Se añaden PR11, PR12a y PR12b, de la hipótesis «Orden y número». Las anteriores no cambian. PR12a es la contraria de PR9: las dos hipótesis son rivales y el estudio registra ambas."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -124,6 +124,36 @@
    "inconcluso_si": "NOAA cambia de índice o de periodo base de forma que no permita comparar, o el valor queda entre −0,5 y −0,45 °C.",
    "naturalista_firmaria": true,
    "nota": "Es física del clima; no evalúa ninguna intervención divina. El modelo lineal es más lento que los eventos reales al decaer; por eso la ventana combina modelo y análogos."
+  },
+  {
+   "id": "PR11",
+   "clase": "predicción",
+   "area": "gravedad cuántica (N4), hipótesis «Orden y número»",
+   "prediccion": "La velocidad de la luz en el vacío no varía en proporción a la energía del fotón: no se detectará un término lineal (n = 1), de ningún signo.",
+   "falla_si": "Dos fuentes de distinto tipo y a distinta distancia dan, con al menos 5σ cada una, un término lineal con el mismo signo y la misma escala, que crece con la distancia como se espera.",
+   "inconcluso_si": "Hay una sola fuente, o menos de 5σ, o no se puede separar el retraso propio de la fuente.",
+   "naturalista_firmaria": true,
+   "nota": "La relatividad predice lo mismo, así que acertar no suma puntos a la hipótesis; fallar sí la refutaría. Límite actual: escala E_QG,1 > 10 veces la energía de Planck en el mejor caso (LHAASO, arXiv:2402.06009). No cubre un término cuadrático."
+  },
+  {
+   "id": "PR12a",
+   "clase": "predicción",
+   "area": "gravedad cuántica (N4), hipótesis «Orden y número», contraria a L3",
+   "prediccion": "Una masa de unos 10⁻¹⁴ kg en superposición de dos posiciones separadas al menos 100 µm conserva a 0,1 s una visibilidad de 0,5 o más, una vez corregida la decoherencia ambiental medida.",
+   "falla_si": "Con al menos 5σ, la visibilidad corregida es menor de 0,5 y la pérdida crece con la masa y la separación como ΔE_G (colapso gravitatorio).",
+   "inconcluso_si": "No se alcanzan la masa, la separación o el tiempo, o no se puede separar la decoherencia ambiental.",
+   "naturalista_firmaria": true,
+   "nota": "Es la contraria de PR9 si el parámetro R₀ de L3 es menor de ≈ 3 µm. Se toma de la mecánica cuántica ordinaria: la red causal la supone, no la deduce."
+  },
+  {
+   "id": "PR12b",
+   "clase": "predicción",
+   "area": "gravedad cuántica (N4), hipótesis «Orden y número»",
+   "prediccion": "Dos masas de unos 10⁻¹⁴ kg en línea, cada una en superposición de ≈ 250 µm, con acercamiento mínimo de ≈ 200 µm y durante ≈ 2,5 s, se entrelazan solo por gravedad, con una fase de ≈ 0,3 rad.",
+   "falla_si": "Un experimento calibrado para detectar ese entrelazamiento con al menos 5σ pone un límite superior (95 %) por debajo de la mitad de lo predicho.",
+   "inconcluso_si": "La sensibilidad no basta, no se alcanzan esas condiciones, o las fuerzas de Casimir o electromagnéticas superan el 10 % de la gravitatoria.",
+   "naturalista_firmaria": true,
+   "nota": "La predice la gravedad cuántica a baja energía, un supuesto añadido y no deducido de la red. Acertar no confirma la red ni excluye toda gravedad clásica (arXiv:2510.19714, discutido; arXiv:2612.39828)."
   }
  ]
 }

@@ -2569,6 +2569,69 @@ dato("Lugar en la ecuación: Ĥ = Ĥ_TeoríaCentral + Ĥ_gravedad cuántica[?]. 
 dato("Lectura de fe (aparte, N5): las dimensiones extra de la física NO son el cielo ni el mundo espiritual. Serían espacio creado, tan material como el largo y el ancho, y T0 afirma que nada material puede ser Dios. «La anchura, la longitud, la profundidad y la altura» de Efesios 3:18 habla del amor de Cristo, no de una cuarta dimensión. Usar las cuerdas como prueba de lo espiritual sería concordismo, justo lo que el estudio evita",
      "N5")
 
+print("\n=== BF. ORDEN Y NÚMERO: UNA HIPÓTESIS PARA LA GRAVEDAD CUÁNTICA, PUESTA A PRUEBA POR DENTRO ===")
+import json as _jsbf, sys as _sysbf
+from pathlib import Path as _Pbf
+_sysbf.path.insert(0, str(_Pbf(__file__).resolve().parent / "teoria"))
+import orden_y_numero as _on
+_bf = _on.calcular()
+def _diamante(d, n, g):
+    """n sucesos al azar entre dos sucesos separados solo en el tiempo, en d dimensiones planas."""
+    P = np.empty((0, d))
+    while len(P) < n:
+        x = g.uniform(-.5, .5, (40 * n, d)); P = np.vstack([P, x[abs(x[:, 0]) + np.sqrt((x[:, 1:]**2).sum(1)) < .5]])
+    return P[:n]
+def _dimension(d, n, g):
+    """Dimensión de Myrheim-Meyer: solo usa qué fracción de parejas está ordenada, no las coordenadas."""
+    P = _diamante(d, n, g); dt = P[None, :, 0] - P[:, None, 0]; dx2 = ((P[None, :, 1:] - P[:, None, 1:])**2).sum(2)
+    f = ((dt > 0) & (dt**2 > dx2)).sum() / (n * (n - 1)); lo, hi = 1.01, 8.0
+    for _ in range(50):
+        m_ = (lo + hi) / 2
+        lo, hi = (m_, hi) if math.gamma(m_ + 1) * math.gamma(m_ / 2) / (4 * math.gamma(1.5 * m_)) > f else (lo, m_)
+    return lo
+_gbf = np.random.default_rng(2026)
+_dims = {d: float(np.mean([_dimension(d, 600, _gbf) for _ in range(12)])) for d in (2, 3, 4)}
+prueba("Del orden solo sale la dimensión: si de miles de sucesos se guarda únicamente «quién pudo influir en quién», se recupera si el espacio-tiempo plano tenía 2, 3 o 4 dimensiones",
+       all(abs(v - d) < 0.1 for d, v in _dims.items()), ", ".join(f"{d} → {v:.2f}" for d, v in _dims.items()))
+prueba("Entropía de un horizonte en la red: las «moléculas» que lo cruzan son √3/10 por cada ℓ² de área. La integral y un sorteo independiente coinciden",
+       abs(_bf["enlaces_por_area"] - math.sqrt(3) / 10) < 1e-9 and abs(_bf["enlaces_montecarlo"][0] - math.sqrt(3) / 10) < 4 * _bf["enlaces_montecarlo"][1],
+       f"integral {_bf['enlaces_por_area']:.4f}; sorteo {_bf['enlaces_montecarlo'][0]:.4f} ± {_bf['enlaces_montecarlo'][1]:.4f}")
+prueba("El peso de cada red es el correcto: la fórmula discreta de Benincasa y Dowker, con su coeficiente 4/√6, reproduce en promedio el operador de ondas del espacio-tiempo continuo",
+       abs(_bf["coeficiente_1/(4/raiz6)"] / _bf["raiz6/4"] - 1) < 1e-3, f"{_bf['coeficiente_1/(4/raiz6)']:.4f} frente a √6/4 = {_bf['raiz6/4']:.4f}")
+_ex, _en = _on.supresion_bicapa(12, 2.5)
+prueba("Las redes en dos capas se anulan entre sí solo en parte de la vuelta: la suma sobre 4096 redes, hecha una por una, da |1 + e^(iβ)|¹², que es menor que 1 cuando β está entre 2π/3 y 4π/3, un tercio de los casos",
+       abs(_ex - _en) < 1e-9 and abs(_ex) < 1 and all(abs(abs(1 + np.exp(1j * b)) - 1) < 1e-12 for b in (2 * math.pi / 3, 4 * math.pi / 3)), f"|suma| con β = 2,5: {abs(_ex):.1e} (sin fases serían 4096)")
+_l1, (_l2, _l3) = _bf["l_por_entropia"], _bf["l_por_dinamica"]
+prueba("EN CONTRA de la versión simple: las dos piezas piden granos distintos. La entropía pide 0,60 longitudes de Planck (0,83 con otra cuenta) y la suma sobre redes, entre 5,7 y 8,0. No hay un solo ℓ que sirva para las dos",
+       abs(_l1 - 0.603) < 0.005 and abs(_l2 / _bf["l_por_dinamica_publicada"] - 1) < 0.01 and _bf["l_por_entropia_1_nat_por_enlace"] < _l2 / 6,
+       f"{_l1:.2f} y {_bf['l_por_entropia_1_nat_por_enlace']:.2f} frente a {_l2:.2f}-{_l3:.2f}; publicados: 0,603 y {_bf['l_por_dinamica_publicada']:.2f}")
+_pu = _bf["puente"]
+prueba("El arreglo más natural no alcanza: si G se debilita a distancias mínimas como en la seguridad asintótica, con el ajuste publicado por Bonanno y Reuter baja ≈ 8 veces, y harían falta entre 89 y 178. Error propio corregido: el borrador usaba 2π, que cumple para cualquier ℓ < 4,2 y por eso no comprueba nada",
+       7.5 < _pu["G_entre_G(l)_con_xi_publicado"] < 8.5 and 88 < _pu["G_entre_G(l)_necesario"][0] < 90 and 177 < _pu["G_entre_G(l)_necesario"][1] < 179 and 4.1 < _pu["con_xi_2pi_vale_todo_l_menor_que"] < 4.3,
+       f"G/G(ℓ) = {_pu['G_entre_G(l)_con_xi_publicado']:.1f}; necesario {_pu['G_entre_G(l)_necesario'][0]:.0f}-{_pu['G_entre_G(l)_necesario'][1]:.0f}")
+_lf = _jsbf.load(open(_Pbf(__file__).resolve().parent / "teoria" / "resultados_lambda_fluctuante.json", encoding="utf-8"))
+prueba("La rama con Λ que fluctúa queda desfavorecida (resultado guardado de teoria/lambda_fluctuante.py): de 612 000 intentos llegaron hasta hoy 336 042; uno supera a Λ constante con las distancias de DESI DR2 y ninguno al añadir la escala acústica del fondo cósmico",
+       _lf["total_intentos"] == 612000 and sum(v["superan_LCDM_BAO"] for v in _lf["por_alfa"].values()) == 1 and sum(v["superan_LCDM_BAO+ac"] for v in _lf["por_alfa"].values()) == 0,
+       f"mejor χ² con los dos datos: {min(v['mejor_BAO+ac'] for v in _lf['por_alfa'].values()):.1f} frente a {_lf['LCDM']['chi2_BAO+acustico']:.1f}")
+_bm = _bf["bmv"]
+prueba("Qué puede ver el experimento: a 0,1 s dos masas de 10⁻¹⁴ kg casi no se entrelazan (fase 0,005 rad) y a 2,5 s sí sería visible (0,31 rad). Mantener la coherencia 0,1 s refutaría L3 solo si su parámetro R₀ es menor de ≈ 3 micras",
+       abs(_bm["fase_0,1_s_100um"] - 0.0053) < 2e-4 and abs(_bm["fase_2,5_s_250um"] - 0.314) < 0.005 and 3e-6 < _bm["R0_maximo_que_refuta_0,1_s"] < 3.7e-6,
+       f"R₀ máximo = {_bm['R0_maximo_que_refuta_0,1_s'] * 1e6:.1f} µm")
+dato("De quién son las piezas: la red de sucesos, el peso de cada red, la entropía como cuenta de «moléculas» y la gravedad como ley térmica ya estaban publicadas. Aquí solo se encadenan (N4)",
+     "BOMBELLI, L. y otros. Phys. Rev. Lett., 1987, 59, 521 †; BENINCASA, D.; DOWKER, F. arXiv:1001.2725, 2010 †; DOU, D.; SORKIN, R. arXiv:gr-qc/0302009, 2003; BARTON, C. y otros. arXiv:1909.08620, 2019; ALONSO-SERRANO, A.; LIŠKA, M. arXiv:2008.04805, 2020")
+dato("Los dos valores de ℓ ya estaban publicados por separado: 0,603 ± 0,003 longitudes de Planck por la entropía y una cota mínima de 1,136 longitudes de Planck reducidas (5,7 ordinarias) por la suma sobre redes. Carlip advierte que suprimir las redes malas no demuestra que salga un espacio como el nuestro",
+     "HOMŠAK, V.; VERONI, S. Phys. Rev. D, 2024, 110, 026015, arXiv:2404.11670; CARLIP, S. arXiv:2405.14059, 2024; BONANNO, A.; REUTER, M. arXiv:hep-th/0002196, 2000. N1 los cálculos, N4 su aplicación")
+dato("En contra: la entropía de entrelazamiento en estas redes crece con el volumen y no con el área, salvo que se recorte el espectro a mano",
+     "SORKIN, R.; YAZDI, Y. arXiv:1611.10281 †; SURYA, S.; X, N.; YAZDI, Y. arXiv:2008.07697 †")
+dato("Λ que fluctúa, a favor y en contra: Das, Nasiri y Yazdi no igualan al modelo estándar con el espectro de Planck en 100 000 historias (χ² 157 unidades peor); Zwane, Afshordi y Sorkin sí hallaron un ajuste comparable con otra versión",
+     "DAS, S.; NASIRI, A.; YAZDI, Y. arXiv:2307.13743, 2023; ZWANE, N.; AFSHORDI, N.; SORKIN, R. arXiv:1703.06265 †")
+dato("La luz de GRB 221009A no muestra un cambio de velocidad proporcional a la energía: la escala de ese efecto, si existe, supera ≈ 10 veces la energía de Planck en su mejor límite (95 %). Mejora el 1,2 de GRB 090510 usado en Z. La relatividad predice lo mismo, así que no apoya en particular a esta hipótesis",
+     "LHAASO COLLABORATION. arXiv:2402.06009, 2024. N2")
+dato("Distancia al experimento: el récord de superposición es una partícula de sodio de más de 170 000 Da, unos 2,8 × 10⁻²² kg; PR12a necesita 10⁻¹⁴ kg, unos 35 millones de veces más",
+     "PEDALINO, S. y otros. Nature, 2026, doi:10.1038/s41586-025-09917-9 †. N2")
+dato("Conexión con T0, sin mezclar niveles: la hipótesis (N4) intenta decir cómo está hecho el espacio-tiempo y T0 (N5), de quién depende. Ninguna prueba a la otra. Hay una tensión declarada: si se interpretara que la red «crece», T0 tendría que revisar su teoría B del tiempo",
+     "SORKIN, R. arXiv:gr-qc/0703098, 2007; en contra de esa lectura, WÜTHRICH, C.; CALLENDER, C. arXiv:1502.00018, 2015; ORDEN_Y_NUMERO.md § 8")
+
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)
 print(f"{bien} de {len(resultados)} pruebas calculadas correctas, más {len(datos)} datos registrados (citados, no calculados).")

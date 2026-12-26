@@ -4,7 +4,7 @@
   "7": "Ronda 6b · Red estructurada",
   "10": "Tesis: La Ecuación del Logos",
   "12": "La frontera: lo que la física todavía no explica y sus teorías candidatas",
-  "46": "numpy",
+  "46": "galaxias.py",
   "49": "Teoría T0 (aparte): Dios como fuente de todo",
   "50": "lean",
   "51": "PAQUETE_REVISION.md",
@@ -27,7 +27,17 @@
   "68": "_prod",
   "69": "Auditoría de Paley (PR7): primera codificación",
   "70": "PR7: auditar a Paley",
-  "71": "el_nino.py",
+  "71": "json",
   "72": "Ronda 8 · La ecuación puesta a prueba (26 de diciembre de 2026)",
-  "73": "Paquete de revisión — La Ecuación del Logos"
+  "73": "Paquete de revisión — La Ecuación del Logos",
+  "74": "numpy",
+  "75": "union_gravedad.py",
+  "76": "pathlib",
+  "77": "el_nino_datos.py",
+  "78": "Orden y número: una hipótesis para la gravedad cuántica (sección BF del verificador)",
+  "79": "energia_oscura_cmb.py",
+  "80": "galaxias_molestia.py",
+  "81": "energia_oscura.py",
+  "82": "Ronda 9 · Revisión simulada de «Orden y número» (26 de diciembre de 2026)",
+  "83": "_diamante"
 }

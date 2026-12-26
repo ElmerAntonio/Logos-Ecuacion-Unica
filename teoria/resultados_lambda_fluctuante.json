@@ -1,0 +1,60 @@
+{
+ "LCDM": {
+  "chi2_BAO": 10.283242619363591,
+  "Om_BAO": 0.29700000000000004,
+  "chi2_BAO+acustico": 10.329290506895632,
+  "Om": 0.2955
+ },
+ "total_intentos": 612000,
+ "total_completas": 336042,
+ "por_alfa": {
+  "0.003": {
+   "intentos": 102000,
+   "completas": 102000,
+   "mejor_BAO": 101.36059001935064,
+   "mejor_BAO+ac": 497.4510802872246,
+   "superan_LCDM_BAO": 0,
+   "superan_LCDM_BAO+ac": 0
+  },
+  "0.005": {
+   "intentos": 102000,
+   "completas": 101976,
+   "mejor_BAO": 20.4406195517804,
+   "mejor_BAO+ac": 72.7839213575935,
+   "superan_LCDM_BAO": 0,
+   "superan_LCDM_BAO+ac": 0
+  },
+  "0.0075": {
+   "intentos": 102000,
+   "completas": 90996,
+   "mejor_BAO": 7.934862145484658,
+   "mejor_BAO+ac": 30.21458973409608,
+   "superan_LCDM_BAO": 1,
+   "superan_LCDM_BAO+ac": 0
+  },
+  "0.01": {
+   "intentos": 102000,
+   "completas": 35038,
+   "mejor_BAO": 18.885731798407505,
+   "mejor_BAO+ac": 45.56921980169136,
+   "superan_LCDM_BAO": 0,
+   "superan_LCDM_BAO+ac": 0
+  },
+  "0.012": {
+   "intentos": 102000,
+   "completas": 5937,
+   "mejor_BAO": 41.65345187188359,
+   "mejor_BAO+ac": 73.36632776586339,
+   "superan_LCDM_BAO": 0,
+   "superan_LCDM_BAO+ac": 0
+  },
+  "0.015": {
+   "intentos": 102000,
+   "completas": 95,
+   "mejor_BAO": 201.19155811914243,
+   "mejor_BAO+ac": 317.4712992430432,
+   "superan_LCDM_BAO": 0,
+   "superan_LCDM_BAO+ac": 0
+  }
+ }
+}
