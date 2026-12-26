@@ -5,7 +5,7 @@
 Estudio de [ElmerAntonio](https://github.com/ElmerAntonio) que une física, matemática, historia y fe cristiana **sin mezclarlas**:
 cada afirmación lleva su nivel de certeza y se comprueba con código cuando se puede.
 
-**Estado:** 359 de 359 pruebas calculadas correctas, 126 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
+**Estado:** 379 de 379 pruebas calculadas correctas, 129 datos citados · juicio 14 (ronda 5 de ChatGPT y Gemini) · 19 de diciembre de 2026.
 Cada cambio en este repositorio vuelve a ejecutar todas las pruebas (pestaña *Actions*).
 
 ## Los cinco niveles
@@ -26,10 +26,11 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 
 | Carpeta o archivo | Para qué sirve |
 |---|---|
-| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a BB |
+| `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a BD |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
 | `cuantico/` | Integral de caminos, red de gauge U(1), Ising con Lanczos (C) y sus resultados |
+| `robustez/` | Pruebas de resistencia de la ecuación: dependencia, extremos exactos de la red, controles de Daniel 9 y auditoría del verificador con errores introducidos a propósito |
 | `P159/` | Paquete de reproducibilidad con casos ocultos sellados |
 | `pagina/` + `construir_pagina.py` | La página «La ecuación en marcha» |
 | `teoria/` | Cuatro teorías candidatas (energía oscura, galaxias, gravedad cuántica, orden desde el caos) con datos reales y simulaciones |

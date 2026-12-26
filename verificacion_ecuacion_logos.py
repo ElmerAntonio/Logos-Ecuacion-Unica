@@ -600,6 +600,15 @@ def desde_jdn_greg(j):
     d = (4*c + 3) // 1461; e = c - 1461*d // 4; m = (5*e + 2) // 153
     return 100*b + d - 4800 + m // 10, m + 3 - 12*(m // 10), e - (153*m + 2) // 5 + 1
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+# Referencias externas para funciones que la auditoría de errores (robustez/mutantes.py) mostró poco vigiladas.
+import datetime as _dt_ref
+prueba("Calendario gregoriano: la conversión propia coincide con la biblioteca estándar de Python en todos los días de 1800 a 2050",
+       all(desde_jdn_greg(o_ + 1721425) == _dt_ref.date.fromordinal(o_).timetuple()[:3]
+           for o_ in range(_dt_ref.date(1800, 1, 1).toordinal(), _dt_ref.date(2051, 1, 1).toordinal())))
+_dt_tabla = {-500: 16800, -400: 15300, -300: 14000, -200: 12800, -100: 11600, 0: 10600, 100: 9600, 200: 8600, 300: 7700, 400: 6700, 500: 5700}
+prueba("ΔT (rotación de la Tierra) coincide con la tabla histórica de Stephenson (1997) publicada por la NASA, de −500 a 500, con menos de 3 % de diferencia",
+       all(abs(delta_t_seg(a_) / v_ - 1) < 0.03 for a_, v_ in _dt_tabla.items()) and abs(delta_t_seg(0) - 10600) < 50 and abs(delta_t_seg(100) - 9600) < 50 and abs(delta_t_seg(500) - 5700) < 50,
+       "máxima diferencia: " + f"{max(abs(delta_t_seg(a_) / v_ - 1) for a_, v_ in _dt_tabla.items()):.1%}; https://eclipse.gsfc.nasa.gov/SEhelp/deltaT2.html")
 def dia_semana(jdn_): return DIAS[jdn_ % 7]
 JERUSALEN_H = 35.23 / 15            # hora local de Jerusalén respecto de Greenwich
 def conjuncion_local(anio, mes_aprox, juliano=True, delta_t=0.0):
@@ -904,6 +913,8 @@ for anio in range(26, 37):
                     escenarios.setdefault(anio, []).append(f"{lectura}, {regla}, luna vista {v} tarde(s) después → {desde_jdn(j)[2]}/{desde_jdn(j)[1]}")
 prueba("Dos efemérides independientes (Meeus y astropy/ERFA) dan las mismas lunas nuevas en los años 26-36, con diferencias menores de 1 hora",
        max_dif_h < 1.0, f"diferencia máxima: {max_dif_h * 60:.1f} minutos en 44 conjunciones")
+prueba("La tolerancia de 1 hora era demasiado amplia para vigilar la fórmula lunar: con 2 minutos también pasa, y así un error pequeño en un coeficiente se nota",
+       max_dif_h * 60 < 2, f"{max_dif_h * 60:.2f} minutos")
 anios_viernes = sorted(escenarios)
 prueba("Auditoría sin suponer el resultado: de los años 26-36, solo algunos permiten una crucifixión en viernes en algún escenario de calendario; 30 y 33 están entre ellos, pero no son los únicos",
        30 in anios_viernes and 33 in anios_viernes,
@@ -1538,6 +1549,83 @@ prueba("Del literalismo al teísmo general: BF(T:N) = 1 + r·[BF(T_lit:N) − 1]
 dato("Priors del modelo continuo (ilustrativos y declarados, no estimaciones): log τ_N ~ N(log 250 años, 0,5²); log σ_T ~ U(log 0,5, log 5); log M_eff ~ U(log 3, log 30); σ_hist ~ U(1; 2,5) años",
      "el valor de Δt y de M_eff (cuántas lecturas se probaron) debe fijarse ex ante; si la lectura se eligió por exégesis independiente, M_eff = 1")
 
+print("\n=== BD. LA ECUACIÓN PUESTA A PRUEBA: DEPENDENCIA, CAUSA COMÚN, HIPÓTESIS NO CONSIDERADAS Y CONTROLES ===")
+# Va junto a las secciones de la ecuación (AH-AL). Cada cálculo podía salir en contra; varios debilitan afirmaciones previas.
+from robustez import ecuacion as _ec, red_extremos as _rx, daniel9_control as _dc9
+# BD1 · Regla de la cadena cuando el rival N es una mezcla de rivales.
+_rc = _ec.resumen()
+prueba("La ecuación con un rival compuesto es exacta solo si los pesos de los rivales se actualizan con cada evidencia: comprobado con fracciones exactas en 200 mundos al azar con dependencias arbitrarias. Con pesos fijos el factor se desvía",
+       _rc["cadena_exacta"] and _rc["peor_desvio_pesos_fijos"] > 1.2, f"peor desvío con pesos fijos: ×{_rc['peor_desvio_pesos_fijos']:.2f}")
+# BD2 · Qué garantizan los factores sueltos si no se conoce la dependencia (cotas de Fréchet).
+_fr_ok = all(np.allclose(_ec.frechet(p), _ec.frechet_lp(p), atol=1e-7) for p in ([0.9]*5, [0.45]*5, [0.8]*5, [0.3, 0.7, 0.95], [0.99, 0.98, 0.6, 0.9]))
+_f_a, _f_b = _ec.factor_entre([0.9]*5, [0.45]*5), _ec.factor_entre([0.8]*5, [0.4]*5)
+prueba("Cinco evidencias de Λ = 2 no garantizan Λ = 32. Sin conocer su dependencia, el factor conjunto puede ser cualquiera desde 1,11 (con 0,9 frente a 0,45) o desde 0 (con 0,8 frente a 0,4): cinco indicios favorables por separado pueden ser, juntos, contrarios",
+       _fr_ok and abs(_f_a[0] - 0.5 / 0.45) < 1e-9 and _f_b[0] < 1e-9 and math.isinf(_f_a[1]),
+       "cotas de Fréchet, confirmadas por programación lineal sobre todas las distribuciones conjuntas")
+# BD3 · Causa común: el factor se satura, sin importar cuántos testimonios haya.
+_cc = lambda k: _ec.factor_causa_comun(0.95, 0.10, 0.9, 0.2, k)
+_par = lambda pc: {"C": pc, **{f"{c_}:{''.join(map(str, pr)) or '-'}": (0.9 if c_ else 0.2) for c_ in (0, 1) for i_ in range(4) for pr in _it_ai.product((0, 1), repeat=i_)}}
+prueba("Saturación por causa común: si los testimonios dependen de lo ocurrido solo a través de la convicción temprana C, su factor conjunto nunca pasa del mayor cociente entre los estados de C, aquí P(C|T₁)/P(C|N). Con valores sintéticos, 4 testimonios dan 9,30 y 20 dan 9,50 (el techo), no los 10¹⁰ del producto. La red de red_resurreccion.py da lo mismo",
+       abs(conjunta(_par(0.95), (1,)*4) / conjunta(_par(0.10), (1,)*4) - _cc(4)) < 1e-12 and _cc(4) < _cc(20) <= 9.5 and _cc(1)**20 > 1e10,
+       f"k = 1: {_cc(1):.2f} · k = 4: {_cc(4):.2f} · k = 20: {_cc(20):.2f}")
+_op_bd, _op_e4 = _op_ak(), _op_ak(h_e4=True)
+_bf_bd = lambda p, o: _res_ak(p.__getitem__, "T1", o)["conjunto"] / _res_ak(p.__getitem__, "N1_psicologico", o)["conjunto"]
+_pts = list(_rx.re_.lhs({k: (0, 1) for k in _cl_ak(_op_bd)}, 200, 3))
+_p_e4 = {k: (0.9 if k.startswith("E4_extra|T1") else 0.1 if k.startswith("E4_extra") else 0.5) for k in _cl_ak(_op_e4)}
+prueba("La misma cota vale en la red estructurada de 48 estados: en 200 puntos al azar ningún conjunto de testimonios supera el mayor cociente P(estado|T₁)/P(estado|rival). Si se abre un enlace directo de H al testimonio (E4), la cota se rompe: depende de esa premisa y no es gratuita",
+       all(_bf_bd(p, _op_bd) <= _rx.cota_por_estado(p, _op_bd) * (1 + 1e-9) for p in _pts) and _bf_bd(_p_e4, _op_e4) > 1.2 * _rx.cota_por_estado(_p_e4, _op_e4),
+       f"con enlace directo: BF = {_bf_bd(_p_e4, _op_e4):.2f} frente a cota {_rx.cota_por_estado(_p_e4, _op_e4):.2f}")
+dato("Consecuencia para T₁: bajo esa premisa, reunir más testimonios que pasen por la misma convicción no sustituye al dato que manda, que es la probabilidad de que esa convicción surgiera sin resurrección. Para llegar al 50 % hace falta P(C|N) ≤ O₀: 1/999 con prior 1/1000, 1/99 con 1/100, 1/20 con 1/21. Nadie ha estimado ese número; es la primera pregunta para los especialistas",
+     "N1 la cota; N4 la estructura. La dependencia entre testigos es la objeción humeana a Earman: MILLICAN, P. Earman on Hume on Miracles. En: DUNCAN, S.; LoLORDO, A. (eds.). Debates in Modern Philosophy. New York: Routledge, 2012, 271-283. A favor del peso de los testigos múltiples: EARMAN, J. Hume's Abject Failure. Oxford University Press, 2000, §18 †")
+# BD4 · Hipótesis no consideradas (N₅).
+_pe = _ec.posterior_entre(1/21, 1.0, [(18/21, 1e-6)], 2/21)
+prueba("Vencer a los rivales conocidos no basta: con prior 1/21, factor 10⁶ frente a todos los rivales nombrados y un resto no considerado de 2/21, la probabilidad final queda en cualquier punto entre 33 % y 99,998 %, porque nadie sabe qué predice lo no considerado. La ecuación por parejas (T:N) no muestra ese límite",
+       abs(_pe[0] - 1/3) < 1e-4 and _pe[1] > 0.9999, f"P(T₁|E) entre {_pe[0]:.1%} y {_pe[1]:.3%}")
+dato("Hipótesis no consideradas (catch-all): su previa y su verosimilitud son indefinidas; se declara el intervalo en vez de un número",
+     "WENMACKERS, S.; ROMEIJN, J.-W. New theory about old evidence: a framework for open-minded Bayesianism. Synthese, 2016, 193(4), doi:10.1007/s11229-014-0632-x")
+# BD5 · Cuánto aguanta la estipulación Λ_física = 1.
+_ff = {d_: _ec.factor_fisica(d_) for d_ in (0.1, 1.0)}
+prueba("Λ_física = 1 es estable, no frágil: si T y N difieren en la previa o en la verosimilitud física en un factor total de hasta e^±δ, entonces Λ_física queda entre e^−δ y e^δ (400 deformaciones al azar y las dos extremas). Con δ = 0,1 cambia un 10 %. Si las previas tienen truncamientos distintos no existe un δ finito, y ahí la estipulación no protege (AH8: 116 órdenes)",
+       all(math.exp(-d_) - 1e-9 <= a_l <= b_l <= math.exp(d_) + 1e-9 and b_l > math.exp(d_) - 1e-6 for d_, (a_l, b_l) in _ff.items()),
+       " · ".join(f"δ = {d_}: {a_l:.3f} a {b_l:.3f}" for d_, (a_l, b_l) in _ff.items()))
+# BD6 · Extremos exactos de la red de la resurrección.
+_r37 = (0.3, 0.7)
+_ex, _mu, _es = _rx.extremos(_r37), _rx.muestreo(_r37), _rx.escalada(_r37, 2)
+_tes = _rx.bf_original(_rx.testigo(_r37))
+prueba("Límite de la red resuelto (red/LEEME_estructurada.md avisaba que no calculaba extremos globales): el muestreo hacía parecer estrecho lo que no lo es. Con todos los parámetros entre 0,3 y 0,7, el muestreo daba BF de 0,84 a 1,25; los extremos exactos son 0,24 y 4,24. El código original de la red alcanza el máximo en un punto concreto",
+       _ex[0] < _mu[0] and _mu[1] < _ex[1] and _es <= _ex[1] * (1 + 1e-9) and abs(_tes / _ex[1] - 1) < 1e-9 and abs(_ex[1] - 4.242) < 1e-3,
+       f"exacto {_ex[0]:.3f} a {_ex[1]:.3f} · muestreo {_mu[0]:.2f} a {_mu[1]:.2f} · punto que lo alcanza {_tes:.3f}")
+_ex45 = _rx.extremos((0.45, 0.55))
+prueba("Precisión que haría falta: aun con todos los parámetros acotados a ±0,05 alrededor de 0,5, la red solo limita el factor a 0,92-1,09. La red no favorece a nadie por sí misma: toda la fuerza vendrá de que los especialistas den valores DISTINTOS bajo T₁ y bajo cada rival",
+       _ex45[0] < 1 < _ex45[1] and _ex45[1] < 1.1, f"{_ex45[0]:.3f} a {_ex45[1]:.3f}")
+# BD7 · Daniel 9: controles con el mismo procedimiento.
+_cn, _cs = _dc9.control_numeros(); _cb, _ = _dc9.control_blancos(); _ci = _dc9.control_inicios()
+prueba("Daniel 9, prueba de control: con los mismos 4 decretos × 2 tipos de año, el procedimiento también acierta en el 31 % de los números de semanas (58 a 86), en el 23 % de las ventanas de 8 años entre 100 a. C. y 150 d. C. y con el 26 % de los inicios al azar. La coincidencia supuesta en U4 (27 %) queda confirmada por medición: Λ de 3,2 a 4,3 como máximo",
+       _dc9.acierta(483) and all(0.2 < t_ < 0.35 for t_ in (_cn, _cb, _ci)) and abs(np.mean([_cn, _cb, _ci]) - p_alguno) < 0.05,
+       f"números {_cn:.1%} · ventanas {_cb:.1%} · inicios {_ci:.1%} · supuesto {p_alguno:.1%}")
+prueba("Daniel 9, el 69 no es especial para este procedimiento: también aciertan 67, 68 y 70 semanas, y de 78 a 82. Lo que distingue al 69 es el texto, no la aritmética",
+       set(_cs) == {67, 68, 69, 70, 78, 79, 80, 81, 82}, f"aciertan: {_cs}")
+_cal = {d_: _dc9.bf_calibrado(d_) for d_ in (0, 2, 10)}
+prueba("Daniel 9 continuo, calibrado con la coincidencia medida en vez de supuesta: el factor de la lectura literal con Δt = 0 baja de 8,7 (AL3) a ≈ 5,0, con Δt = 2 años es ≈ 3,5 y con 10 años la lectura queda penalizada",
+       abs(_cal[0] - 5.0) < 0.3 and _cal[0] < bf_d[0.0] and 3 < _cal[2] < 4 and _cal[10] < 0.3, " · ".join(f"Δt = {d_}: {v_:.2f}" for d_, v_ in _cal.items()))
+_sen = [bf_continuo(0.0, n=40_000, mediana_tau=t_, log_M=(math.log(m_[0]), math.log(m_[1])), sigma_T=s_)
+        for t_ in (50, 100, 250, 500) for m_ in ((1, 1.0001), (3, 30), (30, 100)) for s_ in ((0.5, 5), (5, 20))]
+prueba("Error propio corregido: el 8,7 de AL3 no debía citarse solo. Con otras previas igual de defendibles, el mismo modelo y los mismos datos (Δt = 0) dan entre 1,04 y 181: manda cuántas lecturas se suponen probadas (M_eff) y la escala del azar (τ), no Daniel",
+       min(_sen) < 1.1 and max(_sen) > 150, f"{min(_sen):.2f} a {max(_sen):.0f} en {len(_sen)} combinaciones")
+prueba("El rival no es solo el azar: la lectura crítica también tiene un acierto aritmético. 605 a. C. + 62 semanas (434 años) = 171 a. C., fecha del asesinato de Onías III, y 587 a. C. + 7 semanas (49 años) = 538 a. C. Su punto débil: 587 a. C. + 490 años = 97 a. C., 67 años después de 164 a. C.",
+       a_civil(a_astro(605, "aC") + 434) == "171 a. C." and a_civil(a_astro(587, "aC") + 49) == "538 a. C." and a_civil(a_astro(587, "aC") + 490) == "97 a. C.",
+       "un factor contra «el azar» no es un factor contra la lectura macabea")
+dato("Fuentes de la lectura crítica: el inicio en 605/604 a. C., el asesinato de Onías III (171/170 a. C., 2 Macabeos 4) y el solapamiento de las 7 y las 62 semanas",
+     "ATHAS, G. In Search of the Seventy «Weeks» of Daniel 9. Journal of Hebrew Scriptures, 2009, 9, doi:10.5508/jhs.2009.v9.a2 †; COLLINS, J. J. Daniel, 1993, 354-356 †. Ambos citados a través de Wikipedia, «Prophecy of Seventy Weeks». N3")
+# BD8 · Auditoría del propio verificador: errores del 5 % introducidos a propósito (robustez/mutantes.py).
+_rob = os.path.join(os.path.dirname(os.path.abspath(__file__)), "robustez")
+_mt, _mt2 = (json.load(open(os.path.join(_rob, f_), encoding="utf-8")) for f_ in ("resultados_mutantes.json", "resultados_mutantes_tras_reforzar.json"))
+_viv = sum(f_["estado"] == "sobreviviente" for f_ in _mt["mutantes"]); _viv2 = sum(f_["estado"] == "sobreviviente" for f_ in _mt2["mutantes"])
+_nm = len(_mt["mutantes"]); _ic = stats.binomtest(_nm - _viv, _nm).proportion_ci(method="wilson")
+prueba("«Todas las pruebas correctas» no significa «todo comprobado»: de 120 números de entrada elegidos al azar y alterados un 5 %, el verificador anterior notó 76 (63 %, IC 95 % 54-71 %). Se añadieron referencias externas (DESI, NASA, CODATA, calendario de Python) y ahora detecta parte de los que se le escapaban",
+       _nm == 120 and _nm - _viv == 76 and abs(_ic.low - _mt["ic95_wilson"][0]) < 1e-6 and _viv2 < _viv and len(_mt2["mutantes"]) == _viv,
+       f"se escapaban {_viv}; tras reforzar, {_viv2}. La mejora se mide sobre los mismos casos que la motivaron: no es una nueva tasa general")
+
 print("\n=== AM. DESPLIEGUE DE LA TEORÍA CENTRAL: FENÓMENOS OBSERVADOS (N1 calculado frente a N2 medido) ===")
 # La ecuación no añade física nueva: aquí se muestra que la parte física (Ĥ_TeoríaCentral = Modelo Estándar + relatividad general)
 # reproduce fenómenos medidos. Cada prueba calcula desde la teoría y compara con la medición publicada.
@@ -1600,6 +1688,12 @@ def _chi2_bao(om, hrd, al):
     I = np.interp(_zb, zg, _ct(1 / Eg(zg), zg, initial=0))
     dm, dh = hrd * I, hrd / Eg(_zb); dv = (_zb * dm**2 * dh)**(1 / 3)
     r = _yb - np.where(_qb == "DM_over_rs", dm, np.where(_qb == "DH_over_rs", dh, dv)); return float(r @ _Cbi @ r)
+from scipy.optimize import minimize as _min_bao
+_aj_bao = _min_bao(lambda v_: _chi2_bao(v_[0], v_[1], 0.0), [0.3, 30.0], method="Nelder-Mead")
+_om_b, _hrd_b = _aj_bao.x[0], C.c / 1e5 / _aj_bao.x[1]
+prueba("Referencia externa: el ajuste propio de ΛCDM a los 13 datos de DESI DR2 reproduce el publicado por la colaboración (Ω_m = 0,2975 ± 0,0086; h·r_d = 101,54 ± 0,73 Mpc; χ² = 10,2)",
+       abs(_om_b - 0.2975) < 0.002 and abs(_hrd_b - 101.54) < 0.15 and abs(_aj_bao.fun - 10.2) < 0.2,
+       f"Ω_m = {_om_b:.4f}; h·r_d = {_hrd_b:.2f} Mpc; χ² = {_aj_bao.fun:.2f} (DESI Collaboration, arXiv:2503.14738)")
 _cL = _chi2_bao(*_eo["L1"]["param"]); _cA = _chi2_bao(_eo["LCDM"]["param"][0], _eo["LCDM"]["param"][1], 0.0)
 prueba("Recomprobación independiente con los 13 datos de DESI guardados en el repositorio: en sus parámetros de mejor ajuste, L1 también reduce el χ² de BAO frente a ΛCDM",
        _cL < _cA, f"χ²_BAO: L1 = {_cL:.2f} · ΛCDM = {_cA:.2f}")
@@ -2222,6 +2316,13 @@ print("\n=== BB. LO QUE LAS MATEMÁTICAS DE Ĥ PERMITEN PERO NADIE HA PODIDO DEM
 _hb, _cl, _Gn, _kb = 1.054571817e-34, 2.99792458e8, 6.67430e-11, 1.380649e-23
 _ms, _yr = 1.98847e30, 3.15576e7
 _t_evap = 5120 * math.pi * _Gn**2 * _ms**3 / (_hb * _cl**4) / _yr
+_Mk = {"ħ": (_hb, C.hbar), "h": (_hP, C.h), "k_B": (_kb, C.k), "k_B (AX)": (_kB, C.k), "e": (_eC, C.e), "ε₀": (_eps0, C.epsilon_0),
+       "m_p": (_mp, C.m_p), "c": (_cl, C.c), "G": (_Gn, C.G), "σ": (_sig, C.sigma)}
+prueba("Las constantes físicas escritas a mano en las secciones del cosmos y del mapa coinciden con CODATA (scipy) en al menos 5 cifras",
+       all(abs(a_ / b_ - 1) < 1e-5 for a_, b_ in _Mk.values()), ", ".join(_Mk))
+_T_h = _hb * _cl**3 / (8 * math.pi * _Gn * _ms * _kb); _P_h = 4 * math.pi * (2 * _Gn * _ms / _cl**2)**2 * C.sigma * _T_h**4
+prueba("La fórmula de evaporación de Hawking (5120·π) se obtiene por otro camino: radiación de cuerpo negro del horizonte, t = M·c²/(3P)",
+       abs(_ms * _cl**2 / (3 * _P_h) / _yr / _t_evap - 1) < 1e-4)
 prueba("Agujeros negros que se evaporan (Hawking 1974): la relatividad y la cuántica juntas dicen que todo agujero negro brilla y se encoge. Uno de 1 masa solar tardaría ≈ 2 × 10⁶⁷ años (10⁵⁷ veces la edad del universo): por eso nadie lo ha visto",
        1e67 < _t_evap < 3e67, f"{_t_evap:.1e} años")
 _M_hoy = (13.8e9 * _yr * _hb * _cl**4 / (5120 * math.pi * _Gn**2))**(1 / 3)

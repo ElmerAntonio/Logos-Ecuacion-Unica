@@ -42,8 +42,9 @@ La forma por niveles O₀ · Λ_física · Λ_historia · Λ_hermenéutica es so
 |---|---|---|
 | O₀ (prior de la cosmovisión) | **No se fija**: se publica la curva. Ojo a la notación: p₀ es probabilidad y O₀ = p₀/(1 − p₀) son *odds*. Λ necesario para 50 % = 1/O₀: 999 con p₀ = 1/1000, 99 con 1/100, 19 con 1/20, 1 con 1/2 (con p₀ = 1/21, O₀ = 1/20 y Λ = 20) | AH7 |
 | Λ_física | **= 1 solo bajo «física compartida»** (teorema H1-H5): misma verosimilitud y mismo prior sobre los parámetros físicos. Es una estipulación, no un descubrimiento, y vale solo para **leyes y constantes nomológicas**: no excluye sucesos históricos singulares como la resurrección (T₁), que se evalúan en el bloque histórico. Costo: el ajuste fino no puede usarse a la vez como evidencia | AH4 |
-| Daniel 9 | Malla de 81 escenarios con mezcla coherente: BF(r) = 1 + r(1/p̄ − 1), **≈ 1,49** con r = 0,5 (AJ). Modelo continuo del desplazamiento Δt (AL3), que sí puede dar BF < 1: BF(T_lit:N) ≈ 8,7 si Δt = 0 años, ≈ 0,1 si Δt = 10 años; BF(T:N) = 1 + r·[BF(T_lit:N) − 1] | AJ, AL3 |
-| Dependencias | Se retira la fórmula de Kish. Red bayesiana explícita (AI, AK): la dependencia puede subir o bajar el factor respecto al producto ingenuo (5,8 frente a 2,9 en AH6; 0,625 frente a 1,0 en AI) | AH6, AI, AK |
+| Daniel 9 | Malla de 81 escenarios con mezcla coherente: BF(r) = 1 + r(1/p̄ − 1), **≈ 1,49** con r = 0,5 (AJ). Modelo continuo del desplazamiento Δt (AL3), que sí puede dar BF < 1: BF(T_lit:N) ≈ 8,7 si Δt = 0 años, ≈ 0,1 si Δt = 10 años; BF(T:N) = 1 + r·[BF(T_lit:N) − 1]. **Ese 8,7 no debe citarse solo (BD):** depende de las previas (de 1,04 a 181 con los mismos datos); calibrado con la coincidencia medida en controles baja a ≈ 5,0 con Δt = 0 y ≈ 3,5 con Δt = 2 años. Y mide contra el azar, no contra la lectura macabea | AJ, AL3, BD |
+| Dependencias | Se retira la fórmula de Kish. Red bayesiana explícita (AI, AK): la dependencia puede subir o bajar el factor respecto al producto ingenuo (5,8 frente a 2,9 en AH6; 0,625 frente a 1,0 en AI). Sin conocer la dependencia, cinco evidencias de Λ = 2 solo garantizan entre 0 y 1,11, no 32. Con una causa común C, el factor de cualquier número de testimonios se satura en P(C\|T₁)/P(C\|N) | AH6, AI, AK, BD |
+| Hipótesis no consideradas (N₅) | Vencer a los rivales nombrados no basta: con 2/21 de probabilidad previa para lo no considerado, un factor de 10⁶ frente a los demás deja P(T₁\|E) entre 33 % y 99,998 % | BD |
 | Lógica de fe | Guarda anti-panteísmo, monoteísmo y exclusividad (solo el Creador crea) añadidos; costos declarados en la base N3 («no todo es H», «H es una sola persona»); conservatividad comprobada por Z3. Limitaciones halladas: con unicidad, «Creador» = H en todo modelo (AL1), y los axiomas permiten un Creador sin propósito (AI); la Trinidad requiere una lógica con varios tipos | AH, AI, AL |
 
 **Resultado honesto:** con lo cuantificado hoy, la evidencia histórica medida (Daniel 9) apenas mueve a un escéptico.
@@ -80,6 +81,7 @@ Su aporte es metodológico: un estándar auditable para hablar de ciencia y fe.
 
 ## 8. Limitaciones
 
+- El dato que más pesa para T₁ sigue sin estimarse: la probabilidad de que la convicción temprana surgiera sin resurrección, P(C|N). Sin ella, más testimonios de la misma cadena no cambian el resultado (BD).
 - Los Λ de la historia, salvo Daniel 9, no están cuantificados; deben estimarlos especialistas humanos con una red de dependencias (protocolo en `docs/rondas/ronda-5.md`).
 - Los datos usados son «evidencia vieja» (conocida antes de construir el marco): solo las predicciones selladas cuentan como confirmación prospectiva (Glymour 1980; Earman 1992).
 - El modelo (Λ, Q) es de juguete; la simulación orbital difiere un 1,9 % en g₂.

@@ -1,0 +1,1216 @@
+{
+ "verificador": "commit 3d399af (359 pruebas), antes de reforzarlo",
+ "semilla": 20261226,
+ "candidatos": 1499,
+ "muestra": 120,
+ "detectados": 76,
+ "de_ellos_detenidos": 6,
+ "sobrevivientes": 44,
+ "tasa_deteccion": 0.6333333333333333,
+ "ic95_wilson": [
+  0.5442242401408416,
+  0.7141706486877252
+ ],
+ "mutantes": [
+  {
+   "linea": 56,
+   "columna": 8,
+   "seccion": "A",
+   "valor": 0.12,
+   "mutado": 0.126,
+   "estado": "detectado",
+   "quien": "Materia oscura ≈ 5 veces la ordinaria — 5.63 (Planck 2018)",
+   "codigo": "ratio = 0.1200 / 0.02237"
+  },
+  {
+   "linea": 69,
+   "columna": 73,
+   "seccion": "A",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "Modelo Estándar: 19 parámetros; 26 con neutrinos (Dirac) — 20 y 27",
+   "codigo": "\"CKM (3 ángulos + 1 fase)\": 4, \"Higgs (masa y vev)\": 2, \"θ_QCD\": 1}"
+  },
+  {
+   "linea": 69,
+   "columna": 60,
+   "seccion": "A",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "Modelo Estándar: 19 parámetros; 26 con neutrinos (Dirac) — 20 y 27",
+   "codigo": "\"CKM (3 ángulos + 1 fase)\": 4, \"Higgs (masa y vev)\": 2, \"θ_QCD\": 1}"
+  },
+  {
+   "linea": 75,
+   "columna": 44,
+   "seccion": "B",
+   "valor": 15,
+   "mutado": 16,
+   "estado": "detectado",
+   "quien": "Marca «Protón» (10^-16) — debería estar en x = 212.4, está en 222",
+   "codigo": "marcas = {\"Planck\": (-35, 30), \"Protón\": (-15, 222), \"Átomo\": (-10, 270), \"Célula\": (-5, 318),"
+  },
+  {
+   "linea": 75,
+   "columna": 26,
+   "seccion": "B",
+   "valor": 30,
+   "mutado": 32,
+   "estado": "detectado",
+   "quien": "Marca «Planck» (10^-35) — debería estar en x = 30.0, está en 32",
+   "codigo": "marcas = {\"Planck\": (-35, 30), \"Protón\": (-15, 222), \"Átomo\": (-10, 270), \"Célula\": (-5, 318),"
+  },
+  {
+   "linea": 75,
+   "columna": 22,
+   "seccion": "B",
+   "valor": 35,
+   "mutado": 37,
+   "estado": "detectado",
+   "quien": "Marca «Planck» (10^-37) — debería estar en x = 10.8, está en 30",
+   "codigo": "marcas = {\"Planck\": (-35, 30), \"Protón\": (-15, 222), \"Átomo\": (-10, 270), \"Célula\": (-5, 318),"
+  },
+  {
+   "linea": 77,
+   "columna": 65,
+   "seccion": "B",
+   "valor": 625,
+   "mutado": 656,
+   "estado": "detectado",
+   "quien": "Marca «Universo observable» (10^27) — debería estar en x = 625.2, está en 656",
+   "codigo": "\"Vía Láctea\": (21, 567), \"Universo observable\": (27, 625)}  # corregido en la v5.1 (antes 618)"
+  },
+  {
+   "linea": 81,
+   "columna": 40,
+   "seccion": "B",
+   "valor": 1.7e-15,
+   "mutado": 1.785e-15,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "reales = {\"Protón (diámetro 1,7 fm)\": 1.7e-15, \"Átomo (~1 Å)\": 1e-10, \"Célula (~10 μm)\": 1e-5,"
+  },
+  {
+   "linea": 106,
+   "columna": 24,
+   "seccion": "D",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "−|∂φ|² = +(∂tφ)² − (∇φ)²: energía cinética positiva — 3.295",
+   "codigo": "eta = np.diag([-1.0, 1, 1, 1])"
+  },
+  {
+   "linea": 118,
+   "columna": 49,
+   "seccion": "D",
+   "valor": 0,
+   "mutado": 1,
+   "estado": "detectado",
+   "quien": "{γ^μ, γ^ν} = −2g^{μν}: así «+ i ψ̄γ^μD_μψ» es el término de Dirac correcto",
+   "codigo": "sx = np.array([[0, 1], [1, 0]]); sy = np.array([[0, -1j], [1j, 0]]); sz = np.array([[1, 0], [0, -1]])"
+  },
+  {
+   "linea": 118,
+   "columna": 93,
+   "seccion": "D",
+   "valor": 0,
+   "mutado": 1,
+   "estado": "detectado",
+   "quien": "{γ^μ, γ^ν} = −2g^{μν}: así «+ i ψ̄γ^μD_μψ» es el término de Dirac correcto",
+   "codigo": "sx = np.array([[0, 1], [1, 0]]); sy = np.array([[0, -1j], [1j, 0]]); sz = np.array([[1, 0], [0, -1]])"
+  },
+  {
+   "linea": 157,
+   "columna": 84,
+   "seccion": "F",
+   "valor": 10,
+   "mutado": 11,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "prueba(\"λₙ → 1 solo en el límite n → ∞\", sp.limit(1 - (1 - sp.Rational(3, 10))**n, n, sp.oo) == 1)"
+  },
+  {
+   "linea": 162,
+   "columna": 15,
+   "seccion": "F",
+   "valor": 400,
+   "mutado": 420,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "for _ in range(400):"
+  },
+  {
+   "linea": 166,
+   "columna": 29,
+   "seccion": "F",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "L = nuevo; ok_lt1 &= L < 1"
+  },
+  {
+   "linea": 184,
+   "columna": 60,
+   "seccion": "H",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "λ(Ω) = 1 ⇒ (1 − λ(Ω))·Y = 0",
+   "codigo": "prueba(\"λ(Ω) = 1 ⇒ (1 − λ(Ω))·Y = 0\", sp.simplify((1 - 1) * Y) == 0)"
+  },
+  {
+   "linea": 240,
+   "columna": 15,
+   "seccion": "K",
+   "valor": 48,
+   "mutado": 50,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "m_isa = margen(48, 31)    # 1QIsaᵃ: rango de carbono 14 más tardío = 230-48 a. C.; cruz c. 31 d. C."
+  },
+  {
+   "linea": 254,
+   "columna": 17,
+   "seccion": "L",
+   "valor": 1911,
+   "mutado": 2007,
+   "estado": "detectado",
+   "quien": "«Gérmenes cancerosos» (El ministerio de curación, 1905) → Rous demuestra virus que causan cáncer (1911; Nobel 1966) — confirmado en parte: virus causan alguno",
+   "codigo": "gap(1905, 1911) == 6 and gap(1905, 1966) == 61, \"confirmado en parte: virus causan algunos cánceres\")"
+  },
+  {
+   "linea": 287,
+   "columna": 62,
+   "seccion": "N",
+   "valor": 5,
+   "mutado": 6,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "p3 = 2 * norm.sf(3); p42 = 2 * norm.sf(4.2); p5 = 2 * norm.sf(5)"
+  },
+  {
+   "linea": 325,
+   "columna": 67,
+   "seccion": "R",
+   "valor": 1798,
+   "mutado": 1888,
+   "estado": "detectado",
+   "quien": "Los hitos proféticos quedan en orden: α < 27 < 31 < 34 < 538 < 1798 < 1844 < Ω",
+   "codigo": "\"inicio de los 1260 años\": 538, \"fin de los 1260 años\": 1798, \"fin de las 2300 tardes y mañanas\": fin2300}"
+  },
+  {
+   "linea": 332,
+   "columna": 69,
+   "seccion": "R",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "\"la física dentro de S es correcta\": 2, \"dimensiones y signos\": 1, \"constantes y datos (Planck, PDG, CODATA)\": 2,"
+  },
+  {
+   "linea": 335,
+   "columna": 108,
+   "seccion": "R",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "\"Isaías 53 anterior a Cristo\": 2, \"copias de Daniel del siglo II a. C.\": 2, \"aritmética de Daniel 9\": 1,"
+  },
+  {
+   "linea": 339,
+   "columna": 81,
+   "seccion": "R",
+   "valor": 4,
+   "mutado": 5,
+   "estado": "detectado",
+   "quien": "Pero con la fecha tardía, el cuarto reino de Daniel 2 y 7 sería Grecia, no Roma: por eso la fecha del libro se clasifica como N4",
+   "codigo": "\"457 a. C. como punto de partida\": 4, \"Daniel escrito en el siglo VI a. C.\": 4, \"día por año en Daniel 8\": 4, \"identificar el poder de Dan 7\": 4,"
+  },
+  {
+   "linea": 339,
+   "columna": 149,
+   "seccion": "R",
+   "valor": 4,
+   "mutado": 5,
+   "estado": "detectado",
+   "quien": "Por eso la cadena 2300 → 1844 depende de dos pasos de interpretación (N4): día por año, y que el cuerno pequeño no se agote en Antíoco",
+   "codigo": "\"457 a. C. como punto de partida\": 4, \"Daniel escrito en el siglo VI a. C.\": 4, \"día por año en Daniel 8\": 4, \"identificar el poder de Dan 7\": 4,"
+  },
+  {
+   "linea": 408,
+   "columna": 16,
+   "seccion": "S",
+   "valor": 13797000000.0,
+   "mutado": 14486850000.0,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "edad_universo = 13.797e9                           # años (Planck 2018)"
+  },
+  {
+   "linea": 416,
+   "columna": 48,
+   "seccion": "T",
+   "valor": 457,
+   "mutado": 480,
+   "estado": "detectado",
+   "quien": "De los 4 decretos bíblicos posibles, solo 1 (457 a. C.) lleva con 483 años a la ventana histórica del bautismo (26-30 d. C.) — Ciro (Esdras 1), 538 a. C. → 55",
+   "codigo": "\"Artajerjes (Esdras 7), 457 a. C.\": 457, \"Artajerjes a Nehemías (Neh 2), 444 a. C.\": 444}"
+  },
+  {
+   "linea": 426,
+   "columna": 20,
+   "seccion": "T",
+   "valor": 0.024,
+   "mutado": 0.0252,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(p_azar - 0.024) < 0.002, f\"p = {p_azar:.3f}; con 4 intentos: {1 - (1 - p_azar)**4:.3f}. Es evidencia, no prueba\")"
+  },
+  {
+   "linea": 466,
+   "columna": 10,
+   "seccion": "U",
+   "valor": 14,
+   "mutado": 15,
+   "estado": "detectado",
+   "quien": "Calendario juliano: ida y vuelta exacta día por día durante 3 años (corrige un error de meses de mayo a diciembre hallado en el cuarto tribunal)",
+   "codigo": "a_ = (14 - m) // 12; yy = y + 4800 - a_; mm = m + 12 * a_ - 3"
+  },
+  {
+   "linea": 470,
+   "columna": 35,
+   "seccion": "U",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "detectado",
+   "quien": "Calendario juliano: ida y vuelta exacta día por día durante 3 años (corrige un error de meses de mayo a diciembre hallado en el cuarto tribunal)",
+   "codigo": "return d - 4800 + m // 10, m + 3 - 12 * (m // 10), e - (153 * m + 2) // 5 + 1"
+  },
+  {
+   "linea": 470,
+   "columna": 27,
+   "seccion": "U",
+   "valor": 10,
+   "mutado": 11,
+   "estado": "detectado",
+   "quien": "Calendario juliano: ida y vuelta exacta día por día durante 3 años (corrige un error de meses de mayo a diciembre hallado en el cuarto tribunal)",
+   "codigo": "return d - 4800 + m // 10, m + 3 - 12 * (m // 10), e - (153 * m + 2) // 5 + 1"
+  },
+  {
+   "linea": 473,
+   "columna": 36,
+   "seccion": "U",
+   "valor": 14,
+   "mutado": 15,
+   "estado": "detectado",
+   "quien": "Anderson afirmó «exacto al día»: del 14 mar 445 a. C. + 173 880 días al 6 abr 32 d. C. El cálculo juliano da el 4 de abril: falla por 2 días — resultado: 5/4/",
+   "codigo": "y_, m_, d_ = desde_jdn(jdn(-444, 3, 14) + 69 * 7 * 360)          # 14 mar 445 a. C. + 173 880 días"
+  },
+  {
+   "linea": 473,
+   "columna": 51,
+   "seccion": "U",
+   "valor": 360,
+   "mutado": 378,
+   "estado": "detectado",
+   "quien": "Anderson afirmó «exacto al día»: del 14 mar 445 a. C. + 173 880 días al 6 abr 32 d. C. El cálculo juliano da el 4 de abril: falla por 2 días — resultado: 23/1",
+   "codigo": "y_, m_, d_ = desde_jdn(jdn(-444, 3, 14) + 69 * 7 * 360)          # 14 mar 445 a. C. + 173 880 días"
+  },
+  {
+   "linea": 496,
+   "columna": 21,
+   "seccion": "U",
+   "valor": 9.8,
+   "mutado": 10.290000000000001,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "adv_h, lds_h = 7.28, 9.8"
+  },
+  {
+   "linea": 559,
+   "columna": 39,
+   "seccion": "W",
+   "valor": 3.5,
+   "mutado": 3.6750000000000003,
+   "estado": "detectado",
+   "quien": "Los 7 textos del período (3 formas: tiempos, meses y días; en Daniel y en Apocalipsis) dan todos 1260 con años de 360 días y meses de 30 — Dan 7:25=1323, Dan",
+   "codigo": "textos_1260 = {\"Dan 7:25\": (\"tiempos\", 3.5), \"Dan 12:7\": (\"tiempos\", 3.5), \"Ap 12:14\": (\"tiempos\", 3.5),"
+  },
+  {
+   "linea": 582,
+   "columna": 12,
+   "seccion": "X",
+   "valor": 0.002516,
+   "mutado": 0.0026418,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "E = 1 - 0.002516 * T - 0.0000074 * T**2"
+  },
+  {
+   "linea": 585,
+   "columna": 76,
+   "seccion": "X",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "Mp = r(201.5643 + 385.81693528 * k + 0.0107582 * T**2 + 0.00001238 * T**3 - 0.000000058 * T**4)"
+  },
+  {
+   "linea": 586,
+   "columna": 21,
+   "seccion": "X",
+   "valor": 390.67050284,
+   "mutado": 410.204027982,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "F = r(160.7108 + 390.67050284 * k - 0.0016118 * T**2 - 0.00000227 * T**3 + 0.000000011 * T**4)"
+  },
+  {
+   "linea": 587,
+   "columna": 74,
+   "seccion": "X",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "Om = r(124.7746 - 1.56375588 * k + 0.0020672 * T**2 + 0.00000215 * T**3)"
+  },
+  {
+   "linea": 591,
+   "columna": 55,
+   "seccion": "X",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "- 0.00111 * s(Mp - 2*F) - 0.00057 * s(Mp + 2*F) + 0.00056 * E * s(2*Mp + M)"
+  },
+  {
+   "linea": 597,
+   "columna": 66,
+   "seccion": "X",
+   "valor": 0.1798452,
+   "mutado": 0.18883746,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "return (10583.6 - 1014.41*u + 33.78311*u**2 - 5.952053*u**3 - 0.1798452*u**4 + 0.022174192*u**5 + 0.0090316521*u**6)"
+  },
+  {
+   "linea": 597,
+   "columna": 22,
+   "seccion": "X",
+   "valor": 1014.41,
+   "mutado": 1065.1305,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "return (10583.6 - 1014.41*u + 33.78311*u**2 - 5.952053*u**3 - 0.1798452*u**4 + 0.022174192*u**5 + 0.0090316521*u**6)"
+  },
+  {
+   "linea": 600,
+   "columna": 65,
+   "seccion": "X",
+   "valor": 153,
+   "mutado": 161,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "d = (4*c + 3) // 1461; e = c - 1461*d // 4; m = (5*e + 2) // 153"
+  },
+  {
+   "linea": 600,
+   "columna": 35,
+   "seccion": "X",
+   "valor": 1461,
+   "mutado": 1534,
+   "estado": "detectado",
+   "quien": "Astronomía: con la luna nueva de octubre de 1844 (11 oct, 23:25 UT; ya 12 oct en Jerusalén), el 10 de Tishri caraíta empieza al atardecer del 22 o del 23 de o",
+   "codigo": "d = (4*c + 3) // 1461; e = c - 1461*d // 4; m = (5*e + 2) // 153"
+  },
+  {
+   "linea": 601,
+   "columna": 66,
+   "seccion": "X",
+   "valor": 153,
+   "mutado": 161,
+   "estado": "detectado",
+   "quien": "Astronomía: con la luna nueva de octubre de 1844 (11 oct, 23:25 UT; ya 12 oct en Jerusalén), el 10 de Tishri caraíta empieza al atardecer del 22 o del 23 de o",
+   "codigo": "return 100*b + d - 4800 + m // 10, m + 3 - 12*(m // 10), e - (153*m + 2) // 5 + 1"
+  },
+  {
+   "linea": 613,
+   "columna": 34,
+   "seccion": "X",
+   "valor": 3.4,
+   "mutado": 3.57,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "for anio, mes in ((30, 3.7), (31, 3.4), (31, 4.4), (33, 3.6)):"
+  },
+  {
+   "linea": 613,
+   "columna": 41,
+   "seccion": "X",
+   "valor": 31,
+   "mutado": 33,
+   "estado": "detectado",
+   "quien": "Astronomía: en el año 33 d. C., Nisán 14 pudo caer en viernes, como dicen los cuatro evangelios (Humphreys y Waddington, Nature, 1983) — conjunción 17/4/33 (j",
+   "codigo": "for anio, mes in ((30, 3.7), (31, 3.4), (31, 4.4), (33, 3.6)):"
+  },
+  {
+   "linea": 622,
+   "columna": 65,
+   "seccion": "X",
+   "valor": 31,
+   "mutado": 33,
+   "estado": "detectado",
+   "quien": "En el año 31 d. C., con la lectura de Juan (muerte el 14 de Nisán), no cae en viernes con ninguna de las dos lunas; la auditoría AB muestra que con la de los",
+   "codigo": "op31 = [d for k, (c, ops) in resultados_nisan.items() if k[0] == 31 for _, d in ops]"
+  },
+  {
+   "linea": 628,
+   "columna": 32,
+   "seccion": "X",
+   "valor": 9.8,
+   "mutado": 10.290000000000001,
+   "estado": "detectado",
+   "quien": "Astronomía: con la luna nueva de octubre de 1844 (11 oct, 23:25 UT; ya 12 oct en Jerusalén), el 10 de Tishri caraíta empieza al atardecer del 22 o del 23 de o",
+   "codigo": "j44, _ = conjuncion_local(1844, 9.8, juliano=False)"
+  },
+  {
+   "linea": 652,
+   "columna": 68,
+   "seccion": "X",
+   "valor": 0.82,
+   "mutado": 0.861,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "(\"mujeres vegetarianas\", 0.93, 0.82, 1.05, False)):"
+  },
+  {
+   "linea": 682,
+   "columna": 23,
+   "seccion": "Y",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "Ising cuántico, 10 espines: la diagonalización da la energía exacta de Pfeuty (1970) hasta 13 cifras — -21.7230249139485 vs -12.7849064429993",
+   "codigo": "H[i, i] = -sum(1 if ((i >> j) & 1) == ((i >> ((j + 1) % N)) & 1) else -1 for j in range(N))"
+  },
+  {
+   "linea": 701,
+   "columna": 51,
+   "seccion": "Y",
+   "valor": 8,
+   "mutado": 9,
+   "estado": "detenido",
+   "quien": "KeyError: 8",
+   "codigo": "errs = {M: np.max(abs(trotter(M) - psi)) for M in (8, 16, 32, 64)}"
+  },
+  {
+   "linea": 722,
+   "columna": 19,
+   "seccion": "Y",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "Límite continuo (a → 0): la energía del vacío del oscilador cuántico sale E₀ = ħω/2, la energía de punto cero — E₀ extrapolada = 0.2498 ħω (exacto 0,5)",
+   "codigo": "A = np.array([[1, r[\"a\"]**2] for r in ho]); y = np.array([r[\"x2\"] for r in ho]); w = np.array([1 / r[\"err\"] for r in ho])"
+  },
+  {
+   "linea": 756,
+   "columna": 48,
+   "seccion": "Z",
+   "valor": 6.6743e-11,
+   "mutado": 7.008015e-11,
+   "estado": "detectado",
+   "quien": "Energía de Planck: √(ħc⁵/G) = 1,22 × 10¹⁹ GeV, unas 10¹⁵ veces más que el LHC (13,6 TeV): por eso la gravedad cuántica es tan difícil de probar — E_P = 1.1915",
+   "codigo": "hb, cl, Gn, eV = 1.054571817e-34, 2.99792458e8, 6.67430e-11, 1.602176634e-19"
+  },
+  {
+   "linea": 758,
+   "columna": 25,
+   "seccion": "Z",
+   "valor": 5,
+   "mutado": 6,
+   "estado": "detectado",
+   "quien": "Energía de Planck: √(ħc⁵/G) = 1,22 × 10¹⁹ GeV, unas 10¹⁵ veces más que el LHC (13,6 TeV): por eso la gravedad cuántica es tan difícil de probar — E_P = 2.1139",
+   "codigo": "E_P = math.sqrt(hb * cl**5 / Gn) / eV / 1e9"
+  },
+  {
+   "linea": 769,
+   "columna": 10,
+   "seccion": "Z",
+   "valor": 1.6749275e-27,
+   "mutado": 1.7586738750000004e-27,
+   "estado": "detectado",
+   "quien": "Neutrones que «rebotan» sobre un espejo: la ecuación de Schrödinger con la gravedad de la Tierra da niveles cuánticos de 1,41 peV y 13,7 µm, los que se midier",
+   "codigo": "m_n, g0 = 1.67492750e-27, 9.80665"
+  },
+  {
+   "linea": 802,
+   "columna": 11,
+   "seccion": "AA",
+   "valor": 3.1e+104,
+   "mutado": 3.255e+104,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "S_actual = 3.1e104                       # entropía del universo observable hoy, en unidades de k (Egan y Lineweaver, ApJ 2010)"
+  },
+  {
+   "linea": 812,
+   "columna": 23,
+   "seccion": "AA",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detenido",
+   "quien": "ZeroDivisionError: float division by zero",
+   "codigo": "for _ in range(2**n):"
+  },
+  {
+   "linea": 836,
+   "columna": 43,
+   "seccion": "AA",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "Imperfección en la ecuación: en la Línea II, λ < 1 para toda vida finita (ninguna persona llega sola a la perfección), y λ(Ω) = 1 solo en la venida de Cristo",
+   "codigo": "all(1 - (1 - Fr(a, 100))**n > 0 and 1 - (1 - Fr(a, 100))**n < 1 for a in (1, 50, 99) for n in (1, 100, 1000)))"
+  },
+  {
+   "linea": 836,
+   "columna": 48,
+   "seccion": "AA",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "all(1 - (1 - Fr(a, 100))**n > 0 and 1 - (1 - Fr(a, 100))**n < 1 for a in (1, 50, 99) for n in (1, 100, 1000)))"
+  },
+  {
+   "linea": 873,
+   "columna": 17,
+   "seccion": "AB",
+   "valor": 0,
+   "mutado": 1,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "if (fa < 0) == (fm < 0): a, fa = m, fm"
+  },
+  {
+   "linea": 949,
+   "columna": 128,
+   "seccion": "AB",
+   "valor": 10,
+   "mutado": 11,
+   "estado": "detectado",
+   "quien": "Criterios de refutación registrados de antemano: 6 tesis con la condición que las haría retirar; hoy ninguno está activado — Viernes de la crucifixión: se ret",
+   "codigo": "(\"Profecía de 1844\", \"la luna nueva de octubre de 1844 no permite el 22 de octubre como 10 de Tishri\", not any(f == (1844, 10, 22) for f, _ in tishri10)),"
+  },
+  {
+   "linea": 1013,
+   "columna": 81,
+   "seccion": "AC",
+   "valor": 28,
+   "mutado": 29,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "return \"compatible\" if a >= 30 else (\"solo con cómputo minoritario\" if a >= 28 else \"problemático\")"
+  },
+  {
+   "linea": 1172,
+   "columna": 23,
+   "seccion": "AE",
+   "valor": 405,
+   "mutado": 425,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(P_inf / 405 - 1) < 0.06, f\"g₂(dt → 0) = {g2_inf:.3f}″/año (Laskar: 7,453″/año); período = {P_inf:.0f} mil años\")"
+  },
+  {
+   "linea": 1283,
+   "columna": 25,
+   "seccion": "AG",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "Con solo la física y Daniel 9, un escéptico (prior 1/21) termina entre 2.4% y 27.3%: la evidencia actual no basta para convencerlo, y el estudio lo dice — Λ m",
+   "codigo": "def odds(p): return p / (1 - p)"
+  },
+  {
+   "linea": 1367,
+   "columna": 7,
+   "seccion": "AH",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detenido",
+   "quien": "ValueError: Daniel 9: probabilidades inválidas",
+   "codigo": "_pn = [1 / l for l in grid]"
+  },
+  {
+   "linea": 1372,
+   "columna": 34,
+   "seccion": "AH",
+   "valor": 0.5,
+   "mutado": 0.525,
+   "estado": "detectado",
+   "quien": "Hallazgo de Codex: Daniel 9 permite variar P(E|T) y los pesos; el BF es el cociente de verosimilitudes mezcladas — BF con supuestos declarados: 1.979; P(E|T)=",
+   "codigo": "and abs(factor_daniel(_pn, 0.5, _dpar[\"pesos\"]) -"
+  },
+  {
+   "linea": 1386,
+   "columna": 85,
+   "seccion": "AH",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "barrido = {f\"1/{int(1 / p_)}\" if p_ < 1 else \"1\": 1 / (p_ / (1 - p_)) if p_ < 1 else 1 for p_ in (0.001, 0.01, 0.05, 0.2, 0.5)}"
+  },
+  {
+   "linea": 1388,
+   "columna": 31,
+   "seccion": "AH",
+   "valor": 999,
+   "mutado": 1049,
+   "estado": "detectado",
+   "quien": "Prior de la cosmovisión separado del de Daniel y barrido en lugar de fijado: el Λ necesario para llegar al 50 % va de 999 (prior 1/1000) a 1 (prior 1/2). Se p",
+   "codigo": "abs(barrido[\"1/1000\"] - 999) < 1e-6 and abs(barrido[\"1/2\"] - 1) < 1e-9, \" · \".join(f\"prior {k}: Λ necesario {v:.0f}\" for k, v in barrido.items()))"
+  },
+  {
+   "linea": 1413,
+   "columna": 115,
+   "seccion": "IN1",
+   "valor": 1.02,
+   "mutado": 1.0710000000000002,
+   "estado": "detectado",
+   "quien": "Gran Nube de Magallanes: la paralaje de Gaia DR4 difiere de las paralajes equivalentes de TRGB (1,0σ) y RR Lyrae (0,8σ). Corregido (Gemini, ronda 6): el solap",
+   "codigo": "all(abs(z_) < 2 for z_ in z_lmc.values()) and abs(dist[\"Gaia DR4\"][0] - 46.5) < 0.1 and abs(z_lmc[\"TRGB\"] - 1.02) < 0.01,"
+  },
+  {
+   "linea": 1446,
+   "columna": 58,
+   "seccion": "AI",
+   "valor": 0,
+   "mutado": 1,
+   "estado": "detectado",
+   "quien": "Hallazgo de Codex: la distribución conjunta suma uno (N1, parámetros sintéticos)",
+   "codigo": "abs(sum(conjunta(_dep, e) for e in _it_ai.product((0, 1), repeat=4)) - 1) < 1e-12)"
+  },
+  {
+   "linea": 1472,
+   "columna": 9,
+   "seccion": "AJ",
+   "valor": 0.5,
+   "mutado": 0.525,
+   "estado": "detenido",
+   "quien": "ValueError: Daniel 9: probabilidades inválidas",
+   "codigo": "q_mix = [0.5 + 0.5 * p for p in _pn]"
+  },
+  {
+   "linea": 1474,
+   "columna": 88,
+   "seccion": "AJ",
+   "valor": 0.5,
+   "mutado": 0.525,
+   "estado": "detectado",
+   "quien": "Con la mezcla q = r + (1 − r)·p, la tesis nunca predice peor que el azar (q ≥ p en los 81 escenarios) y el factor coincide con la fórmula cerrada BF(r) = 1 +",
+   "codigo": "all(q >= p for q, p in zip(q_mix, _pn)) and abs(factor_daniel(_pn, q_mix) - BF_r(0.5)) < 1e-12,"
+  },
+  {
+   "linea": 1551,
+   "columna": 28,
+   "seccion": "AM",
+   "valor": 8277,
+   "mutado": 8691,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "s_sga = sombra_uas(4.297e6, 8277)"
+  },
+  {
+   "linea": 1553,
+   "columna": 19,
+   "seccion": "AM",
+   "valor": 51.8,
+   "mutado": 54.39,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(s_sga - 51.8) < 2 * 2.3 + 1, f\"predicho {s_sga:.1f} µas · medido 51,8 ± 2,3 µas\")"
+  },
+  {
+   "linea": 1566,
+   "columna": 44,
+   "seccion": "AM",
+   "valor": 3600,
+   "mutado": 3780,
+   "estado": "detectado",
+   "quien": "Mercurio: la relatividad general explica los 43″ por siglo de avance del perihelio que Newton no explicaba (observado: 42,98 ± 0,04″) — calculado 45.13″/siglo",
+   "codigo": "prec = dphi * (36525 / P_m) * 180 / np.pi * 3600"
+  },
+  {
+   "linea": 1568,
+   "columna": 18,
+   "seccion": "AM",
+   "valor": 42.98,
+   "mutado": 45.129,
+   "estado": "detectado",
+   "quien": "Mercurio: la relatividad general explica los 43″ por siglo de avance del perihelio que Newton no explicaba (observado: 42,98 ± 0,04″) — calculado 42.98″/siglo",
+   "codigo": "abs(prec - 42.98) < 0.1, f\"calculado {prec:.2f}″/siglo\")"
+  },
+  {
+   "linea": 1571,
+   "columna": 23,
+   "seccion": "AM",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la prueba de Bell; ninguna teoría local clásica pasa de 2. El experimento sin lagunas de Hense",
+   "codigo": "psi = np.array([0, 1, -1, 0]) / np.sqrt(2)                       # estado singlete"
+  },
+  {
+   "linea": 1574,
+   "columna": 10,
+   "seccion": "AM",
+   "valor": 0,
+   "mutado": 1,
+   "estado": "detectado",
+   "quien": "Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la prueba de Bell; ninguna teoría local clásica pasa de 2. El experimento sin lagunas de Hense",
+   "codigo": "S = abs(E(0, np.pi / 4) - E(0, 3 * np.pi / 4) + E(np.pi / 2, np.pi / 4) + E(np.pi / 2, 3 * np.pi / 4))"
+  },
+  {
+   "linea": 1574,
+   "columna": 58,
+   "seccion": "AM",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "Entrelazamiento: la mecánica cuántica predice S = 2√2 ≈ 2,83 en la prueba de Bell; ninguna teoría local clásica pasa de 2. El experimento sin lagunas de Hense",
+   "codigo": "S = abs(E(0, np.pi / 4) - E(0, 3 * np.pi / 4) + E(np.pi / 2, np.pi / 4) + E(np.pi / 2, 3 * np.pi / 4))"
+  },
+  {
+   "linea": 1601,
+   "columna": 67,
+   "seccion": "AN",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "dm, dh = hrd * I, hrd / Eg(_zb); dv = (_zb * dm**2 * dh)**(1 / 3)"
+  },
+  {
+   "linea": 1621,
+   "columna": 40,
+   "seccion": "AN",
+   "valor": 4000,
+   "mutado": 4200,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(_dg.lindblad(1.0, 1.0, pasos=4000) - np.exp(-1)) < 1e-6)"
+  },
+  {
+   "linea": 1879,
+   "columna": 28,
+   "seccion": "AV",
+   "valor": 0.1,
+   "mutado": 0.10500000000000001,
+   "estado": "detectado",
+   "quien": "Energía oscura: con solo DES Y6, w0 = −0,84 ± 0,10 se aparta 1,6σ de una constante cosmológica (w0 = −1) mirando w0 sola; la colaboración, con w0 y wa juntas,",
+   "codigo": "_w0_des, _s_w0_des = -0.84, 0.10"
+  },
+  {
+   "linea": 1883,
+   "columna": 25,
+   "seccion": "AV",
+   "valor": 5.0,
+   "mutado": 5.25,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_umbral_descubrimiento = 5.0"
+  },
+  {
+   "linea": 1897,
+   "columna": 78,
+   "seccion": "AV",
+   "valor": 783,
+   "mutado": 822,
+   "estado": "detectado",
+   "quien": "Cronología: la represa de Siloé (carbono 14, 805-795 a. C.) cae dentro de los reinados de Joás y Amasías con la cronología de Thiele (Joás 835-796, Amasías 79",
+   "codigo": "_cronos = {\"Thiele\": ((835, 796), (796, 767)), \"Albright\": ((837, 800), (800, 783))}"
+  },
+  {
+   "linea": 1911,
+   "columna": 16,
+   "seccion": "AV",
+   "valor": 1.12,
+   "mutado": 1.1760000000000002,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_w_lo, _w_hi = -1.12 - 0.20, -1.12 + 0.26          # DES, modelo wCDM (w constante)"
+  },
+  {
+   "linea": 1929,
+   "columna": 63,
+   "seccion": "AW",
+   "valor": 149597870700.0,
+   "mutado": 157077764235.0,
+   "estado": "detectado",
+   "quien": "Lo que influye en cada planeta: sin atmósfera la Tierra estaría a −19 °C (254 K) y está a +15 °C (288 K): el efecto invernadero natural aporta 34 K y hace pos",
+   "codigo": "_Msol, _Rsol, _Tsol, _UA, _anio = 1.98847e30, 6.957e8, 5772.0, 1.495978707e11, 3.15576e7"
+  },
+  {
+   "linea": 1932,
+   "columna": 8,
+   "seccion": "AW",
+   "valor": 4,
+   "mutado": 5,
+   "estado": "detectado",
+   "quien": "El Sol: con su radio (696 000 km) y su temperatura (5772 K), la ley de Stefan-Boltzmann da su potencia: 3,83 × 10²⁶ W, igual al valor nominal de la UAI (3,828",
+   "codigo": "_Lsol = 4 * math.pi * _Rsol**2 * _sig * _Tsol**4"
+  },
+  {
+   "linea": 1937,
+   "columna": 38,
+   "seccion": "AW",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "Vida del Sol: si quema el 10 % de su hidrógeno y la fusión convierte el 0,7 % de la masa en energía, brilla unos 10 000 millones de años (lleva unos 4600) — 3",
+   "codigo": "_vida_sol = 0.1 * 0.007 * _Msol * _c**2 / _Lsol / _anio"
+  },
+  {
+   "linea": 1941,
+   "columna": 53,
+   "seccion": "AW",
+   "valor": 0.7233,
+   "mutado": 0.7594650000000001,
+   "estado": "detectado",
+   "quien": "Los ocho planetas: la tercera ley de Kepler (P² = a³) da el año de cada uno a partir de su distancia al Sol, con error menor al 1 % (Mercurio 88 días … Neptun",
+   "codigo": "_planetas = {\"Mercurio\": (0.3871, 0.2408), \"Venus\": (0.7233, 0.6152), \"Tierra\": (1.0, 1.0), \"Marte\": (1.5237, 1.8808),"
+  },
+  {
+   "linea": 1946,
+   "columna": 44,
+   "seccion": "AW",
+   "valor": 16,
+   "mutado": 17,
+   "estado": "detectado",
+   "quien": "Lo que influye en cada planeta: sin atmósfera la Tierra estaría a −19 °C (254 K) y está a +15 °C (288 K): el efecto invernadero natural aporta 34 K y hace pos",
+   "codigo": "def _T_eq(a, A): return (_Lsol * (1 - A) / (16 * math.pi * _sig * (a * _UA)**2))**0.25"
+  },
+  {
+   "linea": 1956,
+   "columna": 20,
+   "seccion": "AW",
+   "valor": 0.586,
+   "mutado": 0.6153,
+   "estado": "detectado",
+   "quien": "Cometa Halley: con su órbita (a = 17,8 UA) Kepler da un periodo de 75 años (volvió en 1986 y regresa en 2061), y en el perihelio pasa a 54,6 km/s — P = 75.3 a",
+   "codigo": "_a_h, _q_h = 17.83, 0.586"
+  },
+  {
+   "linea": 1956,
+   "columna": 13,
+   "seccion": "AW",
+   "valor": 17.83,
+   "mutado": 18.7215,
+   "estado": "detectado",
+   "quien": "Cometa Halley: con su órbita (a = 17,8 UA) Kepler da un periodo de 75 años (volvió en 1986 y regresa en 2061), y en el perihelio pasa a 54,6 km/s — P = 81.0 a",
+   "codigo": "_a_h, _q_h = 17.83, 0.586"
+  },
+  {
+   "linea": 1957,
+   "columna": 24,
+   "seccion": "AW",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "Cometa Halley: con su órbita (a = 17,8 UA) Kepler da un periodo de 75 años (volvió en 1986 y regresa en 2061), y en el perihelio pasa a 54,6 km/s — P = 75.3 a",
+   "codigo": "_v_h = math.sqrt(_GM * (2 / (_q_h * _UA) - 1 / (_a_h * _UA))) / 1e3"
+  },
+  {
+   "linea": 1973,
+   "columna": 6,
+   "seccion": "AW",
+   "valor": 1000000000.0,
+   "mutado": 1050000000.0,
+   "estado": "detectado",
+   "quien": "Así sabemos de qué están hechos otros soles: cada átomo absorbe colores exactos. El hidrógeno deja la línea H-alfa en 656 nm (fórmula de Rydberg), la misma qu",
+   "codigo": "_Ha = 1e9 / (_R_H * (1/4 - 1/9))"
+  },
+  {
+   "linea": 1987,
+   "columna": 21,
+   "seccion": "AW",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "La Vía Láctea: el Sol gira a 233 km/s a 8,2 kpc del centro; eso exige unos 10¹¹ soles de masa dentro de su órbita, más que la que se ve en estrellas y gas (≈",
+   "codigo": "_M_dentro = (233e3)**2 * 8.2 * _kpc / _G / _Msol"
+  },
+  {
+   "linea": 2009,
+   "columna": 91,
+   "seccion": "AW",
+   "valor": 1.0,
+   "mutado": 1.05,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_drake = {\"pesimista\": 1.5 * 1.0 * 0.2 * 0.01 * 0.001 * 0.01 * 100, \"optimista\": 3 * 1.0 * 1.0 * 1.0 * 0.5 * 0.2 * 1e6}"
+  },
+  {
+   "linea": 2016,
+   "columna": 16,
+   "seccion": "AX",
+   "valor": 510998.95,
+   "mutado": 536548.8975000001,
+   "estado": "detectado",
+   "quien": "Química 1 · El átomo: la energía para arrancar el electrón del hidrógeno sale solo de la masa del electrón y de α: 13,6 eV, igual a lo medido (13,598 eV) — 14",
+   "codigo": "_me_eV, _alfa = 510998.95, 1 / 137.035999177"
+  },
+  {
+   "linea": 2017,
+   "columna": 42,
+   "seccion": "AX",
+   "valor": 6.62607015e-34,
+   "mutado": 6.9573736575e-34,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_kB, _hP, _eC, _eps0, _mp = 1.380649e-23, 6.62607015e-34, 1.602176634e-19, 8.8541878128e-12, 1.67262192e-27"
+  },
+  {
+   "linea": 2033,
+   "columna": 69,
+   "seccion": "AX",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "N = A - Z; d = (11.18 / math.sqrt(A)) * (1 if Z % 2 == 0 and N % 2 == 0 else -1 if Z % 2 and N % 2 else 0)"
+  },
+  {
+   "linea": 2033,
+   "columna": 20,
+   "seccion": "AX",
+   "valor": 11.18,
+   "mutado": 11.739,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "N = A - Z; d = (11.18 / math.sqrt(A)) * (1 if Z % 2 == 0 and N % 2 == 0 else -1 if Z % 2 and N % 2 else 0)"
+  },
+  {
+   "linea": 2034,
+   "columna": 77,
+   "seccion": "AX",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "Núcleos · Por qué las estrellas fabrican hasta el hierro: la fórmula de la gota líquida (Weizsäcker) da la energía de unión por nucleón; su máximo cae cerca d",
+   "codigo": "return (15.75*A - 17.8*A**(2/3) - 0.711*Z*(Z-1)/A**(1/3) - 23.7*(A-2*Z)**2/A + d) / A"
+  },
+  {
+   "linea": 2034,
+   "columna": 58,
+   "seccion": "AX",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "detectado",
+   "quien": "Núcleos · Por qué las estrellas fabrican hasta el hierro: la fórmula de la gota líquida (Weizsäcker) da la energía de unión por nucleón; su máximo cae cerca d",
+   "codigo": "return (15.75*A - 17.8*A**(2/3) - 0.711*Z*(Z-1)/A**(1/3) - 23.7*(A-2*Z)**2/A + d) / A"
+  },
+  {
+   "linea": 2035,
+   "columna": 42,
+   "seccion": "AX",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_mejor = {A: max(_BA(A, Z) for Z in range(1, A)) for A in range(10, 240)}"
+  },
+  {
+   "linea": 2038,
+   "columna": 47,
+   "seccion": "AX",
+   "valor": 8.79,
+   "mutado": 9.2295,
+   "estado": "detectado",
+   "quien": "Núcleos · Por qué las estrellas fabrican hasta el hierro: la fórmula de la gota líquida (Weizsäcker) da la energía de unión por nucleón; su máximo cae cerca d",
+   "codigo": "50 <= _Amax <= 66 and abs(_BA(56, 26) - 8.79) < 0.15, f\"máximo en A = {_Amax}; hierro-56: {_BA(56, 26):.2f} MeV (medido 8,79)\")"
+  },
+  {
+   "linea": 2061,
+   "columna": 7,
+   "seccion": "AX",
+   "valor": 5.35,
+   "mutado": 5.6175,
+   "estado": "detectado",
+   "quien": "Clima · Duplicar el CO₂ atrapa 3,7 W/m² más (forzamiento radiativo); con una sensibilidad de 0,8 K por W/m², la Tierra se calentaría ≈ 3 °C, el valor central",
+   "codigo": "_F2x = 5.35 * math.log(2)"
+  },
+  {
+   "linea": 2065,
+   "columna": 44,
+   "seccion": "AX",
+   "valor": 70,
+   "mutado": 74,
+   "estado": "detenido",
+   "quien": "KeyError: 70",
+   "codigo": "_kleiber = {m: 70 * m**0.75 for m in (0.02, 70, 4000)}"
+  },
+  {
+   "linea": 2081,
+   "columna": 16,
+   "seccion": "AX",
+   "valor": 3.0857e+22,
+   "mutado": 3.239985e+22,
+   "estado": "detectado",
+   "quien": "El universo · Su edad: con la expansión medida (H₀ = 67,4) y su contenido (31,5 % materia, 68,5 % energía oscura), las ecuaciones de Friedmann dan 13 800 mill",
+   "codigo": "_H0s = 67.4e3 / 3.0857e22; _Om, _OL = 0.315, 0.685"
+  },
+  {
+   "linea": 2096,
+   "columna": 24,
+   "seccion": "AY",
+   "valor": 150.0,
+   "mutado": 157.5,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_g_red, _H_term = 0.03, 150.0                         # gravedad reducida (m/s²) y profundidad de la termoclina (m)"
+  },
+  {
+   "linea": 2106,
+   "columna": 34,
+   "seccion": "AY",
+   "valor": 3,
+   "mutado": 4,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_prim = min(_pers[m] for m in (2, 3, 4)); _oton = max(_pers[m] for m in (7, 8, 9))"
+  },
+  {
+   "linea": 2133,
+   "columna": 40,
+   "seccion": "AZ",
+   "valor": 6,
+   "mutado": 7,
+   "estado": "detenido",
+   "quien": "KeyError: 7",
+   "codigo": "all(_hn[L] > _pe[L] for L in (3, 6, 9, 12)) and _hn[6] > 0.6,"
+  },
+  {
+   "linea": 2164,
+   "columna": 27,
+   "seccion": "BA",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "detectado",
+   "quien": "Ley de Murray: si un tubo debe llevar un caudal gastando la menor energía posible (empujar el fluido más mantener el tubo), el caudal sale proporcional al rad",
+   "codigo": "abs(_r2 / _r1 - 2**(1/3)) < 1e-3, f\"r(2Q)/r(Q) = {_r2/_r1:.4f}\")"
+  },
+  {
+   "linea": 2172,
+   "columna": 21,
+   "seccion": "BA",
+   "valor": 0.7071,
+   "mutado": 0.742455,
+   "estado": "detectado",
+   "quien": "Árboles frente a pulmones: un árbol cumple la regla de Leonardo da Vinci (la suma de las áreas se conserva: exponente 2, razón 2^(−1/2) = 0,707), porque lleva",
+   "codigo": "abs(2**-0.5 - 0.7071) < 1e-4 and 2**-0.5 < _razon)"
+  },
+  {
+   "linea": 2184,
+   "columna": 50,
+   "seccion": "BA",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "Girasoles: cada semilla nueva sale girada 137,5° (el ángulo áureo, 360°·(1 − 1/φ)). Con ese ángulo las semillas quedan lo más separadas posible; con 135°, 137",
+   "codigo": "d = np.sqrt(((P[:, None, :] - P[None, :, :])**2).sum(-1)); np.fill_diagonal(d, np.inf)"
+  },
+  {
+   "linea": 2201,
+   "columna": 26,
+   "seccion": "BA",
+   "valor": 165.4,
+   "mutado": 173.67000000000002,
+   "estado": "detectado",
+   "quien": "El oído: la cóclea es una espiral donde cada punto vibra con un tono. La función de Greenwood da 20 Hz en la punta y ≈ 20 600 Hz en la base: el oído reparte l",
+   "codigo": "def _greenwood(x): return 165.4 * (10**(2.1 * x) - 0.88)"
+  },
+  {
+   "linea": 2203,
+   "columna": 27,
+   "seccion": "BA",
+   "valor": 19.8,
+   "mutado": 20.790000000000003,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(_greenwood(0) - 19.8) < 1 and 19000 < _greenwood(1) < 22000, f\"{_greenwood(0):.0f} Hz a {_greenwood(1):.0f} Hz\")"
+  },
+  {
+   "linea": 2209,
+   "columna": 59,
+   "seccion": "BA",
+   "valor": 60,
+   "mutado": 63,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "abs(_horas[100] * 60 - 15) < 0.01 and _horas[110] * 60 < 2, \" · \".join(f\"{db} dB: {h*60:.1f} min\" for db, h in _horas.items()))"
+  },
+  {
+   "linea": 2210,
+   "columna": 18,
+   "seccion": "BA",
+   "valor": 1,
+   "mutado": 2,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_j = _jn_zeros(0, 1)[0], _jn_zeros(1, 1)[0]"
+  },
+  {
+   "linea": 2224,
+   "columna": 32,
+   "seccion": "BB",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "Agujeros negros que se evaporan (Hawking 1974): la relatividad y la cuántica juntas dicen que todo agujero negro brilla y se encoge. Uno de 1 masa solar tarda",
+   "codigo": "_t_evap = 5120 * math.pi * _Gn**2 * _ms**3 / (_hb * _cl**4) / _yr"
+  },
+  {
+   "linea": 2224,
+   "columna": 10,
+   "seccion": "BB",
+   "valor": 5120,
+   "mutado": 5376,
+   "estado": "sobreviviente",
+   "quien": "",
+   "codigo": "_t_evap = 5120 * math.pi * _Gn**2 * _ms**3 / (_hb * _cl**4) / _yr"
+  },
+  {
+   "linea": 2233,
+   "columna": 42,
+   "seccion": "BB",
+   "valor": 1e-06,
+   "mutado": 1.05e-06,
+   "estado": "detectado",
+   "quien": "Energía negativa: dos placas a 1 micra se atraen por el vacío cuántico (efecto Casimir, medido desde 1997) con 1,3 milipascales. Es energía negativa real, per",
+   "codigo": "_P_cas = math.pi**2 * _hb * _cl / (240 * (1e-6)**4)"
+  },
+  {
+   "linea": 2247,
+   "columna": 9,
+   "seccion": "BB",
+   "valor": 2,
+   "mutado": 3,
+   "estado": "detectado",
+   "quien": "Simular lo cuántico: 50 cúbits exigen 2⁵⁰ amplitudes complejas, 18 petabytes de memoria; cada cúbit más la duplica. Por eso hacen falta computadoras cuánticas",
+   "codigo": "_bytes = 2**50 * 16"
+  }
+ ]
+}
