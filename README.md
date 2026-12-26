@@ -26,6 +26,7 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 
 | Carpeta o archivo | Para qué sirve |
 |---|---|
+| `docs/ESENCIAL.md` | **Empieza aquí:** lo encontrado hasta ahora, en una página, y lo que falta |
 | `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a BE |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |
