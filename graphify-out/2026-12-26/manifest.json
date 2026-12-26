@@ -1,758 +1,746 @@
 {
   ".github/dependabot.yml": {
-    "mtime": 1798310232.6706808,
-    "seen": 1798310734.2841907,
+    "mtime": 1798310233.0072074,
+    "seen": 1798314992.4491959,
     "ast_hash": "28376af4c330d9293bc9bfbf41c97c51",
     "semantic_hash": ""
   },
   ".github/workflows/claude.yml": {
-    "mtime": 1798310232.6706808,
-    "seen": 1798310734.2841976,
+    "mtime": 1798310233.0072074,
+    "seen": 1798314992.4492059,
     "ast_hash": "95515210b612d0b20acea7f2f48234b3",
     "semantic_hash": ""
   },
   ".github/workflows/codeql.yml": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.2842014,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.4492104,
     "ast_hash": "307303494b9f696908ed4cb04eaddd14",
     "semantic_hash": ""
   },
   ".github/workflows/revision-dependencias.yml": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.2842057,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.4492154,
     "ast_hash": "9a0e9e2c66a9bb11e3f043fe4c9bcce5",
     "semantic_hash": ""
   },
   ".github/workflows/verificar.yml": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.2842073,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.4492173,
     "ast_hash": "28d01ca72b74c905e9178caf6384aae1",
     "semantic_hash": ""
   },
   "P159/P159_respuestas_SELLADAS.json": {
-    "mtime": 1798310232.6712544,
-    "seen": 1798310734.284209,
+    "mtime": 1798310233.008094,
+    "seen": 1798314992.449219,
     "ast_hash": "bc60c8cc617bb1765fb115e7be091517",
     "semantic_hash": ""
   },
   "P159/casos_ocultos_entradas.json": {
-    "mtime": 1798310232.6712544,
-    "seen": 1798310734.2842102,
+    "mtime": 1798310233.008094,
+    "seen": 1798314992.4492207,
     "ast_hash": "ccde1d99cf822472f5250f9f5ce8cc4f",
     "semantic_hash": ""
   },
   "construir_pagina.py": {
-    "mtime": 1798310232.6712544,
-    "seen": 1798310734.2842116,
+    "mtime": 1798310233.008094,
+    "seen": 1798314992.4492223,
     "ast_hash": "8df38917104cf9107cb11e3332eee742",
     "semantic_hash": ""
   },
   "cuantico/ed.json": {
-    "mtime": 1798310232.6712544,
-    "seen": 1798310734.284213,
+    "mtime": 1798310233.008094,
+    "seen": 1798314992.4492242,
     "ast_hash": "e83bcb026f8f935b3de78be867c5f995",
     "semantic_hash": ""
   },
   "cuantico/gauge_u1.c": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.2842143,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492254,
     "ast_hash": "a776e6eaac3d46ab816c4d2aacedbafc",
     "semantic_hash": ""
   },
   "cuantico/ho_0125.json": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.2842155,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492269,
     "ast_hash": "802715768a8d062b1b6728eba279143a",
     "semantic_hash": ""
   },
   "cuantico/ho_025.json": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.284217,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492283,
     "ast_hash": "76a6997358d80a0ac8d669555daec92e",
     "semantic_hash": ""
   },
   "cuantico/ho_05.json": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.284218,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492295,
     "ast_hash": "7e8b01fa4b82150138e73a0ab18d7d3d",
     "semantic_hash": ""
   },
   "cuantico/integral_caminos.c": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.284219,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492311,
     "ast_hash": "6925fe2914cd42935327ae6c50e63163",
     "semantic_hash": ""
   },
   "cuantico/lanczos_ising.c": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.2842205,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492326,
     "ast_hash": "f141e3cc02530854e3cf9fefb36097c8",
     "semantic_hash": ""
   },
   "cuantico/u1_1.json": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.2842216,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492342,
     "ast_hash": "7e994acc98bf9edd0214f10634e03335",
     "semantic_hash": ""
   },
   "cuantico/u1_2.json": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.284223,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492354,
     "ast_hash": "19ad07ea956b90f6bef7971f8b27c64d",
     "semantic_hash": ""
   },
   "cuantico/u1_4.json": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.2842245,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.449237,
     "ast_hash": "f7dace019a3cfc5c3ff0bc0cec53fa86",
     "semantic_hash": ""
   },
   "cuantico/u1_8.json": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.2842264,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4492383,
     "ast_hash": "372f955cff36ec2a04b222cdbac434fb",
     "semantic_hash": ""
   },
   "herramientas/cadena_predicciones.py": {
-    "mtime": 1798310232.6768801,
-    "seen": 1798310734.2842278,
+    "mtime": 1798310233.0209403,
+    "seen": 1798314992.4492395,
     "ast_hash": "e54fef00ae637e03c7ebb5a738710a7b",
     "semantic_hash": ""
   },
   "herramientas/comprobar_codificacion.py": {
-    "mtime": 1798310232.6783764,
-    "seen": 1798310734.284229,
+    "mtime": 1798310233.0235643,
+    "seen": 1798314992.4492407,
     "ast_hash": "1ba1b50a17843058ea67d1484468f6d6",
     "semantic_hash": ""
   },
   "herramientas/generar_sbom.py": {
-    "mtime": 1798310232.6783764,
-    "seen": 1798310734.2842305,
+    "mtime": 1798310233.0235643,
+    "seen": 1798314992.4492419,
     "ast_hash": "2627c9facbed9255ccb302ffc1226e63",
     "semantic_hash": ""
   },
   "herramientas/paquete_revision.py": {
-    "mtime": 1798310232.6783764,
-    "seen": 1798310734.2842317,
+    "mtime": 1798310233.0235643,
+    "seen": 1798314992.449243,
     "ast_hash": "6af5b0240f192a952a3f9a70dc277580",
     "semantic_hash": ""
   },
   "herramientas/revisar_seguridad.py": {
-    "mtime": 1798310232.6783764,
-    "seen": 1798310734.2842333,
+    "mtime": 1798310233.0235643,
+    "seen": 1798314992.4492445,
     "ast_hash": "6549fbac9f5c99809c763350e38c8787",
     "semantic_hash": ""
   },
   "predicciones_registradas.json": {
-    "mtime": 1798310232.6785178,
-    "seen": 1798310734.2842379,
+    "mtime": 1798310233.0238435,
+    "seen": 1798314992.4492457,
     "ast_hash": "e8df6ea49fd264af65dc0622dc53fd13",
     "semantic_hash": ""
   },
   "red/daniel9_parametros.json": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.2842407,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.4492493,
     "ast_hash": "2ef902a6260fa4b991dd343e3017a131",
     "semantic_hash": ""
   },
   "red/parametros.json": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.284242,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.4492505,
     "ast_hash": "4a7bc2d56533cb5e529f11d3089bf9d6",
     "semantic_hash": ""
   },
   "red/red_resurreccion.py": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.2842464,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.4492557,
     "ast_hash": "6af004382d4b97b27f09e92accd3ea18",
     "semantic_hash": ""
   },
   "sim/analisis_solar.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842479,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.449257,
     "ast_hash": "10f71558813f9a94f9bb81a72c9c9d37",
     "semantic_hash": ""
   },
   "sim/conv_dt025.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.284249,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.449258,
     "ast_hash": "0006ac368d6daaf16a083dd703b3cb09",
     "semantic_hash": ""
   },
   "sim/conv_dt05.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842507,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.449259,
     "ast_hash": "6155674748e10e79d1693bb18ab5839d",
     "semantic_hash": ""
   },
   "sim/conv_dt10.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842517,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492602,
     "ast_hash": "99aa69b0b69d398c918cd8e530450c2a",
     "semantic_hash": ""
   },
   "sim/conv_pert.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.284253,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492617,
     "ast_hash": "fb4ef3a8b3720bc71504210ef4321576",
     "semantic_hash": ""
   },
   "sim/convergencia.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842538,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492626,
     "ast_hash": "6cb75d104e129845c50b811984f317b8",
     "semantic_hash": ""
   },
   "sim/convergencia_metodos.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842555,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492638,
     "ast_hash": "33a5f0598adcc0c371f70185536ff2ad",
     "semantic_hash": ""
   },
   "sim/gray_scott.c": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842567,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.449265,
     "ast_hash": "9eaa330f60f6ff7e6cd1c26ded1464b3",
     "semantic_hash": ""
   },
   "sim/gray_scott.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.284258,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.449266,
     "ast_hash": "9645569fc954de9091e3cf80c2bf8206",
     "semantic_hash": ""
   },
   "sim/lambda_crecimiento.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.284259,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.449267,
     "ast_hash": "a40946b249f18909c0121051d3160582",
     "semantic_hash": ""
   },
   "sim/lambda_q.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842605,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492679,
     "ast_hash": "c7d7dc97fc0295c0a914dc02bfe086aa",
     "semantic_hash": ""
   },
   "sim/lambda_q.py": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.284262,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492688,
     "ast_hash": "c7e90da4afa5c63d1ed13facfd0328fb",
     "semantic_hash": ""
   },
   "sim/sistema_solar.c": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.284263,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492698,
     "ast_hash": "9712c7081e6ab8c7986779320ad24c72",
     "semantic_hash": ""
   },
   "sim/solar_100.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.284264,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492707,
     "ast_hash": "a8f62e46d8fa9ab4ba810ffc70d6f2cf",
     "semantic_hash": ""
   },
   "sim/solar_1Ma.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842655,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492714,
     "ast_hash": "d9f47d938d6a1912f87d0a30ba5a1a32",
     "semantic_hash": ""
   },
   "sim/solar_2Ma.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842665,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492726,
     "ast_hash": "0d7516ab1bfba3a1a79f07ea12439992",
     "semantic_hash": ""
   },
   "sim/solar_2ka.json": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842674,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492738,
     "ast_hash": "f54af75e8d3ca812d6e3eccaf05007b7",
     "semantic_hash": ""
   },
   "sim/validar_solar.py": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2842686,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4492748,
     "ast_hash": "1477a76c36b606076bf409c03f4859a8",
     "semantic_hash": ""
   },
   "verificacion_ecuacion_logos.py": {
-    "mtime": 1798310725.4331086,
-    "seen": 1798310734.284302,
-    "ast_hash": "67886bbb3d69590c7e83533867b1fd6e",
+    "mtime": 1798314973.850131,
+    "seen": 1798314992.4493105,
+    "ast_hash": "e1559023765e4362f5569a244fb54ff9",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/objecion.md": {
-    "mtime": 1798310232.6706808,
-    "seen": 1798310734.2843034,
+    "mtime": 1798310233.0072074,
+    "seen": 1798314992.4493117,
     "ast_hash": "d98efd4c08f69178055bdf9edde60a80",
     "semantic_hash": ""
   },
   ".github/pull_request_template.md": {
-    "mtime": 1798310232.6706808,
-    "seen": 1798310734.2843044,
+    "mtime": 1798310233.0072074,
+    "seen": 1798314992.4493127,
     "ast_hash": "2f0753d593d5722518fac8f79ee7455f",
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.2843053,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.449314,
     "ast_hash": "09eaf7a7c405e4a369097f47dfbd20bc",
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798310725.4353158,
-    "seen": 1798310734.2843068,
-    "ast_hash": "baa7a721b2366c0ea6eef7082101e329",
+    "mtime": 1798314980.6844172,
+    "seen": 1798314992.449315,
+    "ast_hash": "aa28b9e6c1f769fcc757cf4169fe9316",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.2843077,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.4493225,
     "ast_hash": "09eaf7a7c405e4a369097f47dfbd20bc",
     "semantic_hash": ""
   },
   "CONTRIBUIR.md": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.2843087,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.449324,
     "ast_hash": "d544dc696a7e033221b02eacce88eebd",
     "semantic_hash": ""
   },
   "FLUJO_DE_TRABAJO.md": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.2843099,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.449325,
     "ast_hash": "260aa62181b30ff4228208409a5820ff",
     "semantic_hash": ""
   },
   "LICENCIA_DOCUMENTOS.md": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.284311,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.449326,
     "ast_hash": "0eb1e7a7adb90a62747efd929010ce99",
     "semantic_hash": ""
   },
   "P159/P159_especificacion.md": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.284312,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.4493275,
     "ast_hash": "78666e529fed5414948ae65317df3499",
     "semantic_hash": ""
   },
   "PENDIENTES.md": {
-    "mtime": 1798310725.4343157,
-    "seen": 1798310734.2843132,
-    "ast_hash": "3127c991c04c748bd696a56eb8c0629e",
+    "mtime": 1798310233.008094,
+    "seen": 1798314992.4493287,
+    "ast_hash": "08365dd3e6658bd2462a2ff27dc04b4a",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798310232.6712544,
-    "seen": 1798310734.2843144,
-    "ast_hash": "7e6839ce40344bb5f8a31d22b2e2214b",
+    "mtime": 1798315028.5449889,
+    "seen": 1798315029.2735813,
+    "ast_hash": "a2f734fd85606e32d118f7f773516287",
     "semantic_hash": ""
   },
   "SECURITY.md": {
-    "mtime": 1798310232.6712544,
-    "seen": 1798310734.2843153,
+    "mtime": 1798310233.008094,
+    "seen": 1798314992.4493308,
     "ast_hash": "b4961e00664d9df4598071225878af9d",
     "semantic_hash": ""
   },
   "docs/AGENTES.md": {
-    "mtime": 1798310232.6717808,
-    "seen": 1798310734.2843168,
+    "mtime": 1798310233.0084558,
+    "seen": 1798314992.4493318,
     "ast_hash": "a49d2be3f6f33f220f181055487c52f9",
     "semantic_hash": ""
   },
   "docs/CONECTORES.md": {
-    "mtime": 1798310232.6719923,
-    "seen": 1798310734.2843177,
+    "mtime": 1798310233.0088575,
+    "seen": 1798314992.449333,
     "ast_hash": "929425ab024d295b40bff4103a5ed8d1",
     "semantic_hash": ""
   },
   "docs/NORMAS.md": {
-    "mtime": 1798310232.6719923,
-    "seen": 1798310734.284319,
+    "mtime": 1798310233.0088575,
+    "seen": 1798314992.449334,
     "ast_hash": "28cb716b7172ec1b8ba117baaaf13c0c",
     "semantic_hash": ""
   },
   "docs/SEGURIDAD.md": {
-    "mtime": 1798310232.6719923,
-    "seen": 1798310734.28432,
+    "mtime": 1798310233.0088575,
+    "seen": 1798314992.4493356,
     "ast_hash": "20531c7666246f0d6e1285be262d8605",
     "semantic_hash": ""
   },
   "docs/articulos/01-marco/abstract_en.md": {
-    "mtime": 1798310232.672079,
-    "seen": 1798310734.284321,
+    "mtime": 1798310233.0090036,
+    "seen": 1798314992.4493368,
     "ast_hash": "85003cc1eee7a4b518be033ae12ca673",
     "semantic_hash": ""
   },
   "docs/articulos/01-marco/bibliografia.md": {
-    "mtime": 1798310232.6721222,
-    "seen": 1798310734.2843223,
+    "mtime": 1798310233.009074,
+    "seen": 1798314992.449338,
     "ast_hash": "ab1cc5c024f79222fc00c65eeff95053",
     "semantic_hash": ""
   },
   "docs/articulos/README.md": {
-    "mtime": 1798310232.6721222,
-    "seen": 1798310734.284324,
+    "mtime": 1798310233.009074,
+    "seen": 1798314992.4493394,
     "ast_hash": "797520d1ca99a56a0ec80c3b5117bfe1",
     "semantic_hash": ""
   },
   "docs/revision/PAQUETE_REVISION.md": {
-    "mtime": 1798310232.6721222,
-    "seen": 1798310734.2843251,
+    "mtime": 1798310233.009074,
+    "seen": 1798314992.4493406,
     "ast_hash": "2ace3e436b30d5869658661609841846",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-4.md": {
-    "mtime": 1798310232.6721222,
-    "seen": 1798310734.284326,
+    "mtime": 1798310233.009074,
+    "seen": 1798314992.4493418,
     "ast_hash": "9c74b27c6a21d737f9951bef08d8b479",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-5.md": {
-    "mtime": 1798310232.6740572,
-    "seen": 1798310734.2843275,
+    "mtime": 1798310233.0136085,
+    "seen": 1798314992.4493427,
     "ast_hash": "7fa6c2e02b527e01c377408b526397d3",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-6-codex.md": {
-    "mtime": 1798310232.6740572,
-    "seen": 1798310734.2843285,
+    "mtime": 1798310233.0136085,
+    "seen": 1798314992.449344,
     "ast_hash": "f01c879110c1b595cfab55c10025dc23",
     "semantic_hash": ""
   },
   "docs/tesis/E2b_expediente_fuentes.md": {
-    "mtime": 1798310232.6744964,
-    "seen": 1798310734.2843356,
+    "mtime": 1798310233.0141437,
+    "seen": 1798314992.4493537,
     "ast_hash": "8be98a9b530d747baefd3de33aebf484",
     "semantic_hash": ""
   },
   "docs/tesis/EVIDENCIA.md": {
-    "mtime": 1798310725.4348605,
-    "seen": 1798310734.2843566,
-    "ast_hash": "f3bd8f0c46556071369d332c318fac2a",
+    "mtime": 1798314973.846131,
+    "seen": 1798314992.4493546,
+    "ast_hash": "b6cc736445df7018ab4479b5b7673363",
     "semantic_hash": ""
   },
   "docs/tesis/TESIS.md": {
-    "mtime": 1798310725.4346075,
-    "seen": 1798310734.2843418,
-    "ast_hash": "f7469746388f7dfd1f449ecc2e115d69",
+    "mtime": 1798314973.762131,
+    "seen": 1798314992.4493597,
+    "ast_hash": "8182c0996cb9af993a7a2620c666f9e6",
     "semantic_hash": ""
   },
   "pagina/plantilla.html": {
-    "mtime": 1798310232.6785178,
-    "seen": 1798310734.2843428,
+    "mtime": 1798310233.0238435,
+    "seen": 1798314992.4493608,
     "ast_hash": "5778ffac230eedbf88fffbcdf774d7ea",
     "semantic_hash": ""
   },
   "red/LEEME.md": {
-    "mtime": 1798310232.6785178,
-    "seen": 1798310734.2843454,
+    "mtime": 1798310233.0238435,
+    "seen": 1798314992.4493837,
     "ast_hash": "6535c025c9e15ef3246be6848d24f904",
     "semantic_hash": ""
   },
   "requirements.txt": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.284349,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.4493906,
     "ast_hash": "2d3780733f963e9db9cd61ffceb795f4",
     "semantic_hash": ""
   },
   "sim/LEEME.md": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.2843502,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.4493923,
     "ast_hash": "1fba2cbb6ab0ea81bc38eb589273090c",
     "semantic_hash": ""
   },
   "sim/ini.txt": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2843513,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.449394,
     "ast_hash": "520d93b5795ebbdfa2ca4bc4d1d95424",
     "semantic_hash": ""
   },
   "sim/orden_desde_el_caos.png": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.284359,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4494216,
     "ast_hash": "764da60ab7210bf91a809f7f333b8db8",
     "semantic_hash": ""
   },
   "requirements-dev.txt": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.2843475,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.4493887,
     "ast_hash": "b5d8db65444052f367658e92dfa34205",
     "semantic_hash": ""
   },
   "red/parametros_estructurada.json": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.2842438,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.4492526,
     "ast_hash": "8f2b3c1cda9eb2622aafe19d05a91991",
     "semantic_hash": ""
   },
   "red/red_estructurada.py": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.284245,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.449254,
     "ast_hash": "a1e0d134ee8dca0736c9c5f57a944336",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-6b-codex.md": {
-    "mtime": 1798310232.6740572,
-    "seen": 1798310734.2843308,
+    "mtime": 1798310233.0136085,
+    "seen": 1798314992.449347,
     "ast_hash": "2747bf86443bf2d53ffef67275a93d09",
     "semantic_hash": ""
   },
   "red/LEEME_estructurada.md": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.2843463,
+    "mtime": 1798314973.766131,
+    "seen": 1798314992.4493866,
     "ast_hash": "c6604cdeec8990972a5b7130fe88c739",
     "semantic_hash": ""
   },
   "red/daniel9_continuo.py": {
-    "mtime": 1798310232.6791005,
-    "seen": 1798310734.284239,
+    "mtime": 1798310233.0245333,
+    "seen": 1798314992.449248,
     "ast_hash": "1780abc851c01d46681fe54d762efbd5",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-6-gemini.md": {
-    "mtime": 1798310232.6740572,
-    "seen": 1798310734.2843297,
+    "mtime": 1798310233.0136085,
+    "seen": 1798314992.4493456,
     "ast_hash": "29f12ca9c0f60fdac6b8b76437868089",
     "semantic_hash": ""
   },
   "docs/tesis/FRONTERA.md": {
-    "mtime": 1798310232.6744964,
-    "seen": 1798310734.2843366,
-    "ast_hash": "69056f9efd44b79dfc40186ff870e3df",
+    "mtime": 1798314980.6849113,
+    "seen": 1798314992.449356,
+    "ast_hash": "28b390354c7ab3a6e0e08ab49fa9b453",
     "semantic_hash": ""
   },
   "teoria/decoherencia_gravitacional.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842722,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492779,
     "ast_hash": "40e8ec431f0abcadfe9226cfc9163bef",
     "semantic_hash": ""
   },
   "teoria/energia_oscura.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842765,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492834,
     "ast_hash": "5a10d64ac09993cf4221569ebacc26e4",
     "semantic_hash": ""
   },
   "teoria/galaxias.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842793,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492865,
     "ast_hash": "7c62326f76add53732e3d275d484a399",
     "semantic_hash": ""
   },
   "teoria/obtener_datos.sh": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842844,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492912,
     "ast_hash": "29c13fcc6a9b347aa36388202ab4795b",
     "semantic_hash": ""
   },
   "teoria/orden_desde_el_caos.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842858,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492931,
     "ast_hash": "821a3a438154007a90b705168219ca9a",
     "semantic_hash": ""
   },
   "teoria/resultados_decoherencia.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842894,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492967,
     "ast_hash": "77d094426507a5e1c6984076df4b9bdb",
     "semantic_hash": ""
   },
   "teoria/resultados_energia_oscura.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842927,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4493,
     "ast_hash": "adbda41f960d2452c64b13296bcb4c6f",
     "semantic_hash": ""
   },
   "teoria/resultados_galaxias.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842948,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4493022,
     "ast_hash": "5848977940de91ed1f8badd5bcf42733",
     "semantic_hash": ""
   },
   "teoria/resultados_orden.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842999,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4493082,
     "ast_hash": "1616b21f0de7eabe5b832489ae78b4b3",
     "semantic_hash": ""
   },
   "teoria/LEEME.md": {
-    "mtime": 1798310232.6793659,
-    "seen": 1798310734.2843525,
+    "mtime": 1798310233.0249476,
+    "seen": 1798314992.4493954,
     "ast_hash": "f60d7448e2fce766408fbe5d8b8a0a5b",
     "semantic_hash": ""
   },
   "teoria/datos/desi_gaussian_bao_ALL_GCcomb_cov.txt": {
-    "mtime": 1798310232.6806235,
-    "seen": 1798310734.2843542,
+    "mtime": 1798310233.027094,
+    "seen": 1798314992.4493968,
     "ast_hash": "c58dbe4b2d0cbd2b261e64c85cd211a7",
     "semantic_hash": ""
   },
   "teoria/datos/desi_gaussian_bao_ALL_GCcomb_mean.txt": {
-    "mtime": 1798310232.6806777,
-    "seen": 1798310734.2843556,
+    "mtime": 1798310233.0271864,
+    "seen": 1798314992.4494135,
     "ast_hash": "9c2d2c029e7cd58562cb5b9bf2abf5ff",
     "semantic_hash": ""
   },
   "teoria/energia_oscura_cmb.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.284278,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492853,
     "ast_hash": "63367c97525a5833ae8f36f9eeaf181f",
     "semantic_hash": ""
   },
   "teoria/galaxias_molestia.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842805,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492877,
     "ast_hash": "964645f1a7cb6199c981a4342ee46f3f",
     "semantic_hash": ""
   },
   "teoria/galaxias_pruebas.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.284282,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492888,
     "ast_hash": "0d3e2f3c32beb0ab3b169705d5b54d47",
     "semantic_hash": ""
   },
   "teoria/pruebas_extra.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.284287,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.449294,
     "ast_hash": "b4a8f39d85aee7b26b334e1fd97023dd",
     "semantic_hash": ""
   },
   "teoria/resultados_energia_oscura_cmb.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842937,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4493008,
     "ast_hash": "7d5b292c6c611991a47a03d16ed9fcb1",
     "semantic_hash": ""
   },
   "teoria/resultados_galaxias_molestia.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842963,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.449304,
     "ast_hash": "a1b8582b3358d1556334cfbc0320b29c",
     "semantic_hash": ""
   },
   "teoria/resultados_galaxias_pruebas.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842972,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4493053,
     "ast_hash": "c4903d567ccac6ba4e761c7591508b14",
     "semantic_hash": ""
   },
   "teoria/resultados_pruebas_extra.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2843008,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4493093,
     "ast_hash": "5fc78276889f0a857d54ff7275f0955e",
     "semantic_hash": ""
   },
   "teoria/resultados_galaxias_sin_enanas.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842984,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4493067,
     "ast_hash": "7a3301c8aa3204a49b64b648a47efd93",
     "semantic_hash": ""
   },
   "docs/tesis/T0_DIOS_FUENTE.md": {
-    "mtime": 1798310232.6744964,
-    "seen": 1798310734.2843404,
+    "mtime": 1798310233.0141437,
+    "seen": 1798314992.449358,
     "ast_hash": "85aece20850c311b955565dfcf00548a",
     "semantic_hash": ""
   },
   "teoria/cortes_codex.py": {
-    "mtime": 1798310232.6806235,
-    "seen": 1798310734.2842703,
+    "mtime": 1798310233.027094,
+    "seen": 1798314992.4492764,
     "ast_hash": "5148df3a245e56fa5104933dbdc196f4",
     "semantic_hash": ""
   },
   "teoria/resultados_cortes_codex.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842882,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492953,
     "ast_hash": "86229e406ca598ad96a4dbf6e452293c",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-7-codex.md": {
-    "mtime": 1798310232.6740572,
-    "seen": 1798310734.284332,
+    "mtime": 1798310233.0136085,
+    "seen": 1798314992.4493482,
     "ast_hash": "fe32649f0ae5131d306a67e2ab1bd284",
     "semantic_hash": ""
   },
   ".github/workflows/lean.yml": {
-    "mtime": 1798310232.6707644,
-    "seen": 1798310734.2842035,
+    "mtime": 1798310233.0073416,
+    "seen": 1798314992.449213,
     "ast_hash": "628e59fe70970c40f65b0018cbda257d",
     "semantic_hash": ""
   },
   "teoria/galaxias_sin_enanas.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842832,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492903,
     "ast_hash": "8845055a2eb548ce35ac8ad72142b248",
     "semantic_hash": ""
   },
   "docs/rondas/ronda-7-gemini.md": {
-    "mtime": 1798310232.6740572,
-    "seen": 1798310734.284333,
+    "mtime": 1798310233.0136085,
+    "seen": 1798314992.4493494,
     "ast_hash": "5c7129cc00736e883ede93bbd079d4b4",
     "semantic_hash": ""
   },
   "docs/tesis/COSMOS.md": {
-    "mtime": 1798310232.6740572,
-    "seen": 1798310734.2843344,
+    "mtime": 1798310233.0136085,
+    "seen": 1798314992.4493506,
     "ast_hash": "8b771a00082265d7e6e1ab5db24251cf",
     "semantic_hash": ""
   },
   "docs/tesis/MAPA.md": {
-    "mtime": 1798310232.6744964,
-    "seen": 1798310734.284338,
-    "ast_hash": "a902740f008000dd72d3b4fe4d130983",
+    "mtime": 1798314973.758131,
+    "seen": 1798314992.449357,
+    "ast_hash": "88232fcbfdd3d0d8e112c68e73425cbf",
     "semantic_hash": ""
   },
   "teoria/el_nino.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842736,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.44928,
     "ast_hash": "9385f6cff6bfcf0bb744bf8431d7bc31",
     "semantic_hash": ""
   },
   "teoria/resultados_el_nino.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842903,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.449298,
     "ast_hash": "cb5ff93c81a3a0a8e5a40e47c2bef27a",
     "semantic_hash": ""
   },
   "teoria/el_nino_datos.py": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.284275,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492817,
     "ast_hash": "89894915a07ee18ce5ccd64ac1b37c1a",
     "semantic_hash": ""
   },
   "teoria/resultados_el_nino_datos.json": {
-    "mtime": 1798310232.6813922,
-    "seen": 1798310734.2842915,
+    "mtime": 1798310233.0289404,
+    "seen": 1798314992.4492986,
     "ast_hash": "3c5efa12374bb65e44cedb22b99234de",
     "semantic_hash": ""
   },
   "docs/figuras/geometria_vida_sonido.png": {
-    "mtime": 1798310232.6721222,
-    "seen": 1798310734.2843578,
+    "mtime": 1798310233.009074,
+    "seen": 1798314992.4494195,
     "ast_hash": "623bfc963cfb64201559b24dfaf2f39e",
     "semantic_hash": ""
   },
-  "paley/auditoria_paley.py": {
-    "mtime": 1798310645.9778988,
-    "seen": 1798310734.2842348,
-    "ast_hash": "ef248deabadd78df7fd085473905dbef",
+  "docs/tesis/DIMENSIONES.md": {
+    "mtime": 1798314973.758131,
+    "seen": 1798314992.449352,
+    "ast_hash": "00802dc9c7b5e595e54d0a00fee6981f",
     "semantic_hash": ""
   },
-  "paley/codificacion_ia.json": {
-    "mtime": 1798310569.9944382,
-    "seen": 1798310734.284236,
-    "ast_hash": "f6e2898b95e282dfcdbcd1c830c4501a",
-    "semantic_hash": ""
-  },
-  "docs/tesis/PALEY.md": {
-    "mtime": 1798310725.4339194,
-    "seen": 1798310734.2843392,
-    "ast_hash": "702bf544a48efc167de337704b886f27",
-    "semantic_hash": ""
-  },
-  "paley/LEEME.md": {
-    "mtime": 1798310725.434055,
-    "seen": 1798310734.284344,
-    "ast_hash": "c01c194a5dddb77567ca304389fd8374",
+  "docs/figuras/dimensiones_extra.png": {
+    "mtime": 1798314973.758131,
+    "seen": 1798314992.4494169,
+    "ast_hash": "4bdf39e58b46a2e7d6694b5b79c5902b",
     "semantic_hash": ""
   }
 }
