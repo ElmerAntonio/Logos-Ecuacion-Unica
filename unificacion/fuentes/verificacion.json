@@ -1,0 +1,695 @@
+[
+ {
+  "area": "fisica_cosmos",
+  "id": "F1",
+  "veredicto": "correcta",
+  "comprobado": "Texto en arXiv: condiciones y fórmula (ec. 6) coinciden.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F2",
+  "veredicto": "correcta",
+  "comprobado": "Ficha y resumen: título, autoría, tres categorías y dilema coinciden. DOI no abierto.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F3",
+  "veredicto": "correcta",
+  "comprobado": "Pasajes del texto: dos tipos de registro simétricos en el tiempo y tipo 3 con estado inicial preparado.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F4",
+  "veredicto": "correcta",
+  "comprobado": "Ficha y pasajes (PMC12315987): tomografía n≤5, no escalable, posselección. Los autores figuran solo por apellido.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F5",
+  "veredicto": "correcta",
+  "comprobado": "Ficha y resumen.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F6",
+  "veredicto": "correcta",
+  "comprobado": "Resumen: positividad de la entropía relativa, espacio plano. Nota de Bousso comprobada.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F7",
+  "veredicto": "correcta",
+  "comprobado": "Resumen: estado estacionario uniforme.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F8",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 10^13–10^15 modos; señal/ruido total «probably not exceeding 10^7».",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F9",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 1 430 000, 64 000, 109 000 y 3 000 modos; ℓ≃1600. Cifras de la nota (r<0,056; ns) comprobadas. El año 2018 es el de arXiv.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F10",
+  "veredicto": "corregir",
+  "comprobado": "Resumen y tabla 6 de DESI DR2: 1,7/3,1/2,8/3,8/4,2σ correctos. Resúmenes y pasajes de los trabajos de la nota. El error está en la nota: el valor de w atribuido a DES Y6 3×2pt es el del ajuste conjunto.",
+  "correccion": [
+   {
+    "campo": "nota",
+    "dice": "DES Y6 3×2pt (arXiv:2601.14559, parcial): en wCDM, w = −0,981 (+0,021/−0,022), sin preferencia significativa.",
+    "cambiar_por": "DES Y6 (arXiv:2601.14559, parcial): en wCDM, 3×2pt solo da w = −1,12 (+0,26/−0,20); combinado con el fondo cósmico, DESI DR2, supernovas de DES y cúmulos de SPT, w = −0,981 (+0,021/−0,022), sin preferencia significativa."
+   }
+  ]
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F11",
+  "veredicto": "correcta",
+  "comprobado": "Resumen: todas las cifras.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F12",
+  "veredicto": "corregir",
+  "comprobado": "Resumen y ficha de arXiv: 73,50±0,81; 7,1σ; 5,0σ; 67,24±0,35 correctos. SIN COMPROBAR: «se dispersan 0,40» (el PDF completo no cargó) y A&A 708, A166.",
+  "correccion": [
+   {
+    "campo": "titulo",
+    "dice": "The Local Distance Network",
+    "cambiar_por": "The Local Distance Network: a community consensus report on the measurement of the Hubble constant at 1% precision"
+   }
+  ]
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F13",
+  "veredicto": "correcta",
+  "comprobado": "Resumen y pasajes: 248±23±23 keV, 2,84 t·año, 3,4σ/2,6σ, análisis no ciego.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F14",
+  "veredicto": "correcta",
+  "comprobado": "Ficha y resumen de arXiv, que enlaza el DOI de Nature; volumen y página vistos en el resumen de Marletto y otros. La página de Nature no se pudo abrir.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F15",
+  "veredicto": "correcta",
+  "comprobado": "Resumen y autores.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F16",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 3,19×10⁻³⁸ kg «at room temperature»; irreversibilidad lógica distinta de la termodinámica.",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F17",
+  "veredicto": "correcta",
+  "comprobado": "Resumen (PMC10614609).",
+  "correccion": null
+ },
+ {
+  "area": "fisica_cosmos",
+  "id": "F18",
+  "veredicto": "correcta",
+  "comprobado": "Texto (PMC12167962): duplicar la muestra sube A un 50 %.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M1",
+  "veredicto": "correcta",
+  "comprobado": "Texto: teoremas 1 y 3 y canal binario simétrico. La cota de red no se localizó por separado.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M2",
+  "veredicto": "correcta",
+  "comprobado": "Texto: teorema 3.1, condición bλ₂²>1.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M3",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 0,978814 y 0,000190498; recalculado 0,978814^400≈1,905e-4, coherente con la advertencia del archivo.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M4",
+  "veredicto": "correcta",
+  "comprobado": "Texto en arXiv.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M5",
+  "veredicto": "correcta",
+  "comprobado": "arXiv 1606.06737, resumen y pasajes del texto.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M6",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 756; 0,26±0,20; P=0,005.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M7",
+  "veredicto": "correcta",
+  "comprobado": "Texto: λ/μ 2,3–2,6; 1,4–4,4 %; 42–66 %. Misma obra que H4.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M8",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 0,9 y 0,2 h/Mpc.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M9",
+  "veredicto": "correcta",
+  "comprobado": "Texto: umbral de error frente a umbral de extinción. Misma obra que V04: conviene igualar leida, etiqueta y postura, que difieren.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M10",
+  "veredicto": "correcta",
+  "comprobado": "Copias en EMIS y jehps.net: 800 años, 3150, tiempo al cuadrado, lineal en testigos.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M11",
+  "veredicto": "correcta",
+  "comprobado": "Página del artículo: Mind 112(448), 601-633; definición de cuasiordenación.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M12",
+  "veredicto": "correcta",
+  "comprobado": "Texto en arXiv 1601.00900.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M13",
+  "veredicto": "corregir",
+  "comprobado": "PDF del capítulo y página de Taylor & Francis: el contenido coincide y el libro sí se identifica. Páginas 271-285 sin comprobar. Además abrí la sección 18 de Earman (véase T15).",
+  "correccion": [
+   {
+    "campo": "donde",
+    "dice": "de un volumen colectivo cuyo título no figura en la copia abierta",
+    "cambiar_por": "de Debates in Modern Philosophy (Routledge, 2013; DOI del capítulo 10.4324/9780203078235-20)"
+   },
+   {
+    "campo": "nota",
+    "dice": "pero el texto se cortó antes de la sección 18, sobre testigos múltiples: su teorema exacto queda sin verificar y no debe citarse con hipótesis tomadas de aquí.",
+    "cambiar_por": "y el verificador leyó la sección 18, sobre testigos múltiples: su teorema exacto está en la ficha T15."
+   }
+  ]
+ },
+ {
+  "area": "matematica",
+  "id": "M14",
+  "veredicto": "correcta",
+  "comprobado": "Página del artículo y trabajo de Sterkenburg: Synthese 193(4), 1225-1250.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M15",
+  "veredicto": "correcta",
+  "comprobado": "Página de Nature 580, 502-505 (resumen).",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M16",
+  "veredicto": "correcta",
+  "comprobado": "Texto.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M17",
+  "veredicto": "correcta",
+  "comprobado": "Página de Routledge: 2005, A K Peters, índice y cita de Vestal.",
+  "correccion": null
+ },
+ {
+  "area": "matematica",
+  "id": "M18",
+  "veredicto": "correcta",
+  "comprobado": "Texto. La frase «no hay razón para esperar…» no se localizó literalmente.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V01",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 6,76×10⁻¹¹; 9,78×10⁻⁹.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V02",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 10⁻³–10⁻⁶; 0,003; 32 kb.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V03",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 95; 1,30×10⁻⁸; 0,23×10⁻⁸.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V04",
+  "veredicto": "correcta",
+  "comprobado": "Igual que M9 (duplicada); conviene igualar leida, etiqueta y postura.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V05",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 521; 242 pb; 13,1 °C; 5,50×10⁻⁶; 38,6 %; 158 000 años a −5 °C; 6,8 Ma.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V06",
+  "veredicto": "correcta",
+  "comprobado": "Texto: −17 °C; 2,7 ka de edad térmica; 39 firmantes contados.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V07",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 481; 95/99 %.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V08",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 4,2 (4,09–4,33) Ga; 2,5 Mb; 2600; 399.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V09",
+  "veredicto": "correcta",
+  "comprobado": "Resumen: >98 %.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V10",
+  "veredicto": "corregir",
+  "comprobado": "Artículo (PMC5027606) y suplemento: 19/17/833; 97,88–98,17 %; error de brillo 41,89, 51,49 y 60,79 % (tabla supl. 3c). El artículo da Y120C como el cambio hacia An34; la reversión es C120Y hacia An35. La tabla de medias excluye An34 y An35 por atípicos.",
+  "correccion": [
+   {
+    "campo": "aporta",
+    "dice": "los cinco fallaron en el nodo An34 (reversión Y120C)",
+    "cambiar_por": "los cinco fallaron en el nodo An34 (cambio Y120C, revertido en An35 por C120Y); las medias de brillo excluyen An34 y An35 por atípicos"
+   }
+  ]
+ },
+ {
+  "area": "vida",
+  "id": "V11",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 94,1/92,6 %; ~0,2 % en 72 días; 1,2×10¹³; 18 rondas. El 92,6 % es de la variante con síntesis de tripletes definidos.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V12",
+  "veredicto": "correcta",
+  "comprobado": "Resumen del artículo de Biology Direct.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V13",
+  "veredicto": "correcta",
+  "comprobado": "Página de la fuente y Pew: 23 de junio de 2010; 61 %/26 %.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V14",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 256; 655 electrodos; 12 en V1/V2.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V15",
+  "veredicto": "correcta",
+  "comprobado": "Texto.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V16",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 88 400; 12 515; 0,89; 0,98; 1,17; 1,13; 0,99.",
+  "correccion": null
+ },
+ {
+  "area": "vida",
+  "id": "V17",
+  "veredicto": "corregir",
+  "comprobado": "Texto de la versión 4: 69–82 %, percentiles 27–75 correctos. El 18 % es sobre todos los validados exhaustivamente (0 % en EE. UU.) y el propio texto habla de revisión por pares.",
+  "correccion": [
+   {
+    "campo": "aporta",
+    "dice": "Solo el 18 % de los supercentenarios validados tiene ese certificado.",
+    "cambiar_por": "En el conjunto mundial, solo el 18 % de los supercentenarios validados «exhaustivamente» tiene certificado de nacimiento; en Estados Unidos, el 0 %."
+   },
+   {
+    "campo": "nota",
+    "dice": "No consta que esté revisado por pares.",
+    "cambiar_por": "Sigue siendo prepublicación; la versión 4 afirma que superó la revisión por pares en BMC Public Health, pero que no se ha publicado."
+   }
+  ]
+ },
+ {
+  "area": "vida",
+  "id": "V18",
+  "veredicto": "correcta",
+  "comprobado": "Texto: cuatro zonas; Okinawa; Nicoya; 49 de 52. No menciona Loma Linda.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H1",
+  "veredicto": "correcta",
+  "comprobado": "Página de Nature (copia guardada): 850 líneas, 58 y 44 manuscritos, 14 excluidos por mezcla, «working draft». La página lista tres autores y «et al.»; Robinson no se vio ahí.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H2",
+  "veredicto": "correcta",
+  "comprobado": "Páginas data y results: cifras de los tres datos. La página los llama Data #1–#3; el nombre de cada tradición es una inferencia.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H3",
+  "veredicto": "correcta",
+  "comprobado": "Texto de Declercq y resumen de Cisne.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H4",
+  "veredicto": "correcta",
+  "comprobado": "Igual que M7 (duplicada).",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H5",
+  "veredicto": "correcta",
+  "comprobado": "PDF en scispace: 68,3 % [63,2–73,5], 9,0 % [7,5–10,7]; francés 53,5 % y 5,4 %; autores. ORA: Science 375, 765-769.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H6",
+  "veredicto": "correcta",
+  "comprobado": "Página de Cambridge.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H7",
+  "veredicto": "correcta",
+  "comprobado": "Solo el resumen en una base externa; la página del DOI no se pudo abrir.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H8",
+  "veredicto": "correcta",
+  "comprobado": "Texto: 2141±32; 24/76 %; 2128±38; 2136±24.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H9",
+  "veredicto": "correcta",
+  "comprobado": "Artículo y apéndices: 24 manuscritos, 27,9–30,7 años, 79 % de 135, 4Q114 45,9/49,5 %, 1QIsaᵃ 180-100 a. C.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H10",
+  "veredicto": "correcta",
+  "comprobado": "Página de Cambridge: JRS 105, 73-100; «probably genuine Tacitus».",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H11",
+  "veredicto": "correcta",
+  "comprobado": "Registro de OAPEN (título, autor, DOI, licencia, resumen). El detalle «se creía» de las versiones latina y siríaca no está en el resumen.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H12",
+  "veredicto": "no comprobada",
+  "comprobado": "Página de Cambridge: existe, y autor, título, páginas 72-87, año y DOI son correctos. El texto está tras pago: no se pudo comprobar lo dicho sobre 1 Corintios 15, los años 50/51 ni la secuencia. «Within at most fifteen years of the crucifixion» solo se vio en un extracto de buscador.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H13",
+  "veredicto": "correcta",
+  "comprobado": "Texto.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H14",
+  "veredicto": "correcta",
+  "comprobado": "Texto en el PDF: AUSS 21/2 (1983), 129-141.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H15",
+  "veredicto": "correcta",
+  "comprobado": "Texto: JATS 12/1 (2001), 83-88.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H16",
+  "veredicto": "corregir",
+  "comprobado": "PDF y ficha en bahai-library: contenido correcto. El número 14.1 lleva fecha 2023 («2023/2025-05»); © 2025, aceptado el 27-05-2025.",
+  "correccion": [
+   {
+    "campo": "donde",
+    "dice": "International Journal for the Study of New Religions 14(1), 48-71",
+    "cambiar_por": "International Journal for the Study of New Religions 14(1), 48-71 (número fechado en 2023, publicado en 2025)"
+   }
+  ]
+ },
+ {
+  "area": "historia",
+  "id": "H17",
+  "veredicto": "correcta",
+  "comprobado": "Resúmenes: Rees 39,2/14,0/13,3/2,7; Grimby. Nota de Fudge comprobada.",
+  "correccion": null
+ },
+ {
+  "area": "historia",
+  "id": "H18",
+  "veredicto": "correcta",
+  "comprobado": "Página de Cambridge: NTS 47(3), 381-401, 2001, resumen. Las fuentes de la nota no se abrieron.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T1",
+  "veredicto": "correcta",
+  "comprobado": "Página de la SEP: edición de 2016, revisión de 2022, argumento y respuestas.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T2",
+  "veredicto": "correcta",
+  "comprobado": "Página de la SEP (primeros 100 000 caracteres): 2002, revisión de 2015; preferencia por la forma evidencial; Draper.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T3",
+  "veredicto": "correcta",
+  "comprobado": "PDF: seis factores, 0,8/0,9, 0,35; F&P 21 (2004), 533-46. Matiz: que el producto es una cota inferior ya lo admite Plantinga, según el propio texto.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T4",
+  "veredicto": "correcta",
+  "comprobado": "Página del artículo: título, autora, volumen 6 (2018) y tesis.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T5",
+  "veredicto": "correcta",
+  "comprobado": "PDF de Nature 371, 115 (8-9-1994): cita literal.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T6",
+  "veredicto": "correcta",
+  "comprobado": "Página oficial: citas de las creencias 6, 18, 24 y 25 y preámbulo. El título de la página es «What We Believe».",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T7",
+  "veredicto": "correcta",
+  "comprobado": "Página de Ministry: 10-15 de agosto, 114 asistentes (125 designados), dos declaraciones, documento de diez puntos sin voto, objeciones de Ford.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T8",
+  "veredicto": "corregir",
+  "comprobado": "Resumen y conclusiones: 2615 frases; 31,4 %; 61,4 %; conclusión y cuestión abierta. Año y autor confirmados en la portada del informe (LOCRP-00_Pre.pdf): «November, 1988», Fred Veltman.",
+  "correccion": [
+   {
+    "campo": "nota",
+    "dice": "El año se toma del informe conocido como de 1988; conviene confirmarlo.",
+    "cambiar_por": "Año confirmado en la portada del informe: noviembre de 1988."
+   }
+  ]
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T9",
+  "veredicto": "correcta",
+  "comprobado": "Página de la SEP: 2017, Friederich, tres objeciones.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T10",
+  "veredicto": "correcta",
+  "comprobado": "Ficha y pasajes: 10⁻³³ y 10⁻⁹⁰ con previa uniforme, escala de Planck. La frase final (multiverso, diseñador u otra cosa) no se localizó: el resumen solo nombra el multiverso.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T11",
+  "veredicto": "correcta",
+  "comprobado": "Página de la SEP: 6-7-2004, revisión 17-2-2026; argumento atemporal paralelo y soluciones.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T12",
+  "veredicto": "correcta",
+  "comprobado": "Página del artículo: Scriptura 115 (2016), 1-10; Heráclito, estoicos, Filón, Proverbios 8.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T13",
+  "veredicto": "corregir",
+  "comprobado": "Biblegateway abierto: versículos 1 y 14 en RVR1960 coinciden con la cita. La fecha del año 90 no se comprobó.",
+  "correccion": [
+   {
+    "campo": "leida",
+    "dice": "no",
+    "cambiar_por": "parcial"
+   },
+   {
+    "campo": "nota",
+    "dice": "El enlace no se abrió en esta investigación.",
+    "cambiar_por": "Versículos 1 y 14 comprobados en el enlace."
+   }
+  ]
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T14",
+  "veredicto": "correcta",
+  "comprobado": "PDF: Natural History 106 (marzo de 1997), 16-22.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T15",
+  "veredicto": "correcta",
+  "comprobado": "PDF, sección 18 (p. 53 y ss.): fórmula 1/(1+[Pr(¬M)/Pr(M)](q/p)^N); con p>q y N→∞ tiende a 1. El teorema citado queda confirmado; exige previa mayor que cero.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T16",
+  "veredicto": "correcta",
+  "comprobado": "PDF: Philosophy of Science 69(3), 474-496; huellas, «smoking gun» y asimetría.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T17",
+  "veredicto": "correcta",
+  "comprobado": "Página de Cambridge: 92(5), 1477-1487; definiciones de ambas huellas.",
+  "correccion": null
+ },
+ {
+  "area": "fe_filosofia",
+  "id": "T18",
+  "veredicto": "correcta",
+  "comprobado": "Ficha y resumen: entropía de retrodicción y dos comportamientos.",
+  "correccion": null
+ }
+]
