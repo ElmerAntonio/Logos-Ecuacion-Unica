@@ -1,0 +1,41 @@
+{
+ "papel": "matemático",
+ "ronda": 1,
+ "objecion_principal": {
+  "titulo": "La ecuación central es vacía: el «corte más estrecho» es siempre el último, y en el límite la propia E",
+  "texto": "El teorema 1 es correcto para un corte S fijo. La ecuación que se presenta como central, |ln BF(E)| ≤ mín_S máx_s |ln r(s)|, añade un mínimo sobre cortes que no localiza ningún cuello de botella. Por el mismo teorema 1, si S2 está después de S1, máx|ln r(S2)| ≤ máx|ln r(S1)|: el corte más cercano a las huellas nunca es más ancho. El conjunto de todas las huellas también separa X de E y su cociente es r(e)=BF(e). El mínimo se alcanza ahí, y la ecuación queda en |ln BF(E)| ≤ máx_e |ln BF(e)|, una tautología. Si se excluye S=E por la palabra «intermedios», gana el último estado anterior a E. Por tanto, el arquetipo, el antepasado común o la convicción no son «el corte más estrecho» en el sentido de la fórmula, como afirma la tabla de la sección 6; la fila de Física de esa misma tabla pone «el estado presente», y con ese criterio sería la respuesta de todas las filas. Además, una cota superior no autoriza la idea central, «lo que podemos saber no depende de cuántas huellas tengamos, sino del paso más estrecho»: depende de ambas cosas, y solo deja de depender del número al saturarse la cota. La tabla de la sección 7 lo contradice, y también la fila de Babbage y Earman. Ninguna fila de la sección 6 da un r(s) ni un BF calculado con la ecuación.",
+  "evidencia": "Cálculo propio con Fraction: 5000 cadenas X→S1→S2→S3→E al azar, 0 casos en que un corte posterior fuera más ancho que uno anterior; el mínimo estuvo en E (o empató con E) en todos. Con un S binario de r=10 y copias con error 0,3, todas favorables, BF = 1,56; 2,64; 6,30; 9,80 para n = 1, 2, 4, 8 con la misma cota 10. En la sección 7, con el mismo cuello de botella, pasar de 4 a 8 copias baja el error de 17,9 a 14,0 y de 23,8 a 19,1. comprobar_corte() solo prueba un corte fijo; nunca prueba el mín_S.",
+  "gravedad": "fatal",
+  "que_la_resolveria": "Quitar el mín_S como contenido central y enunciar la cota para un corte S fijado de antemano por una razón histórica o física; decir que es un techo y no el valor de lo que se sabe; corregir la idea central («el número cuenta hasta saturar el techo») y la columna «corte más estrecho»; y calcular r(s) con números en al menos un caso real. La gravedad fatal se limita a la ecuación con mín_S y a la idea central; el teorema 1 para S fijo queda en pie."
+ },
+ "otras": [
+  {
+   "titulo": "El teorema 4 es falso en su segunda mitad: BF = 1 no implica probabilidad final igual a la previa",
+   "texto": "Con más de dos hipótesis, BF(H,N)=1 solo conserva el cociente P(H)/P(N). Si las huellas descartan una tercera hipótesis, P(H|E) cambia. La propia teoría incluye rivales j y π_∅ en la fórmula de la probabilidad final, así que no está en el caso de dos hipótesis. La derivación también va al revés: r(s)=1 basta para BF=1, pero P(E|H)=P(E|N) no obliga a r(s)=1 en un corte intermedio; BF=1 sale directamente de P3.",
+   "evidencia": "Previas 1/3, 1/3, 1/3 y verosimilitudes 1, 1, 0,01: P(H|E) = 0,4975 y no 0,3333, con BF(H,N)=1.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Enunciar: «el cociente entre las probabilidades de H y N no cambia»; la igualdad con la previa solo vale si H y N son las únicas hipótesis o si todas predicen lo mismo."
+  },
+  {
+   "titulo": "La definición de corte por rutas no garantiza la hipótesis del teorema 1",
+   "texto": "S se define como lo que está en «toda ruta de X a E». P1 admite causas comunes, y con ellas eso no basta: hace falta separación condicional (d-separación). Si una causa oculta U influye en S y en E, condicionar en S abre la dependencia X–U, y P(E|S) deja de ser igual bajo H y N aunque la única ruta de X a E pase por S. Es el caso delicado de los testimonios: una expectativa previa que influye en la convicción y también en el relato. El enunciado del teorema se salva porque exige la igualdad aparte, pero el mín_S recorre cortes definidos solo por la tabla.",
+   "evidencia": "X→S←U→E y S→E, U equiprobable; H: S=U, N: S=1−U, E = S xor U, cada copia con error 0,01. Resultado: r(s) = 1 para los dos estados, luego la cota es BF = 1, pero BF(E) = 0,0202 o 49,5.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Definir corte por E ⟂ (hipótesis) | S, exigir que no haya causas ocultas comunes a S y E, o incluirlas en S, y justificarlo en la fila de testimonios."
+  },
+  {
+   "titulo": "La prueba real y PH1-PH2 no ponen a prueba la ecuación, y pueden fallar con P2 exacta",
+   "texto": "La sección 7 mide errores de parsimonia por posición; no calcula ningún BF ni ningún r(s). PH1 no se deduce de los teoremas: la recuperación depende del número de estados, las reversiones y las longitudes de rama. PH1 abarca «cualquier genealogía biológica o de textos», donde hay caracteres de 2 o 4 estados y no de 20. PH2 tampoco se deduce: si una rama casi no cambió, sus copias superan a una mezcla con ramas muy cambiadas. Y la «refutación general» solo atribuiría el fallo a P2 o a un corte mal identificado, nunca a la ecuación. Que PH1 o PH2 se cumplan o fallen no informa sobre el teorema.",
+   "evidencia": "Simulación de Markov exacta (sin contaminación, 3 ramas de 4 copias, 3000 posiciones, fitch() del propio código, cuello de botella con 6 % de cambios). Con 2 estados y error por copia 0,1, 0,2 y 0,3 se recupera cerca del 12-13 %, 25-27 % y 38 % (dos series): con 0,3 supera el 25 % que hace «fallar» PH1, y con 0,2 queda en el límite. Con 20 estados y errores 0,2 y 0,3, entre el 2 % y el 4 %. Son tasas de error altas; con 0,05 PH1 se cumple (5 %). PH2: con cambios de rama 0,005, 0,3 y 0,3, cuatro copias de la rama corta dan 6,0 % de error y cuatro repartidas 11,4 %; el promedio de las tres ramas sí es peor que repartir, y el texto no dice cuál de las dos comparaciones vale.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Deducir para cada genealogía el valor esperado con sus estados y tasas, y fijar el fallo respecto a él; aclarar qué rama se compara en PH2; presentar la sección 7 como ilustración del cuello de botella, o calcular en ella BF y r(s)."
+  },
+  {
+   "titulo": "Límites y unidades que faltan en las tablas y en el intervalo",
+   "texto": "(a) Segunda ley: un proceso de Markov cualquiera no la da; hace falta distribución estacionaria uniforme, o hablar de entropía relativa. La ficha FC7 lo dice y la tabla lo omite. (b) Cosmos: √(2/N) es el error relativo de una potencia o varianza; el de la amplitud es √(1/2N), 0,06 %. Es una cota de estimación, no sale de la ecuación central, donde r(s) entre dos gaussianas de distinta varianza no está acotado. (c) Teorema 3: «reconstruir» significa acertar más que al azar en un árbol infinito, no recuperar el original (lo dice la ficha MA2). (d) Intervalo: sumar π_∅ sin factor supone ℓ_∅ ≤ 1; con datos continuos ℓ es una densidad, puede tener unidades y superar 1, y entonces el mínimo falla. (e) El teorema de Bayes no se «recupera» en un límite: P3 ya lo supone.",
+   "evidencia": "(a) Cadena de dos estados con 0,6 de quedarse en A y 0,02 de volver a A, desde 50/50: la entropía baja de 1 a 0,39 bits en 5 pasos. (b) Simulación con N=2000: 3,12 % en potencia (fórmula 3,16 %) y 1,56 % en amplitud (1,58 %). (c) resultados_huella.json: b=3, ε=0,2, bλ²=1,08 > 1, acierto 0,675 a 20 niveles. (d) π_H=π_∅=0,5, densidades 5 y 20: P(H|E)=0,20, por debajo del «mínimo» 0,83.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Añadir cada hipótesis en su fila; escribir «potencia» en lugar de «amplitud»; definir «reconstruir»; exigir ℓ como probabilidad de datos discretos o poner una cota explícita a ℓ_∅; quitar Bayes de la lista de lo recuperado."
+  }
+ ]
+}

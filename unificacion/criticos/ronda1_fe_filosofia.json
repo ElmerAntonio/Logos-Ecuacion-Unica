@@ -1,0 +1,41 @@
+{
+ "papel": "especialista en fe y filosofía",
+ "ronda": 1,
+ "objecion_principal": {
+  "titulo": "El límite de la fe no se deduce de la teoría, y la evidencia a favor y en contra de Dios queda fuera sin decirlo",
+  "texto": "La sección 1 dice que donde dos ideas predicen las mismas huellas «ahí empiezan las creencias», y la 9 presenta «el límite de la fe como consecuencia». No lo es. El teorema 4 es un condicional: SI P(E|H)=P(E|N) para toda huella, entonces BF=1. La teoría no muestra que ninguna creencia concreta cumpla la condición; lo deja en «caso por caso» y no examina ningún caso. Hay tres fallos. (a) Creencia y BF=1 son cosas distintas. Un suceso trivial cuyas huellas se borraron da BF=1 y no es asunto de fe; y creencias centrales (creación, resurrección, un Dios bueno y todopoderoso) sí hacen esperar unas cosas más que otras. (b) La tabla de la sección 6 divide la fe en «acción que deja huellas: se evalúa como historia» y «la que no: fuera de la medición». Falta un tercer caso: rasgos generales del mundo y huellas esperadas que no aparecen. El mal, el ocultamiento y el ajuste fino no son sucesos históricos ni carecen de peso probatorio. La teoría no los nombra, aunque su bibliografía los recoge. Eso protege al teísmo de sus dos objeciones más fuertes y priva al teísta de sus argumentos generales: es injusto con ambos. (c) BF=1 solo dice que esos datos no mueven la previa. No dice que las dos ideas valgan lo mismo ni que la razón calle: quedan la simplicidad, la coherencia y las previas, que es donde se discute.",
+  "evidencia": "Sección 1 («Ahí empiezan las creencias»), sección 6 (fila Fe), sección 9 punto 1. Búsqueda en 03_TEORIA.md: ninguna mención de mal, sufrimiento, ocultamiento, ausencia ni ajuste fino. unificacion/fuentes.json, FE2 (Tooley, sobre Draper): el reparto de placer y dolor es más probable con una causa indiferente, «una razón de verosimilitudes en contra del teísmo», o sea BF distinto de 1. FE1 recoge el argumento de Schellenberg; FE9 y FE10, el ajuste fino. Uso esas fichas; no pude abrir las entradas originales (acceso bloqueado). Ejemplo ilustrativo: si H da 0,8 a una huella y N da 0,1, no hallarla da BF=0,2/0,9=0,22.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Quitar «ahí empiezan las creencias» y «con el límite de la fe como consecuencia», o limitarlos a «las creencias que, además, predigan lo mismo que su rival, si las hay». Añadir a la fila Fe el tercer caso, con el mal, el ocultamiento y el ajuste fino marcados «en debate», e incluir la ausencia de huellas esperadas dentro de E."
+ },
+ "otras": [
+  {
+   "titulo": "El supuesto P2 no es neutral cuando H incluye la acción de Dios",
+   "texto": "La ley del corte exige que, dado S, las copias sean iguales bajo H y bajo N. En historia religiosa eso es parte de lo que se discute: si Dios actuó, el creyente puede sostener que también guió la transmisión, dio testimonio después o dejó rutas que no pasan por la convicción de la comunidad; y un escéptico puede proponer copistas interesados. Aceptar el corte equivale a suponer que, tras el suceso, todo sigue igual. La teoría avisa en general de que P2 puede fallar, pero no de que aquí falla de forma sistemática según la hipótesis, y la fila de testimonios solo declara incierto el valor de r(s), no el supuesto.",
+   "evidencia": "P2 y fila «Historia: testimonios» («matemática; el valor de r(s) es histórico»). Contraejemplo: P(S|H)=(0,9; 0,1), P(S|N)=(0,3; 0,7), luego máx r=3; si P(E|S) es (0,5; 0) con H y (0,05; 0) con N, BF=30, diez veces el techo.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Decir en la fila de testimonios que P2 también está en debate, enumerar las rutas que no pasan por el corte y dar el techo como condicional: «si la transmisión fue igual con H y con N»."
+  },
+  {
+   "titulo": "El mínimo sobre cortes es trivial: en una cadena siempre gana el último paso",
+   "texto": "La ecuación central toma el corte más estrecho. Pero cada paso posterior es un procesamiento del anterior, así que su máximo |ln r| nunca es mayor. En una cadena, el mínimo está siempre en el último corte; llevado hasta E, la fórmula queda |ln BF(E)| ≤ máx_e |ln BF(e)|, que no informa de nada. Por tanto, el arquetipo, el antepasado común o la comunidad no son «el corte más estrecho» de la tabla. El teorema 1 para un corte fijo sigue siendo correcto y útil: pone techo a cualquier número de copias posteriores. Tampoco se sostiene que lo que podemos saber «no depende de cuántas huellas tengamos»: el corte da un techo, y por debajo de él el número cuenta.",
+   "evidencia": "Simulación propia con aritmética exacta: 5000 cadenas S1→S2→S3→E al azar; en 0 casos el mínimo quedó fuera del último paso. Tabla de la sección 7: con 4 copias repartidas hay 12,4 errores; con 19, 8,7. Sección 8: con copias independientes «el factor crece sin techo».",
+   "gravedad": "seria",
+   "que_la_resolveria": "Enunciar la ley para un corte S fijo («por muchas copias que se hagan después de S…»), quitar mín_S o explicar que es trivial, y cambiar la frase de la sección 1 por «además del número de huellas, hay un techo»."
+  },
+  {
+   "titulo": "La refutación general no puede ocurrir, y las pruebas reales no tocan la fe ni los testimonios",
+   "texto": "Se dice que la teoría caería ante «una huella que dé un factor de Bayes fuera del intervalo». Un factor de Bayes no se observa: se calcula con un modelo. Si el modelo cumple P2, salir del intervalo es imposible; si no lo cumple, se dirá que el corte estaba mal identificado. En historia y fe no hay un valor verdadero con el que comparar. PH1 y PH2 sí son refutables, pero solo prueban reconstrucción de genealogías; su éxito no puede contarse como apoyo a las filas de testimonios o de fe.",
+   "evidencia": "Sección 10, «Refutación general», que incluye la salvedad «con el corte bien identificado»; sección 11, que admite que falta la frecuencia con que nace una convicción así sin el suceso.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Sustituirla por una prueba de P2 que se pueda observar en cada área (independencia condicional en casos con origen conocido) y declarar que testimonios y fe no tienen hoy prueba propia."
+  },
+  {
+   "titulo": "Teorema 4 mal derivado, regla de honestidad incompleta y lectura forzada del Logos",
+   "texto": "1) «Sale del teorema 1 con r(s)=1» invierte la implicación: que las huellas no distingan no obliga a r(s)=1 en el corte; el canal pudo borrar la diferencia. El teorema es cierto, pero por definición de BF. Además, mezcla dos cosas distintas: huellas perdidas e hipótesis indistinguibles en principio. 2) «Una creencia puede entrar en la previa, nunca en los datos» omite que también entra en la verosimilitud: P(E|Dios) depende de lo que se crea que Dios haría. 3) Conectar Juan 1:1 como «una palabra que se transmite» fuerza el texto: allí el Verbo es creador y es Dios, no un mensaje que se copia.",
+   "evidencia": "Contraejemplo: P(S|H)=(0,9; 0,1), P(S|N)=(0,1; 0,9), canal 1/2-1/2: r=9 y 1/9, y BF=1 para toda huella. Regla de honestidad en la sección 3. Fila Logos de la sección 6 frente a fuentes.json FE12, que presenta al Logos como orden, razón y mediador de la creación, y a Jesús como creador.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Derivar el teorema 4 de la definición de BF; añadir a la regla «y en la verosimilitud, donde hay que declararla»; decir que la analogía del Logos es del autor y no el sentido de Juan."
+  }
+ ]
+}

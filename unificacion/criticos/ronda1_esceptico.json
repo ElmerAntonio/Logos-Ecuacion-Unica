@@ -1,0 +1,41 @@
+{
+ "papel": "escéptico general",
+ "ronda": 1,
+ "objecion_principal": {
+  "titulo": "La ecuación central no se calcula en ninguna de las áreas que dice unir: es Bayes con una cota conocida, más una analogía",
+  "texto": "El teorema 1 es correcto, pero es probabilidad elemental: vale para cualquier variable intermedia de cualquier asunto (un diagnóstico, un rumor, una red), así que «valer» en cosmos, vida e historia no une nada propio de ellas. La unificación exigiría dar en cada área H, N, S y los valores r(s), y obtener una cota que diga algo. La teoría no lo hace en ninguna. Lo que la tabla del §6 pone en cada fila es otra cosa: error de muestreo en el cosmos, tasa de mutación en la vida, supervivencia de manuscritos en los textos, y «el valor de r(s) es histórico» en los testimonios. Son cuatro cálculos distintos bajo la palabra «huella», no cuatro usos de una ecuación. El caso del cosmos además no encaja: √(2/N) sale de la varianza de una muestra gaussiana con N modos, no de una pérdida por copia ni de un corte; y si se aplica la ecuación central a dos amplitudes distintas, r(s) no está acotado y el techo es infinito. Explicación más simple: basta el teorema de Bayes con dependencia entre evidencias, junto con los métodos que cada campo ya tiene. Con esta teoría nadie puede hoy calcular algo que antes no pudiera.",
+  "evidencia": "§4 y §6 de 03_TEORIA.md; ninguna entrada de resultados_huella.json contiene r(s) ni una cota de BF para un caso real: «corte» son 2000 distribuciones al azar y «real» cuenta errores de parsimonia. Cálculo propio para el cosmos, con s = suma de cuadrados de N = 100 modos y varianzas 1,0 y 1,1: ln r = 4,3 con s/N = 2; 40,7 con s/N = 10; 449,8 con s/N = 100. Crece sin límite.",
+  "gravedad": "fatal",
+  "que_la_resolveria": "Un cálculo completo con la misma ecuación en al menos dos áreas (H, N, S, r(s) con fuente y cota finita) que cambie una conclusión que el método habitual del campo no daba. Si no, rebajar «matemática y causal, respaldada» a «analogía con un teorema general en común» y dejar de llamarla unificación. La gravedad se refiere a la unificación, no a los teoremas."
+ },
+ "otras": [
+  {
+   "titulo": "La frase central es falsa: lo que se puede saber sí depende de cuántas huellas hay",
+   "texto": "El §1 dice que lo que podemos saber «no depende de cuántas huellas tengamos, sino del paso más estrecho por el que pasaron todas». El corte solo da un techo; por debajo de él, el número de huellas cuenta. Lo contradicen el propio teorema 3 (el resultado depende de b, el número de copias), el §8 (con copias independientes «el factor crece sin techo») y la tabla del §7.",
+   "evidencia": "§7: repartidas, de 4 a 8 a 19 copias el error baja de 12,4 a 9,9 y a 8,7. resultados_huella.json: dentro de una sola rama (30), de 1 a 8 copias baja de 23,6 a 14,0, y el mínimo previsto era 7: ni con todas las copias se llega al límite del cuello de botella.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Escribir: «el paso más estrecho pone un techo; por debajo de él, cuentan el número y la independencia de las huellas»."
+  },
+  {
+   "titulo": "El «corte más estrecho» no es el que la teoría señala",
+   "texto": "Por el mismo teorema 1, bajar un corte hacia las huellas nunca sube max|ln r|. Por tanto el mínimo de la ecuación central se alcanza siempre en la última capa antes de las huellas; y si se admite S = E, la ecuación se reduce a |ln BF(E)| ≤ máx_e |ln BF(e)|, que es trivial. El arquetipo o el antepasado común son cortes válidos y cómodos, pero no los «más estrechos» en el sentido de la fórmula: sus primeras copias, tomadas juntas, dan una cota igual o menor. La imagen del cuello de botella y el mínimo de la ecuación son dos ideas distintas.",
+   "evidencia": "Simulación propia: 5000 cadenas al azar X→S1→S2→S3→S4 con 3 estados; el mínimo de máx|ln r| cayó en la última capa 5000 de 5000 veces.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Quitar el mínimo sobre S, o definir qué cortes compiten y por qué, y llamar al arquetipo «un corte que se puede analizar», no «el más estrecho»."
+  },
+  {
+   "titulo": "La prueba real y PH1 casi no podían fallar, y la refutación general tiene salida",
+   "texto": "PH1 mide si los descendientes de un nodo recuperan justo las posiciones que ese nodo ya había cambiado. Hacerlo exige que la mutación se deshaga: cualquier modelo corriente de sustitución predice casi cero, sin teoría de la huella. PH2 es la ventaja esperable de muestrear ramas distintas. Que se cumplan apoya la filogenia habitual, no la unificación. La refutación general tampoco arriesga: si falla, se culpa a P2 y «la teoría perdería esa área», o se dice que el corte no estaba «bien identificado». Y como un BF se calcula con un modelo, si este cumple P2 no puede salirse del intervalo.",
+   "evidencia": "Simulación propia: 1000 genealogías con el mismo árbol y las mismas distancias, sustituciones uniformes y el código fitch de huella.py. Recuperación media 0,16 %, máxima 3,5 %; ninguna llegó al 15 % ni al 25 % de PH1. Dato real: 1,3 de 36 = 3,7 %.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Una predicción cuyo resultado difiera entre esta teoría y la filogenia o la crítica textual habituales, con un criterio fijado antes para identificar el corte."
+  },
+  {
+   "titulo": "Falta el antecedente más cercano, y la novedad 1 queda en duda",
+   "texto": "El §9 presenta como no encontrado el uso de una misma regla en varias ciencias del pasado. Aviezer Tucker, Our Knowledge of the Past (Cambridge, 2004), ya une historiografía, crítica bíblica y textual, lingüística comparada y biología evolutiva como inferencia bayesiana de una causa común a partir de evidencias que conservan información. No usa, que yo haya visto, la cota del corte ni incluye el cosmos, pero deja la novedad en añadir una desigualdad conocida y un área donde no se aplica (objeción principal). Que la fe quede fuera tampoco es una consecuencia nueva: el teorema 4 dice que si dos hipótesis predicen lo mismo, los datos no las distinguen, y eso ya es Bayes.",
+   "evidencia": "Leídos solo extractos, no el libro: ficha de Cambridge University Press y reseña de Notre Dame Philosophical Reviews (ndpr.nd.edu/reviews/our-knowledge-of-the-past-a-philosophy-of-historiography/), que cita «the transmission of information over time, from event to evidence» (p. 21). «Tucker» no aparece en fuentes.json.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Citar y leer a Tucker, decir qué añade la teoría a su propuesta y reducir la novedad 1 a eso."
+  }
+ ]
+}

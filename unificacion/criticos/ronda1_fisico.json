@@ -1,0 +1,41 @@
+{
+ "papel": "físico",
+ "ronda": 1,
+ "objecion_principal": {
+  "titulo": "En el cosmos la «ecuación central» no se aplica: el número de modos no es un corte y la cota de la teoría sale infinita",
+  "texto": "La fila Cosmos (§6) presenta como «corte más estrecho» los 1 430 000 modos y de ahí saca √(2/N) = 0,12 %. Eso no es la ley del corte. (a) Un corte S es un conjunto de estados intermedios con P(s|H) y P(s|N); N es un tamaño de muestra. (b) √(2/N) es varianza de muestreo (información de Fisher de un campo gaussiano), no pérdida por copias, y no se deduce de ninguno de los cuatro teoremas. (c) Si se aplica de verdad |ln BF| ≤ máx|ln r(s)| a N modos gaussianos con varianzas distintas bajo H y N, ln r = −(N/2)·ln(1+δ) + (Σx²/2)·δ/(1+δ) no está acotado: la cota es infinita y no dice nada. (d) √(2/N) mejora precisamente al aumentar N: contradice la frase central de §1, «lo que podemos saber no depende de cuántas huellas tengamos, sino del paso más estrecho». Por tanto falla en una de sus cuatro áreas la afirmación de «una misma regla, la del corte más estrecho, en cosmos, genes, textos y testimonios» (§9.1), que es la aportación principal que declara. El teorema 1 sigue siendo cierto; lo que cae es su uso aquí.",
+  "evidencia": "Abierto: Planck 2018 I (https://arxiv.org/abs/1807.06205) define el número de modos como «2 times the square of the total S/N in the power spectra», es decir, un recuento de señal/ruido, y avisa de que traducirlo a parámetros «is not straightforward» por las degeneraciones. Además, el límite de 0,12 % solo usa TT: el mismo párrafo añade 64 000 TE, 109 000 EE y 3 000 de lente y habla de 900 σ, o sea 0,11 %; y es para la potencia: para la amplitud del campo sería la mitad, 0,06 %. Cálculo propio (/tmp/c.py), N = 1 430 000 y δ = 1 %: ln BF típico si H es cierta ≈ 33, mientras ln r llega a 7 044, 63 678 y 700 806 para Σx² = 2N, 10N y 100N, sin techo. √(2/N) pasa de 14 % con N = 100 a 1,4 % con 10 000 y a 0,12 % con 1 430 000.",
+  "gravedad": "fatal",
+  "que_la_resolveria": "Retirar el cosmos de la lista de áreas unidas por la ley del corte, o definir un S cosmológico con r(s) acotado y deducir de él una cifra comprobable. Presentar √(2/N) como lo que es, un límite de muestreo, y corregir en §1 «no depende de cuántas huellas»: depende de ambas cosas."
+ },
+ "otras": [
+  {
+   "titulo": "Con el corte definido por rutas, la doble rendija da un factor de Bayes fuera del intervalo",
+   "texto": "§4 define S como estados intermedios por los que pasa «toda ruta de X a E» y suma probabilidades: P(E|H) = Σ P(E|s)P(s|H). En mecánica cuántica se suman amplitudes. Sean H = fase relativa 0 y N = fase relativa π, preparadas en la fuente, y S = rendija. Toda ruta pasa por S y r(s) = 1 en las dos rendijas; el teorema 1 daría BF = 1 y el teorema 4, que nada distingue H de N. Las franjas se intercambian y el detector sí las distingue. El teorema no es falso: falla P2. Pero la teoría dice en §10 que entonces «perdería esa área», incluye la física sin limitarla a registros clásicos y no menciona la coherencia ni ofrece la versión cuántica.",
+   "evidencia": "Cálculo propio: P(E|H) = (1+cos φ)/2 y P(E|N) = (1−cos φ)/2; con φ = 0,5 rad, BF = 15,3 frente a una cota de 1; con visibilidad 0,9, BF máximo = 19. La formación de franjas electrón a electrón está observada (Tonomura y otros 1989, según https://physicsworld.com/a/the-double-slit-experiment/, abierto). El desfase π entre H y N es mi construcción, física estándar.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Limitar P2 a registros decoheridos (variables clásicas) o formular el corte con estados cuánticos ρ_H, ρ_N y divergencia relativa máxima; y sustituir la definición por «rutas» por la de independencia condicional P(E|S,H) = P(E|S,N)."
+  },
+  {
+   "titulo": "La luz del fondo cósmico no cumple P2: el canal depende de la hipótesis y hay rutas que lo rodean",
+   "texto": "El teorema exige P(E|S) igual bajo H y N. Las hipótesis cosmológicas difieren justamente en lo que pasa después de los 380 000 años: reionización (τ), materia que desvía la luz, energía oscura, geometría. Dos hipótesis con idéntico estado a 380 000 años tienen r(s) = 1 y, sin embargo, se distinguen. Además, la distribución de galaxias guarda información inicial que no pasa por esos fotones, así que el fondo cósmico no separa el pasado de todas las huellas. La tabla marca el cosmos como «respaldada» sin avisar de nada de esto.",
+   "evidencia": "Abiertos: Planck 2018 I detecta el efecto de lente a más de 40 σ y lo describe como huella de la materia a lo largo de 13 800 millones de años de recorrido; Planck 2018 VI (https://arxiv.org/abs/1807.06209) mide τ = 0,054 ± 0,007 y combina con BAO. Cálculo propio simplificado (solo atenuación e^(−τ), sin degeneración con A_s): mismo S, τ = 0,0544 frente a 0,04, 143 000 modos, ln BF ≈ 35 donde la ley del corte daría 0.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Limitar la fila a hipótesis sobre el estado inicial con la misma física posterior, o incluir en S los parámetros y la materia de la línea de visión; quitar «respaldada» mientras no se justifique P2."
+  },
+  {
+   "titulo": "Física: «el estado presente» es un corte trivial, y la pérdida es de grano grueso, no irrecuperable",
+   "texto": "Si S es el estado presente, S ya contiene E y el teorema solo dice que el BF de las huellas no supera el del estado que las incluye: no limita nada de forma útil. En un sistema aislado la evolución es reversible (Liouville, unitariedad): cada instante conserva toda la información (η = 1) y no hay un paso más estrecho. La pérdida aparece al describir solo variables macroscópicas, que en general no son de Markov: la información puede volver. La teoría no dice a qué nivel de descripción se aplica P2. En §8, «monotonía de la segunda ley» omite además la hipótesis de distribución estacionaria uniforme que su propia ficha FC7 exige: con otra estacionaria, la entropía de un proceso de Markov puede bajar.",
+   "evidencia": "Eco de espín: un artículo sobre ecos y la paradoja de Loschmidt (https://pines.berkeley.edu/sites/default/files/publications/spin_echoes_and_loschmidts_paradox.pdf, abierto por extracto) explica que la magnetización que parecía perdida reaparece por dinámica reversible. Simulación propia con 100 000 espines: magnetización 1 → 0,003 en T = 5 → 1,0 en T = 10 tras el pulso. FC7 en unificacion/fuentes.json.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Declarar el nivel de descripción y la condición de Markov macroscópica, cambiar el corte por uno no trivial o dejar la celda vacía, y añadir la hipótesis estacionaria en §8."
+  },
+  {
+   "titulo": "Teorema 3: la explicación de por qué sobrevivió la vida no se sigue del umbral",
+   "texto": "«La vida y los textos han sobrevivido porque se copian más deprisa de lo que se estropean» aplica b(1−2ε)² > 1, que vale para un árbol regular donde todas las copias sobreviven, los errores son neutros y se observan todas las hojas. En una población de tamaño constante cada ejemplar deja una copia superviviente de media, b neto = 1, y el umbral no se supera con ningún ε > 0. Lo que mantiene secuencias funcionales es también la selección, que rompe el canal idéntico e independiente. La reconstrucción del origen tampoco es lo mismo que la supervivencia.",
+   "evidencia": "Cálculo: b = 1 y ε = 1,3 × 10⁻⁸ dan 0,99999995 < 1. La ficha MA2 limita el teorema al árbol b-ario infinito con errores iguales e independientes y define «reconstruible» como información que no tiende a cero. El papel de la selección lo cito de memoria.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Quitar el «porque» o rebajarlo a analogía, usar el número neto de copias supervivientes y mencionar la selección."
+  }
+ ]
+}
