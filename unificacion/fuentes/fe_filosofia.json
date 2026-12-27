@@ -1,0 +1,310 @@
+[
+ {
+  "id": "T1",
+  "tema": "ocultamiento de Dios",
+  "titulo": "Hiddenness of God",
+  "autores": [
+   "Daniel Howard-Snyder",
+   "Adam Green"
+  ],
+  "anio": 2022,
+  "donde": "Stanford Encyclopedia of Philosophy",
+  "enlace": "https://plato.stanford.edu/entries/divine-hiddenness/",
+  "tipo": "revisión",
+  "aporta": "Expone el argumento de Schellenberg: si existe un Dios perfectamente amante, no habría personas capaces que no crean sin resistirse; las hay; luego ese Dios no existe. Reúne respuestas: razones de Dios para permitirlo, límites a lo que exige el amor perfecto y formas de fe sin creencia plena.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Primera edición de 2016, revisión de 2022. Leída con extractor automático."
+ },
+ {
+  "id": "T2",
+  "tema": "mal y sufrimiento",
+  "titulo": "The Problem of Evil",
+  "autores": [
+   "Michael Tooley"
+  ],
+  "anio": 2015,
+  "donde": "Stanford Encyclopedia of Philosophy",
+  "enlace": "https://plato.stanford.edu/archives/spr2024/entries/evil/",
+  "tipo": "revisión",
+  "aporta": "Distingue el argumento lógico (Dios y el mal son incompatibles) del evidencial (el mal hace improbable a Dios) y prefiere el segundo. Recoge a Draper: el reparto de placer y dolor es más probable si la causa es indiferente que si hay un Dios bueno, es decir, una razón de verosimilitudes en contra del teísmo.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Falta el último tramo, que incluye la sección 7.2 sobre el libre albedrío."
+ },
+ {
+  "id": "T3",
+  "tema": "probabilidad y fe",
+  "titulo": "Response to Plantinga's Argument from «Dwindling Probabilities»",
+  "autores": [
+   "Richard Swinburne"
+  ],
+  "anio": 2004,
+  "donde": "Oxford; basado en Faith and Philosophy 21, 533-546",
+  "enlace": "https://users.ox.ac.uk/~orie0087/pdf_files/Responses%20to%20Controversies/Response%20to%20Dwindling%20Probabilities.pdf",
+  "tipo": "crítica",
+  "aporta": "Plantinga encadena seis pasos de 0,8 o 0,9 y obtiene cerca de 0,35. Swinburne responde que ese producto es solo una cota inferior y que añadir evidencia en cada paso puede subir la probabilidad.",
+  "postura": "en contra",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "El libro de Plantinga (Warranted Christian Belief, 2000) no se abrió; se cita a través de Swinburne."
+ },
+ {
+  "id": "T4",
+  "tema": "probabilidad y fe",
+  "titulo": "Of Generic Gods and Generic Men: The Limits of Armchair Philosophy of Religion",
+  "autores": [
+   "Lydia McGrew"
+  ],
+  "anio": 2018,
+  "donde": "Journal of Analytic Theology 6",
+  "enlace": "https://jat-ojs-baylor.tdl.org/jat/article/view/201/443",
+  "tipo": "original",
+  "aporta": "Defiende que la evidencia de un acto concreto, como la resurrección, puede apoyarlo sin establecer antes la probabilidad de un teísmo genérico, y que la razón de verosimilitudes es muy favorable.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Autora favorable al argumento histórico. No resuelve cuánto dependen entre sí los testimonios."
+ },
+ {
+  "id": "T5",
+  "tema": "unificaciones con Dios",
+  "titulo": "Piety in the sky (reseña de The Physics of Immortality, de Frank J. Tipler)",
+  "autores": [
+   "George Ellis"
+  ],
+  "anio": 1994,
+  "donde": "Nature 371, 115",
+  "enlace": "https://www.nature.com/articles/371115a0.pdf",
+  "tipo": "crítica",
+  "aporta": "Califica el intento de Tipler de deducir a Dios y la resurrección desde la cosmología como «a masterpiece of pseudoscience».",
+  "postura": "en contra",
+  "leida": "parcial",
+  "etiqueta": "descartada",
+  "nota": "Precedente directo de lo que esta teoría debe evitar: deducir la fe de la física. El libro de Tipler no se abrió."
+ },
+ {
+  "id": "T6",
+  "tema": "adventismo",
+  "titulo": "What Adventists Believe (28 creencias fundamentales)",
+  "autores": [
+   "Iglesia Adventista del Séptimo Día"
+  ],
+  "anio": 2026,
+  "donde": "adventist.org",
+  "enlace": "https://www.adventist.org/beliefs/",
+  "tipo": "fuente primaria",
+  "aporta": "Texto oficial. Creencia 6: «a recent six-day creation». Creencia 18: el don de profecía se manifestó en Elena G. de White. Creencia 24: en 1844 Cristo entró en la segunda y última fase de su ministerio expiatorio. Creencia 25: la venida será literal, personal, visible y mundial. El preámbulo admite revisiones.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "creencia",
+  "nota": "Año de consulta. Se citan solo las creencias 1, 2, 6, 18, 24 y 25."
+ },
+ {
+  "id": "T7",
+  "tema": "adventismo",
+  "titulo": "Editorial perspectives (sobre el Comité de Glacier View)",
+  "autores": [
+   "J. R. Spangler"
+  ],
+  "anio": 1980,
+  "donde": "Ministry, octubre de 1980",
+  "enlace": "https://www.ministrymagazine.org/archive/1980/10/editorial-perspectives",
+  "tipo": "original",
+  "aporta": "Del 10 al 15 de agosto de 1980, 114 delegados estudiaron las objeciones de Desmond Ford al principio de día por año, a la lectura de Daniel 8:14 y a la fecha de 1844. Se aprobaron dos declaraciones de consenso; el documento de diez puntos sobre Ford se leyó sin votarse.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Autor de la dirección de la iglesia. Muestra que 1844 se discute también dentro del adventismo."
+ },
+ {
+  "id": "T8",
+  "tema": "adventismo",
+  "titulo": "Full Report of the Life of Christ Research Project, resumen y conclusiones",
+  "autores": [
+   "Fred Veltman"
+  ],
+  "anio": 1988,
+  "donde": "Archivos Adventistas",
+  "enlace": "https://documents.adventistarchives.org:443/Resources/LOCRP/LOCRP-18_SumCon.pdf",
+  "tipo": "original",
+  "aporta": "En 15 capítulos de El Deseado de todas las gentes (2615 frases), el 31,4 % depende de fuentes literarias y el 61,4 % es independiente. Concluye que el contenido es en su mayor parte derivado y deja abierta la cuestión de por qué no se admitió.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Encargado por la propia iglesia. El año se toma del informe conocido como de 1988; conviene confirmarlo."
+ },
+ {
+  "id": "T9",
+  "tema": "ajuste fino",
+  "titulo": "Fine-Tuning",
+  "autores": [
+   "Simon Friederich"
+  ],
+  "anio": 2017,
+  "donde": "Stanford Encyclopedia of Philosophy",
+  "enlace": "https://plato.stanford.edu/archives/win2020/entries/fine-tuning/",
+  "tipo": "revisión",
+  "aporta": "Reúne las objeciones: medida uniforme infinita, evidencia ya conocida y efecto de selección (Sober), con sus respuestas. No da veredicto.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Edición de invierno de 2020."
+ },
+ {
+  "id": "T10",
+  "tema": "ajuste fino",
+  "titulo": "Fine-Tuning in the Context of Bayesian Theory Testing",
+  "autores": [
+   "Luke A. Barnes"
+  ],
+  "anio": 2017,
+  "donde": "arXiv 1707.03965",
+  "enlace": "https://arxiv.org/abs/1707.03965",
+  "tipo": "original",
+  "aporta": "Sostiene que la falta de normalización afecta a toda teoría con parámetros libres y se evita acotando con la escala de Planck. Con previas uniformes obtiene unos 10⁻³³ para el Higgs y 10⁻⁹⁰ para la constante cosmológica. Deja abierto si lo explica un multiverso, un diseñador u otra cosa.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Los números dependen de la previa elegida."
+ },
+ {
+  "id": "T11",
+  "tema": "presciencia y libertad",
+  "titulo": "Foreknowledge and Free Will",
+  "autores": [
+   "Linda Zagzebski"
+  ],
+  "anio": 2026,
+  "donde": "Stanford Encyclopedia of Philosophy",
+  "enlace": "https://plato.stanford.edu/archives/sum2026/entries/free-will-foreknowledge/",
+  "tipo": "revisión",
+  "aporta": "La atemporalidad de Dios no resuelve por sí sola el dilema: se puede construir un argumento paralelo para el conocimiento atemporal. Reúne las salidas de Boecio, Ockham, Molina y la dependencia, con sus objeciones.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Primera edición de 2004, revisión de 2026. Coincide con lean/Pike.lean."
+ },
+ {
+  "id": "T12",
+  "tema": "Logos",
+  "titulo": "Jesus «The Word» as Creator in John 1:1-3: Help for Evolutionists from Philo the Hellenistic Jew",
+  "autores": [
+   "Annette Evans"
+  ],
+  "anio": 2016,
+  "donde": "Scriptura 115, 1-10",
+  "enlace": "https://scriptura.journals.ac.za/pub/article/view/1285/1206",
+  "tipo": "original",
+  "aporta": "Repasa el trasfondo de Logos: el orden en Heráclito, la razón común de los estoicos, el mediador de la creación en Filón y la Sabiduría de Proverbios 8. Sostiene que Juan 1 usa ese trasfondo judeohelenístico para presentar a Jesús como creador preexistente.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Una lectura entre varias."
+ },
+ {
+  "id": "T13",
+  "tema": "Logos",
+  "titulo": "Evangelio de Juan 1:1-14",
+  "autores": [
+   "Evangelio de Juan"
+  ],
+  "anio": 90,
+  "donde": "Nuevo Testamento",
+  "enlace": "https://www.biblegateway.com/passage/?search=Juan%201%3A1-14&version=RVR1960",
+  "tipo": "fuente primaria antigua",
+  "aporta": "«En el principio era el Verbo… y aquel Verbo fue hecho carne»: identifica al Logos con Jesús. Es el texto que da nombre al estudio.",
+  "postura": "neutral",
+  "leida": "no",
+  "etiqueta": "creencia",
+  "nota": "Fecha aproximada, de fines del siglo I según la mayoría. El enlace no se abrió en esta investigación."
+ },
+ {
+  "id": "T14",
+  "tema": "ciencia y fe",
+  "titulo": "Nonoverlapping Magisteria",
+  "autores": [
+   "Stephen Jay Gould"
+  ],
+  "anio": 1997,
+  "donde": "Natural History 106, 16-22",
+  "enlace": "https://caspar.bgsu.edu/%7Ecourses/4510/Classes/48A078B0-8402-4995-9161-A2C418612C75_files/Gould_97.pdf",
+  "tipo": "original",
+  "aporta": "Propone que ciencia y religión tienen cada una su dominio legítimo de enseñanza y que esos dominios no se solapan.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "No encaja con afirmaciones religiosas sobre sucesos, como la resurrección, que sí dejan testimonios evaluables."
+ },
+ {
+  "id": "T15",
+  "tema": "testimonio",
+  "titulo": "Hume's Abject Failure, sección 18: Multiple Witnessing",
+  "autores": [
+   "John Earman"
+  ],
+  "anio": 2000,
+  "donde": "Oxford University Press",
+  "enlace": "https://sites.pitt.edu/~jearman/Earman2000HumeAbjectFailure.pdf",
+  "tipo": "original",
+  "aporta": "Con testigos independientes dado el hecho y dada su negación, igual de fiables y con Pr(t|M) = p mayor que Pr(t|¬M) = q, basta un número suficiente de testigos para llevar la probabilidad del suceso tan cerca de 1 como se quiera. La clave es esa independencia condicional.",
+  "postura": "en contra",
+  "leida": "parcial",
+  "etiqueta": "demostrada",
+  "nota": "Se leyó el comienzo de la sección 18, con la definición de independencia. El límite por causa común de esta teoría es el caso en que esa condición falla."
+ },
+ {
+  "id": "T16",
+  "tema": "huellas del pasado",
+  "titulo": "Methodological and Epistemic Differences between Historical Science and Experimental Science",
+  "autores": [
+   "Carol E. Cleland"
+  ],
+  "anio": 2002,
+  "donde": "Philosophy of Science 69",
+  "enlace": "https://joelvelasco.net/teaching/5330/cleland02-methodological_differences.pdf",
+  "tipo": "original",
+  "aporta": "Las ciencias históricas trabajan con huellas y buscan la que decide entre hipótesis rivales. Se apoya en una asimetría del tiempo: un suceso deja muchas huellas y basta una parte para inferirlo.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "en debate",
+  "nota": "Antecedente directo: ya une geología, paleontología y biología por el concepto de huella."
+ },
+ {
+  "id": "T17",
+  "tema": "huellas del pasado",
+  "titulo": "Direct and Circumstantial Traces",
+  "autores": [
+   "Franziska Reinhard"
+  ],
+  "anio": 2025,
+  "donde": "Philosophy of Science 92, 1477-1487",
+  "enlace": "https://www.cambridge.org/core/journals/philosophy-of-science/article/direct-and-circumstantial-traces/A00A710700EEBB2C8A96C3D6D46D03F4",
+  "tipo": "original",
+  "aporta": "Distingue huellas directas, causadas por el suceso, y circunstanciales, que comparten con él una causa común.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Leída la página del artículo con extractor automático."
+ },
+ {
+  "id": "T18",
+  "tema": "huellas del pasado",
+  "titulo": "Limits on Inferring the Past",
+  "autores": [
+   "Nathaniel Rupprecht",
+   "Dervis Can Vural"
+  ],
+  "anio": 2018,
+  "donde": "arXiv 1802.10420",
+  "enlace": "https://arxiv.org/abs/1802.10420",
+  "tipo": "original",
+  "aporta": "Define una entropía de retrodicción y calcula cuánto se puede inferir del estado inicial de un sistema físico. Según el potencial, la capacidad decae sin fin o se estabiliza en un valor.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "demostrada",
+  "nota": "Antecedente directo en física: no hay una sola forma de pérdida."
+ }
+]

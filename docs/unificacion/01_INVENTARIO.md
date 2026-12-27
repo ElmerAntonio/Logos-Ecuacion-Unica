@@ -43,7 +43,7 @@ El verificador da 416 pruebas correctas, 0 fallos y 155 datos citados, en 59 sec
 | C06 | Simulación del sistema solar | Integración de hasta 2 millones de años; g₂ difiere un 1,9 % del valor publicado. | N1-N2 | respaldada | AD | `sim/sistema_solar.c`, `sim/validar_solar.py`, `sim/analisis_solar.json`, `sim/solar_2Ma.json` |
 | C07 | Ajuste fino de Λ y dependencia de la medida | Cambiar la distribución previa cambia la fracción viable en 116 a 119 órdenes de magnitud: el número solo no prueba diseño. | N1-N4 | en debate | X, AD, AU | `sim/lambda_q.py`, `sim/lambda_q.json`, `docs/tesis/EVIDENCIA.md` |
 | C08 | Entropía inicial y orden del universo | Entropía actual 10¹⁸ veces menor que la máxima; el número de Penrose depende de la medida elegida. | N2-N4 | en debate | X, AA | `verificacion_ecuacion_logos.py` |
-| C09 | Vida fuera de la Tierra y ecuación de Drake | Ninguna detección confirmada; Drake va de 10⁻⁶ a millones según los supuestos. | N2-N4 | en debate | AW | `verificacion_ecuacion_logos.py`, `docs/tesis/COSMOS.md` |
+| C09 | Vida fuera de la Tierra y ecuación de Drake | Ninguna detección confirmada; Drake va de 3 × 10⁻⁶ a 3 × 10⁵ civilizaciones según los supuestos. | N2-N4 | en debate | AW | `verificacion_ecuacion_logos.py`, `docs/tesis/COSMOS.md` |
 
 ## Matemática
 

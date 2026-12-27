@@ -29,7 +29,7 @@ C05|cosmos|El cosmos calculado: Sol, planetas, cometas, estrellas y galaxias|AW|
 C06|cosmos|Simulación del sistema solar|AD|sim/sistema_solar.c sim/validar_solar.py sim/analisis_solar.json sim/solar_2Ma.json|N1-N2|respaldada|Integración de hasta 2 millones de años; g₂ difiere un 1,9 % del valor publicado.
 C07|cosmos|Ajuste fino de Λ y dependencia de la medida|X AD AU|sim/lambda_q.py sim/lambda_q.json docs/tesis/EVIDENCIA.md|N1-N4|en debate|Cambiar la distribución previa cambia la fracción viable en 116 a 119 órdenes de magnitud: el número solo no prueba diseño.
 C08|cosmos|Entropía inicial y orden del universo|X AA|VER|N2-N4|en debate|Entropía actual 10¹⁸ veces menor que la máxima; el número de Penrose depende de la medida elegida.
-C09|cosmos|Vida fuera de la Tierra y ecuación de Drake|AW|VER docs/tesis/COSMOS.md|N2-N4|en debate|Ninguna detección confirmada; Drake va de 10⁻⁶ a millones según los supuestos.
+C09|cosmos|Vida fuera de la Tierra y ecuación de Drake|AW|VER docs/tesis/COSMOS.md|N2-N4|en debate|Ninguna detección confirmada; Drake va de 3 × 10⁻⁶ a 3 × 10⁵ civilizaciones según los supuestos.
 M01|matematica|La ecuación de la evidencia (Bayes con dependencias)|AG AH BD|docs/tesis/TESIS.md robustez/ecuacion.py docs/rondas/ronda-8-resistencia.md|N1|demostrada|Es la regla de la cadena de la probabilidad, comprobada en 200 mundos al azar. No es nueva.
 M02|matematica|Intervalo por hipótesis no consideradas|BD|robustez/ecuacion.py docs/tesis/TESIS.md|N1|demostrada|Dejar 2/21 de previa a lo no considerado abre el resultado de 33 % a 99,998 %.
 M03|matematica|Cotas de dependencia entre evidencias|BD|robustez/ecuacion.py robustez/red_extremos.py|N1|demostrada|Cinco evidencias de factor 2 solo garantizan entre 0 y 1,11, no 32.
