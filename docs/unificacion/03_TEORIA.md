@@ -12,7 +12,7 @@ su acuerdo engaña. Proponemos estas tres preguntas para cualquier ciencia que r
 prediga las mismas huellas que su rival.
 
 **Qué clase de unión es.** Une las áreas por la manera de razonar sobre el pasado, no por un mecanismo físico común. Ningún número medido
-en un área predice otro en otra. No une las fuerzas de la física. Solo está calculada con datos reales en la vida; en el cosmos hay
+en un área predice otro en otra. No une por sí misma las fuerzas de la física; la sección 12 dice hasta dónde llega esa unión y qué huella dejaría. Solo está calculada con datos reales en la vida; en el cosmos hay
 un ejemplo de cálculo; en física, historia y fe no tiene todavía número propio.
 
 ## 2. Formas de unir el material que se compararon
@@ -213,3 +213,13 @@ El origen del universo y de sus leyes, el origen de la vida, la conciencia, la m
 No calcula la probabilidad de la resurrección. Faltan al menos cuatro cosas: la previa, que es un desacuerdo filosófico y no un dato; la probabilidad
 de esa convicción si el suceso ocurrió; con qué frecuencia nace una convicción así si no ocurrió, que la literatura no da (HI16 a HI18); y el peso de
 lo no considerado. En testimonios y en fe la teoría no tiene ninguna prueba propia.
+
+## 12. Las fuerzas
+
+El cálculo completo está en `05_FUERZAS.md`. En resumen:
+
+1. La unión electrodébil está comprobada. *Respaldada.*
+2. La gran unificación **falla con las partículas conocidas**: haría falta una fuerza fuerte de 0,0739 y se mide 0,1180 ± 0,0009. Con supersimetría se acerca, pero ajustando una masa que nadie ha medido. *Hipótesis.*
+3. La unión con la gravedad no tiene teoría completa ni prueba. *Especulación.*
+4. La conexión con esta teoría es matemática y ya publicada (CO19, CO20): al bajar la energía se pierde información sobre la unión. Las tres intensidades la conservan; la desintegración del protón casi se borra.
+5. En vida, cosmos y fuerzas aparece lo mismo: lo que limita no es la falta de datos, sino algo intermedio que no se conocía. *Hipótesis: una observación hecha después de calcular.*

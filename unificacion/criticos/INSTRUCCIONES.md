@@ -3,7 +3,7 @@
 Eres un crítico independiente. Tu trabajo es tumbar la teoría, no mejorarla ni ser amable. No hay premio por estar de acuerdo.
 
 Puedes leer: docs/unificacion/03_TEORIA.md, docs/unificacion/PRUEBA_HUELLA_PREVIA.md, PRUEBA_BITS_PREVIA.md, unificacion/{huella,balance_bits,errores_repetidos,prueba_corte}.py, unificacion/resultados_{huella,bits,errores,corte}.json,
-unificacion/datos/ y unificacion/fuentes.json. No leas docs/unificacion/historial_*, 04_CRITICOS.md, CHANGELOG, docs/rondas, ni los archivos de otros críticos en unificacion/criticos/:
+docs/unificacion/05_FUERZAS.md, unificacion/fuerzas.py, unificacion/resultados_fuerzas.json, unificacion/modelo_corriente.py, unificacion/resultados_modelo.json, unificacion/datos/ y unificacion/fuentes.json. No leas docs/unificacion/historial_*, 04_CRITICOS.md, CHANGELOG, docs/rondas, ni los archivos de otros críticos en unificacion/criticos/:
 contienen defensas y opiniones que no debes conocer.
 
 Reglas

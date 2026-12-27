@@ -2163,5 +2163,144 @@
   "postura": "a favor",
   "area": "complemento",
   "verificada": "sí"
+ },
+ {
+  "id": "CO16",
+  "tema": "unión de las fuerzas",
+  "titulo": "Grand Unified Theories (Review of Particle Physics, sección 92)",
+  "autores": [
+   "A. Hebecker",
+   "J. Hisano",
+   "N. Nagata"
+  ],
+  "anio": 2026,
+  "donde": "Particle Data Group",
+  "enlace": "https://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-guts.pdf",
+  "tipo": "revisión",
+  "aporta": "Con las partículas conocidas las tres intensidades no se encuentran. Con supersimetría se encuentran a primer orden (0,117), pero el cálculo más fino da 0,126 y exige ajustes; el modelo mínimo está en apuros por el protón.",
+  "postura": "ambas",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Fuente principal de la sección de fuerzas.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO17",
+  "tema": "fuerza electrodébil",
+  "titulo": "Electroweak Model and Constraints on New Physics (Review of Particle Physics, sección 10)",
+  "autores": [
+   "Particle Data Group"
+  ],
+  "anio": 2026,
+  "donde": "Particle Data Group",
+  "enlace": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf",
+  "tipo": "revisión",
+  "aporta": "Da sen²θ = 0,23122 ± 0,00006, la masa del W 80,3625 ± 0,0077 GeV y la del Z 91,1879 ± 0,0020 GeV, y comprueba la unión electrodébil.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "El valor α⁻¹ = 127,930 ± 0,008 se tomó de la edición de 2024 y de CO16.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO18",
+  "tema": "desintegración del protón",
+  "titulo": "Search for proton decay via p→e⁺π⁰ and p→μ⁺π⁰ with an enlarged fiducial volume in Super-Kamiokande I-IV",
+  "autores": [
+   "Colaboración Super-Kamiokande"
+  ],
+  "anio": 2020,
+  "donde": "Physical Review D 102, 112011",
+  "enlace": "https://arxiv.org/abs/2010.16098",
+  "tipo": "original",
+  "aporta": "Ningún protón visto desintegrarse en e⁺π⁰: la vida media en ese canal supera 2,4 × 10³⁴ años (90 % de confianza).",
+  "postura": "en contra",
+  "leida": "resumen",
+  "etiqueta": "respaldada",
+  "nota": "Descarta la gran unificación más simple.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO19",
+  "tema": "información y escalas",
+  "titulo": "Information loss under coarse-graining: a geometric approach",
+  "autores": [
+   "Archishman Raju",
+   "Benjamin B. Machta",
+   "James P. Sethna"
+  ],
+  "anio": 2017,
+  "donde": "arXiv 1710.05787",
+  "enlace": "https://arxiv.org/abs/1710.05787",
+  "tipo": "original",
+  "aporta": "Al mirar el mundo a menor energía, la información sobre los parámetros importantes se conserva y la de los demás se encoge de forma calculable.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "demostrada",
+  "nota": "Es el puente matemático entre las fuerzas y la pérdida de información. No es nuestro.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO20",
+  "tema": "información y escalas",
+  "titulo": "Information-geometric approach to the renormalisation group",
+  "autores": [
+   "Cédric Bény",
+   "Tobias J. Osborne"
+  ],
+  "anio": 2012,
+  "donde": "arXiv 1206.7004",
+  "enlace": "https://arxiv.org/abs/1206.7004",
+  "tipo": "original",
+  "aporta": "Describe el paso de lo microscópico a lo observable como un canal que pierde información.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Antecedente del mismo puente.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO21",
+  "tema": "gravedad",
+  "titulo": "Asymptotic safety of gravity and the Higgs boson mass",
+  "autores": [
+   "Mikhail Shaposhnikov",
+   "Christof Wetterich"
+  ],
+  "anio": 2009,
+  "donde": "arXiv 0912.0208",
+  "enlace": "https://arxiv.org/abs/0912.0208",
+  "tipo": "original",
+  "aporta": "Si la gravedad es segura a energías muy altas y no hay partículas nuevas en medio, la masa del Higgs debía rondar 126 GeV, con unos pocos GeV de margen. Se publicó antes del descubrimiento.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Depende de un signo que los autores no demuestran.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO22",
+  "tema": "gravedad",
+  "titulo": "Gauge Dependence of Gravitational Correction to Running of Gauge Couplings",
+  "autores": [
+   "Artur R. Pietrykowski"
+  ],
+  "anio": 2006,
+  "donde": "arXiv hep-th/0606208",
+  "enlace": "https://arxiv.org/abs/hep-th/0606208",
+  "tipo": "original",
+  "aporta": "La corrección que la gravedad daría a las otras fuerzas depende de una elección de cálculo, así que no es un efecto físico establecido.",
+  "postura": "en contra",
+  "leida": "resumen",
+  "etiqueta": "en debate",
+  "nota": "Responde a la propuesta de Robinson y Wilczek.",
+  "area": "complemento",
+  "verificada": "sí"
  }
 ]
