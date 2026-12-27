@@ -782,5 +782,19 @@
   "veredicto": "correcta",
   "comprobado": "Abierta al incorporarla durante las rondas de críticos; sin verificador independiente aparte.",
   "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K14",
+  "veredicto": "correcta",
+  "comprobado": "Abierta al incorporarla durante las rondas de críticos; sin verificador independiente aparte.",
+  "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K15",
+  "veredicto": "correcta",
+  "comprobado": "Abierta al incorporarla durante las rondas de críticos; sin verificador independiente aparte.",
+  "correccion": null
  }
 ]

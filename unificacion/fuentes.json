@@ -2123,5 +2123,45 @@
   "nota": "Es la fórmula del caso uniforme del teorema 3. La atribuye a Dong y otros (2009), que no se pudo abrir.",
   "area": "complemento",
   "verificada": "sí"
+ },
+ {
+  "id": "CO14",
+  "tema": "causa común",
+  "titulo": "Information-theoretic inference of common ancestors",
+  "autores": [
+   "Bastian Steudel",
+   "Nihat Ay"
+  ],
+  "anio": 2010,
+  "donde": "arXiv 1010.5720",
+  "enlace": "https://arxiv.org/abs/1010.5720",
+  "aporta": "Demuestra que una información mutua grande entre observaciones obliga a que exista un antepasado común. Extiende a más de dos variables el principio de causa común de Reichenbach.",
+  "leida": "resumen",
+  "etiqueta": "demostrada",
+  "nota": "Antecedente general de usar la información para detectar causas comunes.",
+  "tipo": "original",
+  "postura": "a favor",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO15",
+  "tema": "reconstrucción ancestral",
+  "titulo": "Reconstructing substitution histories on phylogenies, with accuracy, precision, and coverage",
+  "autores": [
+   "Douglas",
+   "Bromham"
+  ],
+  "anio": 2025,
+  "donde": "bioRxiv; Systematic Biology",
+  "enlace": "https://www.biorxiv.org/content/10.64898/2025.12.21.695861.full.pdf",
+  "aporta": "Reanaliza la misma genealogía de proteínas de laboratorio con un modelo que permite ritmos distintos en cada posición, y estudia sus reversiones.",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Lo leyó por pasajes un revisor de la ronda 3. Año de la versión preliminar.",
+  "tipo": "original",
+  "postura": "a favor",
+  "area": "complemento",
+  "verificada": "sí"
  }
 ]

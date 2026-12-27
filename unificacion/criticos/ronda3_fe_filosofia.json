@@ -1,0 +1,41 @@
+{
+ "papel": "especialista en fe y filosofía",
+ "ronda": 3,
+ "objecion_principal": {
+  "titulo": "La sección 6 trata el desacuerdo sobre una verosimilitud como si la dejara sin definir, y eso exime del examen",
+  "texto": "La fila «Fe: no hay acuerdo sobre qué huellas esperar» dice: «P(E|H) no está definida: ni teorema 4 ni cálculo». Que dos personas discrepen sobre P(E|H) no la deja sin definir: cada una puede tener la suya, y el desacuerdo se representa con un intervalo. Solo quedaría indefinida si H fuera demasiado vaga para decir nada, que es otro caso y el texto no lo distingue. Consecuencias: (a) cualquiera de las dos partes puede librarse del cálculo con solo disentir, sin añadir supuestos; la advertencia de la sección 6 no lo cubre, porque solo cobra por los supuestos añadidos. (b) Las filas de fe no son excluyentes: el mal, el ocultamiento y el ajuste fino figuran en la primera como evaluables, pero son casos donde se discute qué cabría esperar. No hay regla para decidir la fila. (c) El trato es desigual: en testimonios la sección 11 dice que las probabilidades «faltan»; aquí se declaran no definidas.",
+  "evidencia": "Contraejemplo calculado: si las partes discrepan y sitúan P(E|H) entre 0,01 y 0,3, con P(E|N) = 0,9, el factor de Bayes queda entre 0,011 y 0,33. Todas coinciden en que E favorece a N, aunque «no hay acuerdo»; al intercambiar H y N, favorece a H. Sobre el solapamiento: SEP, «Hiddenness of God» (FE1, consultada con extractor, no leída entera), recoge versiones probabilísticas del argumento (Maitzen, Marsh) y también la respuesta de que quizá no podamos saber si Dios tiene razones desconocidas. El mismo dato cae así en las dos filas.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Separar «H es demasiado vaga para dar P(E|H)» de «se discute P(E|H)». En el segundo caso, dar el intervalo de BF y decir si cruza 1. Añadir una regla para asignar fila y aplicarla al mal, al ocultamiento y al ajuste fino."
+ },
+ "otras": [
+  {
+   "titulo": "El teorema 4 vale para la versión blindada de una creencia, y la tabla lo presenta como si valiera para «fe y ateísmo»",
+   "texto": "Quien iguala predicciones añadiendo un supuesto A compara H∧A con N, no H con N. Las huellas pueden no distinguir H∧A de N y, sin embargo, pesar mucho contra H. La advertencia dice que cada supuesto baja la previa, pero no saca esta consecuencia ni la une a la fila, que concluye «las huellas no deciden por ninguna de las dos». Tampoco se da un ejemplo de fe y ateísmo concretos que cumplan P(E|H) = P(E|N) para toda huella posible, así que no se sabe si la fila describe a alguien. Además, un supuesto que H ya implica no baja la previa: «baja» debería ser «no puede subir, y suele bajar».",
+   "evidencia": "Con P(A|H) = 0,1, P(E|H,A) = P(E|N) = 0,9 y P(E|H,no A) = 0,01: BF de H∧A contra N = 1; BF de H contra N = (0,1·0,9 + 0,9·0,01)/0,9 = 0,11. El mismo cálculo vale contra un ateísmo blindado.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Decir en la fila que el resultado es solo para la conjunción con sus supuestos, dar el BF de la hipótesis sin blindar y poner un ejemplo o reconocer que no se conoce ninguno."
+  },
+  {
+   "titulo": "La etiqueta «creencia, de los dos lados» no se sigue del teorema 4",
+   "texto": "Que las huellas no decidan no convierte ambas posturas en mera creencia: el propio teorema admite compararlas por sus previas, y hay argumentos que no son huellas (coherencia, simplicidad, argumentos a priori). La etiqueta sugiere un empate que no se ha demostrado. Además, «fe» nombra una actitud y «ateísmo» una tesis o la falta de creencia; el par correcto es teísmo y naturalismo, o teísmo y ateísmo. Quien suspende el juicio no aparece. El documento no define sus etiquetas.",
+   "evidencia": "Sección 4, teorema 4: «Se siguen pudiendo comparar por sus previas», frente a la etiqueta de la sección 6. En 03_TEORIA.md no hay definición de «creencia», «hipótesis» ni «respaldada» como etiquetas.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Cambiar la etiqueta por «no decidible por huellas», nombrar las tesis comparadas, mencionar el agnosticismo y definir las etiquetas."
+  },
+  {
+   "titulo": "P1 excluye sin decirlo la vía de conocimiento que muchos creyentes alegan",
+   "texto": "P1 afirma que lo que sabemos de un suceso pasado llega por estados causados por él o con causa común, y se marca «Respaldada». Parte de la tradición cristiana sostiene que ciertas verdades sobre hechos pasados se conocen por revelación o por obra del Espíritu, sin inferirlas de huellas. Puede ser falso, pero P1 lo descarta por definición y no por prueba. Para las ciencias es un supuesto razonable; aplicado a la fe es una tesis epistemológica discutida, y el texto solo exceptúa el entrelazamiento cuántico.",
+   "evidencia": "SEP, «The Epistemology of Religion» (consultada con extractor, no leída entera): en el modelo de Plantinga, por obra del Espíritu Santo se cree la revelación cristiana de modo inmediato y no inferencial. La misma entrada recoge críticas a ese modelo.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Declarar P1 como supuesto metodológico para la inferencia pública a partir de huellas y decir que no juzga, ni a favor ni en contra, las pretensiones de conocimiento por otra vía."
+  },
+  {
+   "titulo": "Dos frases imprecisas sobre la evidencia religiosa",
+   "texto": "(1) «Cuentan en ambos sentidos el mal, el ocultamiento de Dios y el ajuste fino»: para unas hipótesis y verosimilitudes fijas, un mismo dato favorece a una sola o a ninguna. Si se quiere decir que se admiten datos a favor y en contra, hay que decir cuál se alega para qué. (2) «El intento conocido, el de Tipler» hace pasar un caso por toda la vía de lo físico a Dios; el ajuste fino, que el propio texto cita, es otra vía, probabilística y no deductiva. El rechazo de Tipler no la afecta.",
+   "evidencia": "FE2 presenta el mal como razón de verosimilitudes en contra del teísmo (Draper). FE5 es una sola reseña, de Ellis, y su ficha dice que el libro de Tipler no se abrió.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Escribir a favor de qué se alega cada dato y cambiar «el intento conocido» por «un intento conocido», separando deducción de argumento probabilístico."
+  }
+ ]
+}

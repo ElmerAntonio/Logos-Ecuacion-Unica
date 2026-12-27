@@ -1,0 +1,34 @@
+{
+ "papel": "físico y cosmólogo",
+ "ronda": 3,
+ "objecion_principal": {
+  "titulo": "Los 10,14 bits del cosmos no son lo que pasa por el cuello I(X;S), salvo que ya se conozca todo lo demás",
+  "texto": "El §6 define X = amplitud de las ondas iniciales y S = el cielo en temperatura, y da I = ½·log₂(1+N/2) = 10,14 bits (ℓ ≤ 1600) como límite de ese corte. La fórmula solo vale si la profundidad óptica τ y los demás parámetros se conocen exactamente. Es I(X;S|τ,…), no el I(X;S) de la ecuación 1. En ℓ altos el cielo en temperatura depende de A·e^(−2τ): ni un mapa perfecto separa A de τ. Esa confusión ya está dentro de S. El texto la menciona, pero solo para explicar por qué Planck quedó por debajo de un experimento ideal, como si fuera un defecto de la medida. Con el corte declarado, el cuello es mucho más estrecho. Los 10,14 siguen siendo una cota superior válida si τ es independiente de A, pero muy floja, y el 0,09 % es el error de la potencia observada, no el de X. Además, los 6,2 bits de Planck usan polarización y lente, que según la propia teoría no pasan por ese corte: la comparación con el ideal de solo temperatura mezcla cortes. Es el único número del área cosmos.",
+  "evidencia": "Cálculo propio de Fisher (/tmp/cosmo.py): modelo simplificado, C_ℓ ∝ A[e^(−2τ)(1−f)+f], f = 1/(1+(ℓ/ℓr)²), τ = 0,054, cielo completo sin ruido, ℓ = 2 a 1600, previa de anchura 1 en ln A. Con τ conocida: error 0,00088, unos 10,14 bits. Con τ libre: 2,0, 2,9 y 3,9 bits para ℓr = 5, 10 y 20. Con τ medida aparte a ±0,0073: 6,1 bits, casi lo de Planck. No incluye lente ni un código de Boltzmann; las cifras exactas dependen de ℓr, el orden de magnitud no en ese intervalo. Planck VI (arXiv:1807.06209, tabla 2, consultada con WebFetch): ln(10¹⁰A) = 3,044 ± 0,014 y τ = 0,0544 ± 0,0073 son de TT,TE,EE+lowE+lente; 10⁹A·e^(−2τ) = 1,883 ± 0,011.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Escribir que 10,14 bits es I(X;S|τ y demás parámetros), o definir X = A·e^(−2τ), o calcular I(X;S) promediando sobre τ. No comparar con los 6,2 bits de Planck sin decir que usan otras vías."
+ },
+ "otras": [
+  {
+   "titulo": "P1 olvida la selección: hay información sobre X sin causa directa ni causa común",
+   "texto": "P1 dice que lo que sabemos de X llega por estados causados por X o con causa común, y lo etiqueta «Respaldada» sin citar fuente. Falta un tercer caso: si solo vemos los casos que pasan un filtro que depende de X y de E, ambos quedan relacionados aunque no tengan vínculo causal previo. En cosmología es un problema central: muestras limitadas por brillo y selección por la existencia de observadores. Tampoco está en la lista de fallos de P2. La supervivencia de copias puede ser un filtro así.",
+   "evidencia": "Contraejemplo: X y E son dos monedas independientes, y solo se conserva el registro si X = E. Dado que se conservó, I(X;E) = 1 bit, sin que X cause E ni compartan causa. Los ejemplos cosmológicos son de memoria.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Añadir la selección a P1 y a la lista de fallos de P2, o condicionar todas las probabilidades a que la huella se conservó y se observó."
+  },
+  {
+   "titulo": "Una entropía inicial baja no «basta» para que haya registros, según la propia fuente FC1",
+   "texto": "La tabla del §6 dice que basta una entropía inicial baja en modelos sencillos. Rovelli exige tres condiciones juntas. Sin sistemas separados ni termalización lenta, un estado de entropía baja se equilibra y no deja memoria.",
+   "evidencia": "arXiv:2003.06687, §I, consultado con WebFetch: «the combined presence of (i) systems separation, (ii) past low entropy… (iii) long thermalization times, is a sufficient condition». La ficha FC1 de fuentes.json también recoge las tres.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Escribir: «basta junto con sistemas separados y tiempos largos de termalización»."
+  },
+  {
+   "titulo": "«Se debe sobre todo a τ» no está demostrado en bits",
+   "texto": "El texto atribuye sobre todo a τ la diferencia entre 9,72 y 6,2 bits. Fijar solo τ recupera cerca de un tercio; el resto exige fijar otros parámetros y el tratamiento del ruido. El reparto depende del orden en que se quiten las confusiones, así que la frase necesita un criterio. En varianza τ sí domina.",
+   "evidencia": "Con el error relativo de A·e^(−2τ), 0,011/1,883 = 0,0058, salen 7,4 bits: 7,4 − 6,2 = 1,3 de los 3,6 bits de diferencia (35 %). En varianza, 1 − (0,0058/0,014)² ≈ 83 %.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Decir «en parte por τ y en parte por otros parámetros», o declarar que el reparto se hace en varianza."
+  }
+ ]
+}

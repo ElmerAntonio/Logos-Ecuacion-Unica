@@ -1,0 +1,104 @@
+# clave|estado|respuesta y cambio (estado: corregida, alcance, retirada, abierta)
+1_esceptico_0|corregida|Cierto. Se cambió la ecuación central por el balance de información y se calculó en la vida y en el cosmos. En historia y fe sigue sin números, y se dice.
+1_esceptico_1|corregida|Cierto. La idea central ahora dice que más copias ayudan a recuperar lo que se perdió después del cuello.
+1_esceptico_2|corregida|Se quitó el mínimo sobre cortes. El corte se fija antes de mirar los datos.
+1_esceptico_3|corregida|La prueba 1 se presenta como ilustración. Se escribió una segunda predicción más exigente, y falló.
+1_esceptico_4|corregida|Se citan Tucker y los demás antecedentes. La novedad quedó mucho más pequeña.
+1_estadistico_0|corregida|Cierto: la prueba 1 era fácil. Se dice en la teoría y se hizo la prueba 2.
+1_estadistico_1|corregida|Se reescribió la idea central.
+1_estadistico_2|retirada|Se quitó la comparación con «1,8 de 36». Hay más vueltas al original de las que da el azar simple.
+1_estadistico_3|retirada|Aquella PH1 se retiró. Los umbrales nuevos salen de simulaciones.
+1_estadistico_4|corregida|Se aclara que las copias deben cubrir las tres ramas.
+1_fe_filosofia_0|corregida|La fe se separó en casos, y se incluyen el mal, el ocultamiento de Dios y el ajuste fino.
+1_fe_filosofia_1|corregida|P2 dice ahora que falla si la hipótesis cambia la manera de copiar.
+1_fe_filosofia_2|corregida|Se quitó el mínimo sobre cortes.
+1_fe_filosofia_3|alcance|Se escribe que en testimonios y en fe la teoría no tiene ninguna prueba propia.
+1_fe_filosofia_4|corregida|Se corrigió el teorema 4, y el Logos se presenta como comparación nuestra.
+1_fisico_0|corregida|Cierto. El corte pasó a ser el cielo concreto que nos tocó, no el número de modos.
+1_fisico_1|corregida|La teoría se limita a registros macroscópicos; la doble rendija queda fuera.
+1_fisico_2|alcance|El cosmos quedó como ejemplo de cálculo, con sus supuestos a la vista.
+1_fisico_3|alcance|La fila de física quedó «en debate» y sin número propio.
+1_fisico_4|retirada|Se quitó esa explicación.
+1_historiador_0|alcance|La fila de textos bajó a «hipótesis», con sus condiciones.
+1_historiador_1|alcance|La fila de testimonios dice que hoy no hay techo útil.
+1_historiador_2|retirada|Se retiraron la primera PH1 y esa cifra como prueba.
+1_historiador_3|retirada|Se retiró la regla general sobre repartir copias.
+1_historiador_4|retirada|Se quitó la frase.
+1_matematico_0|corregida|Cierto: la ecuación central era vacía. Se sustituyó.
+1_matematico_1|corregida|El teorema 4 habla ahora solo del cociente entre dos hipótesis.
+1_matematico_2|corregida|El corte se define por independencia condicional, no por rutas.
+1_matematico_3|corregida|Se retiraron esas predicciones y se hizo otra prueba.
+1_matematico_4|corregida|Se añadieron unidades, supuestos y límites.
+1_originalidad_0|corregida|Se cita a Tucker como antecedente directo.
+1_originalidad_1|corregida|La prueba 1 ya no se presenta como aporte.
+1_originalidad_2|retirada|Se retiró la regla general; se cita a Li, Steel y Zhang.
+1_originalidad_3|corregida|Se declara que los teoremas no son nuevos.
+1_originalidad_4|corregida|Se atribuye a la estemática.
+2_esceptico_0|alcance|Se admite que la ecuación es una identidad. Lo que se mide es el valor de cada término.
+2_esceptico_1|corregida|La etiqueta de vida bajó a «hipótesis», y hay una predicción con todas las copias.
+2_esceptico_2|corregida|Se quitó esa afirmación sobre el cosmos.
+2_esceptico_3|corregida|Se explica como el costo de usar un modelo equivocado.
+2_esceptico_4|alcance|Se declara al principio que une una manera de razonar, no un mecanismo físico.
+2_estadistico_0|retirada|Cierto. El modelo restringido se descartó.
+2_estadistico_1|corregida|Se comparó con el código genético: explica parte de las repeticiones.
+2_estadistico_2|corregida|Se avisa de que las predicciones se fijaron después de ver los datos, y se cambiaron.
+2_estadistico_3|corregida|Se dan los números para dos cortes y se dice que son del corte, no del cielo.
+2_estadistico_4|corregida|Se publica que tres posiciones aportan el 71 % y el intervalo por remuestreo.
+2_fe_filosofia_0|corregida|El teorema 3 usa ahora el peso general p/q.
+2_fe_filosofia_1|corregida|Se enumeran las cuatro cosas que faltan, empezando por la previa.
+2_fe_filosofia_2|alcance|Se dice que hoy no hay techo útil para los testimonios.
+2_fe_filosofia_3|corregida|Las filas de fe tratan igual al teísmo y al ateísmo.
+2_fe_filosofia_4|corregida|Craig pasó a antecedente de esta teoría, y Tipler a otra fila.
+2_fisico_0|corregida|Se da el valor real de Planck, unos 6,2 bits, junto al ideal.
+2_fisico_1|corregida|Se quitaron «como mucho» y «no baja».
+2_fisico_2|corregida|Se escribió lo que dice la fuente.
+2_fisico_3|corregida|P1 excluye los resultados cuánticos entrelazados.
+2_fisico_4|corregida|Se dice que la entropía es compatible, no una consecuencia.
+2_historiador_0|corregida|Se explica que el error del copista tiene dirección.
+2_historiador_1|corregida|Se corrigió: la mezcla entre descendientes no rompe el corte.
+2_historiador_2|corregida|Craig figura como antecedente.
+2_historiador_3|corregida|La cifra se separó en sus partes y se comparó con otro modelo.
+2_historiador_4|corregida|Se añadió la condición de original único.
+2_matematico_0|corregida|Se añadió el tercer término a la ecuación.
+2_matematico_1|corregida|Se distingue lo que falta del costo del modelo equivocado.
+2_matematico_2|corregida|La idea central pone condiciones a la recuperación.
+2_matematico_3|corregida|El teorema 3 dice cuándo se pueden multiplicar los pesos.
+2_matematico_4|corregida|Se añadió la condición, y las simulaciones quedaron guardadas.
+2_originalidad_0|corregida|Se citan Bull, De Leonardis, y Sennett y Theobald.
+2_originalidad_1|corregida|Se citan Scott y Seehars.
+2_originalidad_2|corregida|Se cita la fórmula ya conocida.
+2_originalidad_3|corregida|Se declara que es una identidad de manual.
+3_esceptico_0|corregida|Se probó el modelo corriente, ajustado solo con las copias finales. Explica casi todo, y se publica.
+3_esceptico_1|corregida|Se midieron los tres términos. El desvío vale entre 1,7 y 8,2 bits según la rama.
+3_esceptico_2|abierta|Se bajó la promesa. Que la lista de preguntas sirva fuera de la vida sigue sin demostrarse: es la predicción PF2.
+3_esceptico_3|corregida|Se cambió por PF2, con umbrales.
+3_esceptico_4|corregida|Las cifras se copiaron otra vez del archivo de resultados.
+3_estadistico_0|retirada|Cierto. Se retiró la conclusión de que el corte no es limpio por una causa propia.
+3_estadistico_1|retirada|Se quitó esa prueba y su potencia.
+3_estadistico_2|corregida|Las vueltas se cuentan por sucesos: 2, 0 y 8.
+3_estadistico_3|corregida|Cifras corregidas.
+3_estadistico_4|retirada|Aquel modelo se sustituyó por el corriente.
+3_fe_filosofia_0|corregida|El desacuerdo se trata con un intervalo; disentir no libra del examen.
+3_fe_filosofia_1|corregida|El teorema 4 aclara que protege solo a la versión con el supuesto añadido.
+3_fe_filosofia_2|corregida|La etiqueta pasó a «las huellas no deciden» e incluye suspender el juicio.
+3_fe_filosofia_3|alcance|P1 dice que la teoría no evalúa una revelación personal ni la declara imposible.
+3_fe_filosofia_4|corregida|Frases precisadas.
+3_fisico_0|corregida|Se dice que 10,14 bits vale solo si todo lo demás ya se conoce.
+3_fisico_1|corregida|P1 y P2 incluyen la selección.
+3_fisico_2|corregida|Se añadieron las otras dos condiciones de la fuente.
+3_fisico_3|corregida|Se nombran también los otros parámetros.
+3_historiador_0|retirada|Se retiró el diagnóstico. Se avisa de las repeticiones provocadas por los autores.
+3_historiador_1|corregida|Se añadió la condición sobre pasajes propensos al error.
+3_historiador_2|corregida|PF2 fija método y umbral.
+3_historiador_3|corregida|Cleland se cita solo por lo que dice, y Tucker (2004) solo por su reseña.
+3_historiador_4|corregida|Frase precisada.
+3_matematico_0|retirada|Cierto. Conclusión retirada.
+3_matematico_1|corregida|El tercer término se calculó con un modelo en que no es cero.
+3_matematico_2|corregida|Se explica que unas cifras son promedios y otra es un caso.
+3_matematico_3|corregida|Cifras corregidas.
+3_matematico_4|corregida|Se añadió la condición de valores finitos.
+3_originalidad_0|corregida|Se reconoce que los autores de los datos ya usaban ritmos desiguales.
+3_originalidad_1|corregida|Sober y Steel figuran entre lo que no es nuevo.
+3_originalidad_2|abierta|Se avisa, pero no podemos separar las mutaciones repetidas a propósito: falta ese detalle en los datos.
+3_originalidad_3|corregida|Se cita a Steudel y Ay.
+3_originalidad_4|corregida|Se escribió la fecha y el alcance de la búsqueda.
