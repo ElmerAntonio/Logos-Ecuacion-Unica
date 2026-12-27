@@ -1,7 +1,7 @@
 {
  "total": {
-  "pruebas": 416,
-  "datos": 155,
+  "pruebas": 425,
+  "datos": 159,
   "fallos": 0
  },
  "areas": {
@@ -179,6 +179,22 @@
    "nivel": "N4",
    "etiqueta": "hipótesis",
    "resultado": "No supera su propia prueba: una pieza pide un grano de 0,60 longitudes de Planck y otra al menos 5,7."
+  },
+  {
+   "id": "F11",
+   "area": "fisica",
+   "titulo": "¿Se unen las fuerzas? Electrodébil, gran unificación y gravedad",
+   "secciones": [
+    "BG"
+   ],
+   "rutas": [
+    "docs/unificacion/05_FUERZAS.md",
+    "unificacion/fuerzas.py",
+    "unificacion/resultados_fuerzas.json"
+   ],
+   "nivel": "N2-N4",
+   "etiqueta": "en debate",
+   "resultado": "La unión electrodébil está comprobada. La gran unificación falla con las partículas conocidas: exige una fuerza fuerte de 0,074 y se mide 0,118. Con la gravedad no hay teoría completa."
   },
   {
    "id": "C01",
@@ -966,6 +982,25 @@
    "nivel": "N1",
    "etiqueta": "hipótesis",
    "resultado": "Casos ocultos con respuestas selladas para comprobar implementaciones independientes."
+  },
+  {
+   "id": "X05",
+   "area": "metodo",
+   "titulo": "Teoría de la huella: cómo se conoce el pasado",
+   "secciones": [
+    "BG"
+   ],
+   "rutas": [
+    "docs/unificacion/03_TEORIA.md",
+    "docs/unificacion/04_CRITICOS.md",
+    "unificacion/huella.py",
+    "unificacion/balance_bits.py",
+    "unificacion/modelo_corriente.py",
+    "unificacion/prueba_corte.py"
+   ],
+   "nivel": "N1-N4",
+   "etiqueta": "hipótesis",
+   "resultado": "Un balance de tres términos sobre lo que las huellas permiten saber. Una predicción propia falló; el modelo corriente de los biólogos explica la mayor parte."
   }
  ],
  "secciones": [
@@ -1380,6 +1415,13 @@
    "titulo": "ORDEN Y NÚMERO: UNA HIPÓTESIS PARA LA GRAVEDAD CUÁNTICA, PUESTA A PRUEBA POR DENTRO",
    "pruebas": 8,
    "datos": 7,
+   "fallos": 0
+  },
+  {
+   "id": "BG",
+   "titulo": "TEORÍA DE LA HUELLA Y UNIÓN DE LAS FUERZAS: LO QUE PASA, LO QUE FALLA Y LO QUE SE RETIRÓ",
+   "pruebas": 9,
+   "datos": 4,
    "fallos": 0
   }
  ],

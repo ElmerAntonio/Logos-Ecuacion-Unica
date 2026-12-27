@@ -2302,5 +2302,25 @@
   "nota": "Responde a la propuesta de Robinson y Wilczek.",
   "area": "complemento",
   "verificada": "sí"
+ },
+ {
+  "id": "CO23",
+  "tema": "unión de las fuerzas",
+  "titulo": "Uncertainties in Coupling Constant Unification",
+  "autores": [
+   "Paul Langacker",
+   "Nir Polonsky"
+  ],
+  "anio": 1992,
+  "donde": "arXiv hep-ph/9210235",
+  "enlace": "https://arxiv.org/pdf/hep-ph/9210235",
+  "tipo": "original",
+  "aporta": "Estima el error teórico de la unificación: entre 0,008 y 0,010 en α_s con supersimetría y 0,001 con las partículas conocidas, que aun así falla. Ninguna causa domina sola.",
+  "postura": "ambas",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Antecedente directo de la comparación de incertidumbres.",
+  "area": "complemento",
+  "verificada": "sí"
  }
 ]

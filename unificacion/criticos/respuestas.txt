@@ -102,3 +102,18 @@
 3_originalidad_2|abierta|Se avisa, pero no podemos separar las mutaciones repetidas a propósito: falta ese detalle en los datos.
 3_originalidad_3|corregida|Se cita a Steudel y Ay.
 3_originalidad_4|corregida|Se escribió la fecha y el alcance de la búsqueda.
+4_fisico_0|corregida|Se añadió el otro canal del protón: el modelo supersimétrico mínimo a 1 TeV queda descartado.
+4_fisico_1|corregida|Se añadió el error teórico publicado y se quitaron los «3, 1 y 5 errores».
+4_fisico_2|corregida|Se quitó el cuello de la tabla y se dice que la relación es de forma, no una deducción.
+4_fisico_3|corregida|Se declaran los dos supuestos y el factor con que las partículas conocidas sí se juntarían.
+4_fisico_4|corregida|Se aclara que la unión electrodébil es una mezcla con dos intensidades.
+4_esceptico_0|alcance|Se corrigió la fila de la vida, y el patrón quedó como advertencia práctica, no como ley.
+4_esceptico_1|corregida|Se quitó la correspondencia forzada y no se calcula ningún balance para las fuerzas.
+4_esceptico_2|corregida|Se añadió lo que ocurre si se exige la unión: la energía queda con un 10 % de margen.
+4_esceptico_3|corregida|Se incluyen el error teórico, el valor 0,126 y el problema del protón.
+4_esceptico_4|corregida|Se dice qué parte es analogía nuestra, y se cita a Langacker y Polonsky.
+4_matematico_0|corregida|Cierto. Ahora se dice «calculados», y se publica también el único caso real.
+4_matematico_1|corregida|Se publican los ajustes intermedios: la mayor parte de la mejora viene del código genético.
+4_matematico_2|corregida|PF1 cambió a un criterio con potencia calculada: 90 aciertos de cada 100.
+4_matematico_3|corregida|Se repitió el cálculo con 240 000 muestras.
+4_matematico_4|corregida|Frases corregidas.

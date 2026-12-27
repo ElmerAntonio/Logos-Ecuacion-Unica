@@ -1,7 +1,7 @@
 # Inventario del repositorio
 
 Etapa 1 de la teoría unificadora. Lo genera `unificacion/construir_inventario.py`; no se edita a mano.
-El verificador da 416 pruebas correctas, 0 fallos y 155 datos citados, en 59 secciones.
+El verificador da 425 pruebas correctas, 0 fallos y 159 datos citados, en 60 secciones.
 
 «Demostrada» se refiere siempre al cálculo o a la deducción, nunca a que las premisas sean ciertas.
 
@@ -30,6 +30,7 @@ El verificador da 416 pruebas correctas, 0 fallos y 155 datos citados, en 59 sec
 | F08 | Lo que las matemáticas permiten y nadie ha comprobado | Hawking, Unruh, agujeros de gusano, viaje al pasado, protón, cuerdas, computación cuántica. | N4 | especulación | BB | `verificacion_ecuacion_logos.py`, `docs/tesis/MAPA.md` |
 | F09 | Cuerdas y dimensiones extra | Matemática sólida y ninguna detección; si hay una dimensión extra, su radio es menor de 30 micras. | N1-N4 | hipótesis | BE | `verificacion_ecuacion_logos.py`, `docs/tesis/DIMENSIONES.md`, `docs/figuras/dimensiones_extra.png` |
 | F10 | Orden y número: hipótesis de gravedad cuántica | No supera su propia prueba: una pieza pide un grano de 0,60 longitudes de Planck y otra al menos 5,7. | N4 | hipótesis | BF | `docs/tesis/ORDEN_Y_NUMERO.md`, `teoria/orden_y_numero.py`, `teoria/union_gravedad.py`, `teoria/lambda_fluctuante.py`, `docs/rondas/ronda-9-orden-y-numero.md` |
+| F11 | ¿Se unen las fuerzas? Electrodébil, gran unificación y gravedad | La unión electrodébil está comprobada. La gran unificación falla con las partículas conocidas: exige una fuerza fuerte de 0,074 y se mide 0,118. Con la gravedad no hay teoría completa. | N2-N4 | en debate | BG | `docs/unificacion/05_FUERZAS.md`, `unificacion/fuerzas.py`, `unificacion/resultados_fuerzas.json` |
 
 ## Cosmos
 
@@ -105,6 +106,7 @@ El verificador da 416 pruebas correctas, 0 fallos y 155 datos citados, en 59 sec
 | X02 | Tribunales y rondas de crítica | Nueve rondas con modelos de IA. Ningún especialista humano ha revisado el estudio. | N1-N4 | en debate | T, U, V, AB, AC, AE, AF, AH, AI, AL, AT | `docs/rondas/ronda-4.md`, `docs/rondas/ronda-5.md`, `docs/rondas/ronda-6-codex.md`, `docs/rondas/ronda-6-gemini.md`, `docs/rondas/ronda-6b-codex.md`, `docs/rondas/ronda-7-codex.md`, `docs/rondas/ronda-7-gemini.md`, `docs/rondas/ronda-8-resistencia.md`, `docs/rondas/ronda-9-orden-y-numero.md` |
 | X03 | Predicciones registradas PR1 a PR12b | Catorce activas y una retirada, encadenadas con SHA-256. Un naturalista firmaría casi todas: no distinguen la fe. | N2-N4 | hipótesis | AD, AE, AF | `predicciones_registradas.json`, `herramientas/cadena_predicciones.py` |
 | X04 | Prueba ciega P159 | Casos ocultos con respuestas selladas para comprobar implementaciones independientes. | N1 | hipótesis | AC | `P159/P159_especificacion.md`, `P159/casos_ocultos_entradas.json`, `P159/P159_respuestas_SELLADAS.json` |
+| X05 | Teoría de la huella: cómo se conoce el pasado | Un balance de tres términos sobre lo que las huellas permiten saber. Una predicción propia falló; el modelo corriente de los biólogos explica la mayor parte. | N1-N4 | hipótesis | BG | `docs/unificacion/03_TEORIA.md`, `docs/unificacion/04_CRITICOS.md`, `unificacion/huella.py`, `unificacion/balance_bits.py`, `unificacion/modelo_corriente.py`, `unificacion/prueba_corte.py` |
 
 ## Páginas y resúmenes
 

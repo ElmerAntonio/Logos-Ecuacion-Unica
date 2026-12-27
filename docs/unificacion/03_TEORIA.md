@@ -100,7 +100,7 @@ posturas. Se aplica a la creencia tal como está formulada: si se le añade un s
 | Área | X, S y E | Qué da la teoría hoy | Conexión | Etiqueta |
 |---|---|---|---|---|
 | Matemática | — | Las identidades y los teoremas 2 a 4 | matemática | demostrada |
-| Vida | antepasado; primer nodo de una rama; copias finales | Los tres términos medidos con datos reales. El modelo simple falló; el corriente se acerca (sección 7) | matemática y causal | hipótesis |
+| Vida | antepasado; primer nodo de una rama; copias finales | Los tres términos, calculados con un modelo ajustado a datos reales. El modelo simple falló; el corriente se acerca (sección 7) | matemática y causal | hipótesis |
 | Cosmos | amplitud de las ondas iniciales; el cielo que nos tocó; el mapa medido | Ejemplo de cálculo, ya conocido (CO11) | matemática y causal | respaldada la idea, simplificado el cálculo |
 | Física | estado inicial; registros; lo que hoy se lee | En modelos sencillos se forman registros si la entropía inicial es baja, los sistemas están separados y tardan en igualarse (FC1). Si es necesaria se discute (FC2, FC3) | causal | en debate |
 | Historia, textos | original; arquetipo; manuscritos | El arquetipo es un corte limpio si el original fue único, ninguna lectura llegó de fuera y se sabe qué pasajes son propensos al error. Si eso último se ignora, aparece un desvío. Que los descendientes se mezclen entre sí no rompe el corte | matemática, si se cumple P2 | hipótesis |
@@ -136,7 +136,7 @@ de 225; 8 de una rama: 14,0 y 19,1). Un crítico comprobó que pasaría incluso 
 
 «Observada» es lo que pierde quien usa el modelo libre: suma lo que falta de verdad y el costo de usar un modelo equivocado. «Prevista» y «antes del
 corte» son promedios, y un caso real puede quedar por debajo; por eso 146,0 es menor que 175,4 sin contradicción.
-La versión 2 daba previstas con hasta 13 bits de error de simulación; aquí se repiten con 60 000 muestras y error menor de 0,3. El fallo no cambia.
+La versión 2 daba previstas con hasta 11 bits de error de simulación; aquí se repiten con 60 000 muestras y error menor de 0,3. El fallo no cambia.
 Tres posiciones de 225 aportan el 71 % de los 64 bits; al remuestrear posiciones el intervalo va de 17 a 121.
 
 **Qué lo explica: el modelo corriente de los biólogos.** Los críticos pidieron probarlo antes de proponer nada especial. Supone dos cosas: que una mutación
@@ -145,27 +145,28 @@ antepasados guardados; el árbol y el largo de las ramas sí vienen de los autor
 
 | | Datos reales | Modelo libre | Modelo corriente |
 |---|---|---|---|
-| Pérdida que sufre quien lo usa (bits) | — | 64,3 (previstos 0,2 a 18,0) | 34,6 (previstos 3,2 a 31,0) |
+| Pérdida que sufre quien lo usa (bits) | — | 64,3 (previstos 0,2 a 18,0) | 34,6 (previstos 3,6 a 30,2) |
 | Aminoácidos del original mal reconstruidos | — | 9 de 225 | 6 de 225 |
-| Posiciones que cambian | 108 | 169 a 194 | 105 a 135 |
-| Cambios repetidos en ramas distintas | 85 | 5 a 18 | 42 a 79 |
-| Posiciones cambiadas antes del corte que vuelven a variar | 17 | 8 a 23 | 12 a 33 |
+| Posiciones que cambian | 108 | 169 a 194 | 103 a 132 |
+| Cambios repetidos en ramas distintas | 85 | 5 a 18 | 40 a 80 |
+| Posiciones cambiadas antes del corte que vuelven a variar | 17 | 8 a 23 | 14 a 32 |
 | Vueltas al valor original, ramas 30, 37 y 22 | 2, 0, 8 | hasta 1, 1, 3 | hasta 5, 2, 9 |
 | Ajuste a las copias finales (AIC, menor es mejor) | — | 5387 | 4702 |
 
 Los intervalos son el 95 % de 400 simulaciones. El modelo corriente rebaja la pérdida casi a la mitad y acierta en casi todo. La pérdida y los cambios repetidos
-quedan apenas fuera. Los autores introdujeron a propósito algunas mutaciones repetidas, que no sabemos separar; puede ser la causa de lo que falta.
+quedan un poco fuera. El código genético solo la baja a 40,8 bits; los ritmos desiguales solos, a 55,1: la mayor parte de la mejora viene del código genético. Los autores introdujeron a propósito algunas mutaciones repetidas, que no sabemos separar; puede ser la causa de lo que falta.
 
-**El tercer término, medido.** Si no se sabe qué posiciones son propensas, las copias finales dicen algo del original que la secuencia del cuello no contiene.
+**El tercer término, calculado.** Si no se sabe qué posiciones son propensas, las copias finales dicen algo del original que la secuencia del cuello no contiene.
 
 | Rama | Pasó por el cuello | − Pendiente | + Desvío | = Lo que se sabe (bits) |
 |---|---|---|---|---|
-| 30 | 869,3 | 12,5 | 3,0 | 859,7 |
-| 37 | 802,0 | 19,3 | 1,7 | 784,4 |
-| 22 | 792,3 | 8,7 | 8,2 | 791,8 |
+| 30 | 868,4 | 12,0 | 3,0 | 859,4 |
+| 37 | 801,7 | 19,8 | 2,0 | 783,9 |
+| 22 | 790,4 | 8,3 | 8,6 | 790,7 |
 
-Son valores del modelo corriente, con error de simulación menor de 0,4 en el desvío. El desvío es pequeño: 1 % o menos de lo que pasó por el cuello.
-En la rama 22, sin embargo, compensa casi todo lo pendiente. Con el modelo libre es cero por construcción.
+Son promedios del modelo corriente, ajustado a las copias reales; no son una medida directa. El desvío es pequeño, cerca del 1 % de lo que pasó por el cuello. En la rama 22, sin
+embargo, compensa todo lo pendiente. En el único caso real, con las secuencias verdaderas, el desvío fue 6,3, 1,9 y 0,4 bits: del mismo orden, pero un solo caso
+varía mucho y no confirma el promedio. Con el modelo libre es cero por construcción.
 
 **Conclusión retirada.** La versión 3 decía que el corte «no es limpio» por una causa propia. Las rondas lo tumbaron: basta con que unas posiciones cambien más
 que otras, algo que los autores de los datos ya habían visto (VI10). También se descartó un modelo restringido que la versión 2 daba por bueno.
@@ -192,7 +193,7 @@ copias (CO9); comparar lo previsto con lo real (CO10); los ritmos desiguales en 
 
 **No lo encontramos publicado, sin que eso pruebe que no exista.** Se buscó el 27-12-2026 en la web y en índices de artículos, con términos de filogenia, estemática, causa común, cuello de botella de información y fondo cósmico.
 1. El balance de tres términos (cuello, pendiente y desvío) usado como la misma lista de preguntas en genes, cosmos, textos y testimonios. *Hipótesis: es una herramienta para ordenar el razonamiento; su utilidad está por demostrar.*
-2. Esos tres términos medidos en bits en una genealogía con antepasados conocidos. *Hipótesis: un solo conjunto de datos, analizado después de verlo y dependiente del modelo.*
+2. Esos tres términos calculados en bits para una genealogía con antepasados conocidos. *Hipótesis: un solo conjunto de datos, analizado después de verlo y dependiente del modelo.*
 
 **Correcciones propias:** las de la sección 5.
 
@@ -201,8 +202,8 @@ copias (CO9); comparar lo previsto con lo real (CO10); los ritmos desiguales en 
 Se fijaron después de ver los datos de la sección 7, así que solo cuentan en datos distintos. La receta es siempre la misma: estimar solo con las copias finales
 un modelo simple (todo se equivoca igual) y otro con lugares propensos y errores preferidos, y comparar los dos con el original conocido.
 
-- **PF1. Genes.** En otra genealogía conocida de una proteína, la pérdida real superará el 97,5 % de las simulaciones del modelo simple, y el segundo modelo la reducirá al menos un 25 % (aquí, 46 %). *Falla si* no ocurre alguna de las dos cosas. Acertar no distinguiría esta teoría de la biología corriente: solo la confirma en su terreno.
-- **PF2. Textos.** Lo mismo, con los mismos umbrales, en una tradición de copias a mano con original conocido y sin mezcla de modelos. Aquí nadie ha comprobado la receta, que sepamos. *Falla si* no ocurre alguna de las dos. Es la prueba decisiva: hacen falta datos con permiso de uso.
+- **PF1. Genes.** En otra genealogía conocida de una proteína, el segundo modelo, ajustado solo con las copias finales, perderá menos bits que el simple. *Falla si* pierde los mismos o más. En esta genealogía, la prueba saldría bien 90 de cada 100 veces si el segundo modelo es cierto, y 2 de cada 100 si lo es el simple. Acertar no distinguiría esta teoría de la biología corriente: solo la confirma en su terreno.
+- **PF2. Textos.** Lo mismo en una tradición de copias a mano con original conocido y sin mezcla de modelos. Aquí nadie ha comprobado la receta, que sepamos. *Falla si* el segundo modelo no pierde menos. Es la prueba decisiva. Hacen falta datos con permiso de uso, y su potencia habrá que calcularla con cada tradición antes de mirar el resultado.
 - **PF3. Utilidad.** El desvío estimado sin ver el original será mayor en las tradiciones donde el modelo simple más se equivoca (correlación de rangos positiva en al menos ocho genealogías, p < 0,05). *Falla si* no. Entonces el tercer término sobraría.
 - **Qué la haría caer.** Si falla PF2, se retira de la historia. Si falla PF3, se retira el balance de tres términos y queda lo ya conocido. La ecuación 1 es una identidad y no se refuta con datos: lo que se refuta es que sirva para algo.
 
@@ -219,7 +220,7 @@ lo no considerado. En testimonios y en fe la teoría no tiene ninguna prueba pro
 El cálculo completo está en `05_FUERZAS.md`. En resumen:
 
 1. La unión electrodébil está comprobada. *Respaldada.*
-2. La gran unificación **falla con las partículas conocidas**: haría falta una fuerza fuerte de 0,0739 y se mide 0,1180 ± 0,0009. Con supersimetría se acerca, pero ajustando una masa que nadie ha medido. *Hipótesis.*
+2. La gran unificación **falla con las partículas conocidas**: haría falta una fuerza fuerte de 0,0739 y se mide 0,1180 ± 0,0009. Con supersimetría encaja, pero ajustando una masa que nadie ha medido y con un error teórico grande. *Hipótesis.*
 3. La unión con la gravedad no tiene teoría completa ni prueba. *Especulación.*
-4. La conexión con esta teoría es matemática y ya publicada (CO19, CO20): al bajar la energía se pierde información sobre la unión. Las tres intensidades la conservan; la desintegración del protón casi se borra.
-5. En vida, cosmos y fuerzas aparece lo mismo: lo que limita no es la falta de datos, sino algo intermedio que no se conocía. *Hipótesis: una observación hecha después de calcular.*
+4. La conexión con esta teoría es de forma: se sabe que al bajar la energía se pierde información (CO19, CO20). Aplicarlo a la unión es una analogía nuestra: las tres intensidades la recuerdan y la desintegración del protón casi se borra. *Hipótesis.*
+5. En vida, cosmos y fuerzas, un modelo simple promete más precisión de la que tiene porque deja fuera algo desconocido. *Advertencia práctica, ya conocida en estadística; no es una ley.*

@@ -80,9 +80,9 @@ class Modelo:
                 est[h] = (rng.random((len(x), 1)) * ac[:, -1:] > ac).sum(1); pila.append(h)
         return est
 
-    def balance(self, corte, rng, n=60000):
-        """Los tres términos en bits para las 225 posiciones, con una sola rama: pasó, pendiente, desvío, total, y error del desvío."""
-        e = self.simular(rng, n)
+    def balance(self, corte, e):
+        """Los tres términos en bits para 225 posiciones, con una sola rama. Con copias simuladas da el promedio del modelo; con las reales, un solo caso."""
+        n = len(e[21])
         x, s = e[21], e[corte]
         L, P = self.verosimil(e, corte), self.P[corte]                       # P(E|s,clase), P(s|x,clase)
         i = np.arange(n)
@@ -140,8 +140,16 @@ def main():
         fila = dict(alfa=a, kappa=k, lnL=ln, AIC=2 * n_par - 2 * ln, perdida_real=bits(real), perdida_prevista=intervalo([bits(e) for e in sims]),
                     medidas={q: intervalo([x[q] for x in md]) for q in md[0]})
         p = m.posterior(real); fila["errores_reales"] = int((p.argmax(1) != real[21]).sum())
-        fila["balance"] = {str(c): m.balance(c, rng) for c in hijos[21]}
+        fila["balance"] = {str(c): m.balance(c, m.simular(rng, 240000)) for c in hijos[21]}
+        fila["balance_caso_real"] = {str(c): m.balance(c, real) for c in hijos[21]}
         res["modelos"][nombre] = fila
+    # Potencia de PF1: cuántas veces el modelo corriente pierde menos bits que el libre, si la verdad es uno u otro
+    libre, corr = Modelo(hijos, None, None), Modelo(hijos, *ajustes["corriente"][1:])
+    per = lambda m, e: float(-np.log2(m.posterior(e)[i, e[21]]).sum())
+    def gana(verdad):
+        es = [verdad.simular(rng) for _ in range(1000)]
+        return float(np.mean([per(corr, e) < per(libre, e) for e in es]))
+    res["potencia_PF1"] = dict(si_es_corriente=gana(corr), si_es_libre=gana(libre))
     (DIR / "resultados_modelo.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return res
 

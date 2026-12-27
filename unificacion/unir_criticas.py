@@ -24,13 +24,14 @@ def main():
     (AQUI / "criticas.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     n = lambda **k: sum(all(o[a] == b for a, b in k.items()) for o in salida)
     t = ["# Informe de los críticos", "",
-         "Tres rondas, siete críticos por ronda, todos distintos y simulados con IA. Recibieron la teoría, sus datos y su código, pero no los argumentos para defenderla. No sustituyen la revisión de especialistas humanos.", "",
+         "Tres rondas con siete críticos cada una y una cuarta con tres, sobre las fuerzas y las cifras finales. Todos son distintos y están simulados con IA. Recibieron la teoría, sus datos y su código, pero no los argumentos para defenderla. No sustituyen la revisión de especialistas humanos.", "",
          "| Ronda | Versión atacada | Fatales | Serias | Menores | Resultado |", "|---|---|---|---|---|---|"]
-    for r, res in ((1, "La ecuación central era vacía: se sustituyó"), (2, "Ninguna fatal. Cayó el modelo de errores repetidos"), (3, "Ninguna fatal. Cayó la conclusión de que el corte no es limpio por una causa propia")):
+    for r, res in ((1, "La ecuación central era vacía: se sustituyó"), (2, "Ninguna fatal. Cayó el modelo de errores repetidos"), (3, "Ninguna fatal. Cayó la conclusión de que el corte no es limpio por una causa propia"), (4, "Ninguna fatal. Se corrigió el caso del protón y se bajó el «patrón común» a advertencia")):
         t.append(f"| {r} | {r} | {n(ronda=r, gravedad='fatal')} | {n(ronda=r, gravedad='seria')} | {n(ronda=r, gravedad='menor')} | {res} |")
+    t += ["", "En la ronda 4 se atacaron la versión 4 de la teoría y el documento de las fuerzas. Las correcciones de esa ronda no pasaron por otra ronda de críticos."]
     t += ["", f"Objeciones: {len(salida)}. Corregidas: {n(estado='corregida')}. Con alcance reducido: {n(estado='alcance reducido')}. Con una parte retirada: {n(estado='parte retirada')}. Siguen abiertas: {n(estado='sigue abierta')}.", "",
           "Las respuestas las escribió quien construyó la teoría. El texto completo y la evidencia de cada objeción están en `unificacion/criticas.json`."]
-    for r in (1, 2, 3):
+    for r in (1, 2, 3, 4):
         t += ["", f"## Ronda {r}"]
         for o in salida:
             if o["ronda"] == r:

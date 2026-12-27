@@ -137,6 +137,18 @@ def main():
     sig = abs(d(S2 + ERR[1]) - d(S2 - ERR[1])) / 2
     res["memoria"] = dict(error_lnMU=sig, corrimiento_por_umbral=abs(cruce(trayectoria(None, 1e4), 0, 1)[0] - x) * math.log(10),
                           atenuacion_amplitud={str(E): 10 ** (2 * (math.log10(E) - x)) for E in (1, 1e4)})
+    # Otra normalización de la hipercarga: ¿con qué factor k (5/3 en SU(5)) se juntan las tres con las partículas conocidas?
+    x23, a23 = res["conocidas"]["cruces"]["23"]
+    t = trayectoria(); a1 = min(t, key=lambda p: abs(p[0] - x23 * math.log(10)))[1][0]
+    res["normalizacion"] = dict(k_su5=5 / 3, k_que_las_junta=5 / 3 * a1 / a23, log10E=x23)
+    # Si se exige la unión en un punto, α_s fija la masa de las partículas nuevas, y con ella M_U
+    lo, hi = math.log(500), math.log(2e4)
+    def masa(obj):
+        a, b = lo, hi
+        for _ in range(30):
+            m = (a + b) / 2; a, b = (m, b) if alfa_s_exigida(math.exp(m)) > obj else (a, m)
+        return math.exp(m)
+    res["union_exigida"] = {k: dict(masa_GeV=masa(A3 + d), log10MU=cruce(trayectoria(None, masa(A3 + d)), 0, 1)[0]) for k, d in (("menos", -ERR[2]), ("central", 0), ("mas", ERR[2]))}
     res["curvas"] = curvas
     (DIR / "resultados_fuerzas.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return res

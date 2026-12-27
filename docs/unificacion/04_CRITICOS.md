@@ -1,14 +1,17 @@
 # Informe de los críticos
 
-Tres rondas, siete críticos por ronda, todos distintos y simulados con IA. Recibieron la teoría, sus datos y su código, pero no los argumentos para defenderla. No sustituyen la revisión de especialistas humanos.
+Tres rondas con siete críticos cada una y una cuarta con tres, sobre las fuerzas y las cifras finales. Todos son distintos y están simulados con IA. Recibieron la teoría, sus datos y su código, pero no los argumentos para defenderla. No sustituyen la revisión de especialistas humanos.
 
 | Ronda | Versión atacada | Fatales | Serias | Menores | Resultado |
 |---|---|---|---|---|---|
 | 1 | 1 | 3 | 26 | 6 | La ecuación central era vacía: se sustituyó |
 | 2 | 2 | 0 | 28 | 6 | Ninguna fatal. Cayó el modelo de errores repetidos |
 | 3 | 3 | 0 | 21 | 13 | Ninguna fatal. Cayó la conclusión de que el corte no es limpio por una causa propia |
+| 4 | 4 | 0 | 11 | 4 | Ninguna fatal. Se corrigió el caso del protón y se bajó el «patrón común» a advertencia |
 
-Objeciones: 103. Corregidas: 79. Con alcance reducido: 9. Con una parte retirada: 13. Siguen abiertas: 2.
+En la ronda 4 se atacaron la versión 4 de la teoría y el documento de las fuerzas. Las correcciones de esa ronda no pasaron por otra ronda de críticos.
+
+Objeciones: 118. Corregidas: 93. Con alcance reducido: 10. Con una parte retirada: 13. Siguen abiertas: 2.
 
 Las respuestas las escribió quien construyó la teoría. El texto completo y la evidencia de cada objeción están en `unificacion/criticas.json`.
 
@@ -326,3 +329,50 @@ Respuesta: Se cita a Steudel y Ay. *Corregida.*
 
 **El alcance de la búsqueda no está escrito** (Originalidad; menor)  
 Respuesta: Se escribió la fecha y el alcance de la búsqueda. *Corregida.*
+
+## Ronda 4
+
+**El «patrón común en las tres áreas» compara tres cosas distintas y una fila está mal rotulada** (Escéptico; seria; objeción principal)  
+Respuesta: Se corrigió la fila de la vida, y el patrón quedó como advertencia práctica, no como ley. *Alcance reducido.*
+
+**El caso supersimétrico se declara «compatible» con el protón y se calla la vía que lo contradice** (Físico; seria; objeción principal)  
+Respuesta: Se añadió el otro canal del protón: el modelo supersimétrico mínimo a 1 TeV queda descartado. *Corregida.*
+
+**Los tres términos no están medidos con datos reales: son promedios simulados** (Matemático; seria; objeción principal)  
+Respuesta: Cierto. Ahora se dice «calculados», y se publica también el único caso real. *Corregida.*
+
+**La correspondencia X, S, E es forzada: S no es un cuello, sino un parámetro que confunde** (Escéptico; seria)  
+Respuesta: Se quitó la correspondencia forzada y no se calcula ningún balance para las fuerzas. *Corregida.*
+
+**«Lo que limita no es la precisión de las medidas» y el «53 veces» salen de ignorar el tercer dato** (Escéptico; seria)  
+Respuesta: Se añadió lo que ocurre si se exige la unión: la energía queda con un 10 % de margen. *Corregida.*
+
+**«A 3 errores», «a 1 error» y «compatible» omiten el error del cálculo y evidencia en contra de su propia fuente** (Escéptico; seria)  
+Respuesta: Se incluyen el error teórico, el valor 0,126 y el problema del protón. *Corregida.*
+
+**Los «3, 1 y 5 errores» de la supersimetría no miden el acuerdo: falta el error teórico dominante** (Físico; seria)  
+Respuesta: Se añadió el error teórico publicado y se quitaron los «3, 1 y 5 errores». *Corregida.*
+
+**La física intermedia no es un «cuello» y el paralelo no encaja en los postulados** (Físico; seria)  
+Respuesta: Se quitó el cuello de la tabla y se dice que la relación es de forma, no una deducción. *Corregida.*
+
+**«Si las fuerzas fueron una» se identifica con SU(5) en un solo paso sin decirlo** (Físico; seria)  
+Respuesta: Se declaran los dos supuestos y el factor con que las partículas conocidas sí se juntarían. *Corregida.*
+
+**La causa señalada en la vida no es la principal según los propios resultados** (Matemático; seria)  
+Respuesta: Se publican los ajustes intermedios: la mayor parte de la mejora viene del código genético. *Corregida.*
+
+**PF1 y PF2 pueden fallar a menudo aunque el modelo corriente sea verdadero** (Matemático; seria)  
+Respuesta: PF1 cambió a un criterio con potencia calculada: 90 aciertos de cada 100. *Corregida.*
+
+**«Ya estaba publicada» atribuye a CO19 y CO20 más de lo que dicen, y falta el antecedente directo** (Escéptico; menor)  
+Respuesta: Se dice qué parte es analogía nuestra, y se cita a Langacker y Polonsky. *Corregida.*
+
+**La unión electrodébil no es del mismo tipo y ρ no prueba lo que se dice** (Físico; menor)  
+Respuesta: Se aclara que la unión electrodébil es una mezcla con dos intensidades. *Corregida.*
+
+**Errores y redondeos de la tabla del balance** (Matemático; menor)  
+Respuesta: Se repitió el cálculo con 240 000 muestras. *Corregida.*
+
+**Dos frases sobre cifras no cuadran con los archivos** (Matemático; menor)  
+Respuesta: Frases corregidas. *Corregida.*
