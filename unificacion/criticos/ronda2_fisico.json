@@ -1,0 +1,41 @@
+{
+ "papel": "físico y cosmólogo",
+ "ronda": 2,
+ "objecion_principal": {
+  "titulo": "«Planck obtuvo 9,72 bits» no es lo que Planck midió: su error real en la amplitud es 12 veces mayor",
+  "texto": "La fila Cosmos define X como la amplitud de las ondas iniciales y afirma en pasado que «Planck obtuvo 9,72» bits y que «faltan 0,42». El 9,72 no sale de ninguna medida de la amplitud: sale de meter el número de modos en ½·log₂(1+N/2), como si la amplitud fuera el único parámetro desconocido. Eso equivale a un error de 0,118 % en A. La misma fuente que cita la teoría (FC9) da ln(10¹⁰A_s) = 3,044 ± 0,014, es decir, 1,4 %. Con la misma previa de anchura 1 son unos 6,16 bits, no 9,72: faltarían unos 3,99 respecto a 10,14, no 0,42. La causa es física: la temperatura fija sobre todo A_s·e^(−2τ), y τ = 0,0544 ± 0,0073 ya aporta 2σ_τ ≈ 0,0146, casi todo el error. Por eso el reparto entre «no vuelve» y «falta recuperar», que es justo lo que la ecuación central promete, sale mal: domina una confusión con τ que no es ni varianza cósmica ni falta de modos. La sección 6 avisa de que «no incluye la confusión con otros parámetros», pero ese aviso no corrige un verbo en pasado sobre lo que obtuvo un experimento, ni un efecto omitido unas 8 veces mayor que la pérdida calculada. Además, es un cálculo sin contraste con ningún dato: con él se sostiene la mitad de la aportación 1 de la sección 9.",
+  "evidencia": "arXiv:1807.06205 (FC9), tabla 7, consultado con WebFetch (extracto automático, no el PDF leído directamente): ln(10^10 A_s)=3,044±0,014; τ=0,0544±0,0073; 1 430 000 modos TT definidos como 2·(S/N)² del espectro. Cálculo propio: √(2/1430000)=0,00118; 0,014/0,00118=11,8; ½·log₂(1+1/0,014²)=6,16; 10,14−6,16=3,99. La dependencia de A_s·e^(−2τ) es de memoria, conocimiento estándar.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Escribir «un experimento ideal de un solo parámetro con esos modos obtendría 9,72 bits» y dar al lado el valor real (unos 6,2 bits con la misma previa), o rehacer el cálculo con la matriz de Fisher marginalizada sobre τ y los demás parámetros. Si no, retirar el cosmos de la aportación 1 o llamarlo ejemplo de juguete."
+ },
+ "otras": [
+  {
+   "titulo": "El «límite» de 0,09 % y 10,14 bits es un corte elegido en ℓ = 1600, no un límite del cielo",
+   "texto": "La tabla dice que el cielo da «como mucho» 10,14 bits y que el error «no baja de 0,09 % aunque se mida perfecto». Un mapa perfecto no termina en ℓ = 1600: esa cifra es hasta dónde Planck está limitado por la varianza cósmica, o sea, una propiedad del instrumento. Al subir el corte, el supuesto mínimo se rebasa. La polarización, que la propia nota FC9 señala como lo que queda, y los sondeos tridimensionales (FC8) añaden modos de la misma amplitud. Estos últimos no pasan por S: son otra ruta de X a E, así que P2 falla si E incluye toda la evidencia cosmológica. También el valor absoluto en bits depende de la previa de anchura 1, elegida sin razón física; solo la diferencia de 0,42 es casi independiente de ella, y se reduce a ½·log₂ del cociente entre los dos números de modos.",
+   "evidencia": "Cálculo propio con la misma fórmula, solo temperatura: ℓ≤2508 da 6 295 077 modos, 0,056 % y 10,79 bits; ℓ≤4000 da 0,035 % y 11,47 bits. Con previa 0,1, los 10,14 bits pasan a 6,82. FC8 en fuentes.json: 10^13 a 10^15 modos accesibles, con cifras dependientes del corte. A ℓ altos hay señales secundarias y contaminantes que reducen lo útil; eso cambia el valor, no convierte 1600 en límite.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Decir en la misma frase «usando solo temperatura hasta ℓ = 1600 y con previa de anchura 1», quitar «como mucho» y «aunque se mida perfecto», y dar la tabla según el corte."
+  },
+  {
+   "titulo": "«Los registros exigen baja entropía (FC1 a FC3)» contradice las fuentes citadas",
+   "texto": "«Exigen» afirma una condición necesaria. La ficha de FC1 dice que Rovelli da condiciones suficientes, no necesarias. FC2 es una crítica a la hipótesis del pasado, no un apoyo. FC3 distingue tres clases de memoria, dos de ellas simétricas en el tiempo, y sus autores admiten que no tienen prueba formal de que la tercera solo pueda ser del pasado. La etiqueta «en debate» no arregla que se atribuya a tres fuentes algo que ninguna demuestra.",
+   "evidencia": "unificacion/fuentes.json, campos «aporta» y «nota» de FC1, FC2 y FC3. No abrí los artículos originales.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Escribir: «una baja entropía inicial basta, en modelos simplificados, para que se formen registros (FC1); si es necesaria se discute (FC2, FC3)»."
+  },
+  {
+   "titulo": "P1, «respaldada» sin excepción, choca con las correlaciones de Bell; y la decoherencia no garantiza P2",
+   "texto": "P1 dice que lo que sabemos de X llega por estados causados por X o que comparten causa con X. En un par entrelazado, el resultado B informa sobre el resultado pasado A sin que A lo cause (separación espacial) y sin una causa común local que explique la correlación. Si «comparten causa» incluye la preparación cuántica, P1 se salva, pero entonces esa causa no separa a A de B y no sirve como corte S. P2 excluye la doble rendija; P1 no excluye nada. Además, exigir que S esté decoherido no basta: el darwinismo cuántico (FC4) describe muchos fragmentos del entorno con copias de la misma información, y los demás fragmentos rodean al S elegido.",
+   "evidencia": "Hensen y otros, arXiv:1508.05949, resumen consultado con WebFetch: S = 2,42 ± 0,20 frente a S ≤ 2, p = 0,039, a 1,3 km; descarta amplias clases de teorías realistas locales. FC4 en fuentes.json. Hay interpretaciones que conservan una causa a costa de la localidad u otro supuesto; por eso no es fatal.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Limitar P1 a registros macroscópicos clásicos y decir que un registro decoherido es necesario para usar probabilidades clásicas de S, pero no suficiente para P2: hay que comprobar que ningún otro fragmento rodea a S."
+  },
+  {
+   "titulo": "La sección 8 dice «recuperar» el crecimiento de la entropía, pero no se deduce de la teoría",
+   "texto": "El crecimiento de la entropía sale de suponer una cadena de Markov con estacionaria uniforme. El balance y P2 no lo implican: con S igual a E el balance se cumple y no crece nada. Es un teorema vecino (FC7), no un caso particular. Tampoco se avisa de que la dinámica microscópica aislada es reversible y conserva la información: la pérdida depende de qué se describe y qué se deja fuera. Un eco de espín recupera una señal que parecía perdida.",
+   "evidencia": "FC7 en fuentes.json: el teorema H necesita cadena de Markov y distribución estacionaria uniforme, además del procesamiento de datos. Reversibilidad y eco de espín (Hahn, 1950): de memoria.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Cambiar «recupera» por «es compatible con» en esa fila y añadir que la pérdida es relativa a la descripción elegida."
+  }
+ ]
+}

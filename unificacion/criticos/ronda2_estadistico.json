@@ -1,0 +1,41 @@
+{
+ "papel": "estadístico",
+ "ronda": 2,
+ "objecion_principal": {
+  "titulo": "El modelo de errores repetidos que «encaja» es imposible con el árbol completo, y el texto no lo dice",
+  "texto": "La sección 7 da para el árbol completo 85 repeticiones y 108 posiciones cambiadas cuando compara con el modelo libre. Al pasar al modelo restringido (40 % de posiciones, 3 alternativas) cambia de medida: solo enseña el resto del árbol sin la rama 22, donde encaja, y afirma que «el resto del árbol encaja». No comunica la comparación con el árbol completo, que falla. El 40 % de 225 son 90 posiciones: el modelo no puede producir las 108 observadas. Tampoco puede dar más de 4 aminoácidos por posición, y los datos tienen posiciones con hasta 8. El fallo no se reduce a los bits totales «justo fuera». Encajar en cada parte por separado oculta que las ramas no cambian las mismas posiciones, que es justo lo que el modelo supone.",
+  "evidencia": "Código propio en /tmp sobre los mismos datos. Real, árbol completo: 108 posiciones y 85 repeticiones. Modelo f=0,4, k=3 (300 simulaciones): 88,5 posiciones (85 a 90, máximo posible 90) y 104,5 repeticiones, con P(≤85)=0,003. Hay 13 posiciones con 5 a 8 aminoácidos distintos; k=3 permite 4. Probé f de 0,35 a 0,60 y k de 2 a 6 (200 simulaciones cada uno): ninguna combinación reproduce a la vez las seis medidas (posiciones y repeticiones en todo, rama 22 y resto). Con f=0,5 salen las 108 posiciones totales, pero sobran en la rama 22 (85 frente a 71) y en el resto (91 frente a 78). La calibración es inestable: con otras 4 semillas sale f=0,35, k=4 en 3 de ellas.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Publicar también la comparación con el árbol completo, retirar «el resto del árbol encaja» y decir que el modelo queda refutado. Si se propone otro (por ejemplo, tasas y alternativas distintas por posición o por rama), comprobarlo en otra genealogía."
+ },
+ "otras": [
+  {
+   "titulo": "El exceso de repeticiones se atribuye a la función de la proteína sin descartar el código genético; PH2 casi no puede fallar",
+   "texto": "El modelo «libre» deja cambiar cada aminoácido a cualquiera de los otros 19. Una mutación de una sola letra del ADN solo alcanza unos pocos. Parte del exceso sale de ahí, sin ninguna selección. La frase «una proteína que debe seguir brillando admite pocos cambios» es una causa no probada. PH2 pide el doble de un modelo irreal, así que se cumpliría también en proteínas sin función.",
+   "evidencia": "304 de los 316 cambios observados se alcanzan con una sola letra. Simulación propia de mutaciones de una letra, sin selección, con codones iniciales al azar: 36 repeticiones de media (26 a 46) frente a unas 11 del modelo libre, es decir, 3,2 veces. Con un sesgo de mutación ilustrativo, elegido por mí y no medido (A/T por 4, transiciones por 3): 54 (41 a 65). Las 85 reales siguen por encima, así que queda exceso, pero no son 85 contra 11.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Usar como referencia un modelo de codones con el sesgo de mutación del experimento, y definir PH2 frente a él. Presentar la causa funcional como hipótesis."
+  },
+  {
+   "titulo": "PH1 se recortó a los casos que ya habían salido bien y no detecta que P2 falle",
+   "texto": "La prueba 2 falló con todas las copias (previsto 5,4 bits). PH1 conserva el mismo intervalo, 0,5 a 2, pero lo limita a una sola rama y a 50 bits o más: exactamente los tres casos que cumplieron (0,94, 0,90 y 0,75). El umbral se eligió tras ver los datos y no se avisa. Además, con una sola rama casi toda la pérdida es el número de cambios de la rama del corte, que se introduce como dato. Aunque la sección 10 dice que el fallo de PH1 mostraría que P2 no describe la copia real, violar P2 apenas mueve el resultado.",
+   "evidencia": "Simulé el modelo libre y sustituí en cada hoja una parte de las posiciones por las de copias de otras ramas, lo que rompe P2. Con un 30 % de contaminación el cociente sigue dentro de 0,5 a 2 en el 98 a 100 % de los casos; con un 50 %, en el 86 a 100 % (100 repeticiones por nivel). Conocer el corte real ya da 74,7, 135,6 y 144,0 bits, frente a 81,3, 156,9 y 146,0 observados con las copias.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Declarar que PH1 se definió después de ver los datos y cambiarla por una prueba con potencia calculada: por ejemplo, si las copias recuperan lo que el corte perdió más de lo que da el azar."
+  },
+  {
+   "titulo": "«El cielo da como mucho 10,14 bits» y «el error no baja de 0,09 %» dependen de cortar en ℓ = 1600",
+   "texto": "1600 es hasta donde Planck llega al límite de la varianza cósmica en temperatura, no el final del cielo. Se presenta un límite del instrumento como límite de la naturaleza. Los bits absolutos dependen también de la previa de anchura 1. La diferencia de 0,42 es solo ½·log₂ del cociente entre dos números de modos: no prueba la ecuación, la reescribe.",
+   "evidencia": "Con la misma fórmula del código: ℓ=2000 da 10,47 bits y 0,071 %; ℓ=2500 da 10,79 bits y 0,057 %. ½·log₂(2 563 197/1 430 000) = 0,42. La ficha FC9 de fuentes.json dice que Planck alcanza el límite de la varianza cósmica hasta ℓ≃1600.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Escribir «contando solo la temperatura hasta ℓ = 1600» junto a cada cifra, quitar «como mucho» y «no baja», y presentar el cosmos como ejemplo de cálculo, no como resultado."
+  },
+  {
+   "titulo": "«64 bits en vez de 5» descansa en tres posiciones, y el criterio 0,5–2 no servía para ese caso",
+   "texto": "La cifra que se ofrece como aportación mide sobre todo tres posiciones de 225, sin decirlo ni dar incertidumbre. Además, para una previsión tan pequeña el intervalo 0,5–2 falla a menudo aunque el modelo sea cierto. El fallo es real, porque 64 queda muy lejos, pero lo muestra la distancia y no el criterio. A la inversa, la suma de los 17 antepasados (1,56) pasa el criterio aunque usa las mismas copias muchas veces y no son 17 pruebas independientes.",
+   "evidencia": "Las posiciones 197, 178 y 194 aportan 17,1 + 16,6 + 11,9 = 45,6 de 64,3 bits (71 %). Si el modelo libre fuera cierto, el caso «todas» quedaría dentro de 0,5–2 solo el 55 % de las veces (3000 repeticiones); los casos de una rama, del 98 al 99,9 %.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Decir cuántas posiciones sostienen la cifra, dar un intervalo por remuestreo de posiciones y usar intervalos de simulación en lugar de un factor fijo."
+  }
+ ]
+}

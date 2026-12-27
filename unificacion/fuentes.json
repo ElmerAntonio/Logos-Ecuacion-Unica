@@ -1991,5 +1991,137 @@
   "nota": "Estas ideas son doctrina clásica de la estemática.",
   "area": "complemento",
   "verificada": "sí"
+ },
+ {
+  "id": "CO8",
+  "tema": "errores repetidos",
+  "titulo": "Exceptional Convergent Evolution in a Virus",
+  "autores": [
+   "J. J. Bull",
+   "M. R. Badgett",
+   "H. A. Wichman",
+   "J. P. Huelsenbeck",
+   "D. M. Hillis",
+   "A. Gulati",
+   "C. Ho",
+   "I. J. Molineux"
+  ],
+  "anio": 1997,
+  "donde": "Genetics 147, 1497-1507",
+  "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1208326",
+  "tipo": "original",
+  "aporta": "En nueve linajes de un virus con historia conocida, más de la mitad de 119 cambios coincidían con los de otros linajes. La reconstrucción no recuperó la historia verdadera.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "respaldada",
+  "nota": "Antecedente directo del tercer límite de esta teoría.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO9",
+  "tema": "reconstrucción ancestral",
+  "titulo": "Reconstruction of Ancestral Protein Sequences Using Autoregressive Generative Models",
+  "autores": [
+   "Matteo De Leonardis",
+   "Andrea Pagnani",
+   "Pierre Barrat-Charlaix"
+  ],
+  "anio": 2025,
+  "donde": "Molecular Biology and Evolution 42, msaf070",
+  "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12006719/",
+  "tipo": "original",
+  "aporta": "Con un antepasado conocido, añadir copias deja unos 4,3 errores fijos con el método habitual y unos 2,9 con uno que aprende las restricciones de la proteína.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Muestra que más copias no bastan si el modelo ignora las restricciones.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO10",
+  "tema": "reconstrucción ancestral",
+  "titulo": "Extant Sequence Reconstruction: The Accuracy of Ancestral Sequence Reconstructions Evaluated by Extant Sequence Cross-Validation",
+  "autores": [
+   "Michael A. Sennett",
+   "Douglas L. Theobald"
+  ],
+  "anio": 2024,
+  "donde": "Journal of Molecular Evolution 92, 181-206",
+  "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10978691/",
+  "tipo": "original",
+  "aporta": "Compara la probabilidad logarítmica que el modelo espera con la de la secuencia verdadera. Con un modelo equivocado, lo esperado es demasiado optimista.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Es el método de comparación usado aquí en la prueba de los bits.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO11",
+  "tema": "información del cosmos",
+  "titulo": "The information content of cosmic microwave background anisotropies",
+  "autores": [
+   "Douglas Scott",
+   "Dagoberto Contreras",
+   "Ali Narimani",
+   "Yin-Zhe Ma"
+  ],
+  "anio": 2016,
+  "donde": "arXiv 1603.03550",
+  "enlace": "https://arxiv.org/abs/1603.03550",
+  "tipo": "original",
+  "aporta": "Cuenta cuánta información puede dar el fondo cósmico si solo limita el tamaño de la muestra, y la compara con Planck. La polarización casi duplica los modos.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "respaldada",
+  "nota": "El recuento de modos de esta teoría ya estaba publicado aquí.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO12",
+  "tema": "información del cosmos",
+  "titulo": "Information Gains from Cosmic Microwave Background Experiments",
+  "autores": [
+   "Sebastian Seehars",
+   "Adam Amara",
+   "Alexandre Refregier",
+   "Aseem Paranjape",
+   "Joël Akeret"
+  ],
+  "anio": 2014,
+  "donde": "arXiv 1402.3593",
+  "enlace": "https://arxiv.org/abs/1402.3593",
+  "tipo": "original",
+  "aporta": "Mide en bits lo que cada experimento del fondo cósmico añadió: entre 1 y 30 bits.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "respaldada",
+  "nota": "Antecedente de medir en bits los experimentos del cosmos.",
+  "area": "complemento",
+  "verificada": "sí"
+ },
+ {
+  "id": "CO13",
+  "tema": "peso de los testigos",
+  "titulo": "Truth Discovery Algorithms: An Experimental Evaluation",
+  "autores": [
+   "Dalia Attia Waguih",
+   "Laure Berti-Equille"
+  ],
+  "anio": 2014,
+  "donde": "arXiv 1409.6428",
+  "enlace": "https://arxiv.org/abs/1409.6428",
+  "tipo": "revisión",
+  "aporta": "Revisa doce métodos para decidir entre fuentes que se contradicen. Uno pesa cada fuente independiente por n·A/(1 − A), con A su acierto y n las respuestas falsas posibles.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Es la fórmula del caso uniforme del teorema 3. La atribuye a Dong y otros (2009), que no se pudo abrir.",
+  "area": "complemento",
+  "verificada": "sí"
  }
 ]

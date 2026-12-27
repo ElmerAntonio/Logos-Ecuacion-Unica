@@ -1,0 +1,41 @@
+{
+ "papel": "matemático",
+ "ronda": 2,
+ "objecion_principal": {
+  "titulo": "El modelo con que la teoría explica su fallo incumple P2: la ecuación central no vale con el corte que usa la sección 7",
+  "texto": "La tabla de la sección 7 toma como corte S la secuencia del primer nodo de cada rama y reparte la pérdida en «antes del corte» (irrecuperable) y resto. Luego la misma sección concluye que solo cambia el 40 % de las posiciones y que cada una admite 3 alternativas. En ese modelo, qué posiciones son variables y qué alternativas admiten es una causa común de X→S y de S→E. Entonces I(X;E|S) > 0: las hojas dicen algo del original que S no contenía (si una posición varía en las hojas, es más probable que ya cambiara antes del corte, y se sabe hacia qué aminoácidos). El paso 2 del teorema 1 no se cumple; lo correcto es I(X;E) = I(X;S) − I(X;S|E) + I(X;E|S). La frase «lo que esa copia perdió no vuelve» falla para ese S. La teoría avisa en P2 de causas comunes ocultas, pero no ve que su propio modelo es una, conserva la columna y afirma «El cuello se comportó como se esperaba». Además, PH1 no detecta la violación: los tres cocientes (0,94, 0,90, 0,75) pasan aunque P2 falla; decir que PH1 pone a prueba P2 es incorrecto.",
+  "evidencia": "Cálculo propio en /tmp: simulador propio con los valores f=0,4 y k=3 de resultados_errores.json (cambio por rama en tiempo continuo), verosimilitud exacta por posición, 20 000 simulaciones. H(X|S) y H(X|S,E) en bits sobre 225 posiciones: rama 30, 71,5 y 62,2; rama 37, 149,6 y 145,5; rama 22, 161,6 y 132,5 (error de simulación ≤ 0,8). I(X;E|S) = 9, 4 y 29 bits, y P2 exige 0. En los datos reales, varían en las hojas (difieren del nodo de corte) 17 de las 36 posiciones que ya habían cambiado antes del corte (6/7, 3/14, 8/15) y 139 de las 639 que no (61/218, 15/211, 63/210). Con P2 y tasas iguales se esperarían 7,9 de 36; prueba exacta estratificada por rama, una cola, p = 0,0003. Es un análisis posterior a ver los datos.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Incluir en S la clase y las alternativas de cada posición, S = (secuencia, restricciones), y recalcular la columna; o conservar S y añadir el término I(X;E|S) con su valor. Retirar «el cuello se comportó como se esperaba» y añadir a PH1 una prueba directa de P2, como la comparación anterior."
+ },
+ "otras": [
+  {
+   "titulo": "«64 bits perdidos en vez de 5» mezcla información perdida con el coste de usar un modelo equivocado",
+   "texto": "La «pérdida observada» es −log₂ de la probabilidad que da el modelo libre al valor verdadero. Si el modelo es falso, su media es H(X|E) más una divergencia entre modelos; no es H(X|E) ni I(X;S|E) del teorema 1. Parte de esos bits no se ha perdido: está en las huellas y la recupera un modelo mejor. La sección 9 presenta los 64 bits como perdidos.",
+   "evidencia": "Con datos simulados del modelo restringido, 19 copias: el modelo libre pierde 26,0 bits y el correcto 20,9. Con los datos reales, el modelo libre da 64,3 y el restringido (mezclado al 5 % con el libre, porque 13 posiciones muestran más de 4 estados) da 48,4: unos 16 bits se recuperan sin ninguna copia nueva. f y k no se calibraron para esta cuenta, y sigue sin ser el mejor modelo posible.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Llamarla «pérdida del que usa el modelo libre», separar H(X|E) de la divergencia y corregir el punto 2 de la sección 9."
+  },
+  {
+   "titulo": "La idea central dice que lo estropeado tras el cuello «sí se recupera» con más copias; la sección 8 dice lo contrario",
+   "texto": "La sección 1 lo afirma sin condición. Pero más copias finales no bastan si descienden por copias intermedias ruidosas: con b·(1−2ε)² ≤ 1, la información sobre la raíz del árbol tiende a cero aunque el número de copias tienda a infinito. Es la condición que la propia sección 8 recoge (MA2). El «puede bajar» de la sección 4 es correcto; la sección 1 no.",
+   "evidencia": "resultados_huella.json, árbol b=2, ε=0,2 (bλ²=0,72): acierto 0,742, 0,643, 0,544 y 0,518 con 2, 5, 10 y 20 niveles. Con 2^20 (más de un millón) de copias queda casi al azar.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Escribir «puede recuperarse, si las copias se ramifican lo bastante y con poco error» y citar ahí el umbral."
+  },
+  {
+   "titulo": "Teorema 3: el producto por fuente y «lo que cambia es k» no valen en el caso real que lo motivó",
+   "texto": "El factor k(1−ε)/ε por fuente exige ε y k conocidos e iguales en todos los casos. Si unas posiciones son propensas al error y otras no, y no se sabe cuáles, las fuentes dejan de ser independientes dado el valor verdadero y los factores no se multiplican. Eso ocurre en el modelo de la sección 7, donde no solo cambia k: también el 40 % de posiciones variables, que sube ε en ellas. El teorema es correcto con sus supuestos; su aplicación «a genes, copistas y testigos» solo cambiando k, no.",
+   "evidencia": "Con ε medio 0,05, k=3 y el 40 % de casos con ε=0,125 (el resto, 0): dos fuentes acordes dan 1305, no 57²=3249; tres dan unas 30 000, no 185 193. En el árbol real, pérdida media del modelo libre en 40 simulaciones: 7,4 bits (f=1, k=19); 10,1 si solo cambia k a 3; 13,7 si solo cambia f a 0,4; 27,7 con ambos.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Dar la fórmula con ε variable, E[(1−ε)^n]/E[(ε/k)^n], y nombrar los dos mecanismos: pocas alternativas y errores concentrados."
+  },
+  {
+   "titulo": "Hipótesis omitidas en el teorema 2 y en el cosmos, y cifras sin rastro",
+   "texto": "(a) La identidad del teorema 2 exige que P(s|N) > 0 siempre que P(s|H) > 0; el texto solo dice que sin máximo no hay cota, pero falla también la igualdad. (b) «Como mucho 10,14 bits» y «no baja de 0,09 % aunque se mida perfecto» no son límites del cielo: dependen de cortar en ℓ=1600 (y los bits, de la previa de anchura 1). (c) «Unas 11, y 20 como máximo en 300 simulaciones» y «181» no están en resultados_errores.json ni los produce el código entregado, que hace 200 y guarda para el modelo libre solo el resto del árbol.",
+   "evidencia": "(a) P(S|N)=(1,0), P(S|H)=(½,½) y E igual para ambos s: BF=1, la suma da ½. (b) Hasta ℓ=2500 hay 6254997 modos: 0.057 % y 10.79 bits. (c) Al repetir 300 simulaciones con otra semilla: media 11,1, posiciones 182 y máximo 23, no 20; la conclusión no cambia.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Añadir la condición de soporte, escribir «con ℓ ≤ 1600 y esta previa» en la tabla, y guardar esa simulación con su semilla."
+  }
+ ]
+}
