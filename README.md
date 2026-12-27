@@ -27,6 +27,8 @@ Tesis del primer artículo: la física (N1-N2) no distingue entre teísmo y natu
 | Carpeta o archivo | Para qué sirve |
 |---|---|
 | `docs/ESENCIAL.md` | **Empieza aquí:** lo encontrado hasta ahora, en una página, y lo que falta |
+| `docs/unificacion/` | Teoría de la huella: inventario, teoría final, fuerzas, informe de los críticos y entrega (empieza por `06_ENTREGA.md`) |
+| `web/index.html` | Página interactiva del estudio; se abre con doble clic y sin internet |
 | `verificacion_ecuacion_logos.py` | El verificador: todas las pruebas, secciones A a BG |
 | `predicciones_registradas.json` | Predicciones con condición de fallo; cada versión cita la huella de la anterior |
 | `sim/` | Simulaciones: sistema solar (C), Gray-Scott (C), crecimiento con Λ, análisis (Λ, Q) |

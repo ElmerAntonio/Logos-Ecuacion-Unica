@@ -1,6 +1,6 @@
 # Teoría de la huella (versión 4)
 
-Versión corregida tras tres rondas de críticos. Las anteriores se conservan en `historial_TEORIA_v1.md`, `_v2.md` y `_v3.md`; las objeciones y respuestas, en `04_CRITICOS.md`.
+Versión corregida tras cuatro rondas de críticos. Las anteriores se conservan en `historial_TEORIA_v1.md`, `_v2.md` y `_v3.md`; las objeciones y respuestas, en `04_CRITICOS.md`.
 
 ## 1. Idea central
 
