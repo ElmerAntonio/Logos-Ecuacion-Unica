@@ -1,4 +1,4 @@
-"""Une las fuentes de las cinco áreas en unificacion/fuentes.json con ids únicos y aplica verificacion.json.
+"""Une las fuentes de las cinco áreas y el complemento en unificacion/fuentes.json con ids únicos y aplica verificacion.json.
 
 Los archivos por área quedan como los entregó cada investigador; las correcciones del verificador se aplican aquí.
 Uso: python unificacion/unir_fuentes.py
@@ -6,7 +6,7 @@ Uso: python unificacion/unir_fuentes.py
 import json, pathlib, sys
 
 DIR = pathlib.Path(__file__).resolve().parent / "fuentes"
-AREAS = {"fisica_cosmos": "FC", "matematica": "MA", "vida": "VI", "historia": "HI", "fe_filosofia": "FE"}
+AREAS = {"fisica_cosmos": "FC", "matematica": "MA", "vida": "VI", "historia": "HI", "fe_filosofia": "FE", "complemento": "CO"}
 # La misma obra registrada en dos áreas: se conserva la primera ficha y se anota la segunda.
 REPETIDAS = {("vida", "V04"): ("matematica", "M9"), ("matematica", "M7"): ("historia", "H4")}
 

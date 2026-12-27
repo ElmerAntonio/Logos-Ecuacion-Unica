@@ -1,0 +1,125 @@
+[
+ {
+  "id": "K1",
+  "tema": "antecedente directo",
+  "titulo": "Philosophy of Historiography",
+  "autores": [
+   "Aviezer Tucker"
+  ],
+  "anio": 2020,
+  "donde": "Bloomsbury History: Theory and Method",
+  "enlace": "https://dokumenty.osu.cz/ff/phil-hist/bloomsbury-philosophy-of-historiography.pdf",
+  "tipo": "original",
+  "aporta": "Une historiografía, filogenia, lingüística comparada y crítica textual como inferencia de un origen a partir de señales de información que decaen y se mezclan con ruido. Dice que los receptores dependientes no añaden información. Distingue rasgos heredados de rasgos parecidos sin origen común.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Antecedente más cercano de esta teoría. No da una ecuación del balance ni trata la fe."
+ },
+ {
+  "id": "K2",
+  "tema": "antecedente directo",
+  "titulo": "Our Knowledge of the Past: A Philosophy of Historiography",
+  "autores": [
+   "Aviezer Tucker"
+  ],
+  "anio": 2004,
+  "donde": "Cambridge University Press",
+  "enlace": "https://ndpr.nd.edu/news/our-knowledge-of-the-past-a-philosophy-of-historiography/",
+  "tipo": "libro",
+  "aporta": "Sostiene que la historiografía científica nació de la crítica bíblica, la filología y la lingüística, y que la biología evolutiva adoptó el mismo paradigma, con defensa bayesiana.",
+  "postura": "a favor",
+  "leida": "no",
+  "etiqueta": "en debate",
+  "nota": "Solo se leyó la reseña de John H. Zammito (2004), que es lo que abre el enlace."
+ },
+ {
+  "id": "K3",
+  "tema": "desigualdad de procesamiento de datos",
+  "titulo": "Rényi Divergence and Kullback-Leibler Divergence",
+  "autores": [
+   "Tim van Erven",
+   "Peter Harremoës"
+  ],
+  "anio": 2014,
+  "donde": "IEEE Transactions on Information Theory; arXiv 1206.2459",
+  "enlace": "https://arxiv.org/abs/1206.2459",
+  "tipo": "original",
+  "aporta": "Teorema 9: procesar los datos no aumenta la divergencia de ningún orden de 0 a infinito. El teorema 6 identifica el orden infinito con el mayor cociente de probabilidades. Juntos dan la cota del teorema 2 de esta teoría.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "demostrada",
+  "nota": "El año es el de la segunda versión."
+ },
+ {
+  "id": "K4",
+  "tema": "reconstrucción ancestral",
+  "titulo": "More Taxa Are Not Necessarily Better for the Reconstruction of Ancestral Character States",
+  "autores": [
+   "Guoliang Li",
+   "Mike Steel",
+   "Louxin Zhang"
+  ],
+  "anio": 2008,
+  "donde": "Systematic Biology; arXiv 0803.0195",
+  "enlace": "https://arxiv.org/abs/0803.0195",
+  "tipo": "original",
+  "aporta": "Demuestra que el acierto al reconstruir un antepasado no siempre crece con el número de especies usadas: depende de la forma del árbol y del método.",
+  "postura": "en contra",
+  "leida": "resumen",
+  "etiqueta": "demostrada",
+  "nota": "Obliga a poner condiciones a la regla de repartir copias entre ramas."
+ },
+ {
+  "id": "K5",
+  "tema": "errores repetidos",
+  "titulo": "Are Convergent and Parallel Amino Acid Substitutions in Protein Evolution More Prevalent Than Neutral Expectations?",
+  "autores": [
+   "Zhengting Zou",
+   "Jianzhi Zhang"
+  ],
+  "anio": 2015,
+  "donde": "Molecular Biology and Evolution 32, 2085-2096",
+  "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4833076",
+  "tipo": "original",
+  "aporta": "En 12 moscas y 17 mamíferos, los cambios idénticos en ramas distintas parecen excesivos con un modelo simple, pero se explican cuando cada posición solo admite ciertos aminoácidos.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Es la misma explicación que sale aquí con la genealogía de laboratorio. No es un hallazgo nuestro."
+ },
+ {
+  "id": "K6",
+  "tema": "errores repetidos",
+  "titulo": "Polygenesis, en Parvum lexicon stemmatologicum",
+  "autores": [
+   "Léxico colectivo"
+  ],
+  "anio": 2024,
+  "donde": "Universidad de Helsinki",
+  "enlace": "https://wiki.helsinki.fi/xwiki/bin/view/stemmatology/Polygenesis/",
+  "tipo": "revisión",
+  "aporta": "Llama poligénesis al mismo error producido de forma independiente en partes distintas de la transmisión de un texto, por azar o porque ciertas condiciones lo hacen más probable.",
+  "postura": "a favor",
+  "leida": "completa",
+  "etiqueta": "respaldada",
+  "nota": "Equivalente en los textos de los cambios paralelos en los genes."
+ },
+ {
+  "id": "K7",
+  "tema": "estemática",
+  "titulo": "Principles and practice, en Handbook of Stemmatology",
+  "autores": [
+   "Paolo Chiesa"
+  ],
+  "anio": 2020,
+  "donde": "De Gruyter, 74-87",
+  "enlace": "https://air.unimi.it/retrieve/dfa8b9a3-031b-748b-e053-3a05fe0a3a96/Chiesa%20Stemmatology.pdf",
+  "tipo": "original",
+  "aporta": "Define el arquetipo como copia perdida, posterior al original y ya con errores. Un error común no prueba parentesco si varios copistas pudieron cometerlo por su cuenta. Un testigo vale por su independencia, no por su edad. Advierte de la contaminación.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Estas ideas son doctrina clásica de la estemática."
+ }
+]

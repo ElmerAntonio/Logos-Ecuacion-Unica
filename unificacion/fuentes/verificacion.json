@@ -691,5 +691,54 @@
   "veredicto": "correcta",
   "comprobado": "Ficha y resumen: entropía de retrodicción y dos comportamientos.",
   "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K1",
+  "veredicto": "correcta",
+  "comprobado": "Abierta al incorporarla tras la ronda 1; sin segundo verificador independiente.",
+  "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K2",
+  "veredicto": "no comprobada",
+  "comprobado": "Abierta al incorporarla tras la ronda 1; sin segundo verificador independiente.",
+  "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K3",
+  "veredicto": "correcta",
+  "comprobado": "Abierta al incorporarla tras la ronda 1; sin segundo verificador independiente.",
+  "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K4",
+  "veredicto": "correcta",
+  "comprobado": "Abierta al incorporarla tras la ronda 1; sin segundo verificador independiente.",
+  "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K5",
+  "veredicto": "correcta",
+  "comprobado": "Abierta al incorporarla tras la ronda 1; sin segundo verificador independiente.",
+  "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K6",
+  "veredicto": "correcta",
+  "comprobado": "Abierta al incorporarla tras la ronda 1; sin segundo verificador independiente.",
+  "correccion": null
+ },
+ {
+  "area": "complemento",
+  "id": "K7",
+  "veredicto": "correcta",
+  "comprobado": "Abierta al incorporarla tras la ronda 1; sin segundo verificador independiente.",
+  "correccion": null
  }
 ]
