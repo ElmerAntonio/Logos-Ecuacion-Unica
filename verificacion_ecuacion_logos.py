@@ -234,15 +234,16 @@ copia_isaias = a_astro(125, "aC")        # 1QIsaᵃ, siglo II a. C.
 prueba("El rollo de Isaías (con Isaías 53) es anterior a la cruz", copia_isaias < 30)
 
 print("\n=== K. PROFECÍAS: margen mínimo entre el manuscrito fechado y el cumplimiento ===")
-# Se usa SIEMPRE la fecha más tardía posible del manuscrito (la más desfavorable), para no exagerar.
+# Se usa la fecha más tardía publicada para cada manuscrito (la más desfavorable). El carbono 14 fecha la piel, no la escritura.
 def margen(ms_aC_mas_tardio, cumplimiento_dC):
     return a_astro(cumplimiento_dC, "dC") - a_astro(ms_aC_mas_tardio, "aC")
-m_isa = margen(48, 31)    # 1QIsaᵃ: rango de carbono 14 más tardío = 230-48 a. C.; cruz c. 31 d. C.
-m_dan9 = margen(100, 27)  # 4QDanᶜ: siglo II a. C. (Enoch 2025); se toma 100 a. C. como extremo tardío
-m_dan2 = margen(100, 476) # Daniel 2:43 «no se unirán»: caída de Roma de Occidente, 476 d. C.
-prueba("Isaías 53: el manuscrito es al menos 78 años anterior a la cruz (peor caso del carbono 14)", m_isa >= 78, f"{m_isa} años")
-prueba("Daniel 9:25: copia al menos ~126 años anterior al año 27", m_dan9 >= 126, f"{m_dan9} años")
-prueba("Daniel 2 y 7: copia al menos ~575 años anterior a la división de Roma (476)", m_dan2 >= 575, f"{m_dan2} años")
+m_isa = margen(45, 31)    # 1QIsaᵃ: extremo tardío a 2σ con la curva IntCal20 (medición de Zúrich; ver sección BG); Doudna (1998) daba 48 a. C. Cruz c. 31 d. C.
+m_dan9 = margen(50, 27)   # 4QDanᶜ (4Q114): fechas publicadas 230-160 (carbono 14), 125-100 y 100-50 a. C. (paleografía); se toma la más tardía
+m_dan2 = margen(25, 476)  # 4QDanᵃ (4Q112): conserva partes de Daniel 2 (con 2:43) y 7:5-7, 25-28; paleografía, mediados del s. I a. C. (75-25). Roma de Occidente cae en 476 d. C.
+prueba("Isaías 53: con el extremo tardío del carbono 14 al 95 %, el manuscrito es 75 años anterior a la cruz", m_isa >= 75, f"{m_isa} años")
+prueba("Libro de Daniel: la copia 4QDanᶜ (solo partes de Daniel 10 y 11) es al menos 76 años anterior al año 27, con la fecha publicada más tardía. No conserva nada del capítulo 9", m_dan9 >= 76,
+       f"{m_dan9} años; con la fecha paleográfica 125-100 a. C. serían {margen(100, 27)}")
+prueba("Daniel 2 y 7: la copia 4QDanᵃ, que conserva partes de los dos capítulos, es unos 500 años anterior al fin de Roma de Occidente (476)", m_dan2 >= 500, f"{m_dan2} años")
 prueba("Daniel 8:14: la fecha 1844 se calcula; el cumplimiento (en el santuario celestial) se cree",
        fin2300 == 1844, "la aritmética es comprobable; el suceso no lo puede observar un historiador")
 
@@ -289,7 +290,7 @@ dato("DESI 2025: preferencia por energía oscura que cambia entre 2,8σ y 4,2σ,
 dato("Conclusión honesta: Λ sigue siendo el modelo estándar, pero está en revisión; la Línea I no depende de que Λ sea constante", "basta reemplazar Λ por w(a) = w₀ + wₐ(1 − a) dentro de S: 𝔏 queda igual")
 
 print("\n=== O. CRITERIO CONTRA EL SESGO: qué profecías se usan como prueba principal ===")
-profecias = {   # (hay manuscrito fechado ANTES del cumplimiento, el cumplimiento está documentado)
+profecias = {   # (hay manuscrito del LIBRO fechado ANTES del cumplimiento, el cumplimiento está documentado)
     "Isaías 53": (True, True), "Daniel 9": (True, True), "Daniel 2 y 7": (True, True),
     "Mateo 24:2 (templo, año 70)": (False, True),    # la fecha de los evangelios se debate
     "Isaías 45:1 (Ciro por nombre)": (False, True),  # los críticos fechan Isaías 40-55 en el exilio
@@ -298,6 +299,9 @@ profecias = {   # (hay manuscrito fechado ANTES del cumplimiento, el cumplimient
 principales = [p for p, (ms, cum) in profecias.items() if ms and cum]
 prueba("Solo cuentan como prueba principal las que cumplen AMBOS criterios", principales == ["Isaías 53", "Daniel 9", "Daniel 2 y 7"],
        f"principales: {principales}; las demás se citan como apoyo, no como prueba")
+con_pasaje = [p for p in principales if p != "Daniel 9"]      # 1QIsaᵃ tiene Isaías 53; 4QDanᵃ, partes de Daniel 2 y 7; ningún rollo de Qumrán, Daniel 9:24-27
+prueba("Si se exige que el manuscrito contenga el PASAJE y no solo el libro, Daniel 9 deja de cumplir: que 9:24-27 ya existiera es una inferencia a partir del libro",
+       con_pasaje == ["Isaías 53", "Daniel 2 y 7"], "corrección tras la quinta ronda de críticos")
 
 print("\n=== P. COHERENCIA DE 1844: el mismo principio en Daniel 8 y Daniel 9 ===")
 dia_anio = lambda dias: dias          # Núm 14:34 y Ezeq 4:6: «día por año»
@@ -568,8 +572,8 @@ dato("Harrison y Römhild (2008) graficaron 63 779 referencias cruzadas entre lo
 dato("Fishbane (1985): los autores bíblicos posteriores interpretaron a propósito textos anteriores («exégesis intrabíblica»)",
      "esto explica de forma natural parte de la coherencia; no explica una predicción cumplida después del manuscrito más antiguo")
 # Lo que la copia NO explica: cumplimientos posteriores a la copia más antigua conocida.
-for nombre, copia, cumplimiento in (("Daniel 9 (copia 4QDanᶜ, s. II a. C.; fecha crítica más tardía, 163 a. C.)", a_astro(163, "aC"), 27),
-                                    ("Isaías 53 (1QIsaᵃ, datada por C14 hasta 48 a. C.; que hable de Jesús es N4)", a_astro(48, "aC"), 30)):
+for nombre, copia, cumplimiento in (("Libro de Daniel (composición: fecha crítica más tardía, 163 a. C.; ninguna copia de Qumrán conserva 9:24-27)", a_astro(163, "aC"), 27),
+                                    ("Isaías 53 (1QIsaᵃ, datada por C14 hasta 45 a. C. a 2σ; que hable de Jesús es N4)", a_astro(45, "aC"), 30)):
     prueba(f"{nombre}: el texto existía antes del hecho que se le atribuye ({cumplimiento} d. C.): la copia entre autores no explica eso",
            copia < cumplimiento, f"diferencia mínima: {cumplimiento - copia} años")
 
@@ -2648,6 +2652,88 @@ dato("Distancia al experimento: el récord de superposición es una partícula d
      "PEDALINO, S. y otros. Nature, 2026, doi:10.1038/s41586-025-09917-9 †. N2")
 dato("Conexión con T0, sin mezclar niveles: la hipótesis (N4) intenta decir cómo está hecho el espacio-tiempo y T0 (N5), de quién depende. Ninguna prueba a la otra. Hay una tensión declarada: si se interpretara que la red «crece», T0 tendría que revisar su teoría B del tiempo",
      "SORKIN, R. arXiv:gr-qc/0703098, 2007; en contra de esa lectura, WÜTHRICH, C.; CALLENDER, C. arXiv:1502.00018, 2015; ORDEN_Y_NUMERO.md § 8")
+
+print("\n=== BG. TEORÍA DE LA HUELLA Y UNIÓN DE LAS FUERZAS: LO QUE PASA, LO QUE FALLA Y LO QUE SE RETIRÓ ===")
+import sys as _sysbg, json as _jsbg
+from pathlib import Path as _Pbg
+_dbg = _Pbg(__file__).resolve().parent / "unificacion"
+_sysbg.path.insert(0, str(_dbg))
+import fuerzas as _fz
+_rbg = {k: _jsbg.load(open(_dbg / f"resultados_{k}.json", encoding="utf-8")) for k in ("bits", "modelo", "fuerzas")}
+_gbg = np.random.default_rng(2026)
+
+
+def _info(p, x, y, z=()):
+    """I(x;y|z) en bits de una tabla conjunta con ejes x, s, e."""
+    h = lambda ejes: (lambda q: -(q[q > 0] * np.log2(q[q > 0])).sum())(p.sum(tuple(i for i in range(3) if i not in ejes)))
+    return h({*x, *z}) + h({*y, *z}) - h({*x, *y, *z}) - (h({*z}) if z else 0)
+
+
+_peor = _peor2 = 0.0
+_fuera = 0
+for _ in range(300):
+    _p = _gbg.random((3, 4, 3)) ** 3; _p /= _p.sum()                                # tabla cualquiera: con desvío
+    _peor = max(_peor, abs(_info(_p, {0}, {2}) - (_info(_p, {0}, {1}) - _info(_p, {0}, {1}, {2}) + _info(_p, {0}, {2}, {1}))))
+    _q = np.einsum("x,xs,se->xse", _gbg.dirichlet([1] * 3), _gbg.dirichlet([1] * 4, 3), _gbg.dirichlet([1] * 3, 4))    # corte limpio
+    _peor2 = max(_peor2, _info(_q, {0}, {2}, {1}))
+    _sh, _sn, _es = _gbg.dirichlet([1] * 4), _gbg.dirichlet([1] * 4), _gbg.dirichlet([1] * 3, 4)
+    _bfs = (_sh @ _es) / (_sn @ _es); _fuera += int((_bfs > (_sh / _sn).max() + 1e-12).any() or (_bfs < (_sh / _sn).min() - 1e-12).any())
+prueba("Balance de la huella: I(X;E) = I(X;S) − I(X;S|E) + I(X;E|S) en 300 tablas al azar; con un corte limpio el tercer término es cero. Es una identidad: no prueba nada del mundo",
+       _peor < 1e-9 and _peor2 < 1e-9, f"peor diferencia {_peor:.0e}; desvío con corte limpio {_peor2:.0e}")
+prueba("Techo del factor de Bayes corregido: con un corte limpio, BF(E) queda siempre entre el mínimo y el máximo de P(s|H)/P(s|N). El techo anterior, P(C|T₁)/P(C|N), solo valía si C era más probable con T₁",
+       _fuera == 0, "300 casos al azar, ninguno fuera")
+_iv = {l: l / 3 / (l / 3 + 2 / 3) for l in (1, .5, .1, .01)}
+prueba("Error propio corregido: el ejemplo «de 33 % a 99,998 %» suponía P(E|H) = 1 sin decirlo. Con 0,5 el mínimo baja a 20 %, con 0,1 a 4,8 % y con 0,01 a 0,5 %",
+       [round(100 * v, 1) for v in _iv.values()] == [33.3, 20.0, 4.8, 0.5], ", ".join(f"{k} → {100 * v:.1f} %" for k, v in _iv.items()))
+_t = _rbg["bits"]["comun"]["todas"]
+prueba("FALLÓ una predicción propia, escrita antes de calcular: con errores libres e independientes se perderían unos 6 bits del antepasado y se pierden 64 (genealogía de laboratorio de Randall y otros, 2016)",
+       _t["observada"] / _t["prevista"] > 2, f"cociente {_t['observada'] / _t['prevista']:.1f}; se pedía entre 0,5 y 2")
+_mc, _ml = _rbg["modelo"]["modelos"]["corriente"], _rbg["modelo"]["modelos"]["libre"]
+prueba("El modelo corriente de los biólogos (código genético y ritmos distintos) rebaja esa pérdida casi a la mitad, pero la deja un poco fuera de lo previsto",
+       _mc["perdida_real"] < .6 * _ml["perdida_real"] and _mc["AIC"] < _ml["AIC"] and _mc["perdida_real"] > _mc["perdida_prevista"][2], f"{_ml['perdida_real']:.1f} → {_mc['perdida_real']:.1f} bits; previsto hasta {_mc['perdida_prevista'][2]:.1f}")
+prueba("Las cargas de una familia de partículas suman cero en las cuatro condiciones de consistencia, y en un grupo mayor como SU(5) fijan sen²θ = 3/8 en la unión",
+       set(_rbg["fuerzas"]["anomalias"].values()) == {"0"} and _rbg["fuerzas"]["sen2_en_la_union"] == "3/8", "cálculo con fracciones exactas")
+_co = _jsbg.load(open(_dbg / "resultados_costo.json", encoding="utf-8"))["todas"]
+_peor3 = 0.0
+for _ in range(300):
+    _p = _gbg.random((3, 4, 3)) ** 3; _p /= _p.sum(); _xe = _p.sum(1); _qx = _gbg.dirichlet([1] * 3, 3).T            # Q(x|e) cualquiera
+    _hx = -(_xe.sum(1) * np.log2(_xe.sum(1))).sum(); _cond = _xe / _xe.sum(0)
+    _costo = (_xe * np.log2(_cond / _qx)).sum(); _aprov = _hx + (_xe * np.log2(_qx)).sum()
+    _peor3 = max(_peor3, abs(_aprov - (_info(_p, {0}, {1}) - _info(_p, {0}, {1}, {2}) + _info(_p, {0}, {2}, {1}) - _costo)), -min(_costo, 0))
+prueba("Balance ampliado: lo aprovechado = cuello − pendiente + desvío − costo del modelo, y el costo nunca es negativo (300 casos al azar). Es la entropía cruzada, ya conocida",
+       _peor3 < 1e-9, f"peor diferencia {_peor3:.0e}; en la genealogía de proteínas, el costo previsto de usar el modelo libre es {_co['costo']:.1f} bits")
+_peor4 = 0.0
+for _ in range(300):
+    _sh, _sn = _gbg.dirichlet([1] * 4), _gbg.dirichlet([1] * 4); _eh, _en = _gbg.dirichlet([1] * 3, 4), _gbg.dirichlet([1] * 3, 4)
+    _bf = (_sh @ _eh) / (_sn @ _en); _post = _sn[:, None] * _en / (_sn @ _en)
+    _peor4 = max(_peor4, np.abs(_bf - (_post * (_sh / _sn)[:, None] * (_eh / _en)).sum(0)).max())
+_sh = _sn = _gbg.random(2) * 0 + .5; _eh, _en = np.array([.2, .9]), np.array([.2, 0.])                                # huella imposible bajo N en un corte
+_vis = _en > 0; _suma = (_sn[_vis] * _en[_vis] / (_sn @ _en) * (_sh / _sn)[_vis] * (_eh / _en.clip(1e-300))[_vis]).sum()
+_extra = (_sh * _eh)[~_vis].sum() / (_sn @ _en)
+prueba("Fuga: si la manera de copiar depende de la hipótesis, BF(E) = Σ P(s|E,N)·r(s)·c(s,E) + lo que llega por cortes donde E es imposible bajo N. Sin ese sumando la fórmula de la versión 5 fallaba",
+       _peor4 < 1e-9 and abs(_suma + _extra - (_sh @ _eh) / (_sn @ _en)) < 1e-12, f"300 casos al azar; ejemplo con cero: factor real {(_sh @ _eh) / (_sn @ _en):.1f}, la suma sola da {_suma:.1f}")
+from calibrar import calibrar as _cal
+_ct, _cz = _cal(2141, 32), _cal(2128, 38)
+prueba("Gran Rollo de Isaías recalibrado con IntCal20: a 2σ, su extremo tardío es 52 a. C. (Tucson) o 45 a. C. (Zúrich). Corrige un apunte propio que daba el límite 48 a. C. por infundado",
+       _ct[0][-1][1] == 52 and _cz[0][-1][1] == 45, f"probabilidad de ser posterior a 1 a. C.: {_ct[1](1):.4f} y {_cz[1](1):.4f}, solo por carbono 14")
+dato("Edades de carbono 14 de 1QIsaᵃ: 2141 ± 32 (Tucson) y 2128 ± 38 (Zúrich). Con la calibración de 1997, 230-53 y 230-48 a. C., además de un tramo del siglo IV al III",
+     "JULL, A. J. T. et al. Radiocarbon, 1995, 37, 11-19; DOUDNA, G. The Dead Sea Scrolls after Fifty Years, 1998, 1, 430-471, citado a través de Wikipedia, no leído; REIMER, P. J. et al. doi:10.1017/RDC.2020.41, 2020. N2")
+_as = _fz.alfa_s_exigida()
+prueba("EN CONTRA de la gran unificación simple: con las partículas conocidas, juntar las tres fuerzas exige α_s = 0,074 y se mide 0,1180 ± 0,0009. Vale con el factor 5/3 y sin otra escala en medio",
+       abs(_as - .0739) < 3e-4 and [str(x) for x in _fz.SM[0]] == ["41/10", "-19/6", "-7"], f"α_s exigida {_as:.4f}; error teórico publicado 0,001")
+_as1 = _fz.alfa_s_exigida(1e3)
+prueba("Con supersimetría a 1 TeV la unión encaja dentro del error teórico (0,008 a 0,010), pero hay una masa libre y un solo dato sobrante: no es una prueba independiente",
+       abs(_as1 - .118) < .008, f"α_s exigida {_as1:.4f}")
+prueba("Unión electrodébil: M_W²/(M_Z²·cos²θ) medido coincide con el valor de la teoría",
+       abs(_rbg["fuerzas"]["electrodebil"]["rho_medido"] - 1.01016) < 2 * _rbg["fuerzas"]["electrodebil"]["error"], f"{_rbg['fuerzas']['electrodebil']['rho_medido']:.4f} frente a 1,0102")
+dato("El protón no se ha visto desintegrarse: más de 2,4 × 10³⁴ años en e⁺π⁰ (90 %). Descarta la gran unificación más simple, que daba unos 10²⁴ años en esta estimación",
+     "SUPER-KAMIOKANDE COLLABORATION. Phys. Rev. D, 2020, 102, 112011, arXiv:2010.16098. N2")
+dato("Estado de la gran unificación: falla con las partículas conocidas; con supersimetría depende de umbrales, y el modelo mínimo está en apuros por el protón",
+     "HEBECKER, A.; HISANO, J.; NAGATA, N. Grand Unified Theories. Particle Data Group, 2026; LANGACKER, P.; POLONSKY, N. arXiv:hep-ph/9210235, 1992. N2 las medidas, N4 la unificación")
+dato("Al bajar la energía, la información sobre unos parámetros se conserva y la de otros se encoge. Aplicarlo a la unión de las fuerzas es una analogía propia (N4)",
+     "RAJU, A.; MACHTA, B.; SETHNA, J. arXiv:1710.05787, 2017")
+dato("Antecedente directo de la teoría de la huella: Tucker ya unió historia, filología y biología como inferencia de un origen a partir de señales que se degradan",
+     "TUCKER, A. Philosophy of Historiography. Bloomsbury, 2020; SOBER, E.; STEEL, M. doi:10.1086/677954, 2014")
 
 print("\n=== RESUMEN ===")
 bien = sum(ok for _, ok, _ in resultados)

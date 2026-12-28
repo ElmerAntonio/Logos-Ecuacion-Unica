@@ -1,0 +1,41 @@
+{
+ "papel": "físico de partículas",
+ "ronda": 4,
+ "objecion_principal": {
+  "titulo": "El caso supersimétrico se declara «compatible» con el protón y se calla la vía que lo contradice",
+  "texto": "La tabla del protón marca la supersimetría a 1 TeV como «compatible» usando solo el intercambio de bosones X (dimensión 6, p→e⁺π⁰). En supersimetría la vía dominante suele ser otra: operadores de dimensión 5 por el triplete de color del Higgs, p→K⁺ν̄. Para el SU(5) supersimétrico mínimo con esa misma escala, la predicción queda más de dos órdenes de magnitud por debajo del límite. «Por esta vía» no avisa al lector de que existe otra peor. La omisión favorece al único caso que el documento presenta como cercano, e incumple la norma 8 del repositorio. No descarta toda la supersimetría unificada: otros modelos suprimen esa vía.",
+  "evidencia": "CO16 (PDG 2026, revisión 92), leída por WebFetch: paráfrasis de la herramienta, no cita literal: vida predicha menor de unos 10³¹ años para triplete de unos 10¹⁶ GeV y supersimetría a 1 TeV, frente a un límite de 6,61×10³³ años en p→K⁺ν̄; subir la masa del triplete choca con la unión de intensidades. La ficha CO16 en fuentes.json ya dice «el modelo mínimo está en apuros por el protón», pero 05_FUERZAS.md no lo recoge. Repetí la vía de dimensión 6: 8,1×10³⁵ años, correcta como orden de magnitud.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Añadir la fila p→K⁺ν̄ con su límite, cambiar «compatible» por «compatible en e⁺π⁰; el modelo mínimo a 1 TeV choca con p→K⁺ν̄», y decir qué modelos lo evitan."
+ },
+ "otras": [
+  {
+   "titulo": "Los «3, 1 y 5 errores» de la supersimetría no miden el acuerdo: falta el error teórico dominante",
+   "texto": "La columna divide solo por el error experimental de α_s y el de sen²θ (0,0009). Las partículas de la escala de unión y el reparto de masas supersimétricas mueven la predicción mucho más. El texto avisa de que no las incluye, pero aun así da desviaciones que parecen estadísticas y ordena las filas con ellas. Tampoco se dice que la fuente principal obtiene un valor peor, 0,126, con supersimetría a 1 TeV y masas de gluino y wino distintas. Además, se corre con 6 quarks desde M_Z una α_s definida con 5.",
+   "evidencia": "Con el código: bastan desplazamientos de α₃ respecto a α_U en el cruce de −0,7 %, +0,3 % y +1,3 % para que las filas de 1, 3 y 10 TeV acierten exactamente. CO16 (PDG 2026, revisión 92), leída por WebFetch: paráfrasis de la herramienta, no cita literal: α₃≈0,126 y se necesitaría un triplete unas 20 veces más ligero que la escala de unión. Corregir el umbral del top solo en α₃ sube la α_s exigida unas 0,001 (0,1207→0,1217; 0,1170→0,1181; 0,1133→0,1143), cerca de un «error» entero. El fallo sin supersimetría (0,0739) sí resiste: el mismo cambio lo deja en 0,0743.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Quitar las desviaciones en las filas supersimétricas o añadir una banda teórica justificada, citar el 0,126 de CO16 y tratar el umbral del top."
+  },
+  {
+   "titulo": "La física intermedia no es un «cuello» y el paralelo no encaja en los postulados",
+   "texto": "La tabla pone S = «la física de las energías intermedias». En P2, S es un estado causado por X que transmite toda su información: P(E|S,X)=P(E|S). Aquí no se cumple: conocidas las partículas intermedias, las intensidades medidas siguen dependiendo de la energía e intensidad de unión. S es un parámetro de estorbo aparte, no un paso por el que X llega a E, así que el techo I(X;E) ≤ I(X;S) no se aplica. X tampoco es un suceso, y bajar en escala no es pasar en el tiempo. Además, la conclusión de 03 §12.5, «no es la falta de datos, sino algo intermedio que no se conocía», se contradice: no conocer el espectro es falta de datos.",
+   "evidencia": "Con el espectro fijo a 1 TeV, el propio cálculo dice que variar sen²θ en un error cambia ln M_U en 1,4 %: E informa sobre X con S ya conocido, es decir I(X;E|S)>0. El «53 veces» sale de elegir un salto de 1 a 10 TeV (0,742/0,0140). Si se impone la α_s medida, mi barrido deja 1,6-2,8 TeV y 10^16,02-10^16,10 GeV (solo error experimental, masa común): con más datos la ambigüedad se reduce mucho.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Quitar la fila S o definir S como el conjunto de valores de las intensidades en una escala intermedia, que sí transmite; llamar estorbo al espectro; decir que faltan medidas del espectro."
+  },
+  {
+   "titulo": "«Si las fuerzas fueron una» se identifica con SU(5) en un solo paso sin decirlo",
+   "texto": "«Hay tres medidas y solo dos incógnitas» vale solo si se fija antes el factor 5/3 de α₁, que viene de SU(5) y grupos afines, y si no hay escalas intermedias. Si ese factor es libre, las partículas conocidas no fallan. El documento usa el 5/3 sin avisar que es el supuesto que crea la prueba. También afirma que «el protón debería desintegrarse alguna vez», pero eso depende del modelo. El «descartado» de la primera fila usa el cruce α₁-α₂, cuando las tres líneas ni se juntan: M_X no está definida allí.",
+   "evidencia": "Con el código a dos lazos y las partículas conocidas, α₂ y α₃ se cruzan en 10^16,46 GeV; un factor de unos 1,34 en vez de 1,667 haría pasar las tres por ahí. Según qué par de líneas se elija, la misma fórmula da 7×10²³, 4×10²⁸ o 4×10³⁷ años. Contraejemplo publicado, visto solo como título en la búsqueda: Fornal y Grinstein, «SU(5) Unification without Proton Decay», PRL 119, 241801 (arXiv 1706.08535).",
+   "gravedad": "seria",
+   "que_la_resolveria": "Escribir «con la normalización de SU(5) y sin escalas intermedias» en la prueba y en 03 §12.2, y cambiar «debería» por «en los modelos más simples»."
+  },
+  {
+   "titulo": "La unión electrodébil no es del mismo tipo y ρ no prueba lo que se dice",
+   "texto": "La tabla la presenta como escalón de la misma escalera. En la teoría electrodébil quedan dos intensidades independientes, g y g′, con un ángulo que se mide y no se predice: es mezcla, no una sola fuerza. ρ≈1 pone a prueba la mezcla junto con el tipo de campo de Higgs (dobletes) y las correcciones del top; no muestra intensidades iguales. La cuenta es correcta.",
+   "evidencia": "Repetido: 80,3625²/(91,1879²·0,76878)=1,01025±0,0002, frente a 1,01016±0,00009 en CO17. El propio archivo parte de α₁≠α₂ en M_Z y no las une salvo que se extrapole a 10¹³ GeV o más.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Aclarar que electrodébil significa marco común con dos intensidades, y que ρ comprueba la mezcla y el Higgs."
+  }
+ ]
+}

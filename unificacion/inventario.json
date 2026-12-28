@@ -1,0 +1,1462 @@
+{
+ "total": {
+  "pruebas": 429,
+  "datos": 160,
+  "fallos": 0
+ },
+ "areas": {
+  "fisica": "Física",
+  "cosmos": "Cosmos",
+  "matematica": "Matemática",
+  "vida": "Vida",
+  "historia": "Historia",
+  "fe": "Fe y filosofía",
+  "metodo": "Método"
+ },
+ "etiquetas": [
+  "demostrada",
+  "respaldada",
+  "en debate",
+  "hipótesis",
+  "especulación",
+  "creencia",
+  "descartada"
+ ],
+ "investigaciones": [
+  {
+   "id": "F01",
+   "area": "fisica",
+   "titulo": "Datos físicos y escalas, de Planck al universo observable",
+   "secciones": [
+    "A",
+    "B"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N1-N2",
+   "etiqueta": "respaldada",
+   "resultado": "Constantes de CODATA, PDG y Planck 2018; 62 órdenes de magnitud entre la longitud de Planck y el universo observable."
+  },
+  {
+   "id": "F02",
+   "area": "fisica",
+   "titulo": "Acción de la teoría central: dimensiones, signos y normalización",
+   "secciones": [
+    "C",
+    "D",
+    "E"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N1",
+   "etiqueta": "demostrada",
+   "resultado": "Los seis términos tienen dimensión 4; se corrigió el factor del término de fuerzas (−½ Tr F F)."
+  },
+  {
+   "id": "F03",
+   "area": "fisica",
+   "titulo": "Integral de caminos, red de gauge U(1), Ising cuántico y g−2",
+   "secciones": [
+    "Y"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "cuantico/integral_caminos.c",
+    "cuantico/gauge_u1.c",
+    "cuantico/lanczos_ising.c"
+   ],
+   "nivel": "N1-N2",
+   "etiqueta": "respaldada",
+   "resultado": "Los cálculos coinciden con los resultados exactos; g/2 del electrón coincide con lo medido en 12 cifras (con el α del rubidio)."
+  },
+  {
+   "id": "F04",
+   "area": "fisica",
+   "titulo": "La frontera experimental entre gravedad y mecánica cuántica",
+   "secciones": [
+    "Z"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/FRONTERA.md"
+   ],
+   "nivel": "N2-N4",
+   "etiqueta": "en debate",
+   "resultado": "Ninguna medición ha mostrado aún que la gravedad sea cuántica."
+  },
+  {
+   "id": "F05",
+   "area": "fisica",
+   "titulo": "La teoría central frente a fenómenos observados",
+   "secciones": [
+    "AM"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N1-N2",
+   "etiqueta": "respaldada",
+   "resultado": "Sombras de M87* y Sagitario A*, perihelio de Mercurio, desigualdad de Bell y límite de Eddington."
+  },
+  {
+   "id": "F06",
+   "area": "fisica",
+   "titulo": "L3: colapso gravitatorio de superposiciones",
+   "secciones": [
+    "AN",
+    "AO"
+   ],
+   "rutas": [
+    "teoria/decoherencia_gravitacional.py",
+    "teoria/resultados_decoherencia.json"
+   ],
+   "nivel": "N4",
+   "etiqueta": "hipótesis",
+   "resultado": "Predice 12 ms para una masa de 10⁻¹⁴ kg separada 250 µm (PR9). Es el modelo de Diósi y Penrose, no una idea propia."
+  },
+  {
+   "id": "F07",
+   "area": "fisica",
+   "titulo": "El mapa de cada ámbito de la naturaleza con su ley",
+   "secciones": [
+    "AX"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/MAPA.md"
+   ],
+   "nivel": "N1-N2",
+   "etiqueta": "respaldada",
+   "resultado": "Una ley y un cálculo comprobado para cada ámbito, de las partículas al clima."
+  },
+  {
+   "id": "F08",
+   "area": "fisica",
+   "titulo": "Lo que las matemáticas permiten y nadie ha comprobado",
+   "secciones": [
+    "BB"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/MAPA.md"
+   ],
+   "nivel": "N4",
+   "etiqueta": "especulación",
+   "resultado": "Hawking, Unruh, agujeros de gusano, viaje al pasado, protón, cuerdas, computación cuántica."
+  },
+  {
+   "id": "F09",
+   "area": "fisica",
+   "titulo": "Cuerdas y dimensiones extra",
+   "secciones": [
+    "BE"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/DIMENSIONES.md",
+    "docs/figuras/dimensiones_extra.png"
+   ],
+   "nivel": "N1-N4",
+   "etiqueta": "hipótesis",
+   "resultado": "Matemática sólida y ninguna detección; si hay una dimensión extra, su radio es menor de 30 micras."
+  },
+  {
+   "id": "F10",
+   "area": "fisica",
+   "titulo": "Orden y número: hipótesis de gravedad cuántica",
+   "secciones": [
+    "BF"
+   ],
+   "rutas": [
+    "docs/tesis/ORDEN_Y_NUMERO.md",
+    "teoria/orden_y_numero.py",
+    "teoria/union_gravedad.py",
+    "teoria/lambda_fluctuante.py",
+    "docs/rondas/ronda-9-orden-y-numero.md"
+   ],
+   "nivel": "N4",
+   "etiqueta": "hipótesis",
+   "resultado": "No supera su propia prueba: una pieza pide un grano de 0,60 longitudes de Planck y otra al menos 5,7."
+  },
+  {
+   "id": "F11",
+   "area": "fisica",
+   "titulo": "¿Se unen las fuerzas? Electrodébil, gran unificación y gravedad",
+   "secciones": [
+    "BG"
+   ],
+   "rutas": [
+    "docs/unificacion/05_FUERZAS.md",
+    "unificacion/fuerzas.py",
+    "unificacion/resultados_fuerzas.json"
+   ],
+   "nivel": "N2-N4",
+   "etiqueta": "en debate",
+   "resultado": "La unión electrodébil está comprobada. La gran unificación falla con las partículas conocidas: exige una fuerza fuerte de 0,074 y se mide 0,118. Con la gravedad no hay teoría completa."
+  },
+  {
+   "id": "C01",
+   "area": "cosmos",
+   "titulo": "Energía oscura: datos de DESI y DES",
+   "secciones": [
+    "N",
+    "AU",
+    "AV"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/EVIDENCIA.md",
+    "teoria/datos/desi_gaussian_bao_ALL_GCcomb_mean.txt"
+   ],
+   "nivel": "N2",
+   "etiqueta": "en debate",
+   "resultado": "DES Y6 con DESI DR2 y fondo cósmico da 3,0σ frente a Λ constante, por debajo de 5σ."
+  },
+  {
+   "id": "C02",
+   "area": "cosmos",
+   "titulo": "L1: energía oscura que despierta",
+   "secciones": [
+    "AN",
+    "AO"
+   ],
+   "rutas": [
+    "teoria/energia_oscura.py",
+    "teoria/energia_oscura_cmb.py",
+    "teoria/resultados_energia_oscura_cmb.json"
+   ],
+   "nivel": "N4",
+   "etiqueta": "hipótesis",
+   "resultado": "Perdió su apoyo: la señal (α = 0,126) desaparece al añadir el fondo cósmico (α = 0,003 ± 0,04). PR8 decidirá con los datos finales de DESI."
+  },
+  {
+   "id": "C03",
+   "area": "cosmos",
+   "titulo": "L2: la aceleración de las galaxias y cH₀/2π",
+   "secciones": [
+    "AN",
+    "AO",
+    "AQ",
+    "AS"
+   ],
+   "rutas": [
+    "teoria/galaxias.py",
+    "teoria/galaxias_molestia.py",
+    "teoria/galaxias_pruebas.py",
+    "teoria/galaxias_sin_enanas.py",
+    "teoria/cortes_codex.py",
+    "teoria/datos/sparc"
+   ],
+   "nivel": "N4",
+   "etiqueta": "en debate",
+   "resultado": "Con 175 galaxias SPARC el valor coincide, pero no se demostró que sea universal. La coincidencia ya estaba publicada (Milgrom)."
+  },
+  {
+   "id": "C04",
+   "area": "cosmos",
+   "titulo": "Tensión de Hubble",
+   "secciones": [
+    "AU"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/COSMOS.md"
+   ],
+   "nivel": "N2",
+   "etiqueta": "en debate",
+   "resultado": "73,50 ± 0,81 frente a 67,4 ± 0,5: 6,4σ."
+  },
+  {
+   "id": "C05",
+   "area": "cosmos",
+   "titulo": "El cosmos calculado: Sol, planetas, cometas, estrellas y galaxias",
+   "secciones": [
+    "AW"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/COSMOS.md"
+   ],
+   "nivel": "N1-N2",
+   "etiqueta": "respaldada",
+   "resultado": "Kepler, Stefan-Boltzmann, Wien, Chandrasekhar y zona habitable reproducen lo medido."
+  },
+  {
+   "id": "C06",
+   "area": "cosmos",
+   "titulo": "Simulación del sistema solar",
+   "secciones": [
+    "AD"
+   ],
+   "rutas": [
+    "sim/sistema_solar.c",
+    "sim/validar_solar.py",
+    "sim/analisis_solar.json",
+    "sim/solar_2Ma.json"
+   ],
+   "nivel": "N1-N2",
+   "etiqueta": "respaldada",
+   "resultado": "Integración de hasta 2 millones de años; g₂ difiere un 1,9 % del valor publicado."
+  },
+  {
+   "id": "C07",
+   "area": "cosmos",
+   "titulo": "Ajuste fino de Λ y dependencia de la medida",
+   "secciones": [
+    "X",
+    "AD",
+    "AU"
+   ],
+   "rutas": [
+    "sim/lambda_q.py",
+    "sim/lambda_q.json",
+    "docs/tesis/EVIDENCIA.md"
+   ],
+   "nivel": "N1-N4",
+   "etiqueta": "en debate",
+   "resultado": "Cambiar la distribución previa cambia la fracción viable en 116 a 119 órdenes de magnitud: el número solo no prueba diseño."
+  },
+  {
+   "id": "C08",
+   "area": "cosmos",
+   "titulo": "Entropía inicial y orden del universo",
+   "secciones": [
+    "X",
+    "AA"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N2-N4",
+   "etiqueta": "en debate",
+   "resultado": "Entropía actual 10¹⁸ veces menor que la máxima; el número de Penrose depende de la medida elegida."
+  },
+  {
+   "id": "C09",
+   "area": "cosmos",
+   "titulo": "Vida fuera de la Tierra y ecuación de Drake",
+   "secciones": [
+    "AW"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/COSMOS.md"
+   ],
+   "nivel": "N2-N4",
+   "etiqueta": "en debate",
+   "resultado": "Ninguna detección confirmada; Drake va de 3 × 10⁻⁶ a 3 × 10⁵ civilizaciones según los supuestos."
+  },
+  {
+   "id": "M01",
+   "area": "matematica",
+   "titulo": "La ecuación de la evidencia (Bayes con dependencias)",
+   "secciones": [
+    "AG",
+    "AH",
+    "BD"
+   ],
+   "rutas": [
+    "docs/tesis/TESIS.md",
+    "robustez/ecuacion.py",
+    "docs/rondas/ronda-8-resistencia.md"
+   ],
+   "nivel": "N1",
+   "etiqueta": "demostrada",
+   "resultado": "Es la regla de la cadena de la probabilidad, comprobada en 200 mundos al azar. No es nueva."
+  },
+  {
+   "id": "M02",
+   "area": "matematica",
+   "titulo": "Intervalo por hipótesis no consideradas",
+   "secciones": [
+    "BD"
+   ],
+   "rutas": [
+    "robustez/ecuacion.py",
+    "docs/tesis/TESIS.md"
+   ],
+   "nivel": "N1",
+   "etiqueta": "demostrada",
+   "resultado": "Dejar 2/21 de previa a lo no considerado abre el resultado de 33 % a 99,998 %."
+  },
+  {
+   "id": "M03",
+   "area": "matematica",
+   "titulo": "Cotas de dependencia entre evidencias",
+   "secciones": [
+    "BD"
+   ],
+   "rutas": [
+    "robustez/ecuacion.py",
+    "robustez/red_extremos.py"
+   ],
+   "nivel": "N1",
+   "etiqueta": "demostrada",
+   "resultado": "Cinco evidencias de factor 2 solo garantizan entre 0 y 1,11, no 32."
+  },
+  {
+   "id": "M04",
+   "area": "matematica",
+   "titulo": "Techo por causa común",
+   "secciones": [
+    "BD"
+   ],
+   "rutas": [
+    "robustez/ecuacion.py"
+   ],
+   "nivel": "N1",
+   "etiqueta": "demostrada",
+   "resultado": "Los testimonios que pasan por una misma convicción no superan P(C|T₁)/P(C|N)."
+  },
+  {
+   "id": "M05",
+   "area": "matematica",
+   "titulo": "Red bayesiana de los testimonios",
+   "secciones": [
+    "AI",
+    "AK"
+   ],
+   "rutas": [
+    "red/red_resurreccion.py",
+    "red/red_estructurada.py",
+    "red/parametros.json",
+    "red/parametros_estructurada.json"
+   ],
+   "nivel": "N1",
+   "etiqueta": "demostrada",
+   "resultado": "El mecanismo es correcto con números sintéticos; no calcula la resurrección."
+  },
+  {
+   "id": "M06",
+   "area": "matematica",
+   "titulo": "Corrección de dependencia de Kish",
+   "secciones": [
+    "AG",
+    "AH"
+   ],
+   "rutas": [
+    "docs/rondas/ronda-5.md"
+   ],
+   "nivel": "N1",
+   "etiqueta": "descartada",
+   "resultado": "Se retiró: la dependencia puede subir o bajar el factor."
+  },
+  {
+   "id": "M07",
+   "area": "matematica",
+   "titulo": "Orden desde el caos: Kuramoto, Feigenbaum y Gray-Scott",
+   "secciones": [
+    "AA",
+    "AD",
+    "AN",
+    "AO"
+   ],
+   "rutas": [
+    "teoria/orden_desde_el_caos.py",
+    "teoria/resultados_orden.json",
+    "sim/gray_scott.c",
+    "sim/orden_desde_el_caos.png"
+   ],
+   "nivel": "N1",
+   "etiqueta": "demostrada",
+   "resultado": "El umbral K_c = 2γ aparece en la simulación; L4 es matemática conocida."
+  },
+  {
+   "id": "M08",
+   "area": "matematica",
+   "titulo": "Lógica formal con Z3 y Lean",
+   "secciones": [
+    "S",
+    "AF",
+    "AL",
+    "AT"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "lean/T0.lean",
+    "lean/Fuente.lean",
+    "lean/Pike.lean",
+    "lean/Daniel9.lean"
+   ],
+   "nivel": "N1",
+   "etiqueta": "demostrada",
+   "resultado": "Comprueba que las conclusiones salen de las premisas, no que las premisas sean ciertas."
+  },
+  {
+   "id": "M09",
+   "area": "matematica",
+   "titulo": "Resistencia del verificador a errores",
+   "secciones": [
+    "BD"
+   ],
+   "rutas": [
+    "robustez/mutantes.py",
+    "robustez/resultados_mutantes.json",
+    "robustez/resultados_mutantes_tras_reforzar.json"
+   ],
+   "nivel": "N2",
+   "etiqueta": "respaldada",
+   "resultado": "De 120 números alterados un 5 %, 37 todavía pasan sin ser notados."
+  },
+  {
+   "id": "V01",
+   "area": "vida",
+   "titulo": "Geometría de la vida y del sonido",
+   "secciones": [
+    "BA"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/figuras/geometria_vida_sonido.png",
+    "docs/tesis/MAPA.md"
+   ],
+   "nivel": "N1-N2",
+   "etiqueta": "respaldada",
+   "resultado": "Bronquios, árboles, girasol, panal, cóclea e intervalos musicales. Las «frecuencias que curan» no tienen respaldo."
+  },
+  {
+   "id": "V02",
+   "area": "vida",
+   "titulo": "Energía, información y poblaciones",
+   "secciones": [
+    "AX"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/MAPA.md"
+   ],
+   "nivel": "N1-N2",
+   "etiqueta": "respaldada",
+   "resultado": "Kleiber, ADN como código y mapa logístico. El origen de la vida y la conciencia quedan sin explicar."
+  },
+  {
+   "id": "V03",
+   "area": "vida",
+   "titulo": "El Niño: mecanismo y pronóstico",
+   "secciones": [
+    "AY",
+    "AZ"
+   ],
+   "rutas": [
+    "teoria/el_nino.py",
+    "teoria/el_nino_datos.py",
+    "teoria/resultados_el_nino_datos.json",
+    "teoria/datos/enso"
+   ],
+   "nivel": "N2-N4",
+   "etiqueta": "respaldada",
+   "resultado": "Correlación de 0,70 a seis meses con datos no usados en el ajuste. PR10: 54 % de La Niña en 2027."
+  },
+  {
+   "id": "V04",
+   "area": "vida",
+   "titulo": "Salud medida: adventistas y dieta vegetal",
+   "secciones": [
+    "L",
+    "U",
+    "X",
+    "AU",
+    "AV",
+    "IN1"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/EVIDENCIA.md",
+    "docs/tesis/E2b_expediente_fuentes.md"
+   ],
+   "nivel": "N2",
+   "etiqueta": "respaldada",
+   "resultado": "Riesgo de muerte 0,88 (0,80-0,97) en vegetarianos de AHS-2. Es asociación, no causa, ni prueba de inspiración."
+  },
+  {
+   "id": "V05",
+   "area": "vida",
+   "titulo": "Zonas azules",
+   "secciones": [
+    "AU",
+    "AV"
+   ],
+   "rutas": [
+    "docs/tesis/EVIDENCIA.md",
+    "docs/tesis/E2b_expediente_fuentes.md"
+   ],
+   "nivel": "N3-N4",
+   "etiqueta": "en debate",
+   "resultado": "No se usa como prueba: la validación de edades se discute y la ventaja de Nicoya se pierde."
+  },
+  {
+   "id": "H01",
+   "area": "historia",
+   "titulo": "El ancla histórica: Jesús de Nazaret",
+   "secciones": [
+    "I",
+    "M",
+    "U"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/TESIS.md",
+    "docs/tesis/EVIDENCIA.md"
+   ],
+   "nivel": "N3",
+   "etiqueta": "respaldada",
+   "resultado": "Seis hechos con al menos dos testimonios cada uno; un séptimo se retiró por ser interpretación."
+  },
+  {
+   "id": "H02",
+   "area": "historia",
+   "titulo": "Fechas de la crucifixión con dos efemérides",
+   "secciones": [
+    "X",
+    "AB"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N2-N3",
+   "etiqueta": "en debate",
+   "resultado": "30 y 33 d. C. permiten un viernes; también otros años según el calendario y la regla de visibilidad."
+  },
+  {
+   "id": "H03",
+   "area": "historia",
+   "titulo": "Manuscritos de Isaías y Daniel",
+   "secciones": [
+    "J",
+    "K",
+    "V",
+    "W"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/EVIDENCIA.md"
+   ],
+   "nivel": "N2-N3",
+   "etiqueta": "respaldada",
+   "resultado": "Los textos existían antes del siglo I. Ningún fragmento de Qumrán conserva Daniel 9:24-27."
+  },
+  {
+   "id": "H04",
+   "area": "historia",
+   "titulo": "Daniel 9: cálculo de las semanas",
+   "secciones": [
+    "J",
+    "P",
+    "T",
+    "U",
+    "V",
+    "X",
+    "AE",
+    "AJ",
+    "AL",
+    "BD"
+   ],
+   "rutas": [
+    "red/daniel9_continuo.py",
+    "red/daniel9_parametros.json",
+    "robustez/daniel9_control.py",
+    "lean/Daniel9.lean",
+    "docs/tesis/EVIDENCIA.md"
+   ],
+   "nivel": "N3-N4",
+   "etiqueta": "en debate",
+   "resultado": "Factor calibrado de unos 5 frente al azar (de 1,04 a 181 según las previas). No está comparado con la lectura macabea."
+  },
+  {
+   "id": "H05",
+   "area": "historia",
+   "titulo": "1844, los 2300 días y los 1260 años",
+   "secciones": [
+    "J",
+    "P",
+    "Q",
+    "R",
+    "V",
+    "W",
+    "X"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N4",
+   "etiqueta": "creencia",
+   "resultado": "La aritmética es exacta; los siete eslabones son interpretación. Aceptar Daniel 9 no obliga a aceptar 1844."
+  },
+  {
+   "id": "H06",
+   "area": "historia",
+   "titulo": "Resurrección: red de testimonios",
+   "secciones": [
+    "AI",
+    "AK",
+    "BD"
+   ],
+   "rutas": [
+    "red/red_resurreccion.py",
+    "red/red_estructurada.py",
+    "red/LEEME.md",
+    "docs/tesis/TESIS.md"
+   ],
+   "nivel": "N3-N5",
+   "etiqueta": "en debate",
+   "resultado": "Falta el dato que manda: con qué frecuencia surge esa convicción sin el hecho. No hay número."
+  },
+  {
+   "id": "H07",
+   "area": "historia",
+   "titulo": "Arqueología y cronología de Judá",
+   "secciones": [
+    "X",
+    "AU",
+    "AV"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/EVIDENCIA.md"
+   ],
+   "nivel": "N2-N3",
+   "etiqueta": "respaldada",
+   "resultado": "Represa de Siloé (805-795 a. C.), Belsasar en los cilindros de Nabonido y un aviso de hallazgo falso que no se usa."
+  },
+  {
+   "id": "T01",
+   "area": "fe",
+   "titulo": "Línea del Logos: 𝔏[⟨Ω|e^(−iĤT)|α⟩]",
+   "secciones": [
+    "R",
+    "Z",
+    "AG"
+   ],
+   "rutas": [
+    "docs/tesis/TESIS.md",
+    "docs/rondas/ronda-4.md",
+    "docs/rondas/ronda-5.md"
+   ],
+   "nivel": "N5",
+   "etiqueta": "creencia",
+   "resultado": "Notación de fe: «lo que la física describe ocurre dentro de la obra del Logos». No es física nueva ni entra como dato."
+  },
+  {
+   "id": "T02",
+   "area": "fe",
+   "titulo": "T0: Dios como fuente de todo",
+   "secciones": [
+    "AP",
+    "AR",
+    "AS",
+    "AT"
+   ],
+   "rutas": [
+    "docs/tesis/T0_DIOS_FUENTE.md",
+    "lean/T0.lean",
+    "lean/Fuente.lean"
+   ],
+   "nivel": "N5",
+   "etiqueta": "creencia",
+   "resultado": "Es coherente en lógica formal; eso no prueba que sea verdadera."
+  },
+  {
+   "id": "T03",
+   "area": "fe",
+   "titulo": "Presciencia y libertad",
+   "secciones": [
+    "AR",
+    "AS",
+    "AT",
+    "AU"
+   ],
+   "rutas": [
+    "lean/Pike.lean",
+    "docs/tesis/T0_DIOS_FUENTE.md"
+   ],
+   "nivel": "N1-N4",
+   "etiqueta": "en debate",
+   "resultado": "La atemporalidad sola no resuelve la objeción de Pike; hace falta otra premisa."
+  },
+  {
+   "id": "T04",
+   "area": "fe",
+   "titulo": "Redención: C(t) = P·[(1 − λ)Y + λK]",
+   "secciones": [
+    "F",
+    "AA"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N5",
+   "etiqueta": "creencia",
+   "resultado": "Expresa la gracia con notación matemática. λ no se mide."
+  },
+  {
+   "id": "T05",
+   "area": "fe",
+   "titulo": "La prueba de los frutos",
+   "secciones": [
+    "G"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N1-N5",
+   "etiqueta": "creencia",
+   "resultado": "El contrapositivo de Mateo 7 es válido; el recíproco no."
+  },
+  {
+   "id": "T06",
+   "area": "fe",
+   "titulo": "Ω y el sábado",
+   "secciones": [
+    "H"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N5",
+   "etiqueta": "creencia",
+   "resultado": "Notación del cumplimiento final y del ciclo de siete días."
+  },
+  {
+   "id": "T07",
+   "area": "fe",
+   "titulo": "Elena G. de White frente a la ciencia",
+   "secciones": [
+    "L",
+    "U",
+    "AC"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/E2b_expediente_fuentes.md",
+    "docs/tesis/EVIDENCIA.md"
+   ],
+   "nivel": "N3-N5",
+   "etiqueta": "en debate",
+   "resultado": "Aciertos y fallos con fecha; varios consejos circulaban antes entre reformadores de la salud."
+  },
+  {
+   "id": "T08",
+   "area": "fe",
+   "titulo": "Argumentos clásicos: kalam, Leibniz, diseño y moral",
+   "secciones": [
+    "S",
+    "U",
+    "V"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py",
+    "docs/tesis/EVIDENCIA.md"
+   ],
+   "nivel": "N1-N4",
+   "etiqueta": "en debate",
+   "resultado": "Las deducciones son válidas; las premisas se discuten."
+  },
+  {
+   "id": "T09",
+   "area": "fe",
+   "titulo": "Concordancia bíblica y profecías",
+   "secciones": [
+    "K",
+    "O",
+    "W"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N4",
+   "etiqueta": "creencia",
+   "resultado": "Los textos se citan por eslabón, con quién los defiende y quién objeta."
+  },
+  {
+   "id": "T10",
+   "area": "fe",
+   "titulo": "Propósito e imperfección",
+   "secciones": [
+    "AA"
+   ],
+   "rutas": [
+    "verificacion_ecuacion_logos.py"
+   ],
+   "nivel": "N1-N5",
+   "etiqueta": "creencia",
+   "resultado": "Del orden no se deduce propósito; quien lo afirme lo declara como axioma."
+  },
+  {
+   "id": "T11",
+   "area": "fe",
+   "titulo": "Auditoría de Paley",
+   "secciones": [
+    "BC"
+   ],
+   "rutas": [
+    "docs/tesis/PALEY.md",
+    "paley/auditoria_paley.py",
+    "paley/codificacion_ia.json",
+    "paley/simulacion/RESULTADO.md",
+    "paley/simulacion/PROTOCOLO.md"
+   ],
+   "nivel": "N4",
+   "etiqueta": "hipótesis",
+   "resultado": "De 4 a 9 de 22 inferencias con puente oculto; PR7 apunta a fallar. Faltan dos personas que codifiquen."
+  },
+  {
+   "id": "X01",
+   "area": "metodo",
+   "titulo": "Niveles de evidencia N1 a N5",
+   "secciones": [
+    "AB",
+    "AS"
+   ],
+   "rutas": [
+    "README.md",
+    "docs/tesis/TESIS.md",
+    "docs/NORMAS.md"
+   ],
+   "nivel": "N1-N5",
+   "etiqueta": "hipótesis",
+   "resultado": "Clasificar cada afirmación. Su utilidad (H1) sigue por probar."
+  },
+  {
+   "id": "X02",
+   "area": "metodo",
+   "titulo": "Tribunales y rondas de crítica",
+   "secciones": [
+    "T",
+    "U",
+    "V",
+    "AB",
+    "AC",
+    "AE",
+    "AF",
+    "AH",
+    "AI",
+    "AL",
+    "AT"
+   ],
+   "rutas": [
+    "docs/rondas/ronda-4.md",
+    "docs/rondas/ronda-5.md",
+    "docs/rondas/ronda-6-codex.md",
+    "docs/rondas/ronda-6-gemini.md",
+    "docs/rondas/ronda-6b-codex.md",
+    "docs/rondas/ronda-7-codex.md",
+    "docs/rondas/ronda-7-gemini.md",
+    "docs/rondas/ronda-8-resistencia.md",
+    "docs/rondas/ronda-9-orden-y-numero.md"
+   ],
+   "nivel": "N1-N4",
+   "etiqueta": "en debate",
+   "resultado": "Nueve rondas con modelos de IA. Ningún especialista humano ha revisado el estudio."
+  },
+  {
+   "id": "X03",
+   "area": "metodo",
+   "titulo": "Predicciones registradas PR1 a PR12b",
+   "secciones": [
+    "AD",
+    "AE",
+    "AF"
+   ],
+   "rutas": [
+    "predicciones_registradas.json",
+    "herramientas/cadena_predicciones.py"
+   ],
+   "nivel": "N2-N4",
+   "etiqueta": "hipótesis",
+   "resultado": "Catorce activas y una retirada, encadenadas con SHA-256. Un naturalista firmaría casi todas: no distinguen la fe."
+  },
+  {
+   "id": "X04",
+   "area": "metodo",
+   "titulo": "Prueba ciega P159",
+   "secciones": [
+    "AC"
+   ],
+   "rutas": [
+    "P159/P159_especificacion.md",
+    "P159/casos_ocultos_entradas.json",
+    "P159/P159_respuestas_SELLADAS.json"
+   ],
+   "nivel": "N1",
+   "etiqueta": "hipótesis",
+   "resultado": "Casos ocultos con respuestas selladas para comprobar implementaciones independientes."
+  },
+  {
+   "id": "X05",
+   "area": "metodo",
+   "titulo": "Teoría de la huella: cómo se conoce el pasado",
+   "secciones": [
+    "BG"
+   ],
+   "rutas": [
+    "docs/unificacion/03_TEORIA.md",
+    "docs/unificacion/04_CRITICOS.md",
+    "unificacion/huella.py",
+    "unificacion/balance_bits.py",
+    "unificacion/modelo_corriente.py",
+    "unificacion/prueba_corte.py"
+   ],
+   "nivel": "N1-N4",
+   "etiqueta": "hipótesis",
+   "resultado": "Un balance de tres términos sobre lo que las huellas permiten saber. Una predicción propia falló; el modelo corriente de los biólogos explica la mayor parte."
+  }
+ ],
+ "secciones": [
+  {
+   "id": "A",
+   "titulo": "DATOS FÍSICOS (CODATA 2018 vía scipy, PDG 2024-2025, Planck 2018)",
+   "pruebas": 8,
+   "datos": 1,
+   "fallos": 0
+  },
+  {
+   "id": "B",
+   "titulo": "DIAGRAMA DE ESCALAS: posiciones x = 30 + (e + 35)·9,6",
+   "pruebas": 9,
+   "datos": 6,
+   "fallos": 0
+  },
+  {
+   "id": "C",
+   "titulo": "ANÁLISIS DIMENSIONAL (unidades naturales, ħ = c = 1; [masa] = 1)",
+   "pruebas": 7,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "D",
+   "titulo": "SIGNOS CON MÉTRICA (−,+,+,+)",
+   "pruebas": 3,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "E",
+   "titulo": "NORMALIZACIÓN DEL TÉRMINO DE FUERZAS",
+   "pruebas": 3,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "F",
+   "titulo": "LÍNEA II: C(t) = P·[(1 − λ)Y + λK]",
+   "pruebas": 8,
+   "datos": 1,
+   "fallos": 0
+  },
+  {
+   "id": "G",
+   "titulo": "LÍNEA III: lógica de la prueba de los frutos",
+   "pruebas": 5,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "H",
+   "titulo": "Ω y el sábado",
+   "pruebas": 2,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "I",
+   "titulo": "ANCLA HISTÓRICA: 𝔏 = ιx H(x)  (el único x que cumple todos los hechos)",
+   "pruebas": 4,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "J",
+   "titulo": "DANIEL 9:24-27 (lectura adventista) — aritmética sin año cero",
+   "pruebas": 7,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "K",
+   "titulo": "PROFECÍAS: margen mínimo entre el manuscrito fechado y el cumplimiento",
+   "pruebas": 4,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "L",
+   "titulo": "ELENA G. DE WHITE: afirmaciones con fecha frente a la ciencia",
+   "pruebas": 5,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "M",
+   "titulo": "ROBUSTEZ: ¿resiste la Línea 0 si un crítico tumba un hecho?",
+   "pruebas": 3,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "N",
+   "titulo": "CIENCIA ACTUAL: energía oscura (DESI 2025)",
+   "pruebas": 0,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "O",
+   "titulo": "CRITERIO CONTRA EL SESGO: qué profecías se usan como prueba principal",
+   "pruebas": 2,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "P",
+   "titulo": "COHERENCIA DE 1844: el mismo principio en Daniel 8 y Daniel 9",
+   "pruebas": 1,
+   "datos": 1,
+   "fallos": 0
+  },
+  {
+   "id": "Q",
+   "titulo": "LOS 1260 AÑOS (Daniel 7:25; Apocalipsis 12-13)",
+   "pruebas": 2,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "R",
+   "titulo": "LA ECUACIÓN UNIFICADA: orden de la historia y cuánto es comprobable",
+   "pruebas": 2,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "S",
+   "titulo": "DEDUCCIÓN FORMAL CON EL DEMOSTRADOR DE TEOREMAS Z3 (Microsoft Research)",
+   "pruebas": 10,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "T",
+   "titulo": "TRIBUNAL ADVERSARIAL: pruebas pedidas por los críticos",
+   "pruebas": 2,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "U",
+   "titulo": "SEGUNDO TRIBUNAL: argumentos publicados de científicos y pensadores reconocidos",
+   "pruebas": 12,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "V",
+   "titulo": "TERCER TRIBUNAL: LOS CRÍTICOS DE DANIEL, DE 1844 Y DEL KALAM",
+   "pruebas": 7,
+   "datos": 1,
+   "fallos": 0
+  },
+  {
+   "id": "W",
+   "titulo": "CONCORDANCIA BÍBLICA: CADA ESLABÓN DE 1844 FRENTE A TODA LA BIBLIA",
+   "pruebas": 5,
+   "datos": 9,
+   "fallos": 0
+  },
+  {
+   "id": "X",
+   "titulo": "PRUEBAS NUEVAS: ASTRONOMÍA DE LAS FECHAS, COSMOLOGÍA, SALUD MEDIDA Y ARQUEOLOGÍA",
+   "pruebas": 16,
+   "datos": 4,
+   "fallos": 0
+  },
+  {
+   "id": "Y",
+   "titulo": "LÍNEA I EN CÁLCULO CUÁNTICO: LA INTEGRAL DE CAMINOS, LA RED DE GAUGE, Û = e^(−iHt) Y LA QED",
+   "pruebas": 12,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "Z",
+   "titulo": "LA FRONTERA EXPERIMENTAL: DÓNDE SE ENCUENTRAN LA GRAVEDAD Y EL MUNDO CUÁNTICO",
+   "pruebas": 5,
+   "datos": 4,
+   "fallos": 0
+  },
+  {
+   "id": "AA",
+   "titulo": "ORDEN EN MEDIO DEL CAOS, PROPÓSITO E IMPERFECCIÓN",
+   "pruebas": 6,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "AB",
+   "titulo": "CUARTO TRIBUNAL: REVISIÓN DE CHATGPT Y GEMINI (diciembre de 2026)",
+   "pruebas": 12,
+   "datos": 12,
+   "fallos": 0
+  },
+  {
+   "id": "AC",
+   "titulo": "QUINTO TRIBUNAL: SEGUNDA RONDA DE CHATGPT Y GEMINI",
+   "pruebas": 9,
+   "datos": 3,
+   "fallos": 0
+  },
+  {
+   "id": "AD",
+   "titulo": "SIMULACIONES DE ENTORNOS REALES Y PREDICCIONES REGISTRADAS",
+   "pruebas": 8,
+   "datos": 3,
+   "fallos": 0
+  },
+  {
+   "id": "AE",
+   "titulo": "SEXTO TRIBUNAL: TERCERA RONDA DE CHATGPT Y GEMINI",
+   "pruebas": 10,
+   "datos": 4,
+   "fallos": 0
+  },
+  {
+   "id": "AF",
+   "titulo": "SÉPTIMO TRIBUNAL: CUARTA RONDA DE CHATGPT Y GEMINI",
+   "pruebas": 16,
+   "datos": 4,
+   "fallos": 0
+  },
+  {
+   "id": "AG",
+   "titulo": "ECUACIÓN UNIFICADA DEL MARCO (método científico)",
+   "pruebas": 3,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "AH",
+   "titulo": "OCTAVO TRIBUNAL: QUINTA RONDA (GEMINI Y CHATGPT)",
+   "pruebas": 9,
+   "datos": 6,
+   "fallos": 0
+  },
+  {
+   "id": "IN1",
+   "titulo": "INFORME DIARIO (19 de diciembre de 2026)",
+   "pruebas": 2,
+   "datos": 3,
+   "fallos": 0
+  },
+  {
+   "id": "AI",
+   "titulo": "RED BAYESIANA Y HALLAZGOS DE CODEX",
+   "pruebas": 6,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "AJ",
+   "titulo": "DANIEL 9 CON MEZCLA COHERENTE (GEMINI, RONDA 6)",
+   "pruebas": 2,
+   "datos": 1,
+   "fallos": 0
+  },
+  {
+   "id": "AK",
+   "titulo": "RED ESTRUCTURADA: MECÁNICA N1",
+   "pruebas": 5,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "AL",
+   "titulo": "SÉPTIMA REVISIÓN DE GEMINI (RONDA 6): LÓGICA Y DANIEL 9 CONTINUO",
+   "pruebas": 5,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "BD",
+   "titulo": "LA ECUACIÓN PUESTA A PRUEBA: DEPENDENCIA, CAUSA COMÚN, HIPÓTESIS NO CONSIDERADAS Y CONTROLES",
+   "pruebas": 15,
+   "datos": 3,
+   "fallos": 0
+  },
+  {
+   "id": "AM",
+   "titulo": "DESPLIEGUE DE LA TEORÍA CENTRAL: FENÓMENOS OBSERVADOS (N1 calculado frente a N2 medido)",
+   "pruebas": 7,
+   "datos": 1,
+   "fallos": 0
+  },
+  {
+   "id": "AN",
+   "titulo": "CUATRO TEORÍAS CANDIDATAS CON DATOS REALES Y SIMULACIONES (N4 la hipótesis; N1-N2 las pruebas)",
+   "pruebas": 11,
+   "datos": 1,
+   "fallos": 0
+  },
+  {
+   "id": "AO",
+   "titulo": "PRUEBAS PARA TUMBAR LAS TEORÍAS CANDIDATAS (lo que podría hacerlas caer)",
+   "pruebas": 9,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "AP",
+   "titulo": "TEORÍA T0 (APARTE): DIOS COMO FUENTE DE TODO — LÓGICA DE LOS ATRIBUTOS (N5 la tesis; N1 su consistencia)",
+   "pruebas": 7,
+   "datos": 1,
+   "fallos": 0
+  },
+  {
+   "id": "AQ",
+   "titulo": "L2 SIN LAS GALAXIAS ENANAS (soporte por presión)",
+   "pruebas": 3,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "AR",
+   "titulo": "T0 REFORZADA: ETERNIDAD, PRESCIENCIA Y PRESENCIA EN TODO TIEMPO",
+   "pruebas": 8,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "AS",
+   "titulo": "REVISIÓN CRÍTICA DE PREMISAS (N1)",
+   "pruebas": 8,
+   "datos": 0,
+   "fallos": 0
+  },
+  {
+   "id": "AT",
+   "titulo": "RONDA 7: CORRECCIONES Y PRUEBAS NO CIRCULARES (Gemini y Codex)",
+   "pruebas": 2,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "AU",
+   "titulo": "INFORMES SEMANALES (21 y 22 dic 2026): TENSIÓN DE HUBBLE Y ACTUALIZACIONES",
+   "pruebas": 2,
+   "datos": 7,
+   "fallos": 0
+  },
+  {
+   "id": "AV",
+   "titulo": "INFORME SEMANAL (24 dic 2026): ENERGÍA OSCURA DE DES Y CRONOLOGÍA DE JUDÁ",
+   "pruebas": 4,
+   "datos": 13,
+   "fallos": 0
+  },
+  {
+   "id": "AW",
+   "titulo": "EL COSMOS CALCULADO: SOL, PLANETAS, COMETAS, METEOROS, ESTRELLAS, GALAXIAS Y VIDA FUERA DE LA TIERRA",
+   "pruebas": 18,
+   "datos": 5,
+   "fallos": 0
+  },
+  {
+   "id": "AX",
+   "titulo": "EL MAPA COMPLETO: CADA ÁMBITO DE LA NATURALEZA CON SU LEY MATEMÁTICA DENTRO DE Ĥ",
+   "pruebas": 15,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "AY",
+   "titulo": "EL NIÑO: ORIGEN, CAUSA Y EVOLUCIÓN ACTUAL (2026-27) CON EL OSCILADOR DE RECARGA",
+   "pruebas": 6,
+   "datos": 3,
+   "fallos": 0
+  },
+  {
+   "id": "AZ",
+   "titulo": "EL NIÑO CON DATOS REALES: OSCILADOR DE RECARGA AJUSTADO Y PROBADO FUERA DE MUESTRA",
+   "pruebas": 6,
+   "datos": 2,
+   "fallos": 0
+  },
+  {
+   "id": "BA",
+   "titulo": "LA GEOMETRÍA DE LA VIDA Y DEL SONIDO: ÁRBOLES, PULMONES, GIRASOLES, PANALES, OÍDO Y FIGURAS DE CHLADNI",
+   "pruebas": 13,
+   "datos": 3,
+   "fallos": 0
+  },
+  {
+   "id": "BB",
+   "titulo": "LO QUE LAS MATEMÁTICAS DE Ĥ PERMITEN PERO NADIE HA PODIDO DEMOSTRAR O SIMULAR TODAVÍA",
+   "pruebas": 10,
+   "datos": 4,
+   "fallos": 0
+  },
+  {
+   "id": "BC",
+   "titulo": "AUDITORÍA DE PALEY (PR7), PRIMERA CODIFICACIÓN",
+   "pruebas": 15,
+   "datos": 5,
+   "fallos": 0
+  },
+  {
+   "id": "BE",
+   "titulo": "CUERDAS Y DIMENSIONES EXTRA: LO DEMOSTRADO, LO MEDIDO Y LO QUE SIGUE SIENDO HIPÓTESIS",
+   "pruebas": 13,
+   "datos": 13,
+   "fallos": 0
+  },
+  {
+   "id": "BF",
+   "titulo": "ORDEN Y NÚMERO: UNA HIPÓTESIS PARA LA GRAVEDAD CUÁNTICA, PUESTA A PRUEBA POR DENTRO",
+   "pruebas": 8,
+   "datos": 7,
+   "fallos": 0
+  },
+  {
+   "id": "BG",
+   "titulo": "TEORÍA DE LA HUELLA Y UNIÓN DE LAS FUERZAS: LO QUE PASA, LO QUE FALLA Y LO QUE SE RETIRÓ",
+   "pruebas": 12,
+   "datos": 5,
+   "fallos": 0
+  }
+ ],
+ "problemas": {
+  "Repetido": [
+   "`docs/revision/PAQUETE_REVISION.md` reúne copias de otros documentos. Se genera con `herramientas/paquete_revision.py`.",
+   "Las carpetas compartidas `union/`, `cuerdas/` y `Moved chats/` del proyecto son copias anteriores; vale la versión del repositorio.",
+   "Daniel 9 se calcula en diez secciones del verificador (J, P, T, U, V, X, AE, AJ, AL, BD). La vigente es BD.",
+   "La lista de lo que la física no explica aparece en `MAPA.md` y `FRONTERA.md`."
+  ],
+  "Contradictorio": [
+   "Daniel 9 se llama «sustancial» (3,7) en la sección X, ≈ 2 en `TESIS.md` §5, 1,49 en AJ y ≈ 5,0 en BD. Vigente: ≈ 5,0 frente al azar, de 1,04 a 181 según las previas.",
+   "La sección AR dice que la eternidad resuelve la objeción de Pike. `lean/Pike.lean` y `T0_DIOS_FUENTE.md` demuestran que la atemporalidad sola no basta.",
+   "La sección AR usa «todo lo material envejece», premisa que la sección AT declara falsa.",
+   "La sección P dice que rechazar 1844 «obliga a usar dos reglas distintas». La sección V muestra que hay dos pasos más que se pueden rechazar sin incoherencia.",
+   "La sección X llama a Λ «el valor más ajustado de la física». La simulación (Λ, Q) muestra que esa frase depende de la distribución previa.",
+   "L2 «falla» en AN y AO, pero es «no concluyente» en AQ. Vigente: no concluyente.",
+   "PR9 (L3) y PR12a (orden y número) predicen lo contrario. Es deliberado: son hipótesis rivales.",
+   "La sección M trabaja con siete hechos y la U retira el séptimo. Vigentes: seis.",
+   "La corrección de Kish aparece como correcta en AG y como retirada en AH."
+  ],
+  "Incompleto o atrasado": [
+   "`TESIS.md` §5 dice 240 pruebas y 80 datos, y `docs/NORMAS.md` 201 de 201. Lo medido hoy es 416 de 416 y 155 datos.",
+   "La condición de fallo de PR9 solo cubre R₀ menor de unos 3 µm; el texto de L3 habla de 0,1 mm.",
+   "Falta P(convicción temprana | sin resurrección): sin ese dato no hay resultado numérico para la resurrección.",
+   "Daniel 9 no está comparado con la lectura macabea usando la misma regla.",
+   "PR7 (Paley) espera la codificación de dos personas.",
+   "Redención, frutos, sábado, Isaías 53, Daniel 2 y 7 y los 1260 años están en el verificador, pero no en `docs/`.",
+   "Casi sin tocar: origen de la vida, conciencia, evolución y Génesis, mal y sufrimiento, ocultamiento de Dios, Trinidad y segunda venida.",
+   "Muchas pruebas de AP y AR son consecuencia directa de las definiciones: muestran coherencia, no hallazgos."
+  ],
+  "Sin fuente leída": [
+   "Marcadas con † o citadas a través de otro autor: Carroll 2005, Gough 2026, Halvorson, Licon, Ikeda y Jefferys, Casey 1991, Ulrich, Holbrook, Cottrell, Schupbach, Earman §18, Athas y las páginas exactas de Collins.",
+   "Basadas en prensa: energía oscura como efecto de la QCD, y parte de los datos de las cohortes de Harvard.",
+   "Ningún físico, historiador ni teólogo ha revisado el trabajo."
+  ]
+ }
+}

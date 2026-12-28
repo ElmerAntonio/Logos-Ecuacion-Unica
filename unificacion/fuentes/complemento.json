@@ -1,0 +1,424 @@
+[
+ {
+  "id": "K1",
+  "tema": "antecedente directo",
+  "titulo": "Philosophy of Historiography",
+  "autores": [
+   "Aviezer Tucker"
+  ],
+  "anio": 2020,
+  "donde": "Bloomsbury History: Theory and Method",
+  "enlace": "https://dokumenty.osu.cz/ff/phil-hist/bloomsbury-philosophy-of-historiography.pdf",
+  "tipo": "original",
+  "aporta": "Une historiografía, filogenia, lingüística comparada y crítica textual como inferencia de un origen a partir de señales de información que decaen y se mezclan con ruido. Dice que los receptores dependientes no añaden información. Distingue rasgos heredados de rasgos parecidos sin origen común.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Antecedente más cercano de esta teoría. No da una ecuación del balance ni trata la fe."
+ },
+ {
+  "id": "K2",
+  "tema": "antecedente directo",
+  "titulo": "Our Knowledge of the Past: A Philosophy of Historiography",
+  "autores": [
+   "Aviezer Tucker"
+  ],
+  "anio": 2004,
+  "donde": "Cambridge University Press",
+  "enlace": "https://ndpr.nd.edu/news/our-knowledge-of-the-past-a-philosophy-of-historiography/",
+  "tipo": "libro",
+  "aporta": "Sostiene que la historiografía científica nació de la crítica bíblica, la filología y la lingüística, y que la biología evolutiva adoptó el mismo paradigma, con defensa bayesiana.",
+  "postura": "a favor",
+  "leida": "no",
+  "etiqueta": "en debate",
+  "nota": "Solo se leyó la reseña de John H. Zammito (2004), que es lo que abre el enlace."
+ },
+ {
+  "id": "K3",
+  "tema": "desigualdad de procesamiento de datos",
+  "titulo": "Rényi Divergence and Kullback-Leibler Divergence",
+  "autores": [
+   "Tim van Erven",
+   "Peter Harremoës"
+  ],
+  "anio": 2014,
+  "donde": "IEEE Transactions on Information Theory; arXiv 1206.2459",
+  "enlace": "https://arxiv.org/abs/1206.2459",
+  "tipo": "original",
+  "aporta": "Teorema 9: procesar los datos no aumenta la divergencia de ningún orden de 0 a infinito. El teorema 6 identifica el orden infinito con el mayor cociente de probabilidades. Juntos dan la cota del teorema 2 de esta teoría.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "demostrada",
+  "nota": "El año es el de la segunda versión."
+ },
+ {
+  "id": "K4",
+  "tema": "reconstrucción ancestral",
+  "titulo": "More Taxa Are Not Necessarily Better for the Reconstruction of Ancestral Character States",
+  "autores": [
+   "Guoliang Li",
+   "Mike Steel",
+   "Louxin Zhang"
+  ],
+  "anio": 2008,
+  "donde": "Systematic Biology; arXiv 0803.0195",
+  "enlace": "https://arxiv.org/abs/0803.0195",
+  "tipo": "original",
+  "aporta": "Demuestra que el acierto al reconstruir un antepasado no siempre crece con el número de especies usadas: depende de la forma del árbol y del método.",
+  "postura": "en contra",
+  "leida": "resumen",
+  "etiqueta": "demostrada",
+  "nota": "Obliga a poner condiciones a la regla de repartir copias entre ramas."
+ },
+ {
+  "id": "K5",
+  "tema": "errores repetidos",
+  "titulo": "Are Convergent and Parallel Amino Acid Substitutions in Protein Evolution More Prevalent Than Neutral Expectations?",
+  "autores": [
+   "Zhengting Zou",
+   "Jianzhi Zhang"
+  ],
+  "anio": 2015,
+  "donde": "Molecular Biology and Evolution 32, 2085-2096",
+  "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4833076",
+  "tipo": "original",
+  "aporta": "En 12 moscas y 17 mamíferos, los cambios idénticos en ramas distintas parecen excesivos con un modelo simple, pero se explican cuando cada posición solo admite ciertos aminoácidos.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Es la misma explicación que sale aquí con la genealogía de laboratorio. No es un hallazgo nuestro."
+ },
+ {
+  "id": "K6",
+  "tema": "errores repetidos",
+  "titulo": "Polygenesis, en Parvum lexicon stemmatologicum",
+  "autores": [
+   "Léxico colectivo"
+  ],
+  "anio": 2024,
+  "donde": "Universidad de Helsinki",
+  "enlace": "https://wiki.helsinki.fi/xwiki/bin/view/stemmatology/Polygenesis/",
+  "tipo": "revisión",
+  "aporta": "Llama poligénesis al mismo error producido de forma independiente en partes distintas de la transmisión de un texto, por azar o porque ciertas condiciones lo hacen más probable.",
+  "postura": "a favor",
+  "leida": "completa",
+  "etiqueta": "respaldada",
+  "nota": "Equivalente en los textos de los cambios paralelos en los genes."
+ },
+ {
+  "id": "K7",
+  "tema": "estemática",
+  "titulo": "Principles and practice, en Handbook of Stemmatology",
+  "autores": [
+   "Paolo Chiesa"
+  ],
+  "anio": 2020,
+  "donde": "De Gruyter, 74-87",
+  "enlace": "https://air.unimi.it/retrieve/dfa8b9a3-031b-748b-e053-3a05fe0a3a96/Chiesa%20Stemmatology.pdf",
+  "tipo": "original",
+  "aporta": "Define el arquetipo como copia perdida, posterior al original y ya con errores. Un error común no prueba parentesco si varios copistas pudieron cometerlo por su cuenta. Un testigo vale por su independencia, no por su edad. Advierte de la contaminación.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Estas ideas son doctrina clásica de la estemática."
+ },
+ {
+  "id": "K8",
+  "tema": "errores repetidos",
+  "titulo": "Exceptional Convergent Evolution in a Virus",
+  "autores": [
+   "J. J. Bull",
+   "M. R. Badgett",
+   "H. A. Wichman",
+   "J. P. Huelsenbeck",
+   "D. M. Hillis",
+   "A. Gulati",
+   "C. Ho",
+   "I. J. Molineux"
+  ],
+  "anio": 1997,
+  "donde": "Genetics 147, 1497-1507",
+  "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1208326",
+  "tipo": "original",
+  "aporta": "En nueve linajes de un virus con historia conocida, más de la mitad de 119 cambios coincidían con los de otros linajes. La reconstrucción no recuperó la historia verdadera.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "respaldada",
+  "nota": "Antecedente directo del tercer límite de esta teoría."
+ },
+ {
+  "id": "K9",
+  "tema": "reconstrucción ancestral",
+  "titulo": "Reconstruction of Ancestral Protein Sequences Using Autoregressive Generative Models",
+  "autores": [
+   "Matteo De Leonardis",
+   "Andrea Pagnani",
+   "Pierre Barrat-Charlaix"
+  ],
+  "anio": 2025,
+  "donde": "Molecular Biology and Evolution 42, msaf070",
+  "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12006719/",
+  "tipo": "original",
+  "aporta": "Con un antepasado conocido, añadir copias deja unos 4,3 errores fijos con el método habitual y unos 2,9 con uno que aprende las restricciones de la proteína.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Muestra que más copias no bastan si el modelo ignora las restricciones."
+ },
+ {
+  "id": "K10",
+  "tema": "reconstrucción ancestral",
+  "titulo": "Extant Sequence Reconstruction: The Accuracy of Ancestral Sequence Reconstructions Evaluated by Extant Sequence Cross-Validation",
+  "autores": [
+   "Michael A. Sennett",
+   "Douglas L. Theobald"
+  ],
+  "anio": 2024,
+  "donde": "Journal of Molecular Evolution 92, 181-206",
+  "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10978691/",
+  "tipo": "original",
+  "aporta": "Compara la probabilidad logarítmica que el modelo espera con la de la secuencia verdadera. Con un modelo equivocado, lo esperado es demasiado optimista.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Es el método de comparación usado aquí en la prueba de los bits."
+ },
+ {
+  "id": "K11",
+  "tema": "información del cosmos",
+  "titulo": "The information content of cosmic microwave background anisotropies",
+  "autores": [
+   "Douglas Scott",
+   "Dagoberto Contreras",
+   "Ali Narimani",
+   "Yin-Zhe Ma"
+  ],
+  "anio": 2016,
+  "donde": "arXiv 1603.03550",
+  "enlace": "https://arxiv.org/abs/1603.03550",
+  "tipo": "original",
+  "aporta": "Cuenta cuánta información puede dar el fondo cósmico si solo limita el tamaño de la muestra, y la compara con Planck. La polarización casi duplica los modos.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "respaldada",
+  "nota": "El recuento de modos de esta teoría ya estaba publicado aquí."
+ },
+ {
+  "id": "K12",
+  "tema": "información del cosmos",
+  "titulo": "Information Gains from Cosmic Microwave Background Experiments",
+  "autores": [
+   "Sebastian Seehars",
+   "Adam Amara",
+   "Alexandre Refregier",
+   "Aseem Paranjape",
+   "Joël Akeret"
+  ],
+  "anio": 2014,
+  "donde": "arXiv 1402.3593",
+  "enlace": "https://arxiv.org/abs/1402.3593",
+  "tipo": "original",
+  "aporta": "Mide en bits lo que cada experimento del fondo cósmico añadió: entre 1 y 30 bits.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "respaldada",
+  "nota": "Antecedente de medir en bits los experimentos del cosmos."
+ },
+ {
+  "id": "K13",
+  "tema": "peso de los testigos",
+  "titulo": "Truth Discovery Algorithms: An Experimental Evaluation",
+  "autores": [
+   "Dalia Attia Waguih",
+   "Laure Berti-Equille"
+  ],
+  "anio": 2014,
+  "donde": "arXiv 1409.6428",
+  "enlace": "https://arxiv.org/abs/1409.6428",
+  "tipo": "revisión",
+  "aporta": "Revisa doce métodos para decidir entre fuentes que se contradicen. Uno pesa cada fuente independiente por n·A/(1 − A), con A su acierto y n las respuestas falsas posibles.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Es la fórmula del caso uniforme del teorema 3. La atribuye a Dong y otros (2009), que no se pudo abrir."
+ },
+ {
+  "id": "K14",
+  "tema": "causa común",
+  "titulo": "Information-theoretic inference of common ancestors",
+  "autores": [
+   "Bastian Steudel",
+   "Nihat Ay"
+  ],
+  "anio": 2010,
+  "donde": "arXiv 1010.5720",
+  "enlace": "https://arxiv.org/abs/1010.5720",
+  "aporta": "Demuestra que una información mutua grande entre observaciones obliga a que exista un antepasado común. Extiende a más de dos variables el principio de causa común de Reichenbach.",
+  "leida": "resumen",
+  "etiqueta": "demostrada",
+  "nota": "Antecedente general de usar la información para detectar causas comunes.",
+  "tipo": "original",
+  "postura": "a favor"
+ },
+ {
+  "id": "K15",
+  "tema": "reconstrucción ancestral",
+  "titulo": "Reconstructing substitution histories on phylogenies, with accuracy, precision, and coverage",
+  "autores": [
+   "Douglas",
+   "Bromham"
+  ],
+  "anio": 2025,
+  "donde": "bioRxiv; Systematic Biology",
+  "enlace": "https://www.biorxiv.org/content/10.64898/2025.12.21.695861.full.pdf",
+  "aporta": "Reanaliza la misma genealogía de proteínas de laboratorio con un modelo que permite ritmos distintos en cada posición, y estudia sus reversiones.",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Lo leyó por pasajes un revisor de la ronda 3. Año de la versión preliminar.",
+  "tipo": "original",
+  "postura": "a favor"
+ },
+ {
+  "id": "K16",
+  "tema": "unión de las fuerzas",
+  "titulo": "Grand Unified Theories (Review of Particle Physics, sección 92)",
+  "autores": [
+   "A. Hebecker",
+   "J. Hisano",
+   "N. Nagata"
+  ],
+  "anio": 2026,
+  "donde": "Particle Data Group",
+  "enlace": "https://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-guts.pdf",
+  "tipo": "revisión",
+  "aporta": "Con las partículas conocidas las tres intensidades no se encuentran. Con supersimetría se encuentran a primer orden (0,117), pero el cálculo más fino da 0,126 y exige ajustes; el modelo mínimo está en apuros por el protón.",
+  "postura": "ambas",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Fuente principal de la sección de fuerzas."
+ },
+ {
+  "id": "K17",
+  "tema": "fuerza electrodébil",
+  "titulo": "Electroweak Model and Constraints on New Physics (Review of Particle Physics, sección 10)",
+  "autores": [
+   "Particle Data Group"
+  ],
+  "anio": 2026,
+  "donde": "Particle Data Group",
+  "enlace": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf",
+  "tipo": "revisión",
+  "aporta": "Da sen²θ = 0,23122 ± 0,00006, la masa del W 80,3625 ± 0,0077 GeV y la del Z 91,1879 ± 0,0020 GeV, y comprueba la unión electrodébil.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "El valor α⁻¹ = 127,930 ± 0,008 se tomó de la edición de 2024 y de CO16."
+ },
+ {
+  "id": "K18",
+  "tema": "desintegración del protón",
+  "titulo": "Search for proton decay via p→e⁺π⁰ and p→μ⁺π⁰ with an enlarged fiducial volume in Super-Kamiokande I-IV",
+  "autores": [
+   "Colaboración Super-Kamiokande"
+  ],
+  "anio": 2020,
+  "donde": "Physical Review D 102, 112011",
+  "enlace": "https://arxiv.org/abs/2010.16098",
+  "tipo": "original",
+  "aporta": "Ningún protón visto desintegrarse en e⁺π⁰: la vida media en ese canal supera 2,4 × 10³⁴ años (90 % de confianza).",
+  "postura": "en contra",
+  "leida": "resumen",
+  "etiqueta": "respaldada",
+  "nota": "Descarta la gran unificación más simple."
+ },
+ {
+  "id": "K19",
+  "tema": "información y escalas",
+  "titulo": "Information loss under coarse-graining: a geometric approach",
+  "autores": [
+   "Archishman Raju",
+   "Benjamin B. Machta",
+   "James P. Sethna"
+  ],
+  "anio": 2017,
+  "donde": "arXiv 1710.05787",
+  "enlace": "https://arxiv.org/abs/1710.05787",
+  "tipo": "original",
+  "aporta": "Al mirar el mundo a menor energía, la información sobre los parámetros importantes se conserva y la de los demás se encoge de forma calculable.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "demostrada",
+  "nota": "Es el puente matemático entre las fuerzas y la pérdida de información. No es nuestro."
+ },
+ {
+  "id": "K20",
+  "tema": "información y escalas",
+  "titulo": "Information-geometric approach to the renormalisation group",
+  "autores": [
+   "Cédric Bény",
+   "Tobias J. Osborne"
+  ],
+  "anio": 2012,
+  "donde": "arXiv 1206.7004",
+  "enlace": "https://arxiv.org/abs/1206.7004",
+  "tipo": "original",
+  "aporta": "Describe el paso de lo microscópico a lo observable como un canal que pierde información.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Antecedente del mismo puente."
+ },
+ {
+  "id": "K21",
+  "tema": "gravedad",
+  "titulo": "Asymptotic safety of gravity and the Higgs boson mass",
+  "autores": [
+   "Mikhail Shaposhnikov",
+   "Christof Wetterich"
+  ],
+  "anio": 2009,
+  "donde": "arXiv 0912.0208",
+  "enlace": "https://arxiv.org/abs/0912.0208",
+  "tipo": "original",
+  "aporta": "Si la gravedad es segura a energías muy altas y no hay partículas nuevas en medio, la masa del Higgs debía rondar 126 GeV, con unos pocos GeV de margen. Se publicó antes del descubrimiento.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Depende de un signo que los autores no demuestran."
+ },
+ {
+  "id": "K22",
+  "tema": "gravedad",
+  "titulo": "Gauge Dependence of Gravitational Correction to Running of Gauge Couplings",
+  "autores": [
+   "Artur R. Pietrykowski"
+  ],
+  "anio": 2006,
+  "donde": "arXiv hep-th/0606208",
+  "enlace": "https://arxiv.org/abs/hep-th/0606208",
+  "tipo": "original",
+  "aporta": "La corrección que la gravedad daría a las otras fuerzas depende de una elección de cálculo, así que no es un efecto físico establecido.",
+  "postura": "en contra",
+  "leida": "resumen",
+  "etiqueta": "en debate",
+  "nota": "Responde a la propuesta de Robinson y Wilczek."
+ },
+ {
+  "id": "K23",
+  "tema": "unión de las fuerzas",
+  "titulo": "Uncertainties in Coupling Constant Unification",
+  "autores": [
+   "Paul Langacker",
+   "Nir Polonsky"
+  ],
+  "anio": 1992,
+  "donde": "arXiv hep-ph/9210235",
+  "enlace": "https://arxiv.org/pdf/hep-ph/9210235",
+  "tipo": "original",
+  "aporta": "Estima el error teórico de la unificación: entre 0,008 y 0,010 en α_s con supersimetría y 0,001 con las partículas conocidas, que aun así falla. Ninguna causa domina sola.",
+  "postura": "ambas",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Antecedente directo de la comparación de incertidumbres."
+ }
+]

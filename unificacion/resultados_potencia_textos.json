@@ -1,0 +1,1162 @@
+[
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.01,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.07,
+  "nula": 0.79,
+  "mediana": -0.05601109006638992,
+  "palabras_mal": {
+   "simple": 1.435,
+   "propenso": 1.33
+  },
+  "propenso_acierta_mas": 0.245,
+  "desvio_medio": 0.10547031983040579,
+  "desvio_positivo": 0.65,
+  "fallo": 0.0,
+  "inconcluso": 0.93
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.01,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.985,
+  "mediana": -0.004241401455899966,
+  "palabras_mal": {
+   "simple": 1.54,
+   "propenso": 1.505
+  },
+  "propenso_acierta_mas": 0.04,
+  "desvio_medio": 0.0009663583199831451,
+  "desvio_positivo": 0.525,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.02,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.265,
+  "nula": 0.4,
+  "mediana": 0.48278893609043516,
+  "palabras_mal": {
+   "simple": 3.465,
+   "propenso": 3.03
+  },
+  "propenso_acierta_mas": 0.42,
+  "desvio_medio": 0.5223949977820915,
+  "desvio_positivo": 0.745,
+  "fallo": 0.0,
+  "inconcluso": 0.735
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.02,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.965,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 2.89,
+   "propenso": 2.925
+  },
+  "propenso_acierta_mas": 0.075,
+  "desvio_medio": -0.027945894554035365,
+  "desvio_positivo": 0.515,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.885,
+  "nula": 0.05,
+  "mediana": 11.976138441884235,
+  "palabras_mal": {
+   "simple": 9.195,
+   "propenso": 8.045
+  },
+  "propenso_acierta_mas": 0.61,
+  "desvio_medio": 2.0580340384023397,
+  "desvio_positivo": 0.83,
+  "fallo": 0.05,
+  "inconcluso": 0.065
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.81,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 7.085,
+   "propenso": 7.12
+  },
+  "propenso_acierta_mas": 0.105,
+  "desvio_medio": -0.00189963333925609,
+  "desvio_positivo": 0.575,
+  "fallo": 0.81,
+  "inconcluso": 0.19
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.01,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.16,
+  "nula": 0.57,
+  "mediana": -0.07814750837833306,
+  "palabras_mal": {
+   "simple": 2.955,
+   "propenso": 2.745
+  },
+  "propenso_acierta_mas": 0.355,
+  "desvio_medio": 0.3391283769741608,
+  "desvio_positivo": 0.745,
+  "fallo": 0.0,
+  "inconcluso": 0.84
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.01,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.005,
+  "nula": 0.96,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 2.875,
+   "propenso": 2.79
+  },
+  "propenso_acierta_mas": 0.08,
+  "desvio_medio": -0.0209046931629102,
+  "desvio_positivo": 0.505,
+  "fallo": 0.0,
+  "inconcluso": 0.995
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.02,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.555,
+  "nula": 0.19,
+  "mediana": 3.842631823367654,
+  "palabras_mal": {
+   "simple": 6.685,
+   "propenso": 5.855
+  },
+  "propenso_acierta_mas": 0.59,
+  "desvio_medio": 1.1914666433828387,
+  "desvio_positivo": 0.83,
+  "fallo": 0.0,
+  "inconcluso": 0.445
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.02,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.92,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 5.225,
+   "propenso": 5.21
+  },
+  "propenso_acierta_mas": 0.135,
+  "desvio_medio": -0.049399780355254455,
+  "desvio_positivo": 0.505,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.05,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.975,
+  "nula": 0.005,
+  "mediana": 25.376065246507324,
+  "palabras_mal": {
+   "simple": 18.685,
+   "propenso": 16.045
+  },
+  "propenso_acierta_mas": 0.785,
+  "desvio_medio": 4.593634229938911,
+  "desvio_positivo": 0.915,
+  "fallo": 0.005,
+  "inconcluso": 0.02
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.05,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.855,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 14.26,
+   "propenso": 14.325
+  },
+  "propenso_acierta_mas": 0.09,
+  "desvio_medio": -0.027616714593821673,
+  "desvio_positivo": 0.51,
+  "fallo": 0.855,
+  "inconcluso": 0.145
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.01,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.065,
+  "nula": 0.845,
+  "mediana": -0.05431271932039557,
+  "palabras_mal": {
+   "simple": 0.26,
+   "propenso": 0.275
+  },
+  "propenso_acierta_mas": 0.035,
+  "desvio_medio": 0.032629229671314805,
+  "desvio_positivo": 0.645,
+  "fallo": 0.0,
+  "inconcluso": 0.935
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.01,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.995,
+  "mediana": -0.0005332156750430721,
+  "palabras_mal": {
+   "simple": 0.04,
+   "propenso": 0.04
+  },
+  "propenso_acierta_mas": 0.0,
+  "desvio_medio": -0.0003538831586002443,
+  "desvio_positivo": 0.485,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.02,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.405,
+  "nula": 0.495,
+  "mediana": 0.11332917575936874,
+  "palabras_mal": {
+   "simple": 1.105,
+   "propenso": 1.05
+  },
+  "propenso_acierta_mas": 0.12,
+  "desvio_medio": 0.3085326626675741,
+  "desvio_positivo": 0.83,
+  "fallo": 0.0,
+  "inconcluso": 0.595
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.02,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.99,
+  "mediana": -0.0016663625657150228,
+  "palabras_mal": {
+   "simple": 0.13,
+   "propenso": 0.135
+  },
+  "propenso_acierta_mas": 0.005,
+  "desvio_medio": -0.00242223181921105,
+  "desvio_positivo": 0.525,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.96,
+  "nula": 0.03,
+  "mediana": 24.334539870560675,
+  "palabras_mal": {
+   "simple": 5.875,
+   "propenso": 5.695
+  },
+  "propenso_acierta_mas": 0.365,
+  "desvio_medio": 1.9843592072343044,
+  "desvio_positivo": 0.875,
+  "fallo": 0.03,
+  "inconcluso": 0.01
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.95,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 0.77,
+   "propenso": 0.77
+  },
+  "propenso_acierta_mas": 0.03,
+  "desvio_medio": 0.0011933331754568198,
+  "desvio_positivo": 0.57,
+  "fallo": 0.95,
+  "inconcluso": 0.05
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.01,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.185,
+  "nula": 0.74,
+  "mediana": -0.11189865764369747,
+  "palabras_mal": {
+   "simple": 0.5,
+   "propenso": 0.55
+  },
+  "propenso_acierta_mas": 0.07,
+  "desvio_medio": 0.10887411283119638,
+  "desvio_positivo": 0.74,
+  "fallo": 0.0,
+  "inconcluso": 0.815
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.01,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.995,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 0.06,
+   "propenso": 0.055
+  },
+  "propenso_acierta_mas": 0.005,
+  "desvio_medio": -0.0008544852048872301,
+  "desvio_positivo": 0.545,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.02,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.595,
+  "nula": 0.305,
+  "mediana": 3.8480570411639015,
+  "palabras_mal": {
+   "simple": 2.16,
+   "propenso": 2.235
+  },
+  "propenso_acierta_mas": 0.2,
+  "desvio_medio": 0.6850191531263985,
+  "desvio_positivo": 0.87,
+  "fallo": 0.0,
+  "inconcluso": 0.405
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.02,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.985,
+  "mediana": -0.008385580623123993,
+  "palabras_mal": {
+   "simple": 0.21,
+   "propenso": 0.195
+  },
+  "propenso_acierta_mas": 0.03,
+  "desvio_medio": -0.002363638797406954,
+  "desvio_positivo": 0.535,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.05,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.99,
+  "nula": 0.005,
+  "mediana": 47.168940416409164,
+  "palabras_mal": {
+   "simple": 11.65,
+   "propenso": 11.16
+  },
+  "propenso_acierta_mas": 0.495,
+  "desvio_medio": 4.483879128533296,
+  "desvio_positivo": 0.915,
+  "fallo": 0.005,
+  "inconcluso": 0.005
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.05,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.905,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 1.665,
+   "propenso": 1.685
+  },
+  "propenso_acierta_mas": 0.035,
+  "desvio_medio": -0.00010627629159376762,
+  "desvio_positivo": 0.485,
+  "fallo": 0.905,
+  "inconcluso": 0.095
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.01,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.095,
+  "nula": 0.81,
+  "mediana": -0.0582296255676962,
+  "palabras_mal": {
+   "simple": 0.27,
+   "propenso": 0.26
+  },
+  "propenso_acierta_mas": 0.06,
+  "desvio_medio": 0.04674179840703437,
+  "desvio_positivo": 0.8,
+  "fallo": 0.0,
+  "inconcluso": 0.905
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.01,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 1.0,
+  "mediana": -0.00037731839977198426,
+  "palabras_mal": {
+   "simple": 0.025,
+   "propenso": 0.025
+  },
+  "propenso_acierta_mas": 0.0,
+  "desvio_medio": -6.775308011286967e-05,
+  "desvio_positivo": 0.54,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.02,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.49,
+  "nula": 0.33,
+  "mediana": 2.69134286977341,
+  "palabras_mal": {
+   "simple": 1.285,
+   "propenso": 1.045
+  },
+  "propenso_acierta_mas": 0.285,
+  "desvio_medio": 0.2907698626761526,
+  "desvio_positivo": 0.87,
+  "fallo": 0.0,
+  "inconcluso": 0.51
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.02,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 1.0,
+  "mediana": -0.0017169200566358334,
+  "palabras_mal": {
+   "simple": 0.1,
+   "propenso": 0.105
+  },
+  "propenso_acierta_mas": 0.005,
+  "desvio_medio": -0.00510804192332929,
+  "desvio_positivo": 0.52,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.995,
+  "nula": 0.005,
+  "mediana": 42.36920374937269,
+  "palabras_mal": {
+   "simple": 7.535,
+   "propenso": 5.915
+  },
+  "propenso_acierta_mas": 0.73,
+  "desvio_medio": 3.22289579642087,
+  "desvio_positivo": 0.89,
+  "fallo": 0.005,
+  "inconcluso": 0.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.97,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 0.72,
+   "propenso": 0.725
+  },
+  "propenso_acierta_mas": 0.015,
+  "desvio_medio": 0.004500723883666558,
+  "desvio_positivo": 0.655,
+  "fallo": 0.97,
+  "inconcluso": 0.03
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.01,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.175,
+  "nula": 0.645,
+  "mediana": -0.09154410412386987,
+  "palabras_mal": {
+   "simple": 0.535,
+   "propenso": 0.445
+  },
+  "propenso_acierta_mas": 0.105,
+  "desvio_medio": 0.195486719539961,
+  "desvio_positivo": 0.835,
+  "fallo": 0.0,
+  "inconcluso": 0.825
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.01,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 1.0,
+  "mediana": -0.0007044259844602376,
+  "palabras_mal": {
+   "simple": 0.06,
+   "propenso": 0.065
+  },
+  "propenso_acierta_mas": 0.005,
+  "desvio_medio": -2.0764479823231606e-05,
+  "desvio_positivo": 0.5,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.02,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 0.715,
+  "nula": 0.185,
+  "mediana": 8.38942615130114,
+  "palabras_mal": {
+   "simple": 2.93,
+   "propenso": 2.455
+  },
+  "propenso_acierta_mas": 0.42,
+  "desvio_medio": 1.0893953199380015,
+  "desvio_positivo": 0.87,
+  "fallo": 0.0,
+  "inconcluso": 0.285
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.02,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.975,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 0.285,
+   "propenso": 0.29
+  },
+  "propenso_acierta_mas": 0.005,
+  "desvio_medio": -0.0024422409536540113,
+  "desvio_positivo": 0.525,
+  "fallo": 0.0,
+  "inconcluso": 1.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.05,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 1.0,
+  "nula": 0.0,
+  "mediana": 98.55698734593642,
+  "palabras_mal": {
+   "simple": 15.315,
+   "propenso": 11.63
+  },
+  "propenso_acierta_mas": 0.9,
+  "desvio_medio": 7.195174209436127,
+  "desvio_positivo": 0.945,
+  "fallo": 0.0,
+  "inconcluso": 0.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.05,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.98,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 1.635,
+   "propenso": 1.625
+  },
+  "propenso_acierta_mas": 0.015,
+  "desvio_medio": -0.0005172461216846451,
+  "desvio_positivo": 0.58,
+  "fallo": 0.98,
+  "inconcluso": 0.02
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 0.4,
+  "w": 0,
+  "apoyo": 0.28,
+  "nula": 0.335,
+  "mediana": 1.156456938253179,
+  "palabras_mal": {
+   "simple": 2.62,
+   "propenso": 2.685
+  },
+  "propenso_acierta_mas": 0.05,
+  "desvio_medio": 0.007900336464230629,
+  "desvio_positivo": 0.635,
+  "fallo": 0.335,
+  "inconcluso": 0.385
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 0.4,
+  "w": 0.3,
+  "apoyo": 0.665,
+  "nula": 0.17,
+  "mediana": 5.218064329183758,
+  "palabras_mal": {
+   "simple": 3.72,
+   "propenso": 3.76
+  },
+  "propenso_acierta_mas": 0.1,
+  "desvio_medio": 0.39052313505410907,
+  "desvio_positivo": 0.745,
+  "fallo": 0.17,
+  "inconcluso": 0.165
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 0.8,
+  "w": 0,
+  "apoyo": 0.04,
+  "nula": 0.595,
+  "mediana": -0.17653767726014902,
+  "palabras_mal": {
+   "simple": 1.81,
+   "propenso": 1.81
+  },
+  "propenso_acierta_mas": 0.07,
+  "desvio_medio": 0.01685489157828666,
+  "desvio_positivo": 0.45,
+  "fallo": 0.595,
+  "inconcluso": 0.365
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 0.8,
+  "w": 0.3,
+  "apoyo": 0.355,
+  "nula": 0.33,
+  "mediana": 1.5839664038762726,
+  "palabras_mal": {
+   "simple": 2.585,
+   "propenso": 2.6
+  },
+  "propenso_acierta_mas": 0.12,
+  "desvio_medio": 0.23077525126887286,
+  "desvio_positivo": 0.745,
+  "fallo": 0.33,
+  "inconcluso": 0.315
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 0.8,
+  "w": 0.6,
+  "apoyo": 0.775,
+  "nula": 0.105,
+  "mediana": 10.13421167191473,
+  "palabras_mal": {
+   "simple": 4.28,
+   "propenso": 4.05
+  },
+  "propenso_acierta_mas": 0.345,
+  "desvio_medio": 1.2130798099555609,
+  "desvio_positivo": 0.855,
+  "fallo": 0.105,
+  "inconcluso": 0.12
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 1.6,
+  "w": 0,
+  "apoyo": 0.01,
+  "nula": 0.675,
+  "mediana": -0.11563281123677438,
+  "palabras_mal": {
+   "simple": 1.485,
+   "propenso": 1.47
+  },
+  "propenso_acierta_mas": 0.08,
+  "desvio_medio": 0.010792302335738507,
+  "desvio_positivo": 0.495,
+  "fallo": 0.675,
+  "inconcluso": 0.315
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 1.6,
+  "w": 0.3,
+  "apoyo": 0.14,
+  "nula": 0.535,
+  "mediana": -0.1004915240059349,
+  "palabras_mal": {
+   "simple": 1.885,
+   "propenso": 1.9
+  },
+  "propenso_acierta_mas": 0.075,
+  "desvio_medio": 0.09868349320430216,
+  "desvio_positivo": 0.705,
+  "fallo": 0.535,
+  "inconcluso": 0.325
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": 1.6,
+  "w": 0.6,
+  "apoyo": 0.61,
+  "nula": 0.17,
+  "mediana": 4.875636079124334,
+  "palabras_mal": {
+   "simple": 3.32,
+   "propenso": 3.24
+  },
+  "propenso_acierta_mas": 0.285,
+  "desvio_medio": 0.9278632823042969,
+  "desvio_positivo": 0.81,
+  "fallo": 0.17,
+  "inconcluso": 0.22
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": null,
+  "w": 0.3,
+  "apoyo": 0.02,
+  "nula": 0.71,
+  "mediana": -0.09463623696109343,
+  "palabras_mal": {
+   "simple": 1.19,
+   "propenso": 1.165
+  },
+  "propenso_acierta_mas": 0.075,
+  "desvio_medio": -0.0033496356625376733,
+  "desvio_positivo": 0.65,
+  "fallo": 0.71,
+  "inconcluso": 0.27
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "alfa": null,
+  "w": 0.6,
+  "apoyo": 0.215,
+  "nula": 0.495,
+  "mediana": 0.19619260274005867,
+  "palabras_mal": {
+   "simple": 1.88,
+   "propenso": 1.815
+  },
+  "propenso_acierta_mas": 0.21,
+  "desvio_medio": 0.35007987536966906,
+  "desvio_positivo": 0.815,
+  "fallo": 0.495,
+  "inconcluso": 0.29
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 0.4,
+  "w": 0,
+  "apoyo": 0.795,
+  "nula": 0.035,
+  "mediana": 7.473878560587771,
+  "palabras_mal": {
+   "simple": 8.465,
+   "propenso": 8.435
+  },
+  "propenso_acierta_mas": 0.18,
+  "desvio_medio": 0.16324985230578654,
+  "desvio_positivo": 0.795,
+  "fallo": 0.035,
+  "inconcluso": 0.17
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 0.4,
+  "w": 0.3,
+  "apoyo": 0.97,
+  "nula": 0.01,
+  "mediana": 23.927594794167952,
+  "palabras_mal": {
+   "simple": 10.585,
+   "propenso": 10.67
+  },
+  "propenso_acierta_mas": 0.21,
+  "desvio_medio": 1.3419480078899875,
+  "desvio_positivo": 0.815,
+  "fallo": 0.01,
+  "inconcluso": 0.02
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 0.4,
+  "w": 0.6,
+  "apoyo": 1.0,
+  "nula": 0.0,
+  "mediana": 82.79109136476953,
+  "palabras_mal": {
+   "simple": 15.47,
+   "propenso": 14.485
+  },
+  "propenso_acierta_mas": 0.525,
+  "desvio_medio": 7.786478639986897,
+  "desvio_positivo": 0.955,
+  "fallo": 0.0,
+  "inconcluso": 0.0
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 0.8,
+  "w": 0,
+  "apoyo": 0.445,
+  "nula": 0.19,
+  "mediana": 2.2264080958547794,
+  "palabras_mal": {
+   "simple": 6.76,
+   "propenso": 6.805
+  },
+  "propenso_acierta_mas": 0.1,
+  "desvio_medio": 0.08281485514502279,
+  "desvio_positivo": 0.595,
+  "fallo": 0.19,
+  "inconcluso": 0.365
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 0.8,
+  "w": 0.3,
+  "apoyo": 0.91,
+  "nula": 0.045,
+  "mediana": 11.279866948586712,
+  "palabras_mal": {
+   "simple": 8.98,
+   "propenso": 8.895
+  },
+  "propenso_acierta_mas": 0.245,
+  "desvio_medio": 0.9655704571749563,
+  "desvio_positivo": 0.695,
+  "fallo": 0.045,
+  "inconcluso": 0.045
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 0.8,
+  "w": 0.6,
+  "apoyo": 1.0,
+  "nula": 0.0,
+  "mediana": 55.41229415942227,
+  "palabras_mal": {
+   "simple": 14.09,
+   "propenso": 13.345
+  },
+  "propenso_acierta_mas": 0.545,
+  "desvio_medio": 5.930965241588578,
+  "desvio_positivo": 0.935,
+  "fallo": 0.0,
+  "inconcluso": 0.0
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 1.6,
+  "w": 0,
+  "apoyo": 0.12,
+  "nula": 0.285,
+  "mediana": 1.0489085117911223,
+  "palabras_mal": {
+   "simple": 5.285,
+   "propenso": 5.23
+  },
+  "propenso_acierta_mas": 0.105,
+  "desvio_medio": 0.00854311109284931,
+  "desvio_positivo": 0.505,
+  "fallo": 0.285,
+  "inconcluso": 0.595
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 1.6,
+  "w": 0.3,
+  "apoyo": 0.66,
+  "nula": 0.13,
+  "mediana": 5.1716543383167135,
+  "palabras_mal": {
+   "simple": 6.985,
+   "propenso": 6.865
+  },
+  "propenso_acierta_mas": 0.28,
+  "desvio_medio": 0.40050688610133145,
+  "desvio_positivo": 0.65,
+  "fallo": 0.13,
+  "inconcluso": 0.21
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": 1.6,
+  "w": 0.6,
+  "apoyo": 0.985,
+  "nula": 0.005,
+  "mediana": 31.32279631968102,
+  "palabras_mal": {
+   "simple": 11.745,
+   "propenso": 11.28
+  },
+  "propenso_acierta_mas": 0.49,
+  "desvio_medio": 4.145171530484898,
+  "desvio_positivo": 0.9,
+  "fallo": 0.005,
+  "inconcluso": 0.01
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": null,
+  "w": 0,
+  "apoyo": 0.0,
+  "nula": 0.925,
+  "mediana": 0.0,
+  "palabras_mal": {
+   "simple": 3.425,
+   "propenso": 3.44
+  },
+  "propenso_acierta_mas": 0.035,
+  "desvio_medio": 0.0024882241173587363,
+  "desvio_positivo": 0.61,
+  "fallo": 0.925,
+  "inconcluso": 0.075
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": null,
+  "w": 0.3,
+  "apoyo": 0.185,
+  "nula": 0.365,
+  "mediana": 0.4203564889381406,
+  "palabras_mal": {
+   "simple": 4.615,
+   "propenso": 4.585
+  },
+  "propenso_acierta_mas": 0.165,
+  "desvio_medio": 0.23750174552077247,
+  "desvio_positivo": 0.65,
+  "fallo": 0.365,
+  "inconcluso": 0.45
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.1,
+  "alfa": null,
+  "w": 0.6,
+  "apoyo": 0.79,
+  "nula": 0.09,
+  "mediana": 9.319460816834026,
+  "palabras_mal": {
+   "simple": 7.66,
+   "propenso": 7.485
+  },
+  "propenso_acierta_mas": 0.405,
+  "desvio_medio": 2.2942192706288838,
+  "desvio_positivo": 0.855,
+  "fallo": 0.09,
+  "inconcluso": 0.12
+ }
+]

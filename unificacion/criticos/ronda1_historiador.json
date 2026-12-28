@@ -1,0 +1,41 @@
+{
+ "papel": "historiador y filólogo",
+ "ronda": 1,
+ "objecion_principal": {
+  "titulo": "El arquetipo no es, en general, un corte, y la fila de textos lleva «respaldada» sin ninguna prueba con textos",
+  "texto": "La sección 6 da el arquetipo como corte más estrecho de los textos y lo define como «la copia de la que salen todas las conservadas». El teorema 1 exige que TODA ruta del original a las huellas pase por el corte. Con contaminación extraestemática (un copista coteja con un ejemplar ajeno al arquetipo), o con citas y traducciones antiguas independientes, hay rutas que lo rodean y la cota calculada con el arquetipo deja de valer. No es una rareza: es la recensión abierta de Pasquali. La sección 6 no pone esa condición; P2 dice en general que «puede fallar», y la contaminación solo aparece como excepción en PH1. La única prueba del documento es con proteínas de laboratorio, un árbol sin mezcla por construcción. Las fuentes de textos citadas quitan la mezcla antes de analizar, así que no respaldan el supuesto. Si se amplía el corte con los ejemplares ajenos perdidos, el teorema se salva, pero r(s) ya no se puede calcular.",
+  "evidencia": "Abierto: léxico de estemática de Helsinki, «Recension, closed and open» (https://wiki.helsinki.fi/xwiki/bin/view/stemmatology/Recension%2C%20closed%20and%20open/): las recensiones no mecánicas se deben en su mayoría, aunque no siempre, a contaminación. https://t18d.github.io/attested-conjectures/extra-stemmatic recoge propuestas de lecturas buenas ajenas al arquetipo (Ovidio, Ibis, según Keeline; Tácito, según Wellesley); son juicios de editores, discutibles. Preprint de HI4 (https://arxiv.org/pdf/2505.19246, consultado por extracción): los estemas se prepararon «by removing lateral transmission». fuentes.json, HI1: 14 de 58 manuscritos excluidos por parecer mezclas. HI2 ofrece tradiciones artificiales de textos y no se usó ninguna.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Escribir que el arquetipo es corte solo en recensión cerrada y sin tradición indirecta independiente; pasar la fila a «hipótesis, según la tradición»; y probar la ley en una tradición de textos con genealogía conocida, con y sin copias contaminadas (respetando la licencia)."
+ },
+ "otras": [
+  {
+   "titulo": "Testimonios: «la convicción o la comunidad» no es un corte identificado",
+   "texto": "Decir que todo pasó por una convicción o comunidad es una tesis histórica, no un dato. Además hay un dilema. Si S es solo «hubo convicción: sí/no», P(E|S) no es igual bajo H y N, porque el contenido (nombres, lugares, orden) puede depender del suceso aun habiendo convicción: P2 falla. Si S es el estado completo de la comunidad, con todos sus recuerdos, P2 puede valer, pero r(s) es tan difícil de estimar como el BF y la cota no informa. La etiqueta «matemática» oculta ese paso.",
+   "evidencia": "Contraejemplo: P(convicción|H)=0,9 y P(convicción|N)=0,1 dan r=9. Si un detalle conservado tiene probabilidad 0,5 con H y 0,01 con N, dada la convicción, BF = 0,45/0,001 = 450, muy por encima de 9. En fuentes.json, HI12: 1 Corintios 15:3-8 incluye a Pablo mismo entre los que recibieron apariciones; él lo presenta como experiencia propia, no solo como tradición recibida. Que sea independiente se discute, pero el corte único no se puede dar por hecho.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Definir S en cada caso, argumentar que ninguna fuente lo rodea y que el contenido no depende de H dado S; si no, declarar que no hay cota numérica. Cambiar la etiqueta a «hipótesis histórica»."
+  },
+  {
+   "titulo": "PH1 y el «1,3 de 36» son casi circulares",
+   "texto": "La parsimonia de Fitch aplicada solo a los descendientes de un nodo h estima h, no su antepasado. En las posiciones que h cambió, acertar el original exige reversiones o empates casuales. El resultado bajo sale del método, no de una ley descubierta, y el umbral del 15 % casi no arriesga nada en una genealogía sin mezcla. Además detecta mal lo que rompe P2: deja pasar contaminación considerable. En textos puede ocurrir lo contrario por otra vía: un copista puede corregir una errata evidente, y eso recupera el original sin contaminación, caso que PH1 no prevé.",
+   "evidencia": "Con huella.py y los mismos datos, en las 16 parejas antepasado-rama con nodo interno la recuperación va de 0 a 12 %. Al sustituir cada posición de cada hoja, con probabilidad c, por la de una hoja de otra rama (100 repeticiones), se recupera: c=0,1, 7,7 %; 0,2, 13,0 %; 0,3, 20,6 %; 0,4, 28,9 %. Con un 20 % de mezcla PH1 seguiría «cumplida», y con un 30 % no llegaría al umbral de fallo del 25 %. La corrección por copistas es objeción de memoria, sin fuente abierta.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Presentar el 1,3 de 36 como comprobación de coherencia, no como aportación «respaldada»; dar la potencia de la prueba frente a mezcla; medir en textos cuántos errores del cuello de botella corrigen los copistas."
+  },
+  {
+   "titulo": "PH2 no es una regla general: ya falla en subárboles de los mismos datos",
+   "texto": "El valor de un testigo depende de su distancia al original, no solo de la rama. Unas pocas copias de una rama fiel pueden valer más que un reparto que añade ramas muy alteradas. «Cuatro copias de ramas distintas valen más que ocho de la misma» describe una raíz de una genealogía, la del nodo 21, y no se deduce del teorema 1.",
+   "evidencia": "Mismo método, otras raíces conocidas de la genealogía de Randall: raíz 32, k=4, rama 34: 12,67 errores con una sola rama frente a 12,97 repartidas; raíz 22, k=6, rama 23: 9,00 frente a 9,10. Son diferencias pequeñas y subárboles no independientes, así que no cumplen el criterio formal de refutación (dos genealogías independientes), pero contradicen la regla sin condiciones. En otros casos con k≥4 repartir sí gana (raíz 30, rama 32, k=4: 14,95 frente a 13,23).",
+   "gravedad": "seria",
+   "que_la_resolveria": "Añadir la condición (ramas de alteración parecida o cuello de botella largo frente a las ramas finales), predecir antes cuándo gana cada diseño y limitar la frase de la sección 7 a ese caso."
+  },
+  {
+   "titulo": "Falsa causa: «la vida y los textos han sobrevivido porque se copian más deprisa de lo que se estropean»",
+   "texto": "El teorema 3 trata de si queda información de la raíz en un árbol infinito, regular, sin pérdidas de ejemplares y con error simétrico. No explica por qué sobreviven los textos. Conservar un texto y poder reconstruir su original son cosas distintas, y en la supervivencia pesan pérdidas, modas, bibliotecas, soporte y selección. Tampoco es justo el contraste con la piedra: hay inscripciones y tablillas que conservan el ejemplar primero sin copia alguna. Aparte, la cifra 1,4-4,4 % se da sin decir que depende del escenario del modelo ni que otra fuente propia da más.",
+   "evidencia": "fuentes.json, MA2: árbol b-ario infinito y error igual e independiente. Preprint de HI4 (por extracción): el modelo prescinde de todo salvo copia y destrucción, cita «Wear and tear, accidents, and fashions» y no incluye factores externos como la peste o la guerra. HI4: en la mayoría de los casos solo se llega a un arquetipo posterior, aunque la obra haya sobrevivido. HI5: 5,4 % de documentos franceses, que su nota trata como cota superior. Lo de inscripciones y tablillas es de memoria.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Quitar el «porque»: decir que la copia puede compensar el desgaste en ese modelo. Separar supervivencia de reconstrucción y dar el porcentaje como estimación de un modelo, junto a la de HI5."
+  }
+ ]
+}

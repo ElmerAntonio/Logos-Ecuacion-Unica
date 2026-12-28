@@ -1,0 +1,342 @@
+[
+ {
+  "id": "H1",
+  "tema": "1. Transmisión de textos como copia con errores",
+  "titulo": "The phylogeny of The Canterbury Tales",
+  "autores": [
+   "Adrian C. Barbrook",
+   "Christopher J. Howe",
+   "Norman Blake",
+   "Peter Robinson"
+  ],
+  "anio": 1998,
+  "donde": "Nature 394, 839",
+  "enlace": "https://doi.org/10.1038/29667",
+  "tipo": "original",
+  "aporta": "Aplica métodos filogenéticos a 58 manuscritos del siglo XV del Prólogo de la Comadre de Bath (850 líneas). El análisis de la figura usa 44, porque 14 se excluyeron por parecer mezclas de más de un modelo. Deduce que el original de Chaucer era probablemente un borrador de trabajo.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. El primer autor es Barbrook, no Howe. Límite principal: excluir los testigos contaminados facilita obtener un árbol; aquí no se conoce el original, así que el resultado no se puede comprobar directamente. Para eso sirven las tradiciones artificiales (H2)."
+ },
+ {
+  "id": "H2",
+  "tema": "1. Tradiciones artificiales con original conocido y datos",
+  "titulo": "Computer-Assisted Stemmatology Challenge: conjuntos Heinrichi, Parzival y Notre besoin",
+  "autores": [
+   "Teemu Roos",
+   "Tuomas Heikkilä",
+   "Petri Myllymäki"
+  ],
+  "anio": 2007,
+  "donde": "Universidad de Helsinki; copia numérica en el paquete R «stemmatology» 0.3.2 (J.-B. Camps y F. Cafiero, 2019)",
+  "enlace": "https://www.cs.helsinki.fi/u/ttonteri/casc/data.html",
+  "tipo": "datos",
+  "aporta": "Textos copiados a mano con genealogía conocida. Porcentajes de acierto publicados (Heinrichi / Parzival / Notre besoin): RHM06 76,0 / 79,9 / 76,9; parsimonia 74,4 / 77,8 / 74,5; unión de vecinos 64,4 / 81,5 / 76,2. Ningún método recupera la genealogía completa.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "LICENCIA EN CONFLICTO: la página original dice «All the data-sets are provided only for use related to the challenge. Further use of the data requires an explicit permission by the organizers and the original providers of the data», mientras el paquete R se declara GPL-3 y no consta en lo leído que ese permiso cubra los datos. Conviene pedir permiso antes de redistribuirlos. Archivos originales: https://www.cs.helsinki.fi/u/ttonteri/casc/download/heinrichi.zip , .../parzival.zip , .../notrebesoin.zip (también _aligned.csv y .nex). Genealogía correcta de Heinrichi y programa de evaluación: https://www.cs.helsinki.fi/u/ttonteri/casc/stemma.html ; ejemplo resuelto: https://www.cs.helsinki.fi/u/ttonteri/casc/example.html (no abierto). Paquete R (los archivos responden, no se descargaron ni se instalaron): https://raw.githubusercontent.com/Jean-Baptiste-Camps/stemmatology/master/data/parzival.rda (139 lugares × 16 testigos), notreBesoin.rda (42 × 13), heinrichi.rda (1208 × 37), en la misma ruta. Las matrices de Parzival y Notre besoin están filtradas a variantes sustanciales. Artículos asociados, NO leídos: Spencer, Davidson, Barbrook y Howe 2004, J. Theor. Biol. 227, 503-511, https://doi.org/10.1016/j.jtbi.2003.11.022 ; Baret, Robinson y Macé 2004 (Notre besoin); Roos y Heikkilä 2009, Literary and Linguistic Computing 24(4), 417-433. Merivuori y Roos (https://www.cs.helsinki.fi/u/ttonteri/pub/meriv.pdf) dan 67 copias de Heinrichi, 37 entregadas y 30 ocultas, y advierten que el azar puro ya logra cerca del 50 % en esa medida. Hoenen 2015 (https://aclanthology.org/N15-1127.pdf) da Parzival con 21 manuscritos y 957 palabras, y Notre besoin con 13 y 1029."
+ },
+ {
+  "id": "H3",
+  "tema": "2. Supervivencia de manuscritos",
+  "titulo": "Comment on «How Science Survived: Medieval Manuscripts' “Demography” and Classic Texts' Extinction»",
+  "autores": [
+   "Georges Declercq"
+  ],
+  "anio": 2005,
+  "donde": "Science 310, 1618b",
+  "enlace": "https://doi.org/10.1126/science.1117462",
+  "tipo": "crítica",
+  "aporta": "Critica el modelo de J. L. Cisne (Science 307, 1305, 2005), que daba una supervivencia «sorprendentemente alta»: dos de cada siete copias carolingias del De temporum ratione de Beda. Con al menos unas 1000 bibliotecas como nivel de saturación, y casos como San Donaciano de Brujas (1 libro conservado de 109), concluye que la fracción conservada es casi imposible de estimar así.",
+  "postura": "en contra",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. Texto de la réplica abierto en https://dipot.ulb.ac.be/dspace/bitstream/2013/86184/1/1618b.pdf . De Cisne (https://doi.org/10.1126/science.1104718) solo vi un resumen recortado; el PDF no cargó. La cifra «dos de siete» la tomo de Declercq."
+ },
+ {
+  "id": "H4",
+  "tema": "2. Supervivencia de manuscritos",
+  "titulo": "On the transmission of texts: Written cultures as complex systems",
+  "autores": [
+   "Jean-Baptiste Camps",
+   "Julien Randon-Furling",
+   "Ulysse Godreau"
+  ],
+  "anio": 2026,
+  "donde": "PNAS Nexus",
+  "enlace": "https://doi.org/10.1093/pnasnexus/pgag207",
+  "tipo": "original",
+  "aporta": "Modelo de nacimiento y muerte de copias, contrastado con unos 2000 manuscritos medievales. Según el escenario sobrevive del 1,4 al 4,4 % de los manuscritos y del 42 al 66 % de las obras. En la mayoría de los casos lo conservado solo permite llegar a un arquetipo posterior, no al original.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Leí el resumen y ocho pasajes de la versión publicada (PMC13339094), y por extracción el preprint https://arxiv.org/pdf/2505.19246 . Continúa los modelos de Weitzman (1982, 1987), que NO leí. El modelo no reproduce todo el desequilibrio de los árboles reales y se probó en un solo género, la narrativa caballeresca en francés antiguo: no se puede trasladar sin más a textos bíblicos."
+ },
+ {
+  "id": "H5",
+  "tema": "2. Supervivencia de manuscritos",
+  "titulo": "Forgotten books: The application of unseen species models to the survival of culture",
+  "autores": [
+   "Mike Kestemont",
+   "Folgert Karsdorp",
+   "Elisabeth de Bruijn",
+   "Matthew Driscoll",
+   "Katarzyna A. Kapitan",
+   "Pádraig Ó Macháin",
+   "Daniel Sawyer",
+   "Remco Sleiderink",
+   "Anne Chao"
+  ],
+  "anio": 2022,
+  "donde": "Science 375",
+  "enlace": "https://doi.org/10.1126/science.abl7655",
+  "tipo": "original",
+  "aporta": "Con el estimador Chao1 en seis lenguas vernáculas calcula que sobrevive el 68,3 % de las obras (intervalo 63,2-73,5) y el 9,0 % de los documentos (7,5-10,7). En francés: 53,5 % y 5,4 %.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. Son cotas superiores de supervivencia, porque Chao1 estima por lo bajo lo perdido. Crítica de Camps y otros (H4): trata manuscritos de fechas distintas como si tuvieran la misma probabilidad de conservarse; en simulaciones del preprint sobrestimó la supervivencia unas dos veces. Solo cubre narrativa heroica y caballeresca."
+ },
+ {
+  "id": "H6",
+  "tema": "3. Nuevo Testamento: papiros tempranos",
+  "titulo": "Palaeography, Precision and Publicity: Further Thoughts on P.Ryl. III.457 (P52)",
+  "autores": [
+   "Brent Nongbri"
+  ],
+  "anio": 2020,
+  "donde": "New Testament Studies",
+  "enlace": "https://www.cambridge.org/core/journals/new-testament-studies/article/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28",
+  "tipo": "crítica",
+  "aporta": "La fecha «hacia el 125» de P52 descansa solo en la paleografía, que no permite tanta precisión. El intervalo posible llega hasta entrado el siglo III.",
+  "postura": "en contra",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. Desarrolla «The Use and Abuse of P52» (Harvard Theological Review 98, 2005, 23-48, https://doi.org/10.1017/S0017816005000842), del que solo vi el resumen. Postura intermedia: Orsini y Clarysse (Ephemerides Theologicae Lovanienses 88, 2012, 443-474) lo fechan en 125-175 y afirman que no hay papiros del NT del siglo I; dato tomado de una reseña (https://evangelicaltextualcriticism.blogspot.com/2013/03/theological-palaeography-reassessment.html), no del original. Una fecha tardía del papiro no fecha el Evangelio de Juan: solo quita un límite superior."
+ },
+ {
+  "id": "H7",
+  "tema": "3. Nuevo Testamento: coherencia genealógica (CBGM)",
+  "titulo": "Comments on the Coherence-Based Genealogical Method",
+  "autores": [
+   "Stephen C. Carlson"
+  ],
+  "anio": 2015,
+  "donde": "TC: A Journal of Biblical Textual Criticism 20",
+  "enlace": "https://doi.org/10.15699/tc.20.2015.11",
+  "tipo": "crítica",
+  "aporta": "Pese a su nombre, no cabe esperar que el CBGM reconstruya la historia de los manuscritos. Por eso la evidencia interna sigue siendo decisiva para fijar el texto inicial.",
+  "postura": "en contra",
+  "leida": "resumen",
+  "etiqueta": "en debate",
+  "nota": "Solo leí el resumen (https://synapsesocial.com/papers/69b4fb8db39f7826a300bdbe). A favor: el instituto de Münster (https://www.uni-muenster.de/INTF/Genealogical_method.html) describe el método de Gerd Mink y reconoce que no produce árboles automáticamente y que sus resultados son hipótesis. Peter Gurry, defensor del método, avisó el 12-12-2025 de que sus diagramas de flujo textual no son árboles genealógicos (https://evangelicaltextualcriticism.blogspot.com/2025/12/the-most-common-misconception-about-cbgm.html). No sirve como prueba de fidelidad al original."
+ },
+ {
+  "id": "H8",
+  "tema": "4. Rollos del mar Muerto: Isaías",
+  "titulo": "Radiocarbon Dating of Scrolls and Linen Fragments from the Judean Desert",
+  "autores": [
+   "A. J. Timothy Jull",
+   "Douglas J. Donahue",
+   "Magen Broshi",
+   "Emanuel Tov"
+  ],
+  "anio": 1995,
+  "donde": "Radiocarbon 37(1), 11-19",
+  "enlace": "https://doi.org/10.1017/S0033822200014740",
+  "tipo": "original",
+  "aporta": "El Gran Rollo de Isaías (1QIsaᵃ) dio 2141 ± 32 años de radiocarbono; a 2σ, 356-291 a. C. (24 %) o 250-103 a. C. (76 %). Combinado con la medición de Zúrich (2128 ± 38), la media es 2136 ± 24. La estimación paleográfica era 150-125 a. C.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. La fila de la tabla salió mal extraída; las cifras vienen del texto y conviene cotejarlas en el PDF. Calibrado con la curva de 1986, no con IntCal20. No incluye ningún manuscrito de Daniel. La existencia anterior al siglo I es firme; que Isaías 53 hable de Jesús es otra cuestión."
+ },
+ {
+  "id": "H9",
+  "tema": "4 y 6. Rollos del mar Muerto: Daniel y el modelo Enoch",
+  "titulo": "Dating ancient manuscripts using radiocarbon and AI-based writing style analysis",
+  "autores": [
+   "Mladen Popović",
+   "Maruf A. Dhali",
+   "Lambert Schomaker",
+   "Johannes van der Plicht",
+   "Kaare Lund Rasmussen",
+   "Jacopo La Nasa",
+   "Ilaria Degano",
+   "Maria Perla Colombini",
+   "Eibert Tigchelaar"
+  ],
+  "anio": 2025,
+  "donde": "PLOS ONE 20(6), e0323185",
+  "enlace": "https://doi.org/10.1371/journal.pone.0323185",
+  "tipo": "original",
+  "aporta": "Modelo entrenado con 24 manuscritos fechados por carbono 14; error absoluto medio de 27,9 a 30,7 años. Sitúa 1QIsaᵃ en 180-100 a. C. por el estilo de escritura. 4Q114 (4QDanᶜ, partes de Daniel 10 y 11) tiene un intervalo aceptado por carbono 14 de 230-160 a. C.",
+  "postura": "neutral",
+  "leida": "completa",
+  "etiqueta": "en debate",
+  "nota": "Artículo leído completo; de los apéndices, parte del S4. DATO DECISIVO del S4 (sección 4.1.2): el resultado de 4Q114 tiene dos picos a 2σ, 230-160 a. C. (45,9 %) y 355-285 a. C. (49,5 %). El antiguo, algo más probable según el carbono 14 solo, se descarta por comparación paleográfica. El intervalo aceptado no se solapa con la fecha paleográfica previa (125-100, o 100-50 a. C., según Cross). Los autores creen improbable que el copista fuera el autor, por sus errores. El intervalo 230-160 incluye la década de 160: no decide entre la fecha macabea y una anterior. El 79 % de acierto en 135 rollos lo juzgaron paleógrafos a posteriori. Críticas: Christopher Rollston considera la fecha de 4Q114 «much too high» y Jonathan Ben-Dov duda de que baste para rehacer la cronología; Yonatan Adler defiende el estudio (https://www.biblicalarchaeology.org/daily/biblical-artifacts/dead-sea-scrolls/can-ai-date-the-dead-sea-scrolls/). Brent Nongbri señala que en 9 de 26 casos las fechas no se solapan (https://brentnongbri.com/2025/06/05/new-radiocarbon-analysis-of-the-dead-sea-scrolls/); ahí Torleif Elgvin objeta la calibración para muestras levantinas. No encontré una réplica formal revisada por pares. Los autores declaran no tener conflictos."
+ },
+ {
+  "id": "H10",
+  "tema": "5. Jesús histórico: Tácito y Pilato",
+  "titulo": "The Myth of the Neronian Persecution",
+  "autores": [
+   "Brent D. Shaw"
+  ],
+  "anio": 2015,
+  "donde": "The Journal of Roman Studies 105, 73-100",
+  "enlace": "https://doi.org/10.1017/S0075435815000982",
+  "tipo": "crítica",
+  "aporta": "Sobre Tácito, Anales 15.44, que dice que Cristo fue ejecutado bajo Tiberio por Poncio Pilato. Shaw lo considera «probably genuine Tacitus», pero cree que refleja ideas de la época del autor y no la realidad de los años 60.",
+  "postura": "en contra",
+  "leida": "resumen",
+  "etiqueta": "en debate",
+  "nota": "Solo el resumen. Christopher Jones defendió que el relato es creíble en general; lo conozco por la respuesta de Shaw (New Testament Studies 64, 2018, 231-242, https://doi.org/10.1017/S0028688517000352), también en resumen. La polémica es sobre la persecución de Nerón, no sobre la ejecución de Jesús. Fuente antigua en traducción: https://livius.org/sources/content/tacitus/tacitus-on-the-christians . Tácito escribe decenios después y no indica su fuente, así que no cuenta como testigo independiente seguro. Inscripción de Pilato en Cesarea (AE 1963, 104): «[---]s Tiberieum / [--- Po]ntius Pilatus / [praef]ectus Iudae[a]e», fechada en 26-37 d. C. (https://droitromain.univ-grenoble-alpes.fr/Varia/Pontius_Pilatus_AE.htm). Confirma el cargo de prefecto, mientras Tácito lo llama procurador; no menciona a Jesús."
+ },
+ {
+  "id": "H11",
+  "tema": "5. Jesús histórico: Josefo",
+  "titulo": "Josephus and Jesus: New Evidence for the One Called Christ",
+  "autores": [
+   "T. C. Schmidt"
+  ],
+  "anio": 2025,
+  "donde": "Oxford University Press (acceso abierto, CC BY-NC-ND 4.0)",
+  "enlace": "https://doi.org/10.1093/9780191957697.001.0001",
+  "tipo": "libro",
+  "aporta": "Defiende que el Testimonium Flavianum (Antigüedades 18.63-64) es auténtico en lo esencial y que los primeros cristianos lo leyeron como neutro o algo negativo. Se apoya en la estilometría y en versiones latinas y siríacas que dicen «se creía que era» el Cristo.",
+  "postura": "a favor",
+  "leida": "resumen",
+  "etiqueta": "en debate",
+  "nota": "Leí la ficha de OAPEN (https://library.oapen.org/handle/20.500.12657/109937) y reseñas, no el libro. Las dos reseñas que abrí son de medios evangélicos y favorables (Dickson, 19-1-2026; Thellman, Kairos 20, 2026). En contra: Wallace-Hadrill 1974 cree que pesan más los argumentos contra la autenticidad (https://doi.org/10.1017/S0022046900049435); Carrier 2012 sostiene que «Cristo» en Antigüedades 20.200 es una interpolación accidental (https://doi.org/10.1353/earl.2012.0029). De ambos leí solo el resumen. La propuesta de Schmidt es una tesis reciente que discute la opinión más común, la de un núcleo auténtico retocado."
+ },
+ {
+  "id": "H12",
+  "tema": "5. Primera carta a los Corintios 15:3-8 y su fecha",
+  "titulo": "The Risen Jesus (capítulo 5)",
+  "autores": [
+   "Markus Bockmuehl"
+  ],
+  "anio": 2024,
+  "donde": "The New Cambridge Companion to Jesus (ed. M. Bockmuehl), Cambridge University Press, 72-87",
+  "enlace": "https://doi.org/10.1017/9781009233002.007",
+  "tipo": "revisión",
+  "aporta": "Llama a 1 Corintios 15:3-8 la secuencia de apariciones más antigua atestiguada: Cefas, los Doce, quinientos, Santiago, todos los apóstoles y Pablo. Es una tradición recibida, anterior a la llegada de Pablo a Corinto en 50/51; la fe en la resurrección era central a lo sumo quince años después de la crucifixión.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. La antigüedad de la tradición tiene amplio acuerdo; fecharla en 1 a 5 años (Dunn, Lüdemann, Wright, según https://en.wikipedia.org/wiki/1_Corinthians_15) es una inferencia, no un dato del texto. En contra de esa precisión: Marxsen la cree relativamente tardía y Bart Ehrman niega que haya base para el año 35 (https://lutherwasnotbornagaincom.wordpress.com/2019/10/24/bart-ehrman-on-the-dating-of-the-early-creed/, blog que cita su respuesta). Aviso: un artículo de Habermas (http://garyhabermas.com/articles/irish-theological-quarterly/Habermas_Resurrection%20of%20Jesus.pdf) atribuye a Ehrman una fecha de 1 a 2 años que Ehrman, según ese blog, no reconoce como suya. El texto menciona sepultura y apariciones, no la tumba vacía."
+ },
+ {
+  "id": "H13",
+  "tema": "6. Daniel: lectura macabea",
+  "titulo": "A Short Introduction to the Hebrew Bible, 3.ª ed., capítulo 27: Daniel, 1-2 Maccabees",
+  "autores": [
+   "John J. Collins"
+  ],
+  "anio": 2018,
+  "donde": "Fortress Press, 361-376",
+  "enlace": "https://www.jstor.org/stable/j.ctt1w6tb3r.40",
+  "tipo": "libro",
+  "aporta": "Las visiones de Daniel 7-12 apuntan a la persecución de Antíoco IV (168-164 a. C.). Aciertan hasta ella y fallan en Daniel 11:45, porque Antíoco murió en Persia a finales de 164 y no entre el mar y el monte santo. De ahí la fecha de composición.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. Capítulo abierto en https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-DanielMaccabees.pdf . El capítulo no trata Daniel 9:24-27. Es la posición mayoritaria. Variante: Altay Coskun (Historia, 2019, https://uwspace.uwaterloo.ca/items/01bd3764-b0f5-4f91-8b93-32db1d9d2a0e, resumen) empieza la última semana en 171/170 a. C. y sitúa Daniel 7-9 y 12 hacia enero de 163. Sirve para probar la lectura macabea con la misma regla que la mesiánica."
+ },
+ {
+  "id": "H14",
+  "tema": "6. Daniel: lectura conservadora",
+  "titulo": "The Book of Daniel and the «Maccabean Thesis»",
+  "autores": [
+   "Arthur J. Ferch"
+  ],
+  "anio": 1983,
+  "donde": "Andrews University Seminary Studies 21(2), 129-141",
+  "enlace": "https://core.ac.uk/download/232861095.pdf",
+  "tipo": "crítica",
+  "aporta": "Discute la fecha macabea: Daniel 11 difiere en muchos puntos de 1 y 2 Macabeos, y los 490 años no encajan con certeza en los sucesos de 168-164 a. C. Pide reconsiderar en serio la fecha del siglo VI a. C.",
+  "postura": "en contra",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. Conflicto de interés: autor y revista adventistas. Reconoce que la mayoría de los especialistas sostiene la fecha del siglo II. Señalar problemas de la tesis macabea no prueba la del siglo VI."
+ },
+ {
+  "id": "H15",
+  "tema": "6. Cronología de Artajerjes y Esdras 7",
+  "titulo": "Who Succeeded Xerxes on the Throne of Persia?",
+  "autores": [
+   "William H. Shea"
+  ],
+  "anio": 2001,
+  "donde": "Journal of the Adventist Theological Society 12(1), 83-88",
+  "enlace": "https://digitalcommons.andrews.edu/cgi/viewcontent.cgi?article=1289&context=jats",
+  "tipo": "original",
+  "aporta": "Jerjes murió en agosto de 465 a. C. Si Artajerjes subió al trono antes del 1 de tishri, su séptimo año iría del otoño de 459 al de 458; el año 457 exige que subiera después de esa fecha. Shea propone un reinado breve de Darío, sin prueba en inscripciones.",
+  "postura": "a favor",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. El propio defensor admite que 457 a. C. depende de esa condición y del calendario judío de otoño (Horn y Wood). La fecha más aceptada es 458 a. C., según Rick Lanser, que defiende 457 (https://biblearchaeology.org/research-articles/did-ezra-come-to-jerusalem-in-457-bc/). Julia Neuffer (https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/1968-1/1968-1-05.pdf) sitúa la subida al trono antes del 1 de nisán de 464 y explica el papiro AP 6 por la incertidumbre tras la muerte de Jerjes. Otras fechas para Esdras: 398 a. C. (Artajerjes II) y 428 a. C. por enmienda del texto; Grätz considera helenístico el documento (vistas solo en https://en.wikipedia.org/wiki/Ezra). Propuesta marginal: Gertoux 2018 pone la muerte de Jerjes en 475 a. C. Conflicto de interés: revista adventista. No abrí Depuydt 1995 ni Horn y Wood."
+ },
+ {
+  "id": "H16",
+  "tema": "7. Convicciones tras una profecía fallida",
+  "titulo": "Failed Prophecies Are Fatal",
+  "autores": [
+   "Thomas Kelly"
+  ],
+  "anio": 2025,
+  "donde": "International Journal for the Study of New Religions 14(1), 48-71",
+  "enlace": "https://doi.org/10.1558/ijsnr.33085",
+  "tipo": "crítica",
+  "aporta": "Revisa los casos usados para decir que los grupos sobreviven a una profecía fallida. Dawson contaba doce supervivientes de trece; Kelly halla seis desaparecidos y tres o cuatro claros supervivientes. El resultado más común es que el grupo muere antes de diez años, y si el cristianismo fuera un caso así sería una «historic anomaly».",
+  "postura": "en contra",
+  "leida": "parcial",
+  "etiqueta": "en debate",
+  "nota": "Leí partes del texto (https://bahai-library.com/pdf/k/kelly_failed_prophecies.pdf). El artículo dice «tres» y nombra cuatro: el recuento es inconsistente. NO da una tasa: son pocos casos, elegidos sin muestreo y con sesgo de supervivencia. Mide si un grupo dura, no cuántas veces surge una convicción de resurrección. El mismo autor, en «Debunking “When Prophecy Fails”» (Journal of the History of the Behavioral Sciences 62, e70043, 2026, https://doi.org/10.1002/jhbs.70043; copia leída por extracción en https://gwern.net/doc/psychology/cognitive-bias/2025-kelly.pdf), sostiene con archivos que el grupo de Festinger, Riecken y Schachter (1956) se deshizo pronto y que los investigadores intervinieron en él. Parte de esa conclusión se basa en ausencia de pruebas. Consecuencia: no conviene explicar el origen del cristianismo apoyándose en Festinger, ni a favor ni en contra."
+ },
+ {
+  "id": "H17",
+  "tema": "7. Visiones de duelo",
+  "titulo": "Sensory and Quasi-Sensory Experiences of the Deceased in Bereavement: An Interdisciplinary and Integrative Review",
+  "autores": [
+   "Karina Stengaard Kamp",
+   "Edith Maria Steffen",
+   "Ben Alderson-Day",
+   "Paul Allen",
+   "Anne Austad",
+   "Jacqueline Hayes",
+   "Frank Larøi",
+   "Matthew Ratcliffe",
+   "Pablo Sabucedo"
+  ],
+  "anio": 2020,
+  "donde": "Schizophrenia Bulletin 46(6), 1367",
+  "enlace": "https://doi.org/10.1093/schbul/sbaa113",
+  "tipo": "revisión",
+  "aporta": "Percibir a un ser querido muerto es frecuente. En viudos: Rees (293 personas) halló presencia 39,2 %, visión 14,0 %, voz 13,3 % y tacto 2,7 %; Grimby (50 personas), 52 %, 26 %, 30 % y 6 %.",
+  "postura": "neutral",
+  "leida": "parcial",
+  "etiqueta": "respaldada",
+  "nota": "Leída por extracción automática (WebFetch), no página a página. Texto en https://pmc.ncbi.nlm.nih.gov/articles/PMC7707065 . Esas cifras NO son la probabilidad de creer en una resurrección: la revisión dice que quienes lo viven saben en general que la persona ha muerto, y no trata experiencias de grupo. Muestras occidentales modernas y sin medida validada. Intento de cálculo: Gerald Fudge, Religions 16(4), 519, 2025 (https://doi.org/10.3390/rel16040519), obtiene valores como 10⁻⁴² y 10⁻⁶² para la hipótesis de alucinaciones. No deben usarse: multiplica como si las experiencias fueran independientes, toma los relatos evangélicos como datos y supone un candidato mesiánico por millón de personas. Él mismo reconoce que no hay estadísticas revisadas por pares sobre alucinaciones de grupo y que no evalúa alternativas."
+ },
+ {
+  "id": "H18",
+  "tema": "7. Movimientos comparables: Chabad y Sabbatai Zevi",
+  "titulo": "The Once and Future Messiah in Early Christianity and Chabad",
+  "autores": [
+   "Joel Marcus"
+  ],
+  "anio": 2001,
+  "donde": "New Testament Studies 47(3), 381-401",
+  "enlace": "https://doi.org/10.1017/S0028688501000236",
+  "tipo": "original",
+  "aporta": "Compara el cristianismo primitivo con Chabad: en ambos, la muerte del mesías llevó a creer que seguía existiendo y a hablar de resurrección. Muestra que una convicción mesiánica puede sobrevivir a la muerte del líder.",
+  "postura": "neutral",
+  "leida": "resumen",
+  "etiqueta": "en debate",
+  "nota": "Solo el resumen. Sobre Chabad, un estudio de Dein y otro autor (https://doi.org/10.1080/13537900802024550, leído por extracción) dice que miembros de un grupo mesianista creen que el Rebe no ha muerto y que no hay estimaciones fiables de cuántos son. Joseph Newfield, antiguo miembro, afirma que la mayoría aún lo cree mesías, pero que solo una minoría niega su muerte (https://bulletin.hds.harvard.edu/after-the-death-of-chabads-messiah). Sabbatai Zevi: tras su apostasía parte de los creyentes siguió en secreto (D. P. Walker, New York Review of Books, 1973, https://www.nybooks.com/?p=27576); de dos a trescientas familias se convirtieron al islam hacia 1683 y el grupo seguía existiendo en el siglo XX (Scholem, https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/doenmeh). Diferencia importante: Chabad surge en una cultura que ya conoce el cristianismo, y en lo leído no consta un caso con lista temprana de apariciones a grupos. Son ejemplos de que ocurre, sin denominador: no permiten calcular una frecuencia."
+ }
+]

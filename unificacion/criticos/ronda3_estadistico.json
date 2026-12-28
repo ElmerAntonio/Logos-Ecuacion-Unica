@@ -1,0 +1,41 @@
+{
+ "papel": "estadístico",
+ "ronda": 3,
+ "objecion_principal": {
+  "titulo": "«El corte no es limpio» no está probado: la prueba detecta que unas posiciones cambian más que otras, y PH3 saldría bien casi siempre",
+  "texto": "La sección 7 responde «¿Es limpio el corte? No». Lo que se rechaza es el modelo libre (todas las posiciones con la misma tasa), no P2. En el laboratorio las copias se hicieron a partir de la secuencia del nodo de corte. Si cada posición tiene su propia tasa, fija, y las copias salen solo de S, entonces P(E|S,X)=P(E|S) se cumple exactamente posición por posición, y la prueba da igualmente «no limpio». Solo hay desvío si se juntan las posiciones como intercambiables y se ignoran sus tasas: es ignorancia del analista, no información que rodee el cuello ni una prueba de que «el cuello de esta genealogía no es solo la secuencia». Ese matiz no está escrito. Además, el desvío I(X;E|S), tercer término de la ecuación central, no se calcula nunca en bits: la tabla solo trae «antes» y «pendiente». PH3 hereda el defecto: que las tasas varíen entre posiciones es lo esperable en una proteína funcional, así que PH3 confirma algo ya conocido, no el tercer límite. Y la regla de caída exige que fallen PH2 y PH3 a la vez, lo que la hace todavía más difícil de activar.",
+  "evidencia": "Simulación propia sobre el mismo árbol, con copias que solo dependen de S y tasas gamma fijas por posición (200 árboles por caso, p exacta hipergeométrica sumada en las tres ramas). PH3 «detecta corte no limpio» en el 38 % de los casos con forma 2, 82 % con forma 1, 97 % con 0,7, 98 % con 0,5 y 100 % con 0,35. Con código genético más esas tasas: 36, 80, 96, 98 y 100 %. Con tasas iguales, 4 %, así que la prueba está bien calibrada, pero para la homogeneidad de tasas. Con un desvío real del 10 % que sí rodea el cuello rechaza el 98 %: no distingue las dos situaciones. PH2 (más de 46 repetidos) se cumple entre el 29 y el 85 % de las veces solo con código genético y tasas desiguales, sin preferencia por aminoácidos concretos. Que las tasas desiguales son lo normal en proteínas lo digo de memoria; no he abierto una fuente.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Escribir que se rechaza el modelo de tasas iguales, no el corte. Dar I(X;E|S) en bits con su error, condicionado a tasas por posición estimadas con otros datos. Cambiar PH3 para que el modelo nulo incluya tasas desiguales, y hacer que la teoría retire el tercer límite si falla PH3 así corregida, sin exigir que falle también PH2."
+ },
+ "otras": [
+  {
+   "titulo": "La potencia publicada es de otra alternativa, y la de PH3 falta",
+   "texto": "«Detecta entre el 82 % y el 100 % de los desvíos fabricados del 10 %, así que puede fallar de verdad» mide copias que toman el original saltándose el cuello. El párrafo siguiente dice que eso no ocurrió y concluye causa común. No se da potencia para la causa común ni para PH3, que es la predicción. El mínimo de «30 posiciones» de PH3 no tiene justificación. Tampoco que no llegar a p<0,05 cuente como fallo.",
+   "evidencia": "En prueba_corte.py la potencia sale solo de desviar(), que copia de est[21], y de vueltas(). En mis simulaciones, sobre este mismo árbol, PH3 tiene una potencia del 36 al 38 % si las tasas varían poco (forma 2) y de más del 95 % si varían mucho (0,7 o menos): según el caso, el fallo sería casual o casi imposible.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Calcular la potencia de PH2 y PH3 frente a la alternativa que se defiende, fijar con ella el número de posiciones y distinguir «falla» de «no concluyente»."
+  },
+  {
+   "titulo": "Copias emparentadas contadas como si fueran casos, y dos pruebas que comparten datos",
+   "texto": "«7 veces (límite 2) y 15 (límite 4)» cuenta copias finales, no sucesos. Una sola vuelta heredada por seis copias cuenta seis. Además, una vuelta al original es también una posición que «vuelve a variar», así que las dos viñetas no son dos pruebas independientes. El límite simulado sí tiene en cuenta el árbol, por lo que el rechazo del modelo libre se mantiene; lo que se exagera es el tamaño aparente.",
+   "evidencia": "Con los antepasados reales, las 7 de la rama 30 son 2 sucesos (posición 160, heredada por 6 copias, y 128) y las 15 de la rama 22 son 8 sucesos en 5 posiciones. Por sucesos, la rama 30 da p=0,02 con el modelo libre y p=0,18 con el código genético; la 22 sigue en p<0,01 con ambos. En la prueba de posiciones, por ramas: 6 de 7 (p=0,003), 3 de 14 (p=0,09) y 8 de 15 (p=0,06). Sin contar las vueltas, 14 de 36 frente a 7,7 (p=0,009), y la rama 22 pasa a p=0,49. Quitar las vueltas es conservador, porque solo pueden darse en posiciones ya cambiadas.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Dar sucesos y copias, el resultado de cada rama y el resultado con el modelo del código genético, y decir que las dos pruebas se solapan."
+  },
+  {
+   "titulo": "Cifras del texto que no coinciden con el archivo de resultados",
+   "texto": "Los intervalos de la tabla de errores repetidos y el del remuestreo no son los que produce el código entregado.",
+   "evidencia": "He vuelto a ejecutar prueba_corte.py y sale idéntico a resultados_corte.json. Texto frente a archivo: remuestreo «17 a 127» frente a 16,9 a 121,0; restringido, repetidos «93 a 117» frente a 92 a 121, y posiciones «89» frente a 88,5; libre «5 a 17» frente a 4 a 17, y «172 a 190» frente a 173 a 190; código genético «181 (172 a 190)» frente a 180,4 (171 a 190). Ninguna conclusión cambia.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Copiar las cifras del archivo o generarlas en el texto de forma automática."
+  },
+  {
+   "titulo": "El modelo restringido se descarta con un solo valor de sus parámetros",
+   "texto": "Con el 40 % de las posiciones solo pueden cambiar 90, así que nunca podía dar las 108 reales: el fallo en esa columna estaba garantizado. La tabla descarta el valor 0,4, no la familia de modelos, y de ahí no se sigue «No tenemos un modelo que explique los datos».",
+   "evidencia": "Con 50 % de posiciones y 3 alternativas (400 simulaciones), el 95 % va de 103 a 111 posiciones y de 83 a 109 repetidos: encajan las dos cifras de la tabla, 108 y 85. Ese ajuste mira los datos y falla en otras medidas: predice de 79 a 92 posiciones en la rama 22 (hay 71) y de 7 a 48 bits de pérdida (hay 64). La conclusión puede ser cierta, pero la tabla no la demuestra.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Mostrar el ajuste de toda la familia y las medidas que de verdad la descartan (posiciones por rama y pérdida), o limitar la frase al valor 40 %."
+  }
+ ]
+}

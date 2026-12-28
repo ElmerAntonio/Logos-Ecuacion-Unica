@@ -1,0 +1,41 @@
+{
+ "papel": "historiador y filólogo",
+ "ronda": 3,
+ "objecion_principal": {
+  "titulo": "El diagnóstico «el corte no es limpio, por causa común» cuenta copias como si fueran sucesos y pasa por alto la mano del experimentador",
+  "texto": "Hay dos fallos de método histórico en la sección 7. (1) Falsa causa. La teoría dice que «la explicación más natural» es que unas posiciones cambian más por restricciones propias, y que basta incluirlas en S. Pero los autores declaran que provocaron a propósito cambios repetidos y que a veces eligieron las copias por su color. Quien elige qué copia sobrevive es una causa rival, actúa antes y después del corte y no es una propiedad de la proteína. La teoría lo menciona dos párrafos después, solo para los cambios repetidos y diciendo que no pudo separarlo; no lo aplica al veredicto del corte ni a la «explicación más natural». Con ese dato sin separar, los datos no distinguen entre restricción natural y diseño del experimento. (2) Testigos descendientes contados uno a uno. «7 veces» y «15 veces» son copias finales, no reapariciones. Es lo que la estemática prohíbe: contar varios descendientes de una misma copia como varios testimonios. En la rama 30, seis de las siete copias heredan un solo cambio (posición 160, G→E, entre los nodos 30 y 32): hay 2 sucesos. En la rama 22 hay 8 sucesos en 5 posiciones. La simulación usa el árbol y por eso el límite no es inválido, pero la cuenta por copias agranda la señal. Además, el texto da solo la comparación con el modelo libre, que él mismo ya sabe falso, y calla la del código genético, que está en su archivo de resultados.",
+  "evidencia": "Artículo de Randall y otros, PMC5027606 (abierto con WebFetch, citas dadas por el extractor): «we tested known limitations of these algorithms by purposely invoking homoplasy into the experimental phylogeny»; «except when selecting for modifications in the phenotypic emission properties of the FPs». Cálculo propio en /tmp con las funciones de prueba_corte.py, 1000 simulaciones por modelo. Sucesos de vuelta al original, rama 30: 2 reales; p = 0,035 con el modelo libre y 0,16 con el código genético. Contando copias: 7 reales; p = 0,001 y 0,008. Rama 22: 8 sucesos; p < 0,001 y 0,001; por posiciones distintas, 5; p < 0,001 y 0,06. Rama 37: 0. A favor de la teoría: la rama 22 sigue superando a ambos modelos por sucesos, y la prueba de posiciones propensas (17 de 36) no depende de esta cuenta. No he comprobado qué cambios concretos fueron provocados; el artículo, según la extracción, no lo detalla.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Contar sucesos y no copias; publicar la comparación con el código genético junto a la del modelo libre; retirar «la explicación más natural» o ponerla al mismo nivel que la selección hecha por los autores; decir que el tercer límite no queda apoyado por estos datos hasta repetirlo sin cambios provocados."
+ },
+ "otras": [
+  {
+   "titulo": "La condición dada para que el arquetipo sea un corte limpio es insuficiente y contradice la sección 7",
+   "texto": "La sección 6 afirma que el arquetipo es un corte limpio si el original fue único y ninguna lectura llegó de fuera. Falta la tercera condición, la que la propia teoría dice haber descubierto en las proteínas: que no haya lugares más propensos al error antes y después del corte. En los textos los hay: lecturas difíciles, nombres, repeticiones. Con original único y sin ninguna lectura externa, el corte falla igual. También choca con la sección 8, que pide «recensión cerrada», mientras la 6 dice que la mezcla entre descendientes no importa. Y S no está «fijado de antemano», como pide P2: el arquetipo se deduce de los mismos manuscritos E.",
+   "evidencia": "Contraejemplo: lectura de dos valores; la mitad de los lugares son propensos (error 0,40 por copia) y la otra mitad estables (0,01). Si el arquetipo erró, el lugar es casi siempre propenso y una copia vuelve al original con probabilidad 0,39. Si acertó, la copia cambia con probabilidad 0,157. P(E|S,X) depende de X, así que P2 no se cumple. Chiesa (CO7, abierto por extracción): pp. 79-81, errores que varios copistas pueden cometer por su cuenta; pp. 83-84, copistas que corrigen a propósito; p. 82, el arquetipo se recupera a partir de sus testigos. El sentido técnico de «recensión cerrada» (Pasquali) lo cito de memoria.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Añadir la condición «sin lugares propensos comunes, o con esa propensión incluida en S», unificar las secciones 6 y 8 y separar arquetipo real de arquetipo reconstruido."
+  },
+  {
+   "titulo": "PH4 casi no puede fallar o no está definida",
+   "texto": "PH4 predice que los errores compartidos entre ramas superarán a un modelo en que cada palabra se equivoca por separado «con su frecuencia». Que los copistas repiten errores por su cuenta es doctrina conocida, citada por la propia teoría, así que confirmarlo no apoya nada nuevo. No se dice cómo se mide «su frecuencia»: si es una sola para todas, el rival es irreal y pierde casi seguro; si se estima palabra por palabra con los mismos manuscritos, absorbe el efecto buscado. Tampoco se exige descartar la mezcla de modelos, que da el mismo resultado sin poligénesis. No fija umbral, a diferencia de PH1 a PH3. Y las tradiciones con genealogía conocida que figuran en sus fuentes son copias artificiales modernas, no de escribas antiguos.",
+   "evidencia": "Sección 10, PH4, sin umbral ni estimador; CO6 y CO7 describen ya la poligénesis; HI2 reúne tradiciones artificiales. Chiesa, p. 85: cualquier tradición puede estar contaminada y no se sabe de antemano.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Fijar por escrito el estimador con datos aparte, el umbral, el control de la mezcla y un rival que ya incluya la dificultad de cada lugar; limitar el resultado a copistas modernos."
+  },
+  {
+   "titulo": "Antecedente mal atribuido: Cleland no une la crítica textual ni usa la información",
+   "texto": "La sección 9 dice que unir historia, filogenia y crítica textual «por la información» ya lo hicieron Tucker y Cleland. Eso vale para Tucker, pero no para el artículo citado de Cleland, que trata de geología, paleontología, astronomía y arqueología y de la asimetría de las huellas. Además, el libro de Tucker de 2004 (CO2) se cita como apoyo sin haberlo leído, y la teoría no lo avisa.",
+   "evidencia": "Cleland 2002, PDF enlazado en FE16, abierto por extracción: no trata crítica textual, manuscritos ni teoría de la información; sus ciencias históricas son «geology, biology, and astronomy, as well as paleontology and archaeology». fuentes.json: FE16 «resumen»; CO2 «leida: no», solo la reseña de Zammito.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Citar a Cleland solo por la idea de huella y su asimetría, y marcar CO2 como conocido por reseña."
+  },
+  {
+   "titulo": "Causa simplificada del fracaso de Craig",
+   "texto": "La sección 2 dice que Craig «falló por usar tasas supuestas». Se le reprochó también algo más hondo: el uso impreciso de «probabilidad» y una fórmula sin derivación. Y hay una lectura favorable que la teoría calla: Stigler entiende esa «probabilidad» como el logaritmo de un cociente de verosimilitudes, es decir, la misma cantidad que el BF de esta teoría. Es un antecedente más cercano de lo que se reconoce.",
+   "evidencia": "Biografía de Craig del DNB en mathshistory.st-andrews.ac.uk y artículo «John Craig (mathematician)» de Wikipedia, ambos abiertos por extracción; son fuentes secundarias y no abrí a Stigler. La nota de MA10 en fuentes.json ya admite que su «probabilidad» no cumple el cálculo moderno.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Escribir que falló por tasas supuestas y por un concepto de probabilidad sin definir, y citar la lectura de Stigler tras abrirla."
+  }
+ ]
+}

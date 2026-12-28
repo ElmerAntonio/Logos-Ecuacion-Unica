@@ -1,0 +1,338 @@
+[
+  {
+    "id": "F1",
+    "tema": "Huellas del pasado",
+    "titulo": "Memory and entropy",
+    "autores": [
+      "Carlo Rovelli"
+    ],
+    "anio": 2020,
+    "donde": "arXiv:2003.06687",
+    "enlace": "https://arxiv.org/abs/2003.06687",
+    "tipo": "original",
+    "aporta": "Da condiciones suficientes para que se formen huellas: sistemas separados, diferencia de temperatura en el pasado y tiempos largos de termalización. Acota la información que una huella puede guardar: I < C_m(T_e−T_m)²/(k·T_e·T_m)·(1−e^(−τ_m/τ_em)). Las huellas son del pasado porque la entropía inicial era baja.",
+    "postura": "a favor",
+    "leida": "completa",
+    "etiqueta": "hipótesis",
+    "nota": "Leído casi entero, por pasajes. Es un modelo simplificado: las condiciones son suficientes, no necesarias. Parte de Reichenbach («The direction of time») y de Albert («After Physics»), que NO se abrieron. Financiación declarada: FQXi y John Templeton Foundation."
+  },
+  {
+    "id": "F2",
+    "tema": "Huellas del pasado",
+    "titulo": "New Difficulties for the Past Hypothesis",
+    "autores": [
+      "Sean Gryb"
+    ],
+    "anio": 2020,
+    "donde": "arXiv:2006.01576; versión de revista con DOI 10.1086/712879",
+    "enlace": "https://arxiv.org/abs/2006.01576",
+    "tipo": "crítica",
+    "aporta": "Ordena las críticas a la hipótesis del pasado en tres clases: precisión matemática, dinámica y justificación. Añade un dilema: o la medida usada rompe una simetría de la cosmología (similitud dinámica), o la hipótesis pierde fuerza explicativa.",
+    "postura": "en contra",
+    "leida": "parcial",
+    "etiqueta": "en debate",
+    "nota": "Leídos el resumen y pasajes de §3–5. A través de este artículo se conoce la crítica de Earman (2006, «The “Past Hypothesis”: Not even false», DOI 10.1016/j.shpsb.2006.03.002), cuyo original NO se pudo abrir: no citarlo como leído. También remite a Schiffrin y Wald (2012), no abierto."
+  },
+  {
+    "id": "F3",
+    "tema": "Huellas del pasado",
+    "titulo": "Memory Systems, the Epistemic Arrow of Time, and the Second Law",
+    "autores": [
+      "David H. Wolpert",
+      "Jens Kipper"
+    ],
+    "anio": 2023,
+    "donde": "arXiv:2309.10927",
+    "enlace": "https://arxiv.org/abs/2309.10927",
+    "tipo": "crítica",
+    "aporta": "Distingue tres tipos de memoria. Dos son simétricos en el tiempo; solo el tipo 3, que parte de un estado inicial preparado y usa la segunda ley, informa del pasado y no del futuro. Considera al menos incompleta la explicación de Albert y Loewer.",
+    "postura": "neutral",
+    "leida": "parcial",
+    "etiqueta": "en debate",
+    "nota": "Leídos pasajes principales. Los autores admiten que no tienen una prueba formal de que el tipo 3 solo pueda ser del pasado, y dejan abierto cómo se conoce la distribución conjunta (problema de la inducción)."
+  },
+  {
+    "id": "F4",
+    "tema": "Darwinismo cuántico",
+    "titulo": "Observation of quantum Darwinism and the origin of classicality with superconducting circuits",
+    "autores": [
+      "Zhu",
+      "Salice",
+      "Touil",
+      "Bao",
+      "Song",
+      "Zhang",
+      "Li",
+      "Wang",
+      "Song",
+      "Guo",
+      "Wang",
+      "Mondaini"
+    ],
+    "anio": 2025,
+    "donde": "Science Advances",
+    "enlace": "https://doi.org/10.1126/sciadv.adx6857",
+    "tipo": "original",
+    "aporta": "Observa en circuitos superconductores estados ramificados y la meseta de información mutua que predice el darwinismo cuántico: muchos fragmentos del entorno guardan la misma información clásica. Es apoyo experimental a escala de pocos cúbits.",
+    "postura": "a favor",
+    "leida": "parcial",
+    "etiqueta": "respaldada",
+    "nota": "Leído por pasajes (PMC12315987). Tomografía completa solo hasta 5 cúbits y no escalable; hay posselección. Los autores dicen que allana el camino, no que resuelva el problema de la medida. Teoría original: Zurek, arXiv:0903.5082 (solo resumen). Crítica: Fields, arXiv:1003.5136 (solo resumen): la redundancia exige suponer desde fuera la división en sistemas."
+  },
+  {
+    "id": "F5",
+    "tema": "Darwinismo cuántico",
+    "titulo": "Redundant Records of the Past: Unifying Quantum Darwinism and Decoherent Histories",
+    "autores": [
+      "Philipp Strasberg"
+    ],
+    "anio": 2026,
+    "donde": "arXiv:2610.09845 (v2, 28-10-2026)",
+    "enlace": "https://arxiv.org/abs/2610.09845",
+    "tipo": "crítica",
+    "aporta": "Muestra que el darwinismo cuántico habitual trata registros de sucesos actuales, no del pasado, y que no implica las historias decoherentes ni ellas a él. Propone la «redundancia del pasado», que une ambos e implica decoherencia de las historias; la redundancia es necesaria, pero no suficiente, para la objetividad.",
+    "postura": "neutral",
+    "leida": "parcial",
+    "etiqueta": "hipótesis",
+    "nota": "Leídos resumen, introducción, §II.3 y conclusiones. Preimpreso muy reciente, sin revisión por pares conocida ni prueba experimental. Enumera cuatro problemas abiertos, entre ellos la fragilidad de la información en el entorno y los estados y hamiltonianos escogidos a medida."
+  },
+  {
+    "id": "F6",
+    "tema": "Límites de información",
+    "titulo": "Relative entropy and the Bekenstein bound",
+    "autores": [
+      "Horacio Casini"
+    ],
+    "anio": 2008,
+    "donde": "arXiv:0804.2182; DOI 10.1088/0264-9381/25/20/205021",
+    "enlace": "https://arxiv.org/abs/0804.2182",
+    "tipo": "original",
+    "aporta": "Reformula la cota de Bekenstein (S ≤ λER) como positividad de la entropía relativa y la demuestra en espacio plano. Según el autor, así formulada no añade restricciones físicas nuevas en el régimen semiclásico.",
+    "postura": "a favor",
+    "leida": "parcial",
+    "etiqueta": "demostrada",
+    "nota": "«Demostrada» solo en esta formulación, en espacio plano; con retroacción gravitatoria las cantidades dejan de estar bien definidas. No se abrió el original de Bekenstein. El límite holográfico general es otra cosa, una conjetura: Bousso, «The holographic principle», hep-th/0203101 (solo resumen), da unos 10^69 bits/m² y dice que el principio aún está por explicar."
+  },
+  {
+    "id": "F7",
+    "tema": "Límites de información",
+    "titulo": "Data processing theorems and the second law of thermodynamics",
+    "autores": [
+      "Neri Merhav"
+    ],
+    "anio": 2010,
+    "donde": "arXiv:1007.2827; DOI 10.1109/TIT.2011.2159052",
+    "enlace": "https://arxiv.org/abs/1007.2827",
+    "tipo": "original",
+    "aporta": "Prueba que la desigualdad de procesamiento de datos y el teorema H de Boltzmann son casos de un mismo principio de monotonía para procesos de Markov. En una cadena suceso → huella → copia, la copia no puede contener más información sobre el suceso que la huella.",
+    "postura": "a favor",
+    "leida": "parcial",
+    "etiqueta": "demostrada",
+    "nota": "Leído por pasajes. Es un teorema con hipótesis: cadena de Markov y, para el teorema H, distribución estacionaria uniforme. La aplicación a huellas y copias históricas es inferencia nuestra, no del autor; no dice qué se perdió y no impide sumar testigos independientes. Versión cuántica: Sagawa, arXiv:1202.0983 (solo resumen)."
+  },
+  {
+    "id": "F8",
+    "tema": "Límites de lo observable del universo temprano",
+    "titulo": "How much cosmological information can be measured?",
+    "autores": [
+      "Yin-Zhe Ma",
+      "Douglas Scott"
+    ],
+    "anio": 2016,
+    "donde": "arXiv:1510.08309; DOI 10.1103/PhysRevD.93.083510",
+    "enlace": "https://arxiv.org/abs/1510.08309",
+    "tipo": "original",
+    "aporta": "Iguala la información cosmológica con el número de modos medibles. El total accesible es del orden de 10^13–10^15 modos según la escala de corte, así que la precisión total posible es finita (señal/ruido máxima ≈ 10^7).",
+    "postura": "neutral",
+    "leida": "parcial",
+    "etiqueta": "respaldada",
+    "nota": "Leído en su mayor parte. Supone campos gaussianos; las cifras dependen del corte elegido. Compañero: Scott y otros, arXiv:1603.03550 (parcial): varianza cósmica ΔC_ℓ = √(2/(2ℓ+1))·C_ℓ."
+  },
+  {
+    "id": "F9",
+    "tema": "Límites de lo observable del universo temprano",
+    "titulo": "Planck 2018 results. I. Overview and the cosmological legacy of Planck",
+    "autores": [
+      "Planck Collaboration"
+    ],
+    "anio": 2018,
+    "donde": "arXiv:1807.06205; DOI 10.1051/0004-6361/201833880",
+    "enlace": "https://arxiv.org/abs/1807.06205",
+    "tipo": "datos",
+    "aporta": "Planck midió unos 1 430 000 modos en temperatura (TT), 64 000 TE, 109 000 EE y 3 000 de lente; en TT llega al límite de la varianza cósmica hasta ℓ ≃ 1600. Entre el radio de Hubble y la escala de amortiguación de Silk, la información de la temperatura primaria está agotada en la práctica; queda la polarización.",
+    "postura": "neutral",
+    "leida": "parcial",
+    "etiqueta": "respaldada",
+    "nota": "Leídos pasajes de §2.6, 5, 7 y 8. Compañeros: Planck X, arXiv:1807.06211 (parcial): r_0,002 < 0,056 (95 %, con BK15), n_s = 0,9649 ± 0,0042 y Ω_K = 0,0007 ± 0,0037 (95 %); Planck VI, arXiv:1807.06209 (solo resumen): H0 = 67,4 ± 0,5 y Ω_m = 0,315 ± 0,007."
+  },
+  {
+    "id": "F10",
+    "tema": "Energía oscura",
+    "titulo": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints",
+    "autores": [
+      "DESI Collaboration",
+      "M. Abdul-Karim y otros"
+    ],
+    "anio": 2025,
+    "donde": "Physical Review D 112, 083515 (arXiv:2503.14738)",
+    "enlace": "https://arxiv.org/abs/2503.14738",
+    "tipo": "datos",
+    "aporta": "Preferencia por energía oscura variable (w0-wa) frente a Λ: 1,7σ con DESI solo, 3,1σ con el fondo cósmico, y 2,8σ, 3,8σ o 4,2σ al añadir Pantheon+, Union3 o DESY5. No alcanza 5σ y depende de las supernovas elegidas.",
+    "postura": "a favor",
+    "leida": "parcial",
+    "etiqueta": "en debate",
+    "nota": "Leídos §VII y tabla 6. Resultados posteriores, solo por sus resúmenes: DES-Dovekie (arXiv:2511.07517) baja 4,2σ a 3,2σ; DESI con biespectro (arXiv:2606.23936) da 2,8σ con el fondo cósmico y 3,1σ con todo; Kim, Mota y Tamosiunas (arXiv:2607.28918) concentran la señal en LRG2: sin él, el valor e pasa de 34 a 0,49. DES Y6 3×2pt (arXiv:2601.14559, parcial): en wCDM, w = −0,981 (+0,021/−0,022), sin preferencia significativa."
+  },
+  {
+    "id": "F11",
+    "tema": "Energía oscura",
+    "titulo": "A Bayesian Perspective on Evidence for Evolving Dark Energy",
+    "autores": [
+      "Ong",
+      "Yallup",
+      "Handley"
+    ],
+    "anio": 2025,
+    "donde": "arXiv:2511.10631 (v3, 12-5-2026)",
+    "enlace": "https://arxiv.org/abs/2511.10631",
+    "tipo": "crítica",
+    "aporta": "Con DESI DR2 y el fondo cósmico, la evidencia bayesiana es ln B = −0,57 ± 0,26: favorece un poco a ΛCDM donde el cálculo frecuentista da 3,1σ. Con las supernovas recalibradas (DES-Dovekie), ln B = −0,30 ± 0,19 y la preferencia desaparece.",
+    "postura": "en contra",
+    "leida": "parcial",
+    "etiqueta": "en debate",
+    "nota": "Leído por pasajes; preimpreso. El resultado depende de las distribuciones previas. Con DES-SN5YR sin recalibrar sí favorecía w0-wa (3,07 ± 0,10σ). Contrapunto: Herold y Karwal, arXiv:2506.12004 (solo resumen): las cotas de parámetros bayesianas y frecuentistas coinciden."
+  },
+  {
+    "id": "F12",
+    "tema": "Tensión de Hubble",
+    "titulo": "The Local Distance Network",
+    "autores": [
+      "H0DN Collaboration",
+      "Casertano y otros"
+    ],
+    "anio": 2025,
+    "donde": "Astronomy & Astrophysics 708, A166 (2026); arXiv:2510.23823; DOI 10.1051/0004-6361/202557993",
+    "enlace": "https://arxiv.org/abs/2510.23823",
+    "tipo": "datos",
+    "aporta": "Valor local de consenso H0 = 73,50 ± 0,81 km/s/Mpc. Difiere 7,1σ de Planck+SPT+ACT (67,24 ± 0,35) y 5,0σ de BBN+DESI. Las variantes del análisis se dispersan 0,40.",
+    "postura": "a favor",
+    "leida": "parcial",
+    "etiqueta": "respaldada",
+    "nota": "Leído por pasajes; volumen y artículo de A&A tomados del propio repositorio. Respaldada la discrepancia, no su causa. Contrapuntos, solo por resumen: Pantos y Perivolaropoulos (arXiv:2601.00650): la tensión separa la escalera (72,73 ± 0,39) de todo lo demás (69,37 ± 0,34); Stiskalek y otros (arXiv:2509.09665): cefeidas solas, 71,1 ± 1,4."
+  },
+  {
+    "id": "F13",
+    "tema": "Materia oscura",
+    "titulo": "Search for dark matter particle interactions in an extended nuclear recoil energy window with the LUX-ZEPLIN (LZ) experiment",
+    "autores": [
+      "LZ Collaboration",
+      "Akerib y otros"
+    ],
+    "anio": 2026,
+    "donde": "arXiv:2609.02823 (2-9-2026)",
+    "enlace": "https://arxiv.org/abs/2609.02823",
+    "tipo": "datos",
+    "aporta": "Un único suceso de 248 ± 23 (est.) ± 23 (sist.) keV en 2,84 toneladas·año: 3,4σ local y 2,6σ global. No es una detección; la partícula de materia oscura sigue sin identificarse.",
+    "postura": "neutral",
+    "leida": "parcial",
+    "etiqueta": "en debate",
+    "nota": "Leídos datos, discusión y conclusión. Preimpreso. El análisis no fue ciego y el suceso ocurrió 25 minutos después de retirar una fuente de calibración de 57Co. Búsqueda anterior (LZ 2025, DOI 10.1103/4dyc-z8zf, solo resumen): 4,2 toneladas·año sin exceso; límite 2,2×10⁻⁴⁸ cm² a 40 GeV."
+  },
+  {
+    "id": "F14",
+    "tema": "Gravedad cuántica",
+    "titulo": "Classical theories of gravity produce entanglement",
+    "autores": [
+      "Aziz",
+      "Howl"
+    ],
+    "anio": 2025,
+    "donde": "Nature 646, 813–817; arXiv:2510.19714",
+    "enlace": "https://doi.org/10.1038/s41586-025-09595-7",
+    "tipo": "original",
+    "aporta": "Sostiene que una gravedad clásica, unida a materia descrita por teoría cuántica de campos, puede producir entrelazamiento mediante materia virtual. Si es así, ver entrelazamiento no bastaría para probar que la gravedad es cuántica; habría que comprobar cómo escala el efecto.",
+    "postura": "en contra",
+    "leida": "parcial",
+    "etiqueta": "en debate",
+    "nota": "Leídos pasajes de la versión de arXiv (revisada en julio de 2026). La página de Nature NO se pudo abrir: no se comprobó si hay corrección o réplica formal; la búsqueda no halló retractación. «En contra» se refiere a la prueba de entrelazamiento como testigo."
+  },
+  {
+    "id": "F15",
+    "tema": "Gravedad cuántica",
+    "titulo": "Classical gravity cannot mediate entanglement",
+    "autores": [
+      "Marletto",
+      "Oppenheim",
+      "Vedral",
+      "Wilson"
+    ],
+    "anio": 2025,
+    "donde": "arXiv:2511.07348",
+    "enlace": "https://arxiv.org/abs/2511.07348",
+    "tipo": "crítica",
+    "aporta": "Responde a Aziz y Howl: su modelo da una evolución que es producto de dos, sin entrelazamiento, y si lo hubiera lo mediaría la materia cuántica, no la gravedad. El entrelazamiento gravitatorio seguiría siendo testigo de no clasicidad.",
+    "postura": "a favor",
+    "leida": "completa",
+    "etiqueta": "en debate",
+    "nota": "Nota breve, preimpreso. Conflicto de interés: Marletto y Vedral propusieron la prueba original. Respuestas afines, solo por resumen: Diósi (2511.00852), Gundhi, Infantino y Bassi (2604.19696), Tang y otros (2512.13675). Matiz: Mitrakos y otros (2601.03214, solo resumen): el entrelazamiento newtoniano, por sí solo, no implica gravitones. No se halló ningún experimento ya realizado."
+  },
+  {
+    "id": "F16",
+    "tema": "Unificación por información o entropía",
+    "titulo": "On the supposed mass of entropy and that of information",
+    "autores": [
+      "Didier Lairez"
+    ],
+    "anio": 2024,
+    "donde": "arXiv:2401.15104",
+    "enlace": "https://arxiv.org/abs/2401.15104",
+    "tipo": "crítica",
+    "aporta": "Rebate la equivalencia masa-energía-información de Vopson (3,19×10⁻³⁸ kg por bit a 300 K): el término TΔS no tiene masa, y la irreversibilidad lógica no es la termodinámica.",
+    "postura": "en contra",
+    "leida": "parcial",
+    "etiqueta": "respaldada",
+    "nota": "Leído en gran parte. La etiqueta es de la crítica; la tesis de Vopson queda como especulación sin medición conocida. Lairez también niega generalidad a Landauer, postura minoritaria: la revisión de Bormashenko (Entropy 2024, DOI 10.3390/e26050423, parcial) ve apoyo experimental a kT·ln 2 y recoge la crítica de Norton. No se abrieron los originales de Landauer ni de Vopson. Sobre la «segunda ley de la infodinámica»: Crecraft (Entropy 2025, DOI 10.3390/e27010022, solo resumen) dice que deja preguntas clave sin responder; no se halló refutación directa revisada por pares."
+  },
+  {
+    "id": "F17",
+    "tema": "Unificación por información o entropía",
+    "titulo": "On the roles of function and selection in evolving systems",
+    "autores": [
+      "Wong",
+      "Cleland",
+      "Arend",
+      "Bartlett",
+      "Cleaves",
+      "Demarest",
+      "Prabhu",
+      "Lunine",
+      "Hazen"
+    ],
+    "anio": 2023,
+    "donde": "PNAS",
+    "enlace": "https://doi.org/10.1073/pnas.2310223120",
+    "tipo": "original",
+    "aporta": "Propone una ley: la información funcional de un sistema aumenta si muchas de sus configuraciones pasan por selección para una o más funciones. Quiere abarcar minerales, estrellas y vida.",
+    "postura": "a favor",
+    "leida": "parcial",
+    "etiqueta": "hipótesis",
+    "nota": "Leído por pasajes. La cantidad depende de la función y el contexto elegidos. Aplicación de los mismos autores: Hazen y Wong (PNAS Nexus 2024, DOI 10.1093/pnasnexus/pgae248, parcial): minerales de 22,5 a 113,3 bits, con máximo estimado de 138,6. Antecedente «it from bit»: Wheeler, «Information, Physics, Quantum: The Search for Links» (1989, https://philarchive.org/archive/WHEIPQ, parcial), que lo presenta como hipótesis de trabajo, no como resultado."
+  },
+  {
+    "id": "F18",
+    "tema": "Unificación por información o entropía",
+    "titulo": "Complexity myths and the misappropriation of evolutionary theory",
+    "autores": [
+      "Michael Lynch"
+    ],
+    "anio": 2025,
+    "donde": "PNAS",
+    "enlace": "https://doi.org/10.1073/pnas.2425772122",
+    "tipo": "crítica",
+    "aporta": "Critica a la vez la teoría del ensamblaje y la ley de Wong y Hazen: índice arbitrario (duplicar la muestra lo sube un 50 % sin cambio real), confusión entre mutación y selección, y definiciones poco útiles de función e información. No hay prueba de que la selección busque complejidad.",
+    "postura": "en contra",
+    "leida": "completa",
+    "etiqueta": "respaldada",
+    "nota": "Leído casi entero (PMC12167962); texto de opinión argumentada. Teoría del ensamblaje, original: Sharma y otros (Nature 2023, DOI 10.1038/s41586-023-06600-9, solo resumen). Otra crítica: Ozelim, Zenil y otros (arXiv:2408.15108, parcial) la reducen a compresión de datos; proponen una métrica rival. Defensa: Kempes y otros (DOI 10.1038/s44260-025-00049-9, solo resumen)."
+  }
+]

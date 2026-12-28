@@ -1,0 +1,41 @@
+{
+ "papel": "fe_filosofia",
+ "ronda": 2,
+ "objecion_principal": {
+  "titulo": "El teorema 3 no es «el mismo cálculo» para los testigos, y ahí está el tercer límite de la teoría",
+  "texto": "La sección 4 dice: «Es el mismo cálculo para genes, copistas y testigos; lo que cambia es k». La fórmula k(1−ε)/ε es correcta bajo su supuesto (el error se reparte por igual entre k opciones). La frase que la extiende a testigos no lo es. Lo que pesa en un testimonio es P(lo afirma | ocurrió) / P(lo afirma | no ocurrió) = p/q. Son dos números distintos: callar u olvidar no es lo mismo que afirmar algo falso. El teorema los ata mediante un solo ε y fija q = ε/k. Además, los errores humanos no se reparten por igual: van hacia lo que se espera, se teme o se desea, y ese es justo el punto en disputa en los relatos religiosos. Contar maneras de equivocarse no mide eso. Con k grande la fórmula infla el acuerdo de los creyentes; con k pequeño lo rebaja. En los dos casos el resultado sale del supuesto, no de los testigos.",
+  "evidencia": "Cálculo propio en /tmp. Con ε = 0,05 y k = 1000 el teorema da un peso de 19 000 por fuente; si el 90 % de los errores va a la versión esperada, el peso real es 21, con los mismos ε y k. Con p = 0,95, q = 0,3 da 3,2, y con p = 0,4, q = 0,001 da 400: el testigo que calla más a menudo pesa más. Las propias fichas usan dos parámetros: FE15 (Earman: Pr(t|M) = p y Pr(t|¬M) = q) y MA11 (Bovens y Hartmann: aciertos p, falsos positivos q). La teoría dice recuperar a Earman (sección 8), pero el teorema 3 solo cubre un caso particular. Fichas consultadas en fuentes.json, no los originales.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Escribir el peso general p/q, presentar k(1−ε)/ε como caso de errores uniformes y retirar «lo que cambia es k». Para testigos, decir que q depende de las expectativas y que no está estimado."
+ },
+ "otras": [
+  {
+   "titulo": "Resurrección: se dice que falta un dato, y faltan al menos cuatro",
+   "texto": "La sección 11 afirma que no se calcula la probabilidad de la resurrección porque «falta saber con qué frecuencia nace una convicción así sin el suceso». Con ese número tampoco se podría calcular. Faltan la previa, que es el centro de la disputa entre Hume y sus críticos; P(convicción | suceso); el peso de lo no considerado; y saber si se cumple P2. Presentarlo como un solo hueco empírico oculta que creyente y ateo discrepan antes de mirar los datos. Contradice además la propia fórmula de la probabilidad final.",
+   "evidencia": "Cálculo propio, con dos hipótesis: con la frecuencia ya conocida (10⁻⁶) y P(convicción | suceso) = 1, la probabilidad final es 99,99 % con previa 10⁻², 50 % con 10⁻⁶ y 0,01 % con 10⁻¹⁰.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Enumerar todo lo que falta y decir que la previa no la da la historia: es un desacuerdo filosófico que la teoría no resuelve."
+  },
+  {
+   "titulo": "El techo de los testimonios depende de un S que lo deja vacío o lo hace fallar",
+   "texto": "La tabla de la sección 6 elige como corte el «estado completo de la primera comunidad» y dice que «hay techo». Si S es de verdad completo, incluye qué vio y recordó cada uno: algunos de esos estados pueden ser enormemente más probables con el suceso que sin él, y el máximo de r(s) puede ser tan grande que no limita nada. Si S se resume en algo estimable, como «hubo convicción», P2 deja de cumplirse, porque los relatos dependen de detalles omitidos. Afinar S nunca baja el máximo de r. La casilla advierte de otras rutas y de que r no está estimado, pero no de este dilema, y el lector entiende que existe un tope útil.",
+   "evidencia": "Contraejemplo propio. Con (convicción por ver, convicción por otra causa, sin convicción) = (0,6; 0,2; 0,2) con H y (0,0001; 0,0999; 0,9) con N, el corte resumido da un máximo de 8. Un relato con probabilidad 0,9 si vieron y 0,05 en los otros casos da BF = 11,2 y lo supera. Con el corte fino el máximo es 6000.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Decir que hoy no hay un techo informativo para los testimonios, o definir un S concreto, justificar P2 para él y dar un intervalo de r(s)."
+  },
+  {
+   "titulo": "«Creencia» se usa como etiqueta de un solo lado, y falta un tercer caso",
+   "texto": "La tabla divide la fe en creencias que predicen huellas distintas y creencias que no. Falta el caso más discutido: que P(E|H) no esté definida, porque no hay acuerdo sobre qué haría Dios. Ahí no se cumple P(E|H) = P(E|N), así que el teorema 4 no se aplica, y tampoco se puede evaluar «como cualquier hipótesis». Además, el teorema 4 es simétrico: si dos posturas predicen lo mismo, la rival (por ejemplo, el naturalismo) queda igual de indecisa por las huellas. La tabla solo llama «creencia» a la religiosa, y el texto no menciona el ateísmo. Tampoco avisa de que casi cualquier afirmación puede pasar a esa casilla añadiendo un supuesto que iguale las predicciones (un mundo creado con aspecto antiguo), lo que protege sin mérito a la creencia.",
+   "evidencia": "03_TEORIA.md, sección 4 (teorema 4) y las dos filas «Fe» de la sección 6. La palabra «ateísmo» no aparece en el documento. Las fichas FE1 y FE2 recogen que se discute qué cabe esperar de Dios. El argumento del supuesto añadido es de memoria (Duhem, Quine, Flew).",
+   "gravedad": "seria",
+   "que_la_resolveria": "Añadir la fila «probabilidad no definida», aplicar la misma etiqueta a la postura rival y advertir del coste de los supuestos añadidos para evitar la prueba."
+  },
+  {
+   "titulo": "Craig y Tipler están mal clasificados como «coincidencias numéricas»",
+   "texto": "La sección 2 descarta las coincidencias numéricas porque «fallaron Craig en 1699 (MA10) y Tipler (FE5)». Ninguno sirve de ejemplo. Según la ficha, Craig propuso una ley de pérdida de credibilidad de un testimonio transmitido: es un antepasado de esta teoría, no del enfoque descartado. Tipler intentó deducir a Dios de la cosmología. Así el fracaso más cercano se carga a un rival, y la sección 9 no lo cita entre los antecedentes.",
+   "evidencia": "fuentes.json, MA10: «Primera ley matemática conocida en esta búsqueda sobre la pérdida de credibilidad de una historia transmitida» y «Vale como antecedente y advertencia: mezclar una ley de decaimiento con fe y fechas ya se hizo y falló como método». FE5: «deducir a Dios y la resurrección desde la cosmología». Originales no abiertos.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Mover a Craig a la fila de huellas, como antecedente fallido por usar tasas supuestas, citarlo en la sección 9 y buscar otro ejemplo para las coincidencias numéricas."
+  }
+ ]
+}

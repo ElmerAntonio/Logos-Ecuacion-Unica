@@ -1,0 +1,90 @@
+{
+ "papel": "escéptico e historiador",
+ "ronda": 5,
+ "objecion_principal": {
+  "titulo": "La «prueba decisiva» PF2 no pone a prueba la teoría: solo comprueba que unas palabras se copian peor que otras",
+  "texto": "PF2 compara un modelo donde todas las palabras fallan igual con otro de palabras propensas y lectura fácil. Que existen lecturas fáciles y errores repetidos ya lo sabe la crítica textual: el propio documento lo dice en el teorema 3 y lo cita en CO6 (poligénesis). El programa no calcula cuello, pendiente, desvío ni costo; solo resta dos pérdidas. Si PF2 sale bien, no apoya el balance ni la unión entre áreas, solo un modelo de errores más realista. Debe llevar el mismo aviso que PF1, o añadir una predicción que salga del balance y no de la estemática corriente.",
+  "gravedad": "seria",
+  "evidencia": "03_TEORIA.md:232-235 y 91-92; textos_copiados.py:85-96 (comparar() solo calcula dos pérdidas); fuente CO6"
+ },
+ "otras": [
+  {
+   "titulo": "El cuarto término no explica la mayor parte del fallo que se le atribuye",
+   "texto": "La sección 4 dice que la versión 4 «dejaba fuera la causa principal de su propio fallo», o sea, el costo del modelo. Las cifras propias no lo muestran. Si el modelo corriente fuera la verdad, quien usa el libre perdería en promedio 13,3 + 8,9 = 22,2 bits, y perdió 64,3. Quedan unos 42 bits sin explicar. Atribuir el resto al costo de un modelo verdadero desconocido no es una explicación: el costo se define como lo que falta por explicar. La sección 7 es prudente («una lectura posible»); la sección 4 no.",
+   "gravedad": "seria",
+   "evidencia": "03_TEORIA.md:64, 150, 193-196; resultados_costo.json, entrada «todas»"
+  },
+  {
+   "titulo": "«Un modelo malo pesa más cuantas más copias hay» confunde proporción con cantidad",
+   "texto": "En bits, el costo es mínimo con las 19 copias juntas (8,9) y mayor con cada rama sola (16,1, 23,1 y 31,8). Lo que sube es la proporción, porque lo que falta baja aún más. Además se comparan tres ramas distintas y su unión, no una serie que añada copias una a una. Un lector no especialista entenderá que añadir copias empeora el daño, y ocurre lo contrario.",
+   "gravedad": "menor",
+   "evidencia": "03_TEORIA.md:188-196"
+  },
+  {
+   "titulo": "El «resultado exacto» del techo con fuga falla si una huella es imposible bajo N en algún estado",
+   "texto": "La fórmula necesita que P(E|s,N) > 0 siempre que P(E|s,H) > 0. El teorema 2 declara su condición de soporte; el techo con fuga no declara la suya. La prueba del repositorio no puede detectarlo, porque sortea probabilidades siempre positivas. Es justo el caso que importa: una hipótesis que permite una vía de conservación que la otra excluye.",
+   "gravedad": "seria",
+   "evidencia": "Contraejemplo: dos estados con probabilidad 0,5 bajo H y N; P(E|s,H) = 0,2 y 0,9; P(E|s,N) = 0,2 y 0. El factor de Bayes real es 5,5, y la suma sobre los estados con peso bajo N da 1."
+  },
+  {
+   "titulo": "El techo con fuga ya no limita nada por sí mismo",
+   "texto": "El producto r(s)·c(s,E) es el cociente de probabilidades conjuntas P(s,E|H)/P(s,E|N). La fórmula reescribe la definición del factor de Bayes. Como c no tiene cota, cualquier factor cabe bajo el techo eligiendo un c suficiente. Sirve como pregunta («¿de dónde sale c?»), pero la palabra «techo» sugiere un límite que solo existe si c se acota con datos aparte.",
+   "gravedad": "menor",
+   "evidencia": "03_TEORIA.md:80-83 y 225"
+  },
+  {
+   "titulo": "El experimento no mide lo que la guía promete: puede dar «apoyo» sin recuperar mejor el texto",
+   "texto": "La guía dice que se quiere saber si «se recupera mejor el texto original». PF2 mide bits de confianza, no palabras recuperadas. El programa ya calcula los errores, pero la regla no los usa. Hay que publicar ambas medidas y corregir la promesa de la guía.",
+   "gravedad": "seria",
+   "evidencia": "Simulación propia con tasa 0,05, forma 0,4 y preferencia 0,6, 60 veces: «apoyo» en 58 de 60, pero las palabras mal reconstruidas pasaron solo de 6,65 a 6,22 de media, y el segundo modelo acertó más palabras en el 42 % de los casos."
+  },
+  {
+   "titulo": "Con tasas de error más bajas, el experimento casi seguro quedará inconcluso",
+   "texto": "La potencia que se destaca (94 de cada 100) supone una tasa de 0,05: unos 9 cambios por persona en los 181 lugares que cuenta el programa. En la tradición artificial Notre besoin, con 1015 palabras y 13 copias, se contaron 118 variantes, lo que sugiere cerca de 1 por cada 100 palabras y copia (cálculo aproximado mío). Como por debajo de 0,04 tampoco puede fallar, el diseño puede no enseñar nada. Falta una prueba piloto que mida la tasa, o un texto más largo. La teoría solo avisa para 0,02.",
+   "gravedad": "seria",
+   "evidencia": "Con tasa 0,01 y el segundo modelo cierto, apoyo en 6 de 60 casos; con 0,005, en 2 de 60. Variantes de Notre besoin: https://scispace.com/pdf/analysis-of-variation-significance-in-artificial-traditions-1qyu1biqhs.pdf"
+  },
+  {
+   "titulo": "El texto y las condiciones de copia no permiten generalizar a copistas antiguos, y la guía no lo dice",
+   "texto": "Son 21 personas de hoy que copian una vez, en unos 25 minutos, un cuento en español moderno. El primer turno copia un texto impreso y los otros dos copian letra manuscrita, pero el modelo supone la misma tasa en todas las copias. No hay corrector, ni copista profesional, ni varios modelos a la vista, ni ejemplares perdidos, y el árbol se conoce de antemano. Además, el cuento contiene palabras poco corrientes para muchos lectores («bordón», «guayacán», «gato solo»), que pueden crear por sí mismas los «lugares propensos» que se buscan. Un resultado favorable valdría para este texto y este grupo. No basta para sostener la parte de «historia» de la teoría.",
+   "gravedad": "seria",
+   "evidencia": "experimento/original.txt:1; experimento/hojas.html:4-9; 03_TEORIA.md:233-235; textos_copiados.py:38-53 (un solo ρ para todo el árbol)"
+  },
+  {
+   "titulo": "La protección de los estudiantes es incompleta: se les oculta el propósito sin prever su aceptación ni su retirada",
+   "texto": "La guía manda no avisar que se estudian los errores hasta terminar. Pide autorización a la dirección y a los acudientes, pero no dice que haya que informarles de esa ocultación. Tampoco pide la aceptación del propio estudiante, ni dice que puede negarse o retirar su hoja sin consecuencias, ni qué se hace con las hojas al acabar. «Solo el código» no equivale a anónimo: el docente conoce la letra y sabe quién copió en cada turno, y los errores de escritura pueden avergonzar a alguien.",
+   "gravedad": "seria",
+   "evidencia": "experimento/hojas.html:9-10"
+  },
+  {
+   "titulo": "PF3 puede cumplirse casi por construcción",
+   "texto": "PF3 espera que el desvío estimado sea mayor donde el modelo simple más se equivoca. Pero el desvío es cero por construcción con el modelo libre y aparece al ajustar lugares propensos, y esa misma desigualdad es lo que hace fallar al modelo simple. Las dos cantidades comparten causa y están en bits totales, así que también tenderían a crecer con el largo del texto y el número de cambios. Haría falta normalizar por lugar y por cambio, y mostrar que el desvío predice mejor que la simple desigualdad de ritmos.",
+   "gravedad": "seria",
+   "evidencia": "03_TEORIA.md:184 y 234; predicciones_registradas.json, PF3"
+  },
+  {
+   "titulo": "4QDanᶜ no contiene «Daniel 8-11»: conserva partes de los capítulos 10 y 11",
+   "texto": "La prueba describe la copia 4QDanᶜ (4Q114) como «Daniel 8-11». Lo conservado es Daniel 10:5-9, 10:11-16, 10:21-11:2, 11:13-17 y 11:25-29. No hay nada de los capítulos 8 ni 9. El aviso de que «no conserva 9:24-27» se queda corto. El mismo error está en la ficha de fuentes.",
+   "gravedad": "seria",
+   "evidencia": "verificacion_ecuacion_logos.py:244; fuentes.json:1327; https://dssenglishbible.com/scroll4Q114.htm"
+  },
+  {
+   "titulo": "El margen de «Daniel 2 y 7» usa la fecha de un rollo que no contiene esos capítulos",
+   "texto": "La prueba afirma que hay una «copia» de Daniel 2 y 7 al menos 575 años anterior a la división de Roma. El cálculo toma 100 a. C., la misma fecha usada para 4QDanᶜ, que solo conserva partes de Daniel 10 y 11. El margen seguiría siendo de siglos con un rollo más tardío, pero la cifra y la palabra «copia» no están respaldadas. Hay que citar el manuscrito que sí tenga esos capítulos, con su fecha.",
+   "gravedad": "seria",
+   "evidencia": "verificacion_ecuacion_logos.py:242 y 246 (margen(100, 476))"
+  },
+  {
+   "titulo": "Se promete usar siempre la fecha más desfavorable y no se hace",
+   "texto": "El comentario dice: «Se usa SIEMPRE la fecha más tardía posible del manuscrito». Pero para Daniel la prueba usa 100 a. C. y afirma «al menos ~126 años», mientras el mismo mensaje reconoce otra fecha paleográfica, 100-50 a. C., que daría 76. En Isaías, «al menos 75 años (peor caso)» es el extremo de un intervalo de 2σ, es decir, cerca del 95 %, no el peor caso posible; y el carbono 14 fecha la piel, no la escritura.",
+   "gravedad": "seria",
+   "evidencia": "verificacion_ecuacion_logos.py:237, 240-245"
+  },
+  {
+   "titulo": "Daniel 9 figura como profecía con manuscrito anterior, aunque el estudio reconoce que ningún fragmento de Qumrán conserva 9:24-27",
+   "texto": "El criterio contra el sesgo exige un manuscrito fechado antes del cumplimiento y marca «Daniel 9» como cumplido. Sin embargo, el propio registro dice que ninguno de los fragmentos de Daniel de Qumrán conserva 9:24-27; 4QDanᵉ tiene solo 9:12-17. Que el pasaje ya existiera es una inferencia razonable a partir del libro, no un manuscrito del pasaje. Otra prueba junta el rótulo «copia 4QDanᶜ» con la fecha 163 a. C., que es la de composición propuesta por los críticos, no la de la copia. Deben separarse tres cosas: fecha de composición, copia del libro y copia del pasaje.",
+   "gravedad": "seria",
+   "evidencia": "verificacion_ecuacion_logos.py:292-300, 572 y 1287; predicciones_registradas.json:53"
+  }
+ ]
+}

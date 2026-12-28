@@ -1,0 +1,41 @@
+{
+ "papel": "historiador y filólogo",
+ "ronda": 2,
+ "objecion_principal": {
+  "titulo": "El teorema 3 no es «el mismo cálculo» para copistas y testigos: borra la dirección del error",
+  "texto": "El teorema 3 supone que toda lectura se estropea con la misma ε y que los k errores son igual de probables. De ahí concluye: «Es el mismo cálculo para genes, copistas y testigos; lo que cambia es k». En crítica textual eso es falso. El copista tiende a cambiar la lectura difícil por la fácil, y no al revés; ese es el fundamento de la lectio difficilior. Lo que decide es P(leer x | verdadero y) frente a P(leer y | verdadero x), dos números distintos que ningún k único recoge. Con la fórmula de la teoría la mayoría de copias independientes gana siempre (si k(1−ε)/ε > 1); con error dirigido, una copia puede pesar más que dos. En testigos falla lo mismo: una expectativa compartida empuja a todos hacia el mismo relato, y eso no equivale a tener «pocas maneras de equivocarse». El teorema como cálculo condicional es correcto; lo falso es trasladarlo a la historia cambiando solo k.",
+  "evidencia": "Contraejemplo con números inventados para ilustrar: x fácil, se altera un 5 % (3 alternativas iguales); y difícil, se altera un 40 % y el 90 % de esas veces pasa a x. Cada copia que lee x multiplica por 0,95/0,36 = 2.64, no por 57. Dos copias con x contra una con y: 6.96/36 = 0.19, gana y; la fórmula de la teoría da 57 a favor de x. La propia ficha MA6 (Cisne y otros, 2010) dice que la lectio difficilior se deduce de la teoría de la información y la mide en Lucrecio, y la teoría no la usa. Además hay un error de lectura en el ejemplo: 361 y 57 son el peso de CADA fuente, no de «una coincidencia»; dos fuentes que coinciden dan 361² = 130 321 y 57² = 3 249.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Escribir el factor general P(x|x)/P(x|y) por fuente, con k uniforme solo como caso particular; retirar «es el mismo cálculo… lo que cambia es k» para copistas y testigos; corregir 361 y 57 (por fuente, no por coincidencia)."
+ },
+ "otras": [
+  {
+   "titulo": "La contaminación está mal situada: la que ocurre por debajo del arquetipo no rompe el corte",
+   "texto": "P2 dice que no se cumple si hay «contaminación entre copias», y la tabla 6 dice que «el arquetipo es un corte solo si no hubo contaminación». Si los manuscritos descendientes del arquetipo se mezclan entre sí, todo lo que contienen sobre el original sigue viniendo del arquetipo: el corte se mantiene. Lo rompe solo la contaminación extraestemática, es decir, lecturas que llegan de fuera del arquetipo, o una cita independiente. Para un subarquetipo de una sola rama sí importa la mezcla con otras ramas. La teoría confunde dos cosas que la estemática separa: la mezcla impide dibujar el árbol, pero no crea información nueva sobre el original. El error tiene efectos: niega el corte donde existe, y la cláusula «sin contaminación» de PH1, sin definir de qué clase, deja una salida fácil si la predicción falla.",
+   "evidencia": "Cálculo exacto en binario, error 0,1: X→S→A, B copia de S o de A, C copia de S, A o B. Resultado: I(X;E|S) = 0, con I(X;S) = 0,531, I(X;E) = 0,358 e I(X;S|E) = 0,173 bits: el balance se cumple entero con contaminación. En el capítulo de Chiesa (CO7), consultado con extractor automático, la contaminación tratada es la «horizontal transmission» entre testigos; el extractor no halló allí la extraestemática, así que CO7 no respalda el «solo si» tal como está escrito.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Cambiar la condición por «ninguna lectura llega por una vía ajena al arquetipo» y precisar en PH1 qué contaminación excluye y cómo se detecta antes de ver el resultado."
+  },
+  {
+   "titulo": "Craig (1699) está clasificado como «coincidencia numérica», y es un antecedente del enfoque elegido",
+   "texto": "La tabla 2 pone a Craig como fracaso de las «coincidencias numéricas». Craig no buscaba coincidencias: propuso una ley de pérdida de credibilidad por cadena de testigos, copias escritas, tiempo y distancia. Es un antepasado directo de «huellas y pérdida de información». Al colocarlo en la fila descartada, la tabla atribuye su fracaso a la causa equivocada y oculta que el fallo pertenece a la familia elegida: tasas supuestas y no medidas, que es la situación actual de la fila de testimonios. Tampoco figura entre los antecedentes de la sección 9, donde también falta Cisne y otros (2010), que ya midió en bits variantes de manuscritos.",
+   "evidencia": "Ficha MA10 del propio repositorio: «Vale como antecedente y advertencia»; «sus tasas son supuestos, no mediciones». Traducción francesa enlazada en MA10, consultada con extractor automático: tres fuentes de disminución de la probabilidad histórica (testigos, distancia y tiempo) y, en la proposición XVI, una sospecha f por cada transcripción. Ficha MA6: 0,26 ± 0,20 bits en 756 alternativas de Lucrecio.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Mover a Craig a la fila de huellas, en la columna «en contra», y citar MA10 y MA6 en la sección 9."
+  },
+  {
+   "titulo": "Los «64 bits en vez de 5» se atribuyen a errores repetidos sin aislar la causa",
+   "texto": "La sección 9 presenta los 64 bits como la medida de «cuánto engaña suponer independientes unas copias que repiten errores». La poligénesis filológica es repetición espontánea e independiente. La teoría reconoce que los autores introdujeron a propósito algunas mutaciones repetidas, y eso es intervención, no poligénesis; no dice cuántas fueron ni da ficha para ese dato. Además, el modelo de errores repetidos no explica la cifra completa, y el total depende de muy pocas posiciones. No se puede usar como tamaño del efecto ni como apoyo para trasladarlo a los manuscritos.",
+   "evidencia": "resultados_errores.json: el modelo restringido da de media 31,1 bits, intervalo 9,9 a 60,5, frente a 64,3 observados. Recalculado con su código: las posiciones 197, 178 y 194 suman 45,6 de los 64,3 bits (71 %) y las cinco mayores, 56,0 (87 %). No pude abrir el artículo de Randall para contar las mutaciones deliberadas.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Contar y excluir las mutaciones introducidas a propósito, repetir el cálculo, publicar el reparto por posición y decir «64 bits con el modelo libre, de los que los errores repetidos explican unos 31 de media»."
+  },
+  {
+   "titulo": "La tabla de textos toma el «original» como un estado único",
+   "texto": "La fila de textos define X = original. Muchas obras tuvieron borradores, versiones de autor o redacción por etapas, y entonces dos lecturas pueden ser ambas auténticas y el acuerdo o desacuerdo entre ramas no mide pérdida. No está entre las condiciones de la fila ni entre los fallos de P2, aunque afecta a la prueba que la teoría llama decisiva para la historia: las tradiciones artificiales de PH3 tienen por diseño un original único y no pondrían a prueba este supuesto.",
+   "evidencia": "Ficha HI1 del propio repositorio: el original de Chaucer era probablemente un borrador de trabajo. Chiesa (CO7), con extractor automático: «many works originally have more than one version, often made by the author himself over time»; en esos casos «all readings might be 'true'».",
+   "gravedad": "menor",
+   "que_la_resolveria": "Añadir «original único» como condición de la fila y decir que PH3 solo valida la teoría en tradiciones con original único."
+  }
+ ]
+}

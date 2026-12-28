@@ -1,0 +1,41 @@
+{
+ "papel": "escéptico y estadístico",
+ "ronda": 4,
+ "objecion_principal": {
+  "titulo": "El «patrón común en las tres áreas» compara tres cosas distintas y una fila está mal rotulada",
+  "texto": "La tabla dice «Con lo desconocido incluido: 64,3 bits reales» para la vida. Es al revés: 64,3 es lo que pierde quien NO incluye lo desconocido (usa el modelo libre). Cuando se incluyen las posiciones más propensas, la pérdida BAJA a 34,6. En cosmos y fuerzas la tercera columna sí es el error al dejar libre lo que faltaba, y SUBE. Así, la fila de la vida mide el costo de un modelo equivocado en un solo caso real; la de cosmos, una desviación típica publicada; la de fuerzas, el efecto de mover a mano una masa por un factor 10. No son la misma magnitud ni el mismo mecanismo. Además, en cosmos y fuerzas el «patrón» no podía fallar: con regularidad y sin información añadida, dejar libre un parámetro nunca reduce el error ([F⁻¹]ᵢᵢ ≥ 1/Fᵢᵢ). Y «lo que limita no es la falta de datos» (sección 12.5) es falso como contraste: medir mejor τ o ver las partículas intermedias es precisamente tener más datos. El velo de gas, por otra parte, no era algo «que no se conocía»: es un parámetro del modelo que se mide. Avisar de que los casos se eligieron después no corrige nada de esto.",
+  "evidencia": "03_TEORIA.md §7: «Observada es lo que pierde quien usa el modelo libre»; tabla: modelo libre 64,3, modelo corriente 34,6. 05_FUERZAS.md §4, tabla del patrón. La cota [F⁻¹]ᵢᵢ ≥ 1/Fᵢᵢ es álgebra de matrices definidas positivas.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Retirar la tabla y el punto 12.5, o rehacerla con una sola magnitud definida igual en las tres áreas (error con el estorbo fijo y error con el estorbo libre), corregir la fila de la vida, decir que la dirección está garantizada por la matemática y borrar «no es la falta de datos»."
+ },
+ "otras": [
+  {
+   "titulo": "La correspondencia X, S, E es forzada: S no es un cuello, sino un parámetro que confunde",
+   "texto": "La misma cosa ocupa dos filas: «Cuello S: la física de las energías intermedias» y «Lo que confunde: las partículas intermedias». En la teoría, S es un estado por el que pasa la información de X (X→S→E). Aquí el espectro intermedio es otra causa de las intensidades (X→E←S). Si es independiente de X, I(X;S) = 0 y P2 falla del todo: el techo I(X;E) ≤ I(X;S) diría que las intensidades no enseñan nada de la unión. Todo lo que se sabe entra por el «desvío». Tampoco X es un «suceso pasado» como pide P1: la energía de unión es una propiedad de las leyes, y mirar a menor energía no es una copia en el tiempo. La sección no avisa de que P2 falla ni calcula ninguno de los tres términos de la ecuación central.",
+   "evidencia": "Cálculo propio lineal y gaussiano, a un lazo, con previas elegidas por mí (M_X 1 década, 1/α_U 5, masa de supersimetría media década, independientes) y los errores de medida del documento: I(X;S)=0; I(X;E)=12,4 bits; desvío 18,1; pendiente 5,7. Se cumple 12,4 = 0 − 5,7 + 18,1 con todo en el desvío. Las cifras cambian con las previas; el cero y el fallo de P2, no, mientras X y S sean independientes.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Decir que es una analogía y que P2 no se cumple, o definir S como estado por el que pasa X y dar los tres términos. Quitar una de las dos filas."
+  },
+  {
+   "titulo": "«Lo que limita no es la precisión de las medidas» y el «53 veces» salen de ignorar el tercer dato",
+   "texto": "El factor 2 aparece al mover la masa de 1 a 10 TeV, un intervalo elegido a mano, sin exigir que las tres líneas se junten. Pero la sección 2 dice que hay tres medidas; con dos incógnitas más la perilla son tres y tres. Si se impone la unión, que es el X de la tabla, α_s fija la perilla y también M_X. Entonces el error cae a cerca de un 10 % y lo domina la precisión de α_s: lo contrario de lo afirmado. En la realidad hay muchas masas y umbrales, y la incertidumbre es mayor, pero eso el cálculo no lo incluye. El conteo general (3 datos, 2 incógnitas, 1 sobrante; con perilla, 0) es correcto; lo incorrecto es olvidarlo aquí. El «53» es un cociente entre una desviación típica y un salto arbitrario.",
+   "evidencia": "Copia de fuerzas.py en /tmp, resolviendo la masa que exige cada α_s: 0,1171 → 2,8 TeV y log₁₀M_X = 16,02; 0,1180 → 2,3 TeV y 16,04; 0,1189 → 1,6 TeV y 16,10 (la rejilla del programa añade ruido de unas centésimas). Es ±0,04 décadas, un 10 %, frente a la mitad del texto.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Dar el error de M_X con las tres medidas y la perilla libre, declarar el intervalo de masas como previa y retirar «no es la precisión» y «53 veces», o limitarlo a «sin exigir que se unan»."
+  },
+  {
+   "titulo": "«A 3 errores», «a 1 error» y «compatible» omiten el error del cálculo y evidencia en contra de su propia fuente",
+   "texto": "El número de errores divide solo por el error de la medida. El paso de uno a dos lazos mueve α_s 0,011, doce veces ese error, y con otra relación de masas el resultado cambia varios errores. Por eso «cerca, a 1 error» a 3 TeV no mide un acierto. CO16 lo advierte: el buen encuentro es «en cierta medida accidental» y, a 1 TeV con masas desiguales, predice 0,126. El texto no da ese 0,126. Y la tabla del protón pone «compatible» a la supersimetría solo por la vía de e⁺π⁰: la fuente dice que en el modelo mínimo la desintegración suele ser más grave por otra vía (operadores de dimensión cinco). La ficha CO16 del repositorio anota que ese modelo «está en apuros por el protón», y 05_FUERZAS.md no lo dice. Va contra la regla 8 del proyecto.",
+   "evidencia": "resultados_fuerzas.json: susy_1TeV 0,1100 a un lazo y 0,1207 a dos. CO16 (PDG 2026, §92.2 y §92.5, abierta): «this near perfection is to some extent accidental»; «α₃(m_Z) ≃ 0,126»; «nucleon decay tends to be more severe in the minimal SUSY SU(5) model».",
+   "gravedad": "seria",
+   "que_la_resolveria": "Añadir un error teórico o quitar los «errores» de las filas con supersimetría; citar el 0,126; cambiar «compatible» por «compatible por esta vía; el modelo mínimo tiene problemas por otra»."
+  },
+  {
+   "titulo": "«Ya estaba publicada» atribuye a CO19 y CO20 más de lo que dicen, y falta el antecedente directo",
+   "texto": "Según sus resúmenes, CO19 trata parámetros relevantes e irrelevantes en física estadística (difusión, energía libre) y CO20 un formalismo general de canales cuánticos. Ninguno menciona allí la gran unificación, las tres intensidades ni el protón. La tabla de correspondencias es, por tanto, una extrapolación propia. Lo que sí estaba publicado, desde 1992, es que las partículas intermedias dominan la incertidumbre del encuentro, y no se cita. Además, una huella «casi borrada» no es una huella débil como dato: la búsqueda del protón es justo lo que el texto usa para descartar el cruce en 10¹³ GeV.",
+   "evidencia": "Abiertos los resúmenes de arXiv 1710.05787 y 1206.7004 (solo resúmenes, no el texto completo) y de Langacker y Polonsky, arXiv hep-ph/9210235, Phys. Rev. D 47, 4028: estiman incertidumbres por umbrales bajos y altos y una escala M_SUSY efectiva que «may differ considerably from the typical new particle masses».",
+   "gravedad": "menor",
+   "que_la_resolveria": "Escribir «el marco general está publicado; aplicarlo a las tres intensidades es una analogía nuestra» y citar a Langacker y Polonsky."
+  }
+ ]
+}

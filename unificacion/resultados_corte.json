@@ -1,0 +1,255 @@
+{
+ "aviso": "Análisis posteriores a ver los datos.",
+ "control_balance": {
+  "30": {
+   "antes_del_corte": 73.67514068535979,
+   "despues_directa": 10.29980153055867,
+   "error": 0.1751636422535155,
+   "despues_por_resta": 10.299801530558739,
+   "prevista": 83.97494221591853,
+   "error_prevista": 0.17516364225351552,
+   "observada": 81.3470322146654,
+   "cociente": 0.9687060219166787
+  },
+  "37": {
+   "antes_del_corte": 161.20098640546462,
+   "despues_directa": 24.727099888348135,
+   "error": 0.2933238503908561,
+   "despues_por_resta": 24.727099888348192,
+   "prevista": 185.9280862938128,
+   "error_prevista": 0.2933238503908561,
+   "observada": 156.93420415443532,
+   "cociente": 0.8440586211727048
+  },
+  "22": {
+   "antes_del_corte": 175.3949187313317,
+   "despues_directa": 9.119305758834045,
+   "error": 0.17465164624286716,
+   "despues_por_resta": 9.119305758833917,
+   "prevista": 184.51422449016562,
+   "error_prevista": 0.1746516462428672,
+   "observada": 146.03071696282433,
+   "cociente": 0.7914333833411721
+  },
+  "todas": {
+   "prevista": 5.786674392208448,
+   "error_prevista": 0.15619040886311927,
+   "observada": 64.25729517839521
+  }
+ },
+ "corte": {
+  "ramas": {
+   "30": {
+    "cambiadas": 7,
+    "vueltas": 7,
+    "limite_95": 2,
+    "potencia": {
+     "0.05": 0.525,
+     "0.1": 0.93,
+     "0.2": 1.0,
+     "0.3": 1.0
+    },
+    "con_otros_modelos": {
+     "codigo_genetico": {
+      "bajo": 0,
+      "media": 1.02,
+      "alto": 5,
+      "minimo": 0,
+      "maximo": 7
+     },
+     "restringido": {
+      "bajo": 0,
+      "media": 4.26,
+      "alto": 10,
+      "minimo": 0,
+      "maximo": 20
+     }
+    },
+    "propensas": 6,
+    "otras_variables": 61,
+    "otras": 218
+   },
+   "37": {
+    "cambiadas": 14,
+    "vueltas": 0,
+    "limite_95": 1,
+    "potencia": {
+     "0.05": 0.495,
+     "0.1": 0.825,
+     "0.2": 1.0,
+     "0.3": 1.0
+    },
+    "con_otros_modelos": {
+     "codigo_genetico": {
+      "bajo": 0,
+      "media": 0.29,
+      "alto": 2,
+      "minimo": 0,
+      "maximo": 3
+     },
+     "restringido": {
+      "bajo": 0,
+      "media": 1.29,
+      "alto": 4,
+      "minimo": 0,
+      "maximo": 5
+     }
+    },
+    "propensas": 3,
+    "otras_variables": 15,
+    "otras": 211
+   },
+   "22": {
+    "cambiadas": 15,
+    "vueltas": 15,
+    "limite_95": 4,
+    "potencia": {
+     "0.05": 0.97,
+     "0.1": 1.0,
+     "0.2": 1.0,
+     "0.3": 1.0
+    },
+    "con_otros_modelos": {
+     "codigo_genetico": {
+      "bajo": 0,
+      "media": 3.02,
+      "alto": 9,
+      "minimo": 0,
+      "maximo": 13
+     },
+     "restringido": {
+      "bajo": 5,
+      "media": 12.51,
+      "alto": 23,
+      "minimo": 2,
+      "maximo": 30
+     }
+    },
+    "propensas": 8,
+    "otras_variables": 63,
+    "otras": 210
+   }
+  },
+  "propensas": 17,
+  "cambiadas": 36,
+  "otras_variables": 139,
+  "otras": 639,
+  "esperadas": 7.937777777777778,
+  "p": 0.00044997750112494374
+ },
+ "repetidos": {
+  "real": {
+   "posiciones": 108,
+   "repetidos": 85
+  },
+  "libre": {
+   "posiciones": {
+    "bajo": 173,
+    "media": 182.36,
+    "alto": 190,
+    "minimo": 167,
+    "maximo": 194
+   },
+   "repetidos": {
+    "bajo": 4,
+    "media": 10.74,
+    "alto": 17,
+    "minimo": 3,
+    "maximo": 20
+   }
+  },
+  "codigo_genetico": {
+   "posiciones": {
+    "bajo": 171,
+    "media": 180.44,
+    "alto": 190,
+    "minimo": 165,
+    "maximo": 193
+   },
+   "repetidos": {
+    "bajo": 26,
+    "media": 36.34,
+    "alto": 46,
+    "minimo": 24,
+    "maximo": 50
+   }
+  },
+  "restringido": {
+   "posiciones": {
+    "bajo": 86,
+    "media": 88.48,
+    "alto": 90,
+    "minimo": 84,
+    "maximo": 90
+   },
+   "repetidos": {
+    "bajo": 92,
+    "media": 105.54,
+    "alto": 121,
+    "minimo": 79,
+    "maximo": 126
+   }
+  }
+ },
+ "reparto": {
+  "total": 64.25729517839508,
+  "mayores": [
+   [
+    197,
+    17.1
+   ],
+   [
+    178,
+    16.6
+   ],
+   [
+    194,
+    11.9
+   ],
+   [
+    43,
+    5.3
+   ],
+   [
+    17,
+    5.1
+   ],
+   [
+    171,
+    2.4
+   ]
+  ],
+  "tres": 0.7094921838877595,
+  "remuestreo": {
+   "bajo": 16.93191749824944,
+   "media": 63.37,
+   "alto": 121.0483739907549,
+   "minimo": 2.8215113673819325,
+   "maximo": 182.7137123244781
+  }
+ },
+ "cosmos": {
+  "por_corte": {
+   "30": {
+    "modos": 957,
+    "bits": 4.4526935025090655,
+    "error": 0.045715032088249445
+   },
+   "1600": {
+    "modos": 2563197,
+    "bits": 10.144757029667067,
+    "error": 0.0008833320836033466
+   },
+   "2500": {
+    "modos": 6254997,
+    "bits": 10.788289111534281,
+    "error": 0.0005654594220551101
+   }
+  },
+  "ideal_modos_planck": 9.723792867040865,
+  "planck_real": {
+   "sigma_lnA": 0.014,
+   "bits": 6.158570732864657
+  }
+ }
+}

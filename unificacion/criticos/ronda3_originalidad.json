@@ -1,0 +1,41 @@
+{
+ "papel": "originalidad",
+ "ronda": 3,
+ "objecion_principal": {
+  "titulo": "El punto 2 de «No lo encontramos publicado» es en parte la variación de ritmo entre posiciones, ya hallada en estos mismos datos",
+  "texto": "La sección 9 presenta como no encontrada «la prueba de que el corte no es limpio» sobre los datos de Randall. Su prueba más clara (17 posiciones de 36 vuelven a variar, frente a 7,9 esperadas) mide que unas posiciones cambian más que otras. Eso ya consta para estos datos: Randall y otros eligieron con ProtTest el modelo WAG con variación de ritmo gamma, con un peso AIC del 100 %, y escriben que la mayoría de las ramas evolucionó bajo selección purificadora. Un trabajo posterior de Douglas y Bromham, en Systematic Biology, que la teoría no cita, reanaliza la misma genealogía con HIV-b+G4 (modelo elegido con ModelFinder), y atribuye en parte a 19 reversiones que los métodos cuenten menos de los 372 cambios. La teoría contrasta los datos con un modelo de ritmo uniforme que los autores ya no habían preferido y no prueba el modelo gamma. Lo que queda como propio es la traducción a bits y a la palabra «corte», no el hallazgo. PH3 hereda el problema: con ritmo desigual corriente se espera que se cumpla, así que no distingue esta teoría de la filogenética habitual.",
+  "evidencia": "Abiertos: Randall y otros 2016 (PMC5027606), Métodos: «AIC weight was 100% for WAG_Γ», y «Most branches were evolved under purifying selection»; Douglas y Bromham, «Reconstructing Substitution Histories on Phylogenies, with Accuracy, Precision, and Coverage», doi 10.1093/sysbio/syag081, sección del conjunto de proteínas fluorescentes y figura 3. Simulación propia en /tmp con el código del proyecto, 120 réplicas por caso, ritmo gamma por posición y las mismas longitudes de rama. El cociente observado/esperado real es 2,14 (17/7,9). Modelo libre sin gamma: media 1,0 (95 %: 0,7 a 1,3). Libre con gamma α=0,5: 2,1 (1,6 a 2,7); α=0,3: 2,7 (2,0 a 3,2). Con código genético y α=0,5: 2,1 (1,6 a 2,6). Las 108 posiciones variables reales caen entre las medias de α=0,3 (97) y α=0,5 (116-117). α no se ajustó: se probaron 0,3, 0,5, 0,7 y 1. Límite: gamma no lo explica todo. Los 85 cambios repetidos quedan por encima (con código genético y α=0,3, 41 a 66), y las 15 vueltas de la rama 22 y las 7 de la 30 superan por poco sus intervalos (1 a 13 y 0 a 6).",
+  "gravedad": "seria",
+  "que_la_resolveria": "Citar a Randall (WAG_Γ) y a Douglas y Bromham en «No es nuevo»; añadir el modelo gamma, solo y con código genético, a prueba_corte.py; declarar como propio solo el cálculo en bits y el exceso que gamma no explique; y cambiar PH3 para que exija superar el modelo gamma, no el uniforme."
+ },
+ "otras": [
+  {
+   "titulo": "El punto 1 omite su antecedente más cercano: Sober y Steel",
+   "texto": "Sober y Steel ya usan información mutua, bloqueo por un estado intermedio (screening-off) y la desigualdad de procesamiento de datos para preguntar cuánto dice el presente del pasado, y tratan cómo la ramificación compensa la pérdida. Dicen que esos resultados valen para cualquier proceso, no solo el biológico. Es decir, cuello, falta de copias y alcance general. La teoría los cita en la sección 8 (MA4) solo por el decaimiento exponencial, y no en «No es nuevo». Tucker, en «Historiographic Reasoning», sigue los canales de información desde la evidencia hasta donde se cruzan y define la independencia como ausencia de flujo entre fuentes, con ejemplos de crítica textual y lingüística. Hitchcock (1998) ya aplicó el principio de causa común a la lingüística histórica. No hallé la ecuación de tres términos usada como lista en genes, cosmos, textos y testimonios.",
+   "evidencia": "Abiertos: arXiv:1301.6470 (resumen: «they pertain to any process, not just to the biological processes»; secciones «Two classic theorems» y «The Impact of Branching on Information»); Tucker, academia.edu/123478521 (texto leído por pasajes); Hitchcock, Philosophy of Science 65(3), 425-447, solo resumen en authors.library.caltech.edu/records/e5k6f-v3m39.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Poner a Sober y Steel en «No es nuevo» por el cuello y la ramificación en términos de información, citar a Tucker y Hitchcock, y reducir el punto 1 a: los tres términos escritos como una sola identidad y usados como lista en esas cuatro áreas."
+  },
+  {
+   "titulo": "La prueba de las vueltas no separa la homoplasia que los autores metieron a propósito",
+   "texto": "La teoría da como explicación más natural de las vueltas al valor original que unas posiciones cambian más y hacia pocos aminoácidos. Randall y otros dicen que introdujeron homoplasia a propósito, y hablan de reversiones y cambios paralelos y convergentes. La teoría lo avisa para los cambios repetidos, pero no para las vueltas, donde afecta igual. Además, los recuentos 7 y 15 son copias finales, no sucesos: 6 de las 7 están en la posición 160 y 8 de las 15 en la 152.",
+   "evidencia": "PMC5027606, Discusión: «we tested known limitations of these algorithms by purposely invoking homoplasy into the experimental phylogeny». Recuento propio con randall2016.fasta: rama 30, posición 160 (6 copias) y 128 (1); rama 22, posiciones 152 (8), 121 (3), 202 (2), 150 (1) y 191 (1). La tabla suplementaria 1 da 19 reversiones no sinónimas, pero por rama: la vuelta C120Y de la rama 35 no figura en ella, así que no sirve para saber cuáles de estas vueltas fueron deliberadas.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Repetir el aviso en la prueba del corte, no llamar «más natural» a una de las dos causas y dar las vueltas por posición y por suceso, no solo por copia final."
+  },
+  {
+   "titulo": "Falta un antecedente que une causa común e información en general",
+   "texto": "Steudel y Ay demuestran una desigualdad por la que mucha dependencia entre observaciones, medida en información mutua, implica un antepasado común, y la presentan como extensión cuantitativa del principio de causa común de Reichenbach. Es el lado formal del tercer límite, y la teoría no lo cita. No aplican la idea a textos, testimonios ni cosmos en lo que leí.",
+   "evidencia": "Abierto por pasajes: arXiv:1010.5720, «Information-theoretic inference of common ancestors», resumen y teorema 7. Una búsqueda en fuentes.json no lo encuentra.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Citarlo junto al tercer límite."
+  },
+  {
+   "titulo": "El alcance de la búsqueda no está escrito",
+   "texto": "«No lo encontramos» solo informa si se dice dónde se buscó, y el trabajo de Douglas y Bromham apareció con una sola búsqueda sobre estos datos. Mi propia búsqueda también es limitada: no revisé la lista completa de trabajos que citan a Randall, y no cargaron «Historical Reconstruction: Gaining Epistemic Access to the Deep Past» (quod.lib.umich.edu) ni la ficha de Tucker en philpapers.org.",
+   "evidencia": "Sección 9 de 03_TEORIA.md, sin fecha, buscadores ni términos. Búsquedas de esta ronda: web e índice de artículos, 27-12-2026 (UTC).",
+   "gravedad": "menor",
+   "que_la_resolveria": "Añadir fecha, buscadores, términos y lo que no cargó, y revisar las citas de Randall 2016."
+  }
+ ]
+}

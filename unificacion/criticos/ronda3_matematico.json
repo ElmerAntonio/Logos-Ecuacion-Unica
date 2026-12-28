@@ -1,0 +1,41 @@
+{
+ "papel": "matemático",
+ "ronda": 3,
+ "objecion_principal": {
+  "titulo": "«¿Es limpio el corte? No» no se sigue: las dos pruebas dan alarma casi siempre con un corte limpio por construcción",
+  "texto": "La sección 7 concluye que falla P2 porque hay vueltas al original y posiciones propensas. Pero el nulo de las vueltas es el modelo libre, y el de las posiciones propensas supone posiciones intercambiables. Ambas pruebas rechazan «todas las posiciones son iguales», no «E no depende de X dado S». Si cada posición tiene su propia tasa y sus propias alternativas, fijas, y cada copia se genera solo a partir de S, entonces P(E|S,X)=P(E|S) exactamente, I(X;E|S)=0 y el techo vale; aun así las pruebas saltan. Las restricciones fijas de la proteína no son un estado que pase por el cuello: son parte del canal S→E. Solo aparece un desvío si se promedia sobre restricciones desconocidas, es decir, respecto a un modelo que las ignora. El texto no hace esa distinción y afirma que el corte falla. PH3 hereda el error: puede cumplirse con cortes perfectos. La potencia del 82-100 % se midió con desvíos fabricados sobre el modelo libre; no se da la tasa de falsas alarmas con posiciones desiguales.",
+  "evidencia": "Contraejemplo en /tmp con las funciones del propio repositorio, 400 árboles por modelo. Modelo simular(f=0,4; k=3), donde cada copia sale solo de su nodo padre: vueltas por encima del límite publicado (2, 1, 4) en el 74 % (rama 30), 40 % (rama 37) y 98,5 % (rama 22); en dos o más ramas, 83 %; PH3 (p<0,05, p hipergeométrica exacta) se cumple en el 100 %. Con f=0,6 y k=4: 75 % en la rama 22 y PH3 en el 86 %. Con el modelo libre: PH3 3,8 %. Además, resultados_corte.json ya contiene, sin que el texto lo diga, que el modelo restringido da vueltas de 0-10, 0-4 y 5-23: los valores reales (7, 0 y 15) caen dentro en las tres ramas. El modelo está descartado por otros recuentos, pero basta como contraejemplo lógico. La p publicada (0,00045) sí es correcta: exacta, 0,00028.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Cambiar la conclusión a «falla el modelo de posiciones iguales; no sabemos si falla el corte». Distinguir desvío dado el canal y desvío por ignorarlo. Publicar las falsas alarmas con posiciones desiguales y rehacer PH3 con un nulo que las permita."
+ },
+ "otras": [
+  {
+   "titulo": "El tercer término de la ecuación central nunca se calcula y el «control» no puede fallar",
+   "texto": "El desvío I(X;E|S) es lo que distingue la ecuación 1 del balance de dos términos, y P2 dice que «se puede medir si falla». No hay ningún valor en bits del desvío, ni en el texto ni en los resultados. El código lo impone igual a cero: balance() construye P(x,s|E)=P(s|E)·P(x|s). Con ese supuesto, y siendo H(X|S=s) igual para todo s, la vía «directa» y la resta son la misma cuenta muestra a muestra.",
+   "evidencia": "resultados_corte.json: 10,299801530558670 y 10,299801530558739; coinciden hasta unas 13 cifras aunque el error de muestreo es 0,175, y los errores de H(X|E) y de I(X;S|E) también coinciden (0,17516364). Dos estimaciones independientes diferirían en torno a ese error.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Estimar el desvío en un modelo donde no sea cero y comprobar los tres términos, o decir que en la vida solo se ha usado la versión de dos términos con desvío supuesto cero. Llamar al control «comprobación algebraica»."
+  },
+  {
+   "titulo": "La tabla de la prueba 2 mezcla una media del modelo con un valor realizado, y lo observado queda por debajo de lo «irrecuperable»",
+   "texto": "«Antes del corte» se presenta como lo que no vuelve. En dos de tres filas la pérdida observada es menor que ese mínimo: 146,0 < 175,4 (rama 22) y 156,9 < 161,2 (rama 37). El texto no lo comenta. No rompe el teorema: 175,4 es el promedio del modelo y 146,0 es un solo caso. Tampoco se publica la desviación prevista, que hace poco informativos los cocientes 0,97, 0,84 y 0,79.",
+   "evidencia": "El corte 22 difiere del original en 15 posiciones y el modelo espera 19,1; el 37, en 14 frente a 17,3. Calculado con los cambios reales, −log₂P(x|s) da 144,0 (rama 22), 135,6 (rama 37) y 74,7 (rama 30), todos por debajo de lo observado. resultados_bits.json da desviaciones de 33,1, 30,1 y 24,5 bits, ausentes del texto.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Añadir la desviación y el mínimo realizado, y explicar que la columna es un promedio y no un suelo para un caso."
+  },
+  {
+   "titulo": "Varios intervalos publicados no son los que produce el código",
+   "texto": "El texto no coincide con resultados_corte.json, que sí se reproduce. Ninguna diferencia cambia el veredicto, pero las cifras publicadas no salen de la ejecución entregada.",
+   "evidencia": "Repetí prueba_corte.py en /tmp: archivo idéntico byte a byte. Texto frente a archivo: remuestreo 17 a 127 / 16,9 a 121,0; restringido, repetidos 93 a 117 / 92 a 121 y posiciones 89 / 88,5; libre, repetidos 5 a 17 / 4 a 17 y posiciones 172 a 190 / 173 a 190; código genético, posiciones 181 (172 a 190) / 180 (171 a 190).",
+   "gravedad": "menor",
+   "que_la_resolveria": "Copiar las cifras del archivo final o generar las tablas desde él."
+  },
+  {
+   "titulo": "«Es una identidad: vale siempre» es falso sin exigir informaciones finitas",
+   "texto": "Al despejar se resta I(X;S|E). Si I(X;S) e I(X;S|E) son infinitas queda ∞ − ∞. El texto admite magnitudes continuas y solo advierte sobre la incertidumbre inicial, no sobre esta resta.",
+   "evidencia": "Contraejemplo: X normal(0,1), S = X, E = X + ruido normal(0,1). I(X;E) = 0,5 bits, I(X;E|S) = 0, pero I(X;S) = I(X;S|E) = ∞. El ejemplo del cosmos no cae en esto, porque ahí las informaciones son finitas.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Añadir «si I(X;S,E) es finita»."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "papel": "estadístico",
+ "ronda": 1,
+ "objecion_principal": {
+  "titulo": "La «prueba con datos reales» casi no podía fallar y no pone a prueba la ecuación central",
+  "texto": "La sección 7 se presenta como la prueba de la teoría, pero no calcula ningún r(s) ni ningún factor de Bayes: mide errores de parsimonia. La ecuación central |ln BF| ≤ mín máx |ln r| no se contrasta con datos en ninguna de las cuatro áreas. Además, las secuencias se copiaron en laboratorio siguiendo el árbol, así que el supuesto P2 está garantizado en gran parte por el diseño. Si la rama ya cambió una posición, sus descendientes solo recuperan el original por reversión, que es rara con 1-19 mutaciones en 225 posiciones; y el cuadro de mutaciones por rama se había visto antes de predecir. «Las dos predicciones se cumplieron» aporta, por tanto, muy poco apoyo.",
+  "evidencia": "Simulé el mismo árbol con las mutaciones de la tabla RAMAS, repartidas al azar. Sin violar P2, las dos predicciones se cumplen en 200 de 200 simulaciones. Violando P2 (cada posición de cada hoja se copia directamente del nodo 21 con probabilidad c): con c = 0,1 y 0,2 la predicción 1 sigue pasando en 60 de 60; con c = 0,3 falla en el 7 %; con 0,4, en el 77 %. La predicción 2 no falla nunca, ni con c = 0,6 (0 de 60). Es decir, no detecta un 20 % de contaminación directa. El umbral (0,8 × 7, 14 y 15 = 5,6, 11,2 y 12) quedaba lejos de lo observado (14,0, 22,0 y 18,75). En huella.py, comprobar_corte solo usa probabilidades inventadas, y balance() no calcula r(s).",
+  "gravedad": "seria",
+  "que_la_resolveria": "Decir que la sección 7 ilustra el supuesto y no confirma la teoría; publicar la potencia de la prueba; y añadir un caso en que P2 pueda fallar de verdad (textos con contaminación o genes con recombinación), con r(s) y BF calculados y un umbral fijado con simulación."
+ },
+ "otras": [
+  {
+   "titulo": "La idea central, tal como está escrita, contradice sus propios datos",
+   "texto": "La sección 1 dice que lo que podemos saber «no depende de cuántas huellas tengamos, sino del paso más estrecho». El cuello solo pone un límite; dentro de él, el número de copias importa mucho. También lo contradicen el teorema 3 (copiar compensa) y la fila de testigos independientes de la sección 8.",
+   "evidencia": "Repetí el cálculo y coincide con el publicado. En la rama 30, pasar de 1 a 8 copias baja el error de 23,6 a 14,0, y el cuello solo explica 6,7 de esos 14,0; los otros 7,3 son posteriores a él. En la rama 22 baja de 30,2 a 18,75 (14,0 por el cuello). Con ramas repartidas, de 13,5 (3 copias) a 8,7 (19). Con otro método (máxima verosimilitud, modelo de 20 estados iguales) la rama 30 completa da 11,0 en vez de 14,0: el exceso depende también del método.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Escribir: «más copias ayudan, pero nunca más allá del límite que fija el paso más estrecho», y separar en la tabla el error del cuello y el posterior."
+  },
+  {
+   "titulo": "La comparación con el azar (1,8 de 36) está mal calculada y oculta un resultado contrario",
+   "texto": "1,8 es 36/20: supone que cada posición se vuelve a sortear entre 20 aminoácidos. Casi todas las posiciones cambiadas no vuelven a mutar, de modo que ese no es el azar pertinente. Sugiere que se recupera menos que por azar, cuando se recupera mucho más que en un modelo neutral.",
+   "evidencia": "En 1500 simulaciones con el mismo árbol y las mismas mutaciones por rama, la media recuperada es 0,06 y ninguna llega a 1,33. Lo observado es unas 20 veces mayor. Mi modelo reparte las mutaciones por igual; la selección o los sitios propensos a mutar pueden explicar la diferencia, pero eso hay que decirlo. Además, 1,3 procede de solo dos posiciones: la 152 (recuperada, rama 22) y la 160 (empate a tres, rama 30).",
+   "gravedad": "seria",
+   "que_la_resolveria": "Quitar el 1,8 o cambiarlo por una simulación con el árbol, decir que hubo más reversiones de lo esperado y dar el intervalo de incertidumbre."
+  },
+  {
+   "titulo": "PH1 tiene un umbral que no sale de la teoría y fallaría aunque el teorema fuera cierto",
+   "texto": "El 15 % y el 25 % se fijaron tras ver un 3,7 % en un único conjunto de proteínas. La recuperación por azar depende del número de signos y de la longitud de las ramas: con ADN o con variantes de texto de dos lecturas crece sin violar P2. Entonces PH1 «falla» con la teoría intacta. También queda sin veredicto la franja de 15 % a 25 %.",
+   "evidencia": "Simulación con P2 cierto por construcción, en el mismo árbol, recuperación media: dos signos, ramas ×5: 19,5 %; ×10: 34,7 % (40 de 40 simulaciones superan el 25 %); ×20: 45,7 %. Cuatro signos, ramas ×20: 20,1 % (todas superan el 15 %); ×40: 24,0 % (una de cada cuatro llega al 25 %). A la inversa, con proteínas y ramas cortas, un 20 % de contaminación deja la recuperación en 12,3 % de media, y PH1 suele pasar.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Definir el umbral en cada caso como el percentil 95 o 99 de una simulación con P2 cierto, según alfabeto y longitud de ramas, y dar veredicto a todo el intervalo."
+  },
+  {
+   "titulo": "«Cuatro copias de ramas distintas valen más que ocho de la misma» depende de cómo se elijan las cuatro",
+   "texto": "En el cálculo, «repartidas» obliga a incluir las tres ramas. Con cuatro copias de solo dos ramas la frase deja de ser cierta. La sección 7 no lo advierte y PH2 no define «repartir».",
+   "evidencia": "Cálculo exacto con Fitch, dos copias de cada rama: 30+37 = 16,4; 30+22 = 18,8; 37+22 = 19,5, todos peores que las 8 de la rama 30 (14,0). 30+22 también es peor que 4 de la rama 30 (17,85), a igual número de copias. En otros nodos del mismo árbol, con k = 4, repartir gana en 21, 30, 22 y 23, pero pierde por poco en el 32 (12,97 frente a 12,67). Lo que sí resiste: con las tres ramas representadas, repartir gana, también con máxima verosimilitud (10,9 frente a 13,7 y 21,4).",
+   "gravedad": "menor",
+   "que_la_resolveria": "Escribir «cuatro copias que cubren las tres ramas» y definir en PH2 qué es repartir, cuántas ramas se cubren y contra qué rama se compara."
+  }
+ ]
+}

@@ -1,10 +1,10 @@
 {
- "version": 9,
- "fecha_registro": "2026-12-26",
+ "version": 11,
+ "fecha_registro": "2026-12-27",
  "reemplaza": {
-  "version": 8,
-  "sha256": "5e33c897ccce72c43b29b84139af92d6bae62e3f1648449a71334dce10d83e26",
-  "motivo": "PR12a: se añade como inconcluso el caso de una pérdida de coherencia que no sigue a ΔE_G, que la versión 8 dejaba sin salida. La predicción y su condición de fallo no cambian."
+  "version": 10,
+  "sha256": "12f12011b01217feb1a6c77729cfc171903899c0084c0adf52dca7700de901fc",
+  "motivo": "La quinta ronda de críticos halló que PF2 podía darse por cumplida solo por comas omitidas y fallar por hojas sin terminar, y que PF3 podía cumplirse solo por el largo de los textos. Se corrigen las dos y se añade PF4, antes de analizar datos nuevos. Las demás no cambian."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -154,6 +154,46 @@
    "inconcluso_si": "La sensibilidad no basta, no se alcanzan esas condiciones, o las fuerzas de Casimir o electromagnéticas superan el 10 % de la gravitatoria.",
    "naturalista_firmaria": true,
    "nota": "La predice la gravedad cuántica a baja energía, un supuesto añadido y no deducido de la red. Acertar no confirma la red ni excluye toda gravedad clásica (arXiv:2510.19714, discutido; arXiv:2612.39828)."
+  },
+  {
+   "id": "PF1",
+   "clase": "predicción",
+   "area": "información sobre el pasado (N4), teoría de la huella",
+   "prediccion": "En una genealogía de laboratorio de una proteína, distinta de la de Randall y otros (2016) y con antepasados conocidos, el modelo con código genético y ritmos desiguales, ajustado solo con las copias finales, perderá menos bits del antepasado que el modelo de cambios libres.",
+   "falla_si": "Pierde los mismos bits o más.",
+   "inconcluso_si": "El antepasado no se conoce con certeza, el árbol no está dado por los autores, o las copias finales no permiten ajustar el modelo.",
+   "naturalista_firmaria": true,
+   "nota": "Programa: unificacion/modelo_corriente.py. Con el árbol de Randall saldría bien 90 de cada 100 veces si el modelo es cierto y 2 de cada 100 si no. Acertar confirma la biología corriente, no distingue esta teoría."
+  },
+  {
+   "id": "PF2",
+   "clase": "predicción",
+   "area": "información sobre el pasado (N4), teoría de la huella",
+   "prediccion": "En un texto copiado a mano con original y árbol de copias conocidos, el modelo con palabras propensas y lecturas preferidas, ajustado solo con las copias finales, perderá al menos 3 bits menos del original que el modelo donde todo se equivoca igual. Solo cuentan las palabras, no los signos de puntuación.",
+   "falla_si": "La ventaja es de 0 bits o menos y la prueba tenía fuerza: si el efecto mínimo buscado (forma 0,4 y preferencia 0,6) fuera cierto, con ese árbol, ese largo y la tasa estimada, una ventaja de 0 o menos saldría en el 5 % de las simulaciones o menos.",
+   "inconcluso_si": "Cualquier otro resultado, o si alguien copió de más de una hoja. Tres o más palabras seguidas omitidas cuentan como dato que falta, no como errores.",
+   "naturalista_firmaria": true,
+   "nota": "Programa: unificacion/textos_copiados.py, con 20 lecturas posibles por palabra. Con 21 copias, 150 palabras y tasa de 0,05 habría apoyo 96 de cada 100 veces si el efecto mínimo es cierto y ninguna de 200 si todo se equivoca igual; con tasa de 0,02, 40 de cada 100, y con 0,01, 6. Un fallo descarta un efecto así de grande, no uno menor: con forma 0,8 y preferencia 0,3 saldría fallo 33 de cada 100 veces. Acertar no distingue esta teoría de la crítica textual corriente. Se publicará también cuántas palabras recupera mal cada modelo."
+  },
+  {
+   "id": "PF3",
+   "clase": "predicción",
+   "area": "información sobre el pasado (N4), teoría de la huella",
+   "prediccion": "El desvío estimado sin ver el original, dividido entre el número de cambios que estima el modelo simple, será mayor en las genealogías donde ese modelo más se equivoca, medido por el cociente entre su pérdida observada y la que él mismo prevé. Correlación de rangos positiva, prueba de una cola, p < 0,05, y mayor que la que se obtiene usando solo la desigualdad de ritmos estimada.",
+   "falla_si": "Con veinte genealogías o más, la correlación no es positiva, o p ≥ 0,05, o la desigualdad de ritmos sola la iguala o la supera.",
+   "inconcluso_si": "Hay menos de veinte genealogías con original conocido y permiso de uso.",
+   "naturalista_firmaria": true,
+   "nota": "Con veinte genealogías se detecta una correlación verdadera de 0,7 en 95 de cada 100 casos y una de 0,5 en 70. Hoy solo hay una analizada; entre sus tres ramas la tendencia, sin corregir por el tamaño, va en contra (−0,5). Si falla, se retira el tercer término como herramienta; la identidad matemática no cambia."
+  },
+  {
+   "id": "PF4",
+   "clase": "predicción",
+   "area": "información sobre el pasado (N4), teoría de la huella",
+   "prediccion": "En textos copiados a mano donde PF2 dé apoyo, las copias finales dirán algo del original que las primeras copias no contienen: la suma del desvío, log2 P(X|S,E)/P(X|S), en cinco textos será de 3 bits o más. S son las primeras copias; el modelo se ajusta solo con las finales.",
+   "falla_si": "Con cinco textos, la suma es de 0 bits o menos.",
+   "inconcluso_si": "Hay menos de cinco textos, o la suma queda entre 0 y 3 bits. Con un solo texto el resultado se publica, pero no decide.",
+   "naturalista_firmaria": true,
+   "nota": "Es la única predicción sobre textos que mide un término propio del balance. Programa: desvio_con_corte en unificacion/textos_copiados.py. Con 21 copias, 150 palabras y tasa de 0,05: apoyo 91 de cada 100 veces si el efecto mínimo es cierto, fallo 3 de cada 100, y ningún apoyo si todo se equivoca igual."
   }
  ]
 }

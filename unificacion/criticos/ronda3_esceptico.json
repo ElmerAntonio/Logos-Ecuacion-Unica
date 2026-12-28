@@ -1,0 +1,41 @@
+{
+ "papel": "escéptico general",
+ "ronda": 3,
+ "objecion_principal": {
+  "titulo": "La explicación simple basta: un modelo filogenético corriente reproduce los datos y ya predice PH1, PH2 y PH3",
+  "texto": "El documento dice «No tenemos un modelo que explique los datos» y hace depender la teoría de PH1 a PH3. Pero solo probó modelos en que todas las posiciones variables cambian por igual. No probó el corriente: unas posiciones cambian más que otras (tasas gamma) y unas letras del ADN se cambian entre sí más que otras (transiciones), con el código genético. Con esos dos ajustes, las ocho cantidades que calculé caen dentro del 95 % de las simulaciones, sin hablar de cuello, pendiente ni desvío. Además, ese modelo predice por sí solo que PH1, PH2 y PH3 saldrán bien. Acertarlas confirmaría lo ya sabido sobre proteínas, no la teoría. La sección 10 dice que, si fallan PH2 y PH3, la teoría queda en resultados conocidos; si aciertan, también. Y afirma que «lo que se refuta es que sirva para algo», pero ninguna predicción mide si sirve. La explicación en palabras del documento (posiciones que cambian más y hacia pocos aminoácidos) va en la dirección correcta; lo que falla es presentarla como sin modelo y como prueba de la teoría.",
+  "evidencia": "Simulación propia en /tmp con el código del repositorio: gamma con forma 0,4, transición/transversión 8, mutaciones de una letra, 300 réplicas. Real frente a media e intervalo del 95 %: posiciones que cambian 108 (107; 96-118); cambios repetidos 85 (81; 66-95); pérdida 64,3 bits (34; 10-68, cerca del borde); posiciones propensas 17 (21; 15-27); cambiadas antes del corte 36 (39; 34-43); vueltas en las ramas 30, 37 y 22: 7 (0-9), 0 (0-3) y 15 (2-18). En ese modelo PH1 se cumple en el 85 % de las réplicas (umbral 19,6 bits), PH2 en el 100 % (umbral 46) y PH3 en el 99,7 %. Límites: los dos ajustes se eligieron tras ver los datos, en una rejilla pequeña; muestra que un modelo corriente basta, no que sea el verdadero. La ficha VI10 de fuentes.json ya cita un modelo gamma en el artículo de los datos.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Retirar «No tenemos un modelo que explique los datos» o probar este modelo y contarlo. Cambiar PH1 a PH3 por una predicción en que la teoría y el modelo corriente difieran, o decir que solo repiten lo conocido. Añadir una prueba de utilidad con criterio de fallo: por ejemplo, que usar las tres preguntas mejore una reconstrucción frente al método habitual del área."
+ },
+ "otras": [
+  {
+   "titulo": "El balance central no se ha medido: sus números no usan las secuencias y falta el tercer término",
+   "texto": "La sección 1 dice que la teoría «está calculada con datos reales en la vida». En la tabla de la prueba 2, «Prevista», «Antes del corte» y «Pendiente» salen del modelo libre, que el propio documento declara fallido, y de la forma y longitud del árbol. Cambiar las secuencias sin cambiar el árbol no los movería. Lo único que usa las secuencias es «Observada», que no es ningún término de la ecuación 1. El desvío, la pieza que el documento presenta como aportación, no tiene valor en bits: en la tabla es cero por construcción, y después se concluye que no es cero.",
+   "evidencia": "prueba_corte.py, balance(): simula con p_igual(MUT) y no recibe secuencias; «antes» es total − 225·info_canal(MUT[c]). Tabla: 73,7 + 10,3 = 84,0; 161,2 + 24,7 = 185,9; 175,4 + 9,1 = 184,5, es decir, desvío cero.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Decir que los términos son del modelo, no de los datos, y que el desvío no está medido; o estimar los tres con un modelo que ajuste y dar el desvío en bits con su error."
+  },
+  {
+   "titulo": "La unión es una analogía ordenada, y se promete más alcance del demostrado",
+   "texto": "La sección 1 afirma en presente que las tres preguntas «sirven en toda ciencia que reconstruye el pasado». La sección 9 dice que «su utilidad está por demostrar». No pueden ir las dos. Quitado lo que la sección 9 reconoce como conocido, quedan una lista de tres preguntas y un cálculo sobre un solo conjunto de datos. Física, textos, testimonios y fe no tienen número, y el del cosmos ya era conocido. El documento admite que no hay mecanismo común; le falta sacar la consecuencia: es una guía para preguntar, no una teoría unificadora.",
+   "evidencia": "Secciones 1, 6, 9 y 11. CO1 en fuentes.json: Tucker ya une historiografía, filogenia, lingüística y crítica textual por señales que decaen, y distingue rasgos heredados de parecidos sin origen común.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Sustituir «sirven» por «proponemos que sirven» y llamarla marco o lista de preguntas. Mostrar un caso, fuera de la vida, en que cambie una conclusión que el método del área no daba."
+  },
+  {
+   "titulo": "PH4 repite un hecho conocido de la crítica textual",
+   "texto": "Que copistas distintos cometan los mismos errores más de lo que da el azar palabra por palabra es lo esperado desde hace mucho. Confirmar PH4 no distinguiría esta teoría de la estemática ordinaria.",
+   "evidencia": "CO6 (poligénesis) y CO7 (Chiesa) en fuentes.json: hay condiciones que hacen más probable el mismo error, y un error común no prueba parentesco. La sección 6 admite que el copista tiende a la lectura fácil.",
+   "gravedad": "menor",
+   "que_la_resolveria": "Predecir una cantidad o un orden que la estemática no dé ya, o presentar PH4 como comprobación de algo conocido."
+  },
+  {
+   "titulo": "Varios intervalos publicados no coinciden con el archivo de resultados",
+   "texto": "Las diferencias no cambian las conclusiones, pero el lector que compare verá números distintos.",
+   "evidencia": "Texto frente a resultados_corte.json: pérdida remuestreada 17 a 127 frente a 16,9 a 121,0 (mis cuatro repeticiones con 20 000 remuestreos dan unos 18 a 124); repetidos del modelo restringido 93 a 117 frente a 92 a 121; repetidos del modelo libre 5 a 17 frente a 4 a 17; posiciones 172 a 190 frente a 173 a 190 (libre) y 171 a 190 (código genético).",
+   "gravedad": "menor",
+   "que_la_resolveria": "Copiar las cifras de la última ejecución o generar la tabla desde el archivo."
+  }
+ ]
+}

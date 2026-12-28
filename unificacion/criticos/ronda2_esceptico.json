@@ -1,0 +1,41 @@
+{
+ "papel": "escéptico general",
+ "ronda": 2,
+ "objecion_principal": {
+  "titulo": "La ecuación central no hace trabajo empírico, y la prueba que debía ponerla en riesgo se supera aunque su supuesto sea falso",
+  "texto": "Explicación más simple: el resultado de la vida es reconstrucción filogenética corriente (poda de Felsenstein con el árbol y las longitudes ya conocidos) y todo lo demás es la desigualdad de procesamiento de datos con vocabulario común. Quitando la ecuación del balance, todas las pérdidas previstas y observadas salen iguales. I(X;S|E), el término propio de la ecuación, no se calcula: se obtiene restando, así que la igualdad se cumple por construcción. Además, la sección 10 dice que si PH1 falla dos veces «P2 no describe bien la copia real», pero PH1 casi no detecta fallos de P2. Pasarla no apoyaría P2.",
+  "evidencia": "balance_bits.py: `despues_del_corte = p - antes_del_corte`; `perdida()` no usa la ecuación. Simulación propia en /tmp, 40 genealogías por caso, criterio de PH1 (cociente entre 0,5 y 2), añadiendo una ruta que rodea el cuello (cada hoja toma directamente del original una fracción c de sus posiciones). Ramas 30, 37 y 22 dentro del intervalo: c = 5, 10 y 20 %: 100 % en las tres; c = 30 %: 77,5, 97,5 y 100 %. Con el modelo de errores repetidos del propio repositorio (f = 0,4, k = 3): 100 % en las tres.",
+  "gravedad": "seria",
+  "que_la_resolveria": "Calcular I(X;S|E) de forma directa y comprobar la igualdad como control del código, no como prueba. Sustituir PH1 por una prueba con potencia declarada frente a contaminación y a una ruta alternativa. Mientras tanto, decir que P2 no se ha puesto a prueba y que la ecuación es contabilidad, no una ley comprobada."
+ },
+ "otras": [
+  {
+   "titulo": "La predicción que falló ya no puede tumbar la teoría; la que queda es la parte que ya había salido bien",
+   "texto": "La prueba 2 declaró antes de calcular que fallaba si salía del intervalo alguno de los cocientes: todas las copias, cada rama y la suma de antepasados. Falló con todas las copias. PH1 conserva el mismo intervalo solo para ramas sueltas, añade un mínimo de 50 bits que excluye el caso fallido (5,4 previstos), admite que falle una de cada cuatro ramas y exige dos genealogías fallidas. El fallo se cuenta con honradez, pero no tiene consecuencia en los criterios, y la fila Vida sigue como «respaldada».",
+   "evidencia": "PRUEBA_BITS_PREVIA.md: «Falla si alguno de esos cocientes sale del intervalo». Sección 7: 11,9. Sección 10: PH1 y «Qué la haría caer». El modelo de rescate, posterior, tampoco cubre el dato: 64,3 frente a 9,9 a 60,5.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Cambiar la etiqueta de Vida a «hipótesis; su única predicción previa exigente falló» y añadir una predicción con todas las copias juntas, con intervalo fijado antes, cuyo fallo cuente contra la teoría."
+  },
+  {
+   "titulo": "En el cosmos el balance no separa lo irrecuperable de lo recuperable",
+   "texto": "La aportación 1 dice que el mismo balance separa ambas cosas en la genealogía y en el fondo cósmico. En el cosmos X es continua: la incertidumbre inicial discreta es infinita y, si se usa la diferencial, H(X) − I(X;S) sale negativa. Solo queda el término recuperable, 0,42 bits, que es casi ½·log₂(2 563 197/1 430 000): el cociente de dos números de modos. El «como mucho 10,14 bits» depende de la anchura 1 elegida para la previa. No se predice nada que la varianza cósmica no diera ya.",
+   "evidencia": "Cálculo propio: con anchura 1, H(X) diferencial = 2,05 bits y H(X) − I(X;S) = −8,10. Con anchura 0,1, 1 y 10, I(X;S) = 6,82, 10,14 y 13,47 bits; la diferencia es 0,42 en los tres casos. resultados_bits.json no contiene ningún «antes_del_corte» del cosmos.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Retirar del cosmos la afirmación de que separa ambas pérdidas, o discretizar ln A con una resolución declarada; decir que 10,14 depende de la previa y que 0,42 es un cociente de modos."
+  },
+  {
+   "titulo": "«64 bits en vez de 5» no mide cuánto engaña suponer independencia",
+   "texto": "El texto dice que falló suponer que las ramas se equivocan por separado. Pero en su propio modelo restringido las ramas sí se equivocan por separado, dadas las opciones de cada posición: lo que cambia es el modelo de sustitución. Es un error conocido de modelo mal especificado, no dependencia entre copias. Y ese modelo solo explica de media 31 bits de los 64. La cifra atribuye toda la diferencia a una causa que el análisis no aísla, y descansa en muy pocas posiciones.",
+   "evidencia": "errores_repetidos.py, simular(): cada rama se genera por separado con las mismas opciones por sitio. resultados_errores.json: pérdida media restringida 31,1. Recuento propio por posición: tres de las 225 aportan 17,1, 16,6 y 11,9 bits, 45,6 de 64,3 (71 %).",
+   "gravedad": "seria",
+   "que_la_resolveria": "Reescribir la aportación 2 como «pérdida de un modelo de sustitución uniforme mal especificado», declarar que tres posiciones aportan el 71 % y compararla con modelos filogenéticos estándar."
+  },
+  {
+   "titulo": "No merece el nombre de teoría unificadora de física, matemática, cosmos, vida, historia y fe",
+   "texto": "Lo común es una forma de inferencia, no un mecanismo ni una magnitud que pase de un área a otra: ningún parámetro medido en una predice algo en otra. Es más que una metáfora entre genes y manuscritos, donde hay copia real, pero en cosmos es un cálculo aparte; física, historia y fe no tienen número propio, y Logos es simbólico según el propio texto. Hoy nadie puede hacer con ella algo que no pudiera con filogenia, estemática y Bayes; el uso honesto es didáctico: una lista de preguntas (¿hay cuello?, ¿faltan copias?, ¿hay errores repetidos?). El documento ya reconoce que no une las fuerzas y que sus piezas son conocidas, pero «Tres formas de unir el material» y «la teoría» prometen más.",
+   "evidencia": "Tabla de la sección 6: «Sin número propio» en física y textos, r(s) no estimado en testimonios. Sección 9: los teoremas y la unión de historia, filogenia y crítica textual no son nuevos (CO1, CO2, FE16). Sección 11: sin prueba propia en testimonios y fe.",
+   "gravedad": "seria",
+   "que_la_resolveria": "Llamarla «marco para razonar sobre huellas», decir al principio que solo tiene cálculo con datos en vida y un ejemplo en cosmos, y mostrar un caso en que decida algo que el método propio del área no decidía."
+  }
+ ]
+}
