@@ -237,11 +237,12 @@ print("\n=== K. PROFECÍAS: margen mínimo entre el manuscrito fechado y el cump
 # Se usa SIEMPRE la fecha más tardía posible del manuscrito (la más desfavorable), para no exagerar.
 def margen(ms_aC_mas_tardio, cumplimiento_dC):
     return a_astro(cumplimiento_dC, "dC") - a_astro(ms_aC_mas_tardio, "aC")
-m_isa = margen(48, 31)    # 1QIsaᵃ: rango de carbono 14 más tardío = 230-48 a. C.; cruz c. 31 d. C.
-m_dan9 = margen(100, 27)  # 4QDanᶜ: siglo II a. C. (Enoch 2025); se toma 100 a. C. como extremo tardío
+m_isa = margen(45, 31)    # 1QIsaᵃ: extremo tardío a 2σ con la curva IntCal20 (medición de Zúrich; ver sección BG); Doudna (1998) daba 48 a. C. Cruz c. 31 d. C.
+m_dan9 = margen(100, 27)  # 4QDanᶜ: carbono 14 aceptado 230-160 a. C. (Popović 2025); se toma 100 a. C., el extremo de la fecha paleográfica 125-100, por ser menos favorable
 m_dan2 = margen(100, 476) # Daniel 2:43 «no se unirán»: caída de Roma de Occidente, 476 d. C.
-prueba("Isaías 53: el manuscrito es al menos 78 años anterior a la cruz (peor caso del carbono 14)", m_isa >= 78, f"{m_isa} años")
-prueba("Daniel 9:25: copia al menos ~126 años anterior al año 27", m_dan9 >= 126, f"{m_dan9} años")
+prueba("Isaías 53: el manuscrito es al menos 75 años anterior a la cruz (peor caso del carbono 14 a 2σ)", m_isa >= 75, f"{m_isa} años")
+prueba("Libro de Daniel: la copia 4QDanᶜ (Daniel 8-11) es al menos ~126 años anterior al año 27; el fragmento no conserva 9:24-27", m_dan9 >= 126,
+       f"{m_dan9} años; con la otra fecha paleográfica citada, 100-50 a. C., serían {margen(50, 27)}")
 prueba("Daniel 2 y 7: copia al menos ~575 años anterior a la división de Roma (476)", m_dan2 >= 575, f"{m_dan2} años")
 prueba("Daniel 8:14: la fecha 1844 se calcula; el cumplimiento (en el santuario celestial) se cree",
        fin2300 == 1844, "la aritmética es comprobable; el suceso no lo puede observar un historiador")
@@ -568,8 +569,8 @@ dato("Harrison y Römhild (2008) graficaron 63 779 referencias cruzadas entre lo
 dato("Fishbane (1985): los autores bíblicos posteriores interpretaron a propósito textos anteriores («exégesis intrabíblica»)",
      "esto explica de forma natural parte de la coherencia; no explica una predicción cumplida después del manuscrito más antiguo")
 # Lo que la copia NO explica: cumplimientos posteriores a la copia más antigua conocida.
-for nombre, copia, cumplimiento in (("Daniel 9 (copia 4QDanᶜ, s. II a. C.; fecha crítica más tardía, 163 a. C.)", a_astro(163, "aC"), 27),
-                                    ("Isaías 53 (1QIsaᵃ, datada por C14 hasta 48 a. C.; que hable de Jesús es N4)", a_astro(48, "aC"), 30)):
+for nombre, copia, cumplimiento in (("Libro de Daniel (copia 4QDanᶜ, s. II a. C., sin 9:24-27; fecha crítica más tardía, 163 a. C.)", a_astro(163, "aC"), 27),
+                                    ("Isaías 53 (1QIsaᵃ, datada por C14 hasta 45 a. C. a 2σ; que hable de Jesús es N4)", a_astro(45, "aC"), 30)):
     prueba(f"{nombre}: el texto existía antes del hecho que se le atribuye ({cumplimiento} d. C.): la copia entre autores no explica eso",
            copia < cumplimiento, f"diferencia mínima: {cumplimiento - copia} años")
 
@@ -2689,6 +2690,28 @@ prueba("El modelo corriente de los biólogos (código genético y ritmos distint
        _mc["perdida_real"] < .6 * _ml["perdida_real"] and _mc["AIC"] < _ml["AIC"] and _mc["perdida_real"] > _mc["perdida_prevista"][2], f"{_ml['perdida_real']:.1f} → {_mc['perdida_real']:.1f} bits; previsto hasta {_mc['perdida_prevista'][2]:.1f}")
 prueba("Las cargas de una familia de partículas suman cero en las cuatro condiciones de consistencia, y en un grupo mayor como SU(5) fijan sen²θ = 3/8 en la unión",
        set(_rbg["fuerzas"]["anomalias"].values()) == {"0"} and _rbg["fuerzas"]["sen2_en_la_union"] == "3/8", "cálculo con fracciones exactas")
+_co = _jsbg.load(open(_dbg / "resultados_costo.json", encoding="utf-8"))["todas"]
+_peor3 = 0.0
+for _ in range(300):
+    _p = _gbg.random((3, 4, 3)) ** 3; _p /= _p.sum(); _xe = _p.sum(1); _qx = _gbg.dirichlet([1] * 3, 3).T            # Q(x|e) cualquiera
+    _hx = -(_xe.sum(1) * np.log2(_xe.sum(1))).sum(); _cond = _xe / _xe.sum(0)
+    _costo = (_xe * np.log2(_cond / _qx)).sum(); _aprov = _hx + (_xe * np.log2(_qx)).sum()
+    _peor3 = max(_peor3, abs(_aprov - (_info(_p, {0}, {1}) - _info(_p, {0}, {1}, {2}) + _info(_p, {0}, {2}, {1}) - _costo)), -min(_costo, 0))
+prueba("Balance ampliado: lo aprovechado = cuello − pendiente + desvío − costo del modelo, y el costo nunca es negativo (300 casos al azar). Es la entropía cruzada, ya conocida",
+       _peor3 < 1e-9, f"peor diferencia {_peor3:.0e}; en la genealogía de proteínas, el costo previsto de usar el modelo libre es {_co['costo']:.1f} bits")
+_peor4 = 0.0
+for _ in range(300):
+    _sh, _sn = _gbg.dirichlet([1] * 4), _gbg.dirichlet([1] * 4); _eh, _en = _gbg.dirichlet([1] * 3, 4), _gbg.dirichlet([1] * 3, 4)
+    _bf = (_sh @ _eh) / (_sn @ _en); _post = _sn[:, None] * _en / (_sn @ _en)
+    _peor4 = max(_peor4, np.abs(_bf - (_post * (_sh / _sn)[:, None] * (_eh / _en)).sum(0)).max())
+prueba("Techo con fuga: si la manera de copiar depende de la hipótesis, BF(E) = Σ P(s|E,N)·r(s)·c(s,E), con c = P(E|s,H)/P(E|s,N). Con c = 1 vuelve el techo limpio",
+       _peor4 < 1e-9, f"peor diferencia {_peor4:.0e} en 300 casos")
+from calibrar import calibrar as _cal
+_ct, _cz = _cal(2141, 32), _cal(2128, 38)
+prueba("Gran Rollo de Isaías recalibrado con IntCal20: a 2σ, su extremo tardío es 52 a. C. (Tucson) o 45 a. C. (Zúrich). Corrige un apunte propio que daba el límite 48 a. C. por infundado",
+       _ct[0][-1][1] == 52 and _cz[0][-1][1] == 45, f"probabilidad de ser posterior a 1 a. C.: {_ct[1](1):.4f} y {_cz[1](1):.4f}, solo por carbono 14")
+dato("Edades de carbono 14 de 1QIsaᵃ: 2141 ± 32 (Tucson) y 2128 ± 38 (Zúrich). Con la calibración de 1997, 230-53 y 230-48 a. C., además de un tramo del siglo IV al III",
+     "JULL, A. J. T. et al. Radiocarbon, 1995, 37, 11-19; DOUDNA, G. The Dead Sea Scrolls after Fifty Years, 1998, 1, 430-471, citado a través de Wikipedia, no leído; REIMER, P. J. et al. doi:10.1017/RDC.2020.41, 2020. N2")
 _as = _fz.alfa_s_exigida()
 prueba("EN CONTRA de la gran unificación simple: con las partículas conocidas, juntar las tres fuerzas exige α_s = 0,074 y se mide 0,1180 ± 0,0009. Vale con el factor 5/3 y sin otra escala en medio",
        abs(_as - .0739) < 3e-4 and [str(x) for x in _fz.SM[0]] == ["41/10", "-19/6", "-7"], f"α_s exigida {_as:.4f}; error teórico publicado 0,001")

@@ -1,10 +1,10 @@
 {
- "version": 9,
- "fecha_registro": "2026-12-26",
+ "version": 10,
+ "fecha_registro": "2026-12-27",
  "reemplaza": {
-  "version": 8,
-  "sha256": "5e33c897ccce72c43b29b84139af92d6bae62e3f1648449a71334dce10d83e26",
-  "motivo": "PR12a: se añade como inconcluso el caso de una pérdida de coherencia que no sigue a ΔE_G, que la versión 8 dejaba sin salida. La predicción y su condición de fallo no cambian."
+  "version": 9,
+  "sha256": "dd2fcea20f7561b771c725675d3e499c31e7d01179613b10d1994c021fa0c05b",
+  "motivo": "Se añaden PF1, PF2 y PF3, de la teoría de la huella (docs/unificacion/03_TEORIA.md), antes de analizar datos nuevos. Las anteriores no cambian."
  },
  "advertencia": "La huella SHA-256 prueba que el texto no cambió, no cuándo se escribió. La fecha la fija el historial público del repositorio (commit firmado por GitHub) u OpenTimestamps.",
  "regla_general": "Cada entrada tiene tres salidas: apoyo, fallo o inconcluso. Un resultado inconcluso nunca se reinterpreta como confirmación. La ausencia de hallazgos no confirma nada.",
@@ -154,6 +154,36 @@
    "inconcluso_si": "La sensibilidad no basta, no se alcanzan esas condiciones, o las fuerzas de Casimir o electromagnéticas superan el 10 % de la gravitatoria.",
    "naturalista_firmaria": true,
    "nota": "La predice la gravedad cuántica a baja energía, un supuesto añadido y no deducido de la red. Acertar no confirma la red ni excluye toda gravedad clásica (arXiv:2510.19714, discutido; arXiv:2612.39828)."
+  },
+  {
+   "id": "PF1",
+   "clase": "predicción",
+   "area": "información sobre el pasado (N4), teoría de la huella",
+   "prediccion": "En una genealogía de laboratorio de una proteína, distinta de la de Randall y otros (2016) y con antepasados conocidos, el modelo con código genético y ritmos desiguales, ajustado solo con las copias finales, perderá menos bits del antepasado que el modelo de cambios libres.",
+   "falla_si": "Pierde los mismos bits o más.",
+   "inconcluso_si": "El antepasado no se conoce con certeza, el árbol no está dado por los autores, o las copias finales no permiten ajustar el modelo.",
+   "naturalista_firmaria": true,
+   "nota": "Programa: unificacion/modelo_corriente.py. Con el árbol de Randall saldría bien 90 de cada 100 veces si el modelo es cierto y 2 de cada 100 si no. Acertar confirma la biología corriente, no distingue esta teoría."
+  },
+  {
+   "id": "PF2",
+   "clase": "predicción",
+   "area": "información sobre el pasado (N4), teoría de la huella",
+   "prediccion": "En un texto copiado a mano con original y árbol de copias conocidos, el modelo con lugares propensos y lecturas preferidas, ajustado solo con las copias finales, perderá al menos 3 bits menos del original que el modelo donde todo se equivoca igual.",
+   "falla_si": "La ventaja es de 0 bits o menos y la tasa de cambio estimada por el modelo simple es de 0,04 o más por palabra y copia.",
+   "inconcluso_si": "La ventaja queda entre 0 y 3 bits, o es de 0 o menos con una tasa menor de 0,04, o alguien copió de más de una hoja.",
+   "naturalista_firmaria": true,
+   "nota": "Programa: unificacion/textos_copiados.py, escrito antes de ver ninguna tradición real, con 20 lecturas posibles por lugar. Con 21 copias, 150 palabras y tasa de 0,05, y si el modelo propenso es cierto con los valores supuestos (forma 0,4, preferencia 0,6), habría apoyo 94 de cada 100 veces; si es cierto el simple, ninguna de 300. Con tasa de 0,02 el apoyo baja a 40 de cada 100."
+  },
+  {
+   "id": "PF3",
+   "clase": "predicción",
+   "area": "información sobre el pasado (N4), teoría de la huella",
+   "prediccion": "El desvío estimado sin ver el original (tercer término del balance) será mayor en las genealogías donde el modelo simple más se equivoca: correlación de rangos positiva con p < 0,05 en al menos ocho genealogías conocidas.",
+   "falla_si": "Con ocho o más genealogías, la correlación no es positiva o p ≥ 0,05.",
+   "inconcluso_si": "Hay menos de ocho genealogías con original conocido y permiso de uso.",
+   "naturalista_firmaria": true,
+   "nota": "Hoy solo hay una analizada. Si falla, se retira el tercer término como herramienta; la identidad matemática no cambia."
   }
  ]
 }

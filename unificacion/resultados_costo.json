@@ -1,0 +1,36 @@
+{
+ "aviso": "Supone que el modelo corriente es la verdad; el costo real puede ser mayor.",
+ "H": 931.3183957728386,
+ "30": {
+  "falta": 71.20645908729901,
+  "costo": 16.075544487663784,
+  "error_costo": 0.23373522053891013,
+  "aprovechado": 844.0363921978758,
+  "caso_real_con_libre": 81.34703221466548,
+  "caso_real_con_corriente": 68.18250967390708
+ },
+ "37": {
+  "falta": 149.32568379212952,
+  "costo": 23.06493465978327,
+  "error_costo": 0.24729028175810025,
+  "aprovechado": 758.9277773209258,
+  "caso_real_con_libre": 156.93420415443526,
+  "caso_real_con_corriente": 144.25287516168262
+ },
+ "22": {
+  "falta": 142.20522262775063,
+  "costo": 31.837000388346947,
+  "error_costo": 0.30263311491439676,
+  "aprovechado": 757.2761727567411,
+  "caso_real_con_libre": 146.03071696282444,
+  "caso_real_con_corriente": 136.33712093936444
+ },
+ "todas": {
+  "falta": 13.335780763702576,
+  "costo": 8.903303373847052,
+  "error_costo": 0.2342836516350694,
+  "aprovechado": 909.079311635289,
+  "caso_real_con_libre": 64.25729517839513,
+  "caso_real_con_corriente": 34.6168630012007
+ }
+}

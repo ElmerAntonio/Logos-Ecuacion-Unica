@@ -1,0 +1,242 @@
+[
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.02,
+  "verdad": "propenso",
+  "acierta": 0.6166666666666667,
+  "mas_de_3_bits": 0.32,
+  "mediana": 0.5165113679841005
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.02,
+  "verdad": "simple",
+  "acierta": 0.05,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.05,
+  "verdad": "propenso",
+  "acierta": 0.9433333333333334,
+  "mas_de_3_bits": 0.8833333333333333,
+  "mediana": 11.162088088413542
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 150,
+  "rho": 0.05,
+  "verdad": "simple",
+  "acierta": 0.13666666666666666,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.02,
+  "verdad": "propenso",
+  "acierta": 0.8166666666666667,
+  "mas_de_3_bits": 0.5733333333333334,
+  "mediana": 4.197733027019462
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.02,
+  "verdad": "simple",
+  "acierta": 0.07666666666666666,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.05,
+  "verdad": "propenso",
+  "acierta": 1.0,
+  "mas_de_3_bits": 0.9966666666666667,
+  "mediana": 27.050765192120906
+ },
+ {
+  "diseno": "aula_18",
+  "copias": 18,
+  "palabras": 300,
+  "rho": 0.05,
+  "verdad": "simple",
+  "acierta": 0.16,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.02,
+  "verdad": "propenso",
+  "acierta": 0.47333333333333333,
+  "mas_de_3_bits": 0.39666666666666667,
+  "mediana": -0.061874029877920816
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.02,
+  "verdad": "simple",
+  "acierta": 0.02,
+  "mas_de_3_bits": 0.0,
+  "mediana": -0.0020883537052976235
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "verdad": "propenso",
+  "acierta": 0.97,
+  "mas_de_3_bits": 0.9366666666666666,
+  "mediana": 22.44501170678148
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 150,
+  "rho": 0.05,
+  "verdad": "simple",
+  "acierta": 0.05,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.02,
+  "verdad": "propenso",
+  "acierta": 0.66,
+  "mas_de_3_bits": 0.59,
+  "mediana": 3.8996884920622366
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.02,
+  "verdad": "simple",
+  "acierta": 0.01,
+  "mas_de_3_bits": 0.0,
+  "mediana": -0.0030120366104751696
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.05,
+  "verdad": "propenso",
+  "acierta": 1.0,
+  "mas_de_3_bits": 1.0,
+  "mediana": 46.39775441151092
+ },
+ {
+  "diseno": "aula_21",
+  "copias": 21,
+  "palabras": 300,
+  "rho": 0.05,
+  "verdad": "simple",
+  "acierta": 0.06333333333333334,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.02,
+  "verdad": "propenso",
+  "acierta": 0.68,
+  "mas_de_3_bits": 0.48,
+  "mediana": 2.53694118520881
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.02,
+  "verdad": "simple",
+  "acierta": 0.006666666666666667,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.05,
+  "verdad": "propenso",
+  "acierta": 0.9933333333333333,
+  "mas_de_3_bits": 0.9933333333333333,
+  "mediana": 44.802059070622185
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 150,
+  "rho": 0.05,
+  "verdad": "simple",
+  "acierta": 0.02666666666666667,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.02,
+  "verdad": "propenso",
+  "acierta": 0.8433333333333334,
+  "mas_de_3_bits": 0.7066666666666667,
+  "mediana": 7.057538227305179
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.02,
+  "verdad": "simple",
+  "acierta": 0.01,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.05,
+  "verdad": "propenso",
+  "acierta": 1.0,
+  "mas_de_3_bits": 1.0,
+  "mediana": 97.23743978181805
+ },
+ {
+  "diseno": "dos_aulas_45",
+  "copias": 45,
+  "palabras": 300,
+  "rho": 0.05,
+  "verdad": "simple",
+  "acierta": 0.02,
+  "mas_de_3_bits": 0.0,
+  "mediana": 0.0
+ }
+]
