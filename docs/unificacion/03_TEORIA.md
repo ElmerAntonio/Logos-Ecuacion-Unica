@@ -1,6 +1,6 @@
-# Teoría de la huella (versión 5)
+# Teoría de la huella (versión 6)
 
-Versión corregida tras cuatro rondas de críticos. Las anteriores se conservan en `historial_TEORIA_v1.md`, `_v2.md`, `_v3.md` y `_v4.md`; las objeciones y respuestas, en `04_CRITICOS.md`.
+Versión corregida tras cinco rondas de críticos. Las anteriores se conservan en `historial_TEORIA_v1.md` a `_v5.md`; las objeciones y respuestas, en `04_CRITICOS.md`.
 
 ## 1. Idea central
 
@@ -61,7 +61,7 @@ Si P2 se cumple, el desvío es cero y I(X;E) ≤ I(X;S): ese es el techo. Si el 
   **aprovechado = I(X;S) − I(X;S|E) + I(X;E|S) − costo**,  con costo = E[log₂ P(X|E)/Q(X|E)] ≥ 0 bits
 
 Derivación: aprovechado = H(X) − E[−log₂ Q(X|E)]. Sumando y restando log₂ P(X|E) queda H(X) − H(X|E) − costo, y H(X) − H(X|E) = I(X;E). ∎
-Es la entropía cruzada, ya conocida; aquí se añade porque la versión 4 dejaba fuera la causa principal de su propio fallo (sección 7). El costo no
+Es la entropía cruzada, ya conocida; aquí se añade porque la versión 4 no contaba esa pérdida, que explica una parte de su propio fallo, no la mayor (sección 7). El costo no
 lo paga la naturaleza sino quien razona, y se puede bajar sin conseguir ni una huella más. Solo se conoce del todo si se conoce P; con modelos, se compara uno con otro.
 
 La incertidumbre inicial en bits exige que X tenga valores separados; con una magnitud continua solo se comparan informaciones.
@@ -75,12 +75,13 @@ Si se cumple P2 y P(s|N) > 0 siempre que P(s|H) > 0:
 Sale de P(E|H) = Σ_s P(E|s)·r(s)·P(s|N) dividido entre P(E|N). Es la desigualdad de procesamiento de datos de orden infinito (CO3).
 Si r(s) no tiene máximo, no hay techo; si es enorme, el techo no informa.
 
-**Techo con fuga.** Si la hipótesis también cambia la manera de copiar o de conservar, P2 falla y el resultado exacto es
+**Si hay fuga.** Si la hipótesis también cambia la manera de copiar o de conservar, P2 falla. Cuando P(E|s,N) > 0 en todos los cortes donde P(E|s,H) > 0, queda
 
   **BF(E) = Σ_s P(s|E,N)·r(s)·c(s,E)**,  con c(s,E) = P(E|s,H)/P(E|s,N)
 
-La derivación es la misma, sin cancelar P(E|s). El techo pasa a ser máx r · máx c. Sirve para preguntar cuánta fuga haría falta: si el corte da como mucho 10 y se
-defiende un factor de 100, hay que mostrar un c de al menos 10 y decir de dónde sale. Con c = 1 vuelve el teorema 2.
+La derivación es la misma, sin cancelar P(E|s). Si en algún corte la huella es imposible bajo N y posible bajo H, hay que sumar aparte Σ P(E|s,H)·P(s|H)/P(E|N) de esos cortes.
+Esto ya no es un techo: solo reescribe el factor de Bayes, y con un c libre cabe cualquier resultado. Sirve para una pregunta: si el corte da como mucho 10 y se
+defiende un factor de 100, hace falta un c de al menos 10, y hay que decir de dónde sale con datos aparte. Con c = 1 vuelve el teorema 2.
 
 ### Teorema 3. Cuánto pesa un acuerdo
 
@@ -192,8 +193,11 @@ varía mucho y no confirma el promedio. Con el modelo libre es cero por construc
 | Rama 22 | 142,2 | 31,8 | 18 % |
 | Las 19 juntas | 13,3 | 8,9 | 40 % |
 
-Al juntar copias, lo que falta baja mucho y el costo baja menos: en esta genealogía, un modelo malo pesa más cuantas más copias hay. En el único caso real, cambiar de modelo ahorra
-29,7 bits (de 64,3 a 34,6), más que los 8,9 previstos. Una lectura posible es que la verdad se aparte también del modelo corriente; un solo caso no lo demuestra.
+Al juntar copias bajan los dos, pero lo que falta baja más. El costo en bits es menor con las 19 juntas; lo que crece es su proporción.
+
+**Cuánto explica.** Poco más de la cuarta parte. Si el modelo corriente fuera la verdad, quien usa el libre perdería en promedio 13,3 + 8,9 = 22,2 bits. Eso cubre el 28 % de la distancia entre los 5,8
+previstos y los 64,3 observados; una pérdida así saldría en 1 de cada 100 casos. En el único caso real, cambiar de modelo ahorra 29,6 bits, con un intervalo de 1,5 a 67 al remuestrear posiciones: dos posiciones de 225
+aportan el 73 %. Unos 42 bits quedan sin explicar. Puede ser que la verdad se aparte también del modelo corriente, o mala suerte; un solo caso no lo decide.
 
 **Conclusión retirada.** La versión 3 decía que el corte «no es limpio» por una causa propia. Las rondas lo tumbaron: basta con que unas posiciones cambien más
 que otras, algo que los autores de los datos ya habían visto (VI10). También se descartó un modelo restringido que la versión 2 daba por bueno.
@@ -222,17 +226,32 @@ copias (CO9); comparar lo previsto con lo real (CO10); los ritmos desiguales en 
 1. El balance de tres términos (cuello, pendiente y desvío) usado como la misma lista de preguntas en genes, cosmos, textos y testimonios. *Hipótesis: es una herramienta para ordenar el razonamiento; su utilidad está por demostrar.*
 2. Esos tres términos calculados en bits para una genealogía con antepasados conocidos. *Hipótesis: un solo conjunto de datos, analizado después de verlo y dependiente del modelo.*
 
-**Correcciones propias:** las de la sección 5 y el cuarto término de la sección 4, que faltaba. Ni el cuarto término ni el techo con fuga son matemáticas nuevas.
+**Correcciones propias:** las de la sección 5 y el cuarto término de la sección 4, que faltaba. Ni el cuarto término ni la fórmula con fuga son matemáticas nuevas.
 
 ## 10. Predicciones y qué la refutaría
 
-Están en `predicciones_registradas.json`, versión 10. Se fijaron después de ver los datos de la sección 7, así que solo cuentan en datos distintos. La receta es siempre la misma: estimar solo con las copias finales
+Están en `predicciones_registradas.json`, versión 11. Se fijaron después de ver los datos de la sección 7, así que solo cuentan en datos distintos. La receta es siempre la misma: estimar solo con las copias finales
 un modelo simple (todo se equivoca igual) y otro con lugares propensos y errores preferidos, y comparar los dos con el original conocido.
 
 - **PF1. Genes.** En otra genealogía conocida de una proteína, el segundo modelo, ajustado solo con las copias finales, perderá menos bits que el simple. *Falla si* pierde los mismos o más. En esta genealogía, la prueba saldría bien 90 de cada 100 veces si el segundo modelo es cierto, y 2 de cada 100 si lo es el simple. Acertar no distinguiría esta teoría de la biología corriente: solo la confirma en su terreno.
-- **PF2. Textos.** En un texto copiado a mano, con original y árbol de copias conocidos, el segundo modelo perderá al menos 3 bits menos. *Falla si* la ventaja es de 0 bits o menos y hubo errores suficientes (tasa estimada de 0,04 o más por palabra y copia). Lo demás queda inconcluso. Es la prueba decisiva. Con 21 copias de 150 palabras y una tasa de 0,05 habría apoyo 94 de cada 100 veces si el segundo modelo es cierto con los valores supuestos, y ninguna de 300 si lo es el simple; con una tasa de 0,02 el apoyo baja a 40 de cada 100 (`textos_copiados.py`). En `experimento/` están la guía y las hojas para hacerla.
-- **PF3. Utilidad.** El desvío estimado sin ver el original será mayor en las tradiciones donde el modelo simple más se equivoca (correlación de rangos positiva en al menos ocho genealogías, p < 0,05). *Falla si* no; con menos de ocho genealogías queda inconclusa. Si falla, el tercer término sobraría.
-- **Qué la haría caer.** Si falla PF2, se retira de la historia. Si falla PF3, se retira el balance de tres términos y queda lo ya conocido. La ecuación 1 es una identidad y no se refuta con datos: lo que se refuta es que sirva para algo.
+- **PF2. Textos.** En un texto copiado a mano, con original y árbol de copias conocidos, el segundo modelo perderá al menos 3 bits menos. Solo cuentan las palabras. *Falla si* la ventaja es de 0 bits o menos y la prueba tenía fuerza para ver el efecto mínimo que buscamos. Lo demás queda inconcluso. Acertar tampoco distinguiría esta teoría de la crítica textual corriente, que ya sabe que unas palabras se copian peor que otras.
+- **PF3. Utilidad.** El desvío estimado sin ver el original, por cambio, será mayor en las tradiciones donde el modelo simple más se equivoca frente a lo que él mismo prevé, y lo señalará mejor que la simple desigualdad de ritmos. *Falla si* no ocurre con veinte genealogías o más; con menos queda inconclusa. Aun así es una prueba floja: las dos cantidades comparten causa.
+- **PF4. Lo que llega por otra vía.** En textos donde PF2 dé apoyo, las copias finales dirán algo del original que las primeras copias no contienen: al menos 3 bits sumando cinco textos. *Falla si* la suma es de 0 o menos. Es la única sobre textos que mide un término propio del balance.
+- **Qué la haría caer.** Si falla PF2, se retira la idea de un efecto así de grande en textos copiados de ese modo. Si falla PF3 o PF4, se retira el tercer término como herramienta y queda lo ya conocido. La ecuación 1 es una identidad y no se refuta con datos: lo que se refuta es que sirva para algo.
+
+**Cuánto puede decir un aula.** Simulaciones con 21 copias de 150 palabras (`textos_copiados.py`, 200 por caso). «Forma» mide lo desiguales que son las palabras (menor es más desigual) y «preferencia», cuántas veces el error cae en la misma lectura fácil. Son valores supuestos, no medidos.
+
+| Cambios por palabra y copia | Forma | Preferencia | Apoyo | Fallo | Inconcluso |
+|---|---|---|---|---|---|
+| 0,05 | 0,4 | 0,6 (efecto mínimo) | 96 % | 3 % | 1 % |
+| 0,02 | 0,4 | 0,6 | 40 % | 0 % | 60 % |
+| 0,01 | 0,4 | 0,6 | 6 % | 0 % | 94 % |
+| 0,05 | 0,8 | 0,3 | 36 % | 33 % | 31 % |
+| 0,05 | iguales | 0 (todo se equivoca igual) | 0 % | 95 % | 5 % |
+
+Dos avisos. Con pocos errores no se aprende casi nada, y una tradición artificial publicada tiene cerca de 1 cambio por cada 100 palabras y copia, según el cálculo aproximado de un crítico; por eso la guía empieza con un ensayo. Y ganar bits no es recuperar más palabras: con el efecto mínimo,
+las mal reconstruidas bajan solo de 5,9 a 5,7. Lo que mejora es saber de cuáles dudar. Un resultado con 21 personas de hoy vale para ese texto y ese grupo, no para los escribas antiguos.
+En `experimento/` están la guía y las hojas.
 
 ## 11. Lo que no explica
 

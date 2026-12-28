@@ -1,7 +1,7 @@
 # Inventario del repositorio
 
 Etapa 1 de la teoría unificadora. Lo genera `unificacion/construir_inventario.py`; no se edita a mano.
-El verificador da 425 pruebas correctas, 0 fallos y 159 datos citados, en 60 secciones.
+El verificador da 429 pruebas correctas, 0 fallos y 160 datos citados, en 60 secciones.
 
 «Demostrada» se refiere siempre al cálculo o a la deducción, nunca a que las premisas sean ciertas.
 
@@ -153,7 +153,7 @@ El verificador da 425 pruebas correctas, 0 fallos y 159 datos citados, en 60 sec
 
 ## Lista de archivos
 
-377 archivos en git al hacer el inventario, por carpeta.
+399 archivos en git al hacer el inventario, por carpeta.
 
 - `./` (21): .editorconfig, .gitattributes, .gitignore, AGENTS.md, CHANGELOG.md, CITATION.cff, CLAUDE.md, CONTRIBUIR.md, FLUJO_DE_TRABAJO.md, LICENCIA_DOCUMENTOS.md, LICENSE, PENDIENTES.md, README.md, SECURITY.md, construir_pagina.py, lakefile.lean, lean-toolchain, predicciones_registradas.json, requirements-dev.txt, requirements.txt, verificacion_ecuacion_logos.py
 - `.github/` (3): CODEOWNERS, dependabot.yml, pull_request_template.md
@@ -168,6 +168,7 @@ El verificador da 425 pruebas correctas, 0 fallos y 159 datos citados, en 60 sec
 - `docs/revision/` (1): PAQUETE_REVISION.md
 - `docs/rondas/` (9): ronda-4.md, ronda-5.md, ronda-6-codex.md, ronda-6-gemini.md, ronda-6b-codex.md, ronda-7-codex.md, ronda-7-gemini.md, ronda-8-resistencia.md, ronda-9-orden-y-numero.md
 - `docs/tesis/` (10): COSMOS.md, DIMENSIONES.md, E2b_expediente_fuentes.md, EVIDENCIA.md, FRONTERA.md, MAPA.md, ORDEN_Y_NUMERO.md, PALEY.md, T0_DIOS_FUENTE.md, TESIS.md
+- `experimento/` (4): arbol.csv, hojas.html, hojas.pdf, original.txt
 - `graphify-out/` (10): .graphify_build_state.json, .graphify_labels.json, .graphify_labels.json.sig, .graphify_labels.pending.json, .graphify_partition_cache.json, .graphify_root, GRAPH_REPORT.md, graph.html, graph.json, manifest.json
 - `graphify-out/2026-12-21/` (4): .graphify_labels.json, GRAPH_REPORT.md, graph.json, manifest.json
 - `graphify-out/2026-12-22/` (4): .graphify_labels.json, GRAPH_REPORT.md, graph.json, manifest.json
@@ -186,3 +187,7 @@ El verificador da 425 pruebas correctas, 0 fallos y 159 datos citados, en 60 sec
 - `teoria/datos/` (2): desi_gaussian_bao_ALL_GCcomb_cov.txt, desi_gaussian_bao_ALL_GCcomb_mean.txt
 - `teoria/datos/enso/` (3): nino-weekly.csv, seasons.csv, wwv.dat
 - `teoria/datos/sparc/` (175): CamB_rotmod.dat … UGCA444_rotmod.dat
+- `web/` (7): app.js, calculos.js, construir.py, contenido.json, estilo.css, index.html, probar.js
+- `web/datos/` (6): base.js, criticas.js, documentos.js, fuentes.js, nucleo.js, registro.js
+- `web/fuentes/` (3): alegreya-sans-cursiva.woff2, alegreya-sans-negra.woff2, alegreya-sans-normal.woff2
+- `web/img/` (2): hubble-xdf-franja.webp, icono.svg

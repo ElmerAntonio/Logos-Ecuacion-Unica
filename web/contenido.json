@@ -27,8 +27,11 @@
  {"id":"balance","area":"matematica","nombre":"Balance de la huella","etiqueta":"demostrada","formula":["{I_XE}"," = ","{I_XS}"," − ","{pend}"," + ","{desv}"],
   "que":"Lo que sabemos del pasado es lo que pasó por el cuello, menos lo que aún no hemos recuperado, más lo que llegó por otra vía.","limite":"Es una identidad: no prueba nada del mundo por sí sola. Lo interesante es cuánto vale cada término.",
   "simbolos":{"I_XE":["I(X;E)","Información que las huellas E dan sobre el suceso X, en promedio. Se mide en bits."],"I_XS":["I(X;S)","Información sobre X que pasó por el cuello S. En bits."],"pend":["I(X;S|E)","Pendiente: pasó por el cuello, pero las huellas que tenemos todavía no lo muestran. En bits."],"desv":["I(X;E|S)","Desvío: las huellas lo saben, pero no está en el cuello. En bits. Es cero si el corte es limpio."]}},
+ {"id":"costo","area":"matematica","nombre":"Lo que de verdad se aprovecha","etiqueta":"demostrada","formula":["{A}"," = ","{I_XE}"," − ","{costo}"],
+  "que":"Casi nunca se razona con el modelo exacto de cómo se copió. Usar uno equivocado hace perder parte de lo que las huellas sí dicen. Esa pérdida no viene de las huellas: baja con un modelo mejor, sin conseguir ni una copia más.","limite":"El costo solo se conoce del todo si se conoce el modelo verdadero. Con datos reales se comparan dos modelos. La fórmula ya era conocida: es la entropía cruzada.",
+  "simbolos":{"A":["aprovechado","Información sobre X que consigue quien razona con su modelo. En bits."],"I_XE":["I(X;E)","Información que las huellas E dan sobre el suceso X, en promedio. En bits."],"costo":["costo","Promedio de log₂ P(X|E)/Q(X|E): P es el modelo verdadero y Q el que se usa. En bits. Nunca es negativo."]}},
  {"id":"techo","area":"matematica","nombre":"Factor de Bayes con un cuello","etiqueta":"demostrada","formula":["{BF}"," = Σ ","{ps}"," · ","{r}"],
-  "que":"Cuánto favorecen las huellas a una hipótesis frente a otra es un promedio de lo que favorece cada estado del cuello. Por eso no puede pasar del mayor de ellos.","limite":"Solo vale si el corte es limpio.",
+  "que":"Cuánto favorecen las huellas a una hipótesis frente a otra es un promedio de lo que favorece cada estado del cuello. Por eso no puede pasar del mayor de ellos.","limite":"Solo vale si el corte es limpio. Si la hipótesis también cambia la manera de copiar o de conservar, ese límite desaparece, y quien defienda un factor mayor tiene que decir de dónde sale.",
   "simbolos":{"BF":["BF(E)","Factor de Bayes: cuántas veces más probable es ver las huellas E si la hipótesis H es cierta que si lo es N. Sin unidad."],"ps":["P(s|E,N)","Probabilidad de que el cuello estuviera en el estado s, vistas las huellas y si N es cierta."],"r":["r(s)","Cuántas veces más probable es el estado s con H que con N. Sin unidad."]}},
  {"id":"testigos","area":"historia","nombre":"Peso de un testigo","etiqueta":"demostrada","formula":["peso = ","{p}"," / ","{q}"],
   "que":"Un testimonio pesa según cuánto más fácil es que alguien lo cuente si ocurrió que si no ocurrió.","limite":"Los pesos se multiplican solo si los testigos son independientes. En casos históricos, q casi nunca se conoce.",
@@ -90,12 +93,12 @@
  [1,"ideas","Este estudio: teoría de la huella","2026","hipótesis",""]
 ],
 "abiertos": [
- "La prueba con textos no se ha hecho. Hacen falta copias a mano con original conocido y permiso para usarlas.",
+ "La prueba con textos no se ha hecho. La guía y las hojas para hacerla en un aula están en la carpeta experimento del repositorio.",
  "El modelo corriente deja un poco fuera la pérdida y los cambios repetidos. No sabemos qué parte se debe a las mutaciones que los autores repitieron a propósito.",
  "Está sin demostrar que la lista de tres preguntas ayude fuera de la vida.",
  "En testimonios y en fe la teoría no tiene ninguna prueba propia.",
  "Ningún especialista humano ha revisado la teoría. Los críticos fueron simulados con IA.",
- "Solo 5 de las 111 fuentes se leyeron completas. Cada ficha dice cuánto se leyó."
+ "Solo 6 de las 111 fuentes se leyeron completas. Cada ficha dice cuánto se leyó."
 ],
 "nuevo": [
  {"titulo":"Tres preguntas iguales para áreas distintas","texto":"¿Qué se perdió en el cuello? ¿Qué falta por recuperar? ¿Qué llegó por otra vía? Usamos el mismo balance en genes, cosmos, textos y testimonios.","diferencia":"Tucker (2004 y 2020) ya unió historia, filología y biología, pero sin este balance en bits. Sober y Steel (2014) midieron la pérdida de información, sin separar los tres términos.","etiqueta":"hipótesis","respaldo":"Ordena el razonamiento. Su utilidad está por demostrar."},
@@ -106,6 +109,9 @@
  "El ejemplo «de 33 % a 99,998 %» suponía una probabilidad igual a 1 sin decirlo.",
  "La regla Λ_física = 1 dejó de ser general.",
  "La línea del Logos ya no se presenta como ecuación científica.",
- "Nuestra predicción de los bits falló: esperábamos perder unos 6 y se perdieron 64."
+ "Nuestra predicción de los bits falló: esperábamos perder unos 6 y se perdieron 64.",
+ "El rollo 4QDanᶜ no contiene Daniel 8 ni 9, como decía una ficha: conserva partes de los capítulos 10 y 11. Daniel 2 y 7 están, en parte, en otro rollo, 4QDanᵃ.",
+ "Ninguna copia de Qumrán conserva Daniel 9:24-27. Que el pasaje ya existiera se deduce del libro, no de un manuscrito del pasaje.",
+ "La primera regla para la prueba con textos podía dar por bueno un resultado solo por comas olvidadas. Se cambió antes de reunir datos."
 ]
 }

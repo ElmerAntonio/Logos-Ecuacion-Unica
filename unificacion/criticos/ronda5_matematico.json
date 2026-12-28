@@ -1,0 +1,66 @@
+{
+ "papel": "matemático y estadístico",
+ "ronda": 5,
+ "objecion_principal": {
+  "titulo": "PF2 puede declarar «fallo» cuando el modelo propenso es cierto: la potencia del 94 % sólo vale para los valores elegidos (0,4 y 0,6)",
+  "texto": "La regla de tres salidas trata «ventaja ≤ 0 con tasa ≥ 0,04» como refutación, y la teoría promete retirarse de la historia si eso ocurre. Pero si hay lugares propensos y lecturas preferidas de intensidad moderada, el modelo verdadero sale refutado muchas veces, porque con 21 copias y 150 palabras los tres parámetros se estiman mal y el modelo rico no gana bits. Un «fallo» significa «el efecto es menor que el supuesto o no se pudo estimar», no «el efecto no existe». El archivo de potencia sólo prueba un par de valores (forma 0,4 y preferencia 0,6), siempre con 20 lecturas y árbol regular, y no publica la frecuencia de falsos fallos. Hace falta una tabla de apoyo, fallo e inconcluso sobre una malla de formas y preferencias, y una regla de fallo que exija potencia suficiente para el efecto mínimo que interesa.",
+  "gravedad": "seria",
+  "evidencia": "Simulación propia, árbol (3,2,2), 150 lugares, 60 repeticiones por caso, con el modelo propenso como verdad. Forma 1,6, preferencia 0,2, tasa 0,05: apoyo 0, FALLO 30, inconcluso 30. Los mismos valores con tasa 0,10: apoyo 24, fallo 9, inconcluso 27. Forma 0,8, preferencia 0,3, tasa 0,05: apoyo 23, fallo 8, inconcluso 29. Forma 0,4, preferencia 0, tasa 0,05: apoyo 14, fallo 8, inconcluso 38. Ritmos iguales, preferencia 0,6, tasa 0,05: apoyo 13, fallo 26, inconcluso 21. Con los valores supuestos (0,4; 0,6; 0,05): apoyo 54, fallo 1, inconcluso 5."
+ },
+ "otras": [
+  {
+   "titulo": "PF2 se gana sólo con comas omitidas, aunque ninguna palabra sea propensa",
+   "texto": "El programa cuenta cada signo de puntuación como un lugar igual que una palabra. Si los copistas omiten comas más que palabras, cosa muy plausible, las comas forman por sí solas una clase de «lugares propensos» con una lectura preferida (vacío), y el veredicto es «apoyo» aunque las palabras se equivoquen todas igual. Se ganaría la «prueba decisiva» por la puntuación y no por lo que se quiere saber. Hay que excluir o analizar aparte los signos, y fijarlo antes de recoger datos.",
+   "gravedad": "seria",
+   "evidencia": "El texto de experimento/original.txt da 181 lugares: 157 palabras y 24 signos. Simulación con analizar(): palabras con error uniforme de 0,02 y signos omitidos con 0,20: apoyo en 40 de 40, ventaja mediana 56 bits. Con palabras y signos a la misma tasa 0,03: apoyo en 0 de 40."
+  },
+  {
+   "titulo": "Unas pocas hojas sin terminar convierten «inconcluso» en «fallo»",
+   "texto": "Si alguien no acaba de copiar, el programa cuenta cada palabra ausente como un error independiente. El modelo admite el valor «falta» (−1), pero analizar() nunca lo usa. Eso infla la tasa estimada por encima de 0,04 y activa la condición de «fallo» sin que haya más errores de copia. La guía da turnos de unos 25 minutos y no dice qué hacer con hojas incompletas o renglones saltados, y la regla registrada tampoco las declara inconclusas.",
+   "gravedad": "seria",
+   "evidencia": "Simulación con analizar() y error uniforme de 0,03. Hojas completas: fallo 0 de 40, inconcluso 40 de 40. Con 3 de las 12 hojas finales cortadas entre 15 y 29 lugares antes del final: fallo 26, apoyo 3, inconcluso 11."
+  },
+  {
+   "titulo": "PF2 no pone a prueba la teoría de la huella, aunque se la llama «la prueba decisiva»",
+   "texto": "PF2 compara dos modelos de error de copia. En ningún momento calcula lo pendiente, el desvío ni el balance de tres términos, que el documento presenta como su aporte. Que unas palabras se equivoquen más que otras y que haya lecturas preferidas es una idea corriente: el propio documento cita como ya publicados los errores repetidos (CO5, CO6, CO8). El texto reconoce para PF1 que acertar no distinguiría la teoría de la biología corriente, pero no dice lo mismo de PF2, donde ocurre igual. Un apoyo no favorecería el balance, y un fallo no lo tocaría.",
+   "gravedad": "seria",
+   "evidencia": "«desv» no aparece en unificacion/textos_copiados.py; comparar() sólo devuelve parámetros, pérdidas, errores y ventaja. 03_TEORIA.md:232 contiene la advertencia para PF1; la línea 233 dice «Es la prueba decisiva» sin advertencia."
+  },
+  {
+   "titulo": "PF3 se puede ganar sólo porque unas genealogías son más largas que otras",
+   "texto": "El desvío y la pérdida son sumas de bits sobre todos los lugares, así que ambos crecen con el largo del texto o de la proteína. PF3 no pide dividir por lugar ni controlar el tamaño. Por eso ocho genealogías de largo distinto darán correlación positiva aunque el desvío no diga nada sobre dónde falla el modelo simple. Hay que definir ambas cantidades por lugar y fijar cómo se controla el largo y el árbol.",
+   "gravedad": "seria",
+   "evidencia": "Simulación propia: ocho genealogías con el mismo árbol y el mismo modelo corriente, que sólo difieren en el largo (de 60 a 1500 lugares). La regla de PF3 da éxito en el 98 % de 60 repeticiones."
+  },
+  {
+   "titulo": "PF3 llama fallo a la falta de potencia y deja sin fijar la prueba",
+   "texto": "Con ocho genealogías, «p ≥ 0,05» cuenta como refutación y obliga a retirar el tercer término. Pero con ese número lo normal es no alcanzar p < 0,05 aunque la relación exista. No se publica ninguna potencia, ni se dice si la prueba es de una o dos colas, ni si «se equivoca» es la pérdida total, el costo o los errores. En los únicos datos disponibles la tendencia va en contra, y el documento no lo menciona; son sólo tres ramas y no prueban nada, pero deberían declararse.",
+   "gravedad": "seria",
+   "evidencia": "Simulación propia (3000 repeticiones, correlación de Spearman). Con n = 8 y correlación verdadera 0,5: éxito en 21 % (dos colas) o 30 % (una cola). Con 0,7: 47 % o 58 %. Ramas 30, 37 y 22: desvío 3,04, 2,02 y 8,60 frente a pérdida del modelo libre 81,3, 156,9 y 146,0: correlación de rangos −0,5."
+  },
+  {
+   "titulo": "El cuarto término no justifica la frase «causa principal de su propio fallo»",
+   "texto": "La sección 4 afirma que usar un modelo equivocado fue la causa principal del fallo de la prueba 2. El cálculo del propio repositorio no lo respalda. Si el modelo corriente fuera la verdad, quien usa el libre perdería de media unos 22 bits, no 64, y una pérdida así sería muy rara. Pasar de lo previsto por el modelo libre (5,8) a lo previsto por el corriente (22,2) cubre sólo el 28 % del exceso observado. El ahorro real de 29,6 bits se cita sin intervalo, depende de dos posiciones y equivale a la mitad del exceso.",
+   "gravedad": "seria",
+   "evidencia": "(22,24 − 5,75)/(64,26 − 5,75) = 28 %. Simulación de 4000 genealogías bajo el modelo corriente: P(pérdida del libre ≥ 64,26) = 1,2 % con el original real; P(ahorro ≥ 29,64) = 2,9 %. Dos posiciones de 225 aportan el 73 % del ahorro; al remuestrear posiciones, el intervalo del 95 % va de 1,6 a 66,4."
+  },
+  {
+   "titulo": "El umbral de 0,04 no es 0,04: la tasa se estima en una rejilla que salta de 0,036 a 0,055",
+   "texto": "La regla compara con 0,04 una tasa que sólo puede tomar 16 valores fijos, y ninguno cae entre 0,0364 y 0,0550. En la práctica el corte está cerca de 0,045 y un pequeño cambio en los datos hace saltar el veredicto entre «inconcluso» y «fallo». Hay que estimar la tasa de forma continua o registrar el umbral que de verdad se aplica.",
+   "gravedad": "menor",
+   "evidencia": "textos_copiados.py, RHOS = geomspace(0,002, 1, 16). Con el modelo simple como verdad y tasa exacta de 0,04, la tasa estimada llega a 0,04 sólo en el 7 % de 60 simulaciones; con 0,05, en el 90 %."
+  },
+  {
+   "titulo": "El «resultado exacto» del techo con fuga es falso si una huella es imposible bajo la hipótesis rival en algún corte",
+   "texto": "La fórmula BF(E) = Σ P(s|E,N)·r(s)·c(s,E) se llama exacta sin pedir que P(E|s,N) > 0 siempre que P(E|s,H) > 0. Si no se cumple, ese corte tiene peso cero con c infinito y su aporte desaparece de la suma. Es justo el caso extremo de fuga, donde la fórmula debería servir. El teorema 2 sí declara la condición análoga para P(s|N); aquí falta.",
+   "gravedad": "menor",
+   "evidencia": "Contraejemplo: dos cortes con P(s|H) = P(s|N) = 1/2; P(E|1,H) = 1, P(E|1,N) = 0; P(E|2,H) = P(E|2,N) = 1/2. El factor verdadero es 3; la fórmula da 1."
+  },
+  {
+   "titulo": "calibrar.py da resultados cortados o inválidos fuera de su tramo sin avisar",
+   "texto": "El archivo de la curva sólo cubre de 1800 a 2500 años BP. Si la fecha cae cerca del borde o fuera, el programa normaliza sobre lo que tiene y entrega un intervalo que parece válido, o un «nan», en lugar de negarse. El uso citado en el propio archivo (2141 ± 32) queda dentro del tramo y no está afectado. Falta comprobar los límites.",
+   "gravedad": "menor",
+   "evidencia": "«1500 30» devuelve [(-130, -147, 0,959)]; «1900 30» queda cortado en −149; «5000 30» devuelve (322, 322, nan)."
+  }
+ ]
+}

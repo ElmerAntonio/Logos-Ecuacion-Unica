@@ -1,6 +1,6 @@
 # Informe de los críticos
 
-Tres rondas con siete críticos cada una y una cuarta con tres, sobre las fuerzas y las cifras finales. Todos son distintos y están simulados con IA. Recibieron la teoría, sus datos y su código, pero no los argumentos para defenderla. No sustituyen la revisión de especialistas humanos.
+Tres rondas con siete críticos cada una, una cuarta con tres, sobre las fuerzas y las cifras finales, y una quinta con dos, sobre lo que cambió después. Todos son distintos y están simulados con IA. Recibieron la teoría, sus datos y su código, pero no los argumentos para defenderla. No sustituyen la revisión de especialistas humanos.
 
 | Ronda | Versión atacada | Fatales | Serias | Menores | Resultado |
 |---|---|---|---|---|---|
@@ -8,10 +8,11 @@ Tres rondas con siete críticos cada una y una cuarta con tres, sobre las fuerza
 | 2 | 2 | 0 | 28 | 6 | Ninguna fatal. Cayó el modelo de errores repetidos |
 | 3 | 3 | 0 | 21 | 13 | Ninguna fatal. Cayó la conclusión de que el corte no es limpio por una causa propia |
 | 4 | 4 | 0 | 11 | 4 | Ninguna fatal. Se corrigió el caso del protón y se bajó el «patrón común» a advertencia |
+| 5 | 5 | 0 | 19 | 5 | Ninguna fatal. Se rehízo la regla de la prueba con textos y se corrigieron los rollos de Daniel |
 
-En la ronda 4 se atacaron la versión 4 de la teoría y el documento de las fuerzas. Las correcciones de esa ronda no pasaron por otra ronda de críticos.
+En la ronda 4 se atacaron la versión 4 de la teoría y el documento de las fuerzas; en la 5, la versión 5 sin las fuerzas. Los textos de la ronda 5 se copiaron de los informes con algún recorte en la evidencia. Las correcciones de la ronda 5 no pasaron por otra ronda de críticos.
 
-Objeciones: 118. Corregidas: 93. Con alcance reducido: 10. Con una parte retirada: 13. Siguen abiertas: 2.
+Objeciones: 142. Corregidas: 114. Con alcance reducido: 13. Con una parte retirada: 13. Siguen abiertas: 2.
 
 Las respuestas las escribió quien construyó la teoría. El texto completo y la evidencia de cada objeción están en `unificacion/criticas.json`.
 
@@ -376,3 +377,77 @@ Respuesta: Se repitió el cálculo con 240 000 muestras. *Corregida.*
 
 **Dos frases sobre cifras no cuadran con los archivos** (Matemático; menor)  
 Respuesta: Frases corregidas. *Corregida.*
+
+## Ronda 5
+
+**La «prueba decisiva» PF2 no pone a prueba la teoría: solo comprueba que unas palabras se copian peor que otras** (Escéptico; seria; objeción principal)  
+Respuesta: Es cierto. PF2 ya no se llama prueba decisiva y lleva el aviso. PF4 mide el desvío, pero también la firmaría un estadístico corriente. *Alcance reducido.*
+
+**PF2 puede declarar «fallo» cuando el modelo propenso es cierto: la potencia del 94 % sólo vale para los valores elegidos (0,4 y 0,6)** (Matemático; seria; objeción principal)  
+Respuesta: El fallo ahora exige que la prueba tuviera fuerza para ver el efecto mínimo, y se publica la tabla con efectos más débiles. Un fallo solo descarta un efecto así de grande. *Corregida.*
+
+**El cuarto término no explica la mayor parte del fallo que se le atribuye** (Escéptico; seria)  
+Respuesta: La sección 4 ahora dice que explica una parte y no la mayor. Los 42 bits restantes se declaran sin explicar. *Corregida.*
+
+**El «resultado exacto» del techo con fuga falla si una huella es imposible bajo N en algún estado** (Escéptico; seria)  
+Respuesta: Se añade la condición y el sumando que faltaba. *Corregida.*
+
+**El experimento no mide lo que la guía promete: puede dar «apoyo» sin recuperar mejor el texto** (Escéptico; seria)  
+Respuesta: La guía promete más certeza, no más palabras, y se publican las dos medidas. *Corregida.*
+
+**Con tasas de error más bajas, el experimento casi seguro quedará inconcluso** (Escéptico; seria)  
+Respuesta: Se publica la potencia con tasa de 0,01 y la guía empieza con un ensayo que mide los errores. *Corregida.*
+
+**El texto y las condiciones de copia no permiten generalizar a copistas antiguos, y la guía no lo dice** (Escéptico; seria)  
+Respuesta: La guía y la teoría dicen que el resultado vale para ese texto y ese grupo. El texto no se cambió. *Alcance reducido.*
+
+**La protección de los estudiantes es incompleta: se les oculta el propósito sin prever su aceptación ni su retirada** (Escéptico; seria)  
+Respuesta: Se añaden participación voluntaria, retirada, aviso a quien autoriza y destrucción de las hojas. *Corregida.*
+
+**PF3 puede cumplirse casi por construcción** (Escéptico; seria)  
+Respuesta: Se normaliza y se compara con la desigualdad de ritmos. Aun así se declara que es una prueba floja. *Alcance reducido.*
+
+**4QDanᶜ no contiene «Daniel 8-11»: conserva partes de los capítulos 10 y 11** (Escéptico; seria)  
+Respuesta: Comprobado en el contenido del rollo. Corregidos el verificador y la ficha. *Corregida.*
+
+**El margen de «Daniel 2 y 7» usa la fecha de un rollo que no contiene esos capítulos** (Escéptico; seria)  
+Respuesta: Se usa 4QDanᵃ, que conserva partes de Daniel 2 y 7, con la fecha más tardía de su intervalo. El margen baja de 575 a 500 años. *Corregida.*
+
+**Se promete usar siempre la fecha más desfavorable y no se hace** (Escéptico; seria)  
+Respuesta: El margen de Daniel baja de 126 a 76 años y se quita «peor caso». *Corregida.*
+
+**Daniel 9 figura como profecía con manuscrito anterior, aunque el estudio reconoce que ningún fragmento de Qumrán conserva 9:24-27** (Escéptico; seria)  
+Respuesta: Se añade una prueba que exige el pasaje y no solo el libro. Daniel 9 no la cumple. *Corregida.*
+
+**PF2 se gana sólo con comas omitidas, aunque ninguna palabra sea propensa** (Matemático; seria)  
+Respuesta: Los signos ya no cuentan. Repetida la simulación con comas omitidas, no hubo apoyo en ninguno de 40 casos. *Corregida.*
+
+**Unas pocas hojas sin terminar convierten «inconcluso» en «fallo»** (Matemático; seria)  
+Respuesta: Tres o más palabras seguidas omitidas cuentan como dato que falta. Con hojas cortadas la tasa estimada ya no sube. *Corregida.*
+
+**PF2 no pone a prueba la teoría de la huella, aunque se la llama «la prueba decisiva»** (Matemático; seria)  
+Respuesta: Se añade el mismo aviso que en PF1 y se registra PF4, que sí mide un término del balance. *Corregida.*
+
+**PF3 se puede ganar sólo porque unas genealogías son más largas que otras** (Matemático; seria)  
+Respuesta: Las dos cantidades se dividen: el desvío por cambio, y la pérdida observada entre la prevista. *Corregida.*
+
+**PF3 llama fallo a la falta de potencia y deja sin fijar la prueba** (Matemático; seria)  
+Respuesta: Ahora pide veinte genealogías y una cola, publica la potencia y declara la tendencia contraria de las tres ramas. *Corregida.*
+
+**El cuarto término no justifica la frase «causa principal de su propio fallo»** (Matemático; seria)  
+Respuesta: La frase se rebajó. Repetimos el cálculo: explica el 28 % de la distancia, y el ahorro va de 1,5 a 67 bits. *Corregida.*
+
+**«Un modelo malo pesa más cuantas más copias hay» confunde proporción con cantidad** (Escéptico; menor)  
+Respuesta: Se aclara que en bits el costo baja y que lo que crece es la proporción. *Corregida.*
+
+**El techo con fuga ya no limita nada por sí mismo** (Escéptico; menor)  
+Respuesta: Se retira el nombre de techo y se dice que con un c libre cabe cualquier resultado. *Corregida.*
+
+**El umbral de 0,04 no es 0,04: la tasa se estima en una rejilla que salta de 0,036 a 0,055** (Matemático; menor)  
+Respuesta: La tasa se estima de forma continua y ese umbral desapareció. *Corregida.*
+
+**El «resultado exacto» del techo con fuga es falso si una huella es imposible bajo la hipótesis rival en algún corte** (Matemático; menor)  
+Respuesta: Se añade la condición y el sumando que faltaba, con una prueba en el verificador que incluye un cero. *Corregida.*
+
+**calibrar.py da resultados cortados o inválidos fuera de su tramo sin avisar** (Matemático; menor)  
+Respuesta: El programa se niega a calibrar si la fecha se acerca al borde del tramo guardado. *Corregida.*

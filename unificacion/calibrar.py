@@ -11,6 +11,8 @@ BP, MU, SG = np.loadtxt(pathlib.Path(__file__).resolve().parent / "datos/intcal2
 
 def calibrar(edad, error, nivel=.954):
     """[(año a. C. más antiguo, más tardío, probabilidad)], de más antiguo a más tardío, y la función P(posterior al año a. C. dado)."""
+    if not MU.min() + 4 * (error + SG.max()) < edad < MU.max() - 4 * (error + SG.max()):
+        raise ValueError(f"El tramo guardado de la curva no basta para {edad:g} ± {error:g}: descarga la curva completa.")
     v = error ** 2 + SG ** 2
     p = np.exp(-.5 * (edad - MU) ** 2 / v) / np.sqrt(v); p /= p.sum()
     orden = np.argsort(-p); dentro = np.zeros(len(p), bool)

@@ -10,6 +10,7 @@
 | Informe de los críticos | `docs/unificacion/04_CRITICOS.md` |
 | Inventario del repositorio | `docs/unificacion/01_INVENTARIO.md` |
 | Fuentes | `unificacion/fuentes.json` |
+| Experimento para el aula | `experimento/hojas.pdf` |
 | Cálculos | `unificacion/*.py` y sección BG de `verificacion_ecuacion_logos.py` |
 
 ## Incluido
@@ -18,7 +19,9 @@
 - La teoría de la huella: un balance de información demostrado y tres preguntas comunes para todas las áreas.
 - Una prueba con datos reales, hecha con una genealogía de proteínas (Randall y otros, 2016). La predicción registrada falló y se cuenta así.
 - El cálculo de la unión de las fuerzas, con sus límites.
-- Las 118 objeciones de cuatro rondas, con respuesta. Tres fueron fatales y obligaron a rehacer la teoría.
+- El cuarto término de la ecuación, el costo de usar un modelo equivocado, calculado para la misma genealogía.
+- Cuatro predicciones registradas (PF1 a PF4) y una guía con hojas para probar la teoría con textos copiados a mano.
+- Las 142 objeciones de cinco rondas, con respuesta. Tres fueron fatales y obligaron a rehacer la teoría.
 
 ## Descartado o reducido
 
@@ -31,13 +34,15 @@
 
 ## Pendiente
 
-1. Repetir la prueba con otra genealogía conocida (predicción PF1).
-2. Probar las tres preguntas en textos copiados a mano con original conocido (PF2). Hace falta permiso de los dueños de los datos.
-3. Registrar PF1, PF2 y PF3 en una versión nueva de `predicciones_registradas.json`. No se hizo para no cambiar el registro sin decisión del dueño.
-4. Revisión por especialistas humanos. Todos los críticos fueron agentes de IA. Las correcciones de la cuarta ronda no se volvieron a atacar.
-5. Leer más fuentes completas: solo 5 de 111 se leyeron enteras.
-6. Corregir en el verificador, sección de manuscritos: el límite «48 a. C.» del Gran Rollo de Isaías no tiene apoyo en la fuente leída, el intervalo del estudio Enoch termina en 160 y no en 100 a. C., y «copia de Daniel 9:25» debe decir «copia del libro».
+1. Repetir la prueba con otra genealogía conocida (PF1). No se hizo.
+2. Hacer el experimento de las copias (PF2 y PF4). Hacen falta 21 personas y un ensayo previo; la guía está en `experimento/`. Las tres tradiciones artificiales publicadas exigen permiso de sus autores y no se abrieron.
+3. Reunir veinte genealogías conocidas para PF3. Hoy hay una.
+4. Revisión por especialistas humanos. Todos los críticos fueron agentes de IA. Las correcciones de la quinta ronda no se volvieron a atacar.
+5. Leer más fuentes completas: solo 6 de 111 se leyeron enteras.
+6. Explicar los 42 bits que ni el modelo corriente ni el costo cubren.
 7. Codificación de Paley por dos personas.
+
+Una nota anterior de esta lista decía que el límite «48 a. C.» del Gran Rollo de Isaías no tenía apoyo. Era un error: viene de Doudna (1998), con la calibración de 1997. Con la curva actual es 45 a. C.
 
 ## Abrir
 
@@ -63,7 +68,7 @@ Requiere la decisión del dueño, porque cualquiera podría verla.
 
 ## Comprobaciones hechas
 
-- Verificador: 425 de 425 pruebas y 159 datos.
+- Verificador: 429 de 429 pruebas y 160 datos.
 - Página: sin errores de consola en 21 vistas, en computadora, celular (375 px) y modo oscuro; buscador, filtros, simulaciones y teclado probados.
 - Los cálculos en JavaScript coinciden con los de Python.
 - Las direcciones de las 111 fuentes están bien escritas, pero la red de este entorno no permitió probarlas una por una al final. Un agente verificó las citas en la segunda etapa; dos quedaron sin verificar y su ficha lo dice.

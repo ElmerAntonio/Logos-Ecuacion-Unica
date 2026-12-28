@@ -117,3 +117,27 @@
 4_matematico_2|corregida|PF1 cambió a un criterio con potencia calculada: 90 aciertos de cada 100.
 4_matematico_3|corregida|Se repitió el cálculo con 240 000 muestras.
 4_matematico_4|corregida|Frases corregidas.
+5_matematico_0|corregida|El fallo ahora exige que la prueba tuviera fuerza para ver el efecto mínimo, y se publica la tabla con efectos más débiles. Un fallo solo descarta un efecto así de grande.
+5_matematico_1|corregida|Los signos ya no cuentan. Repetida la simulación con comas omitidas, no hubo apoyo en ninguno de 40 casos.
+5_matematico_2|corregida|Tres o más palabras seguidas omitidas cuentan como dato que falta. Con hojas cortadas la tasa estimada ya no sube.
+5_matematico_3|corregida|Se añade el mismo aviso que en PF1 y se registra PF4, que sí mide un término del balance.
+5_matematico_4|corregida|Las dos cantidades se dividen: el desvío por cambio, y la pérdida observada entre la prevista.
+5_matematico_5|corregida|Ahora pide veinte genealogías y una cola, publica la potencia y declara la tendencia contraria de las tres ramas.
+5_matematico_6|corregida|La frase se rebajó. Repetimos el cálculo: explica el 28 % de la distancia, y el ahorro va de 1,5 a 67 bits.
+5_matematico_7|corregida|La tasa se estima de forma continua y ese umbral desapareció.
+5_matematico_8|corregida|Se añade la condición y el sumando que faltaba, con una prueba en el verificador que incluye un cero.
+5_matematico_9|corregida|El programa se niega a calibrar si la fecha se acerca al borde del tramo guardado.
+5_esceptico_0|alcance|Es cierto. PF2 ya no se llama prueba decisiva y lleva el aviso. PF4 mide el desvío, pero también la firmaría un estadístico corriente.
+5_esceptico_1|corregida|La sección 4 ahora dice que explica una parte y no la mayor. Los 42 bits restantes se declaran sin explicar.
+5_esceptico_2|corregida|Se aclara que en bits el costo baja y que lo que crece es la proporción.
+5_esceptico_3|corregida|Se añade la condición y el sumando que faltaba.
+5_esceptico_4|corregida|Se retira el nombre de techo y se dice que con un c libre cabe cualquier resultado.
+5_esceptico_5|corregida|La guía promete más certeza, no más palabras, y se publican las dos medidas.
+5_esceptico_6|corregida|Se publica la potencia con tasa de 0,01 y la guía empieza con un ensayo que mide los errores.
+5_esceptico_7|alcance|La guía y la teoría dicen que el resultado vale para ese texto y ese grupo. El texto no se cambió.
+5_esceptico_8|corregida|Se añaden participación voluntaria, retirada, aviso a quien autoriza y destrucción de las hojas.
+5_esceptico_9|alcance|Se normaliza y se compara con la desigualdad de ritmos. Aun así se declara que es una prueba floja.
+5_esceptico_10|corregida|Comprobado en el contenido del rollo. Corregidos el verificador y la ficha.
+5_esceptico_11|corregida|Se usa 4QDanᵃ, que conserva partes de Daniel 2 y 7, con la fecha más tardía de su intervalo. El margen baja de 575 a 500 años.
+5_esceptico_12|corregida|El margen de Daniel baja de 126 a 76 años y se quita «peor caso».
+5_esceptico_13|corregida|Se añade una prueba que exige el pasaje y no solo el libro. Daniel 9 no la cumple.

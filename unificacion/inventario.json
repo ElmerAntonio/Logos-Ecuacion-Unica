@@ -1,7 +1,7 @@
 {
  "total": {
-  "pruebas": 425,
-  "datos": 159,
+  "pruebas": 429,
+  "datos": 160,
   "fallos": 0
  },
  "areas": {
@@ -1105,7 +1105,7 @@
   {
    "id": "O",
    "titulo": "CRITERIO CONTRA EL SESGO: qué profecías se usan como prueba principal",
-   "pruebas": 1,
+   "pruebas": 2,
    "datos": 0,
    "fallos": 0
   },
@@ -1420,8 +1420,8 @@
   {
    "id": "BG",
    "titulo": "TEORÍA DE LA HUELLA Y UNIÓN DE LAS FUERZAS: LO QUE PASA, LO QUE FALLA Y LO QUE SE RETIRÓ",
-   "pruebas": 9,
-   "datos": 4,
+   "pruebas": 12,
+   "datos": 5,
    "fallos": 0
   }
  ],
